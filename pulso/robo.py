@@ -67,6 +67,15 @@ def _repetida(titulo: str, existentes: list[set]) -> bool:
     return False
 
 
+BLOQUEADOS = ("direitos reservados", "depositphotos", "shutterstock", "getty", "istock", "adobe stock",
+              "freepik", "reuters", "afp", "associated press", "ap photo", "efe", "alamy", "123rf")
+
+
+def credito_bloqueado(credito: str) -> bool:
+    """Fotos de bancos pagos e agências internacionais: a licença não vale para outros sites."""
+    return any(b in (credito or "").lower() for b in BLOQUEADOS)
+
+
 def _foto_original(item: dict) -> dict | None:
     """Foto da própria matéria, só para fontes que liberam o uso com crédito (fotos: true no config)."""
     if not item.get("fotos"):
@@ -75,9 +84,7 @@ def _foto_original(item: dict) -> dict | None:
     if not f or not f.get("url"):
         return None
     credito = (f.get("credito") or "").strip()
-    bloqueados = ("direitos reservados", "depositphotos", "shutterstock", "getty", "istock", "adobe stock",
-                  "freepik", "reuters", "afp", "associated press", "ap photo", "efe", "alamy", "123rf")
-    if any(b in credito.lower() for b in bloqueados):
+    if credito_bloqueado(credito):
         return None  # foto de banco pago ou agência parceira: a licença não vale para outros sites
     if credito and item["fonte"].lower() not in credito.lower():
         credito = f"{credito} / {item['fonte']}"

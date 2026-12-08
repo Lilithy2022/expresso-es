@@ -101,8 +101,16 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     editorias = cfg["editorias"]
     artigos = ler_json(arquivo_dados or ARTIGOS, [])
     artigos = [a for a in artigos if a.get("editoria") in editorias]
-    for a in artigos:  # fotos de banco de imagens só aparecem se a IA conferiu que combinam com a matéria
-        if a.get("imagem") and a["imagem"].get("ilustrativa") and not a["imagem"].get("conferida"):
+    from .robo import credito_bloqueado
+    for a in artigos:
+        img = a.get("imagem")
+        if not img:
+            continue
+        # fotos de banco de imagens só aparecem se a IA conferiu que combinam com a matéria
+        if img.get("ilustrativa") and not img.get("conferida"):
+            a["imagem"] = None
+        # fotos de bancos pagos ou agências internacionais nunca aparecem
+        elif credito_bloqueado(img.get("credito", "")):
             a["imagem"] = None
     artigos.sort(key=lambda a: a["publicado_em"], reverse=True)
     from .robo import _palavras, _repetida
