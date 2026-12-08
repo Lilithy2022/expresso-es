@@ -1,3 +1,4 @@
+import re
 """O robô: coleta os feeds, decide o que publicar, pede os textos à IA e salva em data/artigos.json.
 
 Uso:
@@ -74,7 +75,8 @@ BLOQUEADOS = ("direitos reservados", "depositphotos", "shutterstock", "getty", "
 
 def credito_bloqueado(credito: str) -> bool:
     """Fotos de bancos pagos e agências internacionais: a licença não vale para outros sites."""
-    return any(b in (credito or "").lower() for b in BLOQUEADOS)
+    c = (credito or "").lower()
+    return any(re.search(r"\b" + re.escape(b) + r"\b", c) for b in BLOQUEADOS)
 
 
 def _foto_original(item: dict) -> dict | None:
