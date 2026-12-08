@@ -13,6 +13,9 @@ _VAZIAS = set("a o as os de da do das dos e em no na nos nas por para com um uma
               "dias anos sera ainda tambem pode podem".split())
 
 
+GENERICA = re.compile(r"imagem-padrao|imagens-compartilhamento|share-default|sem-imagem|placeholder|design-sem-nome", re.I)
+
+
 def palavras(texto: str) -> set:
     t = unicodedata.normalize("NFKD", (texto or "").lower()).encode("ascii", "ignore").decode()
     return {w for w in re.findall(r"[a-z0-9]+", t) if len(w) > 3 and w not in _VAZIAS}
@@ -21,11 +24,11 @@ def palavras(texto: str) -> set:
 def carregar() -> list[dict]:
     """Fotos guardadas + fotos originais das matérias já publicadas (assim o banco nunca começa vazio)."""
     from .util import ARTIGOS
-    fotos = ler_json(ARQUIVO, [])
+    fotos = [f for f in ler_json(ARQUIVO, []) if not GENERICA.search(f.get("url", ""))]
     urls = {f["url"] for f in fotos}
     for a in ler_json(ARTIGOS, []):
         im = a.get("imagem") or {}
-        if im.get("url") and not im.get("ilustrativa") and not im.get("arquivo") and im["url"] not in urls:
+        if im.get("url") and not GENERICA.search(im["url"]) and not im.get("ilustrativa") and not im.get("arquivo") and im["url"] not in urls:
             fotos.append({"url": im["url"], "credito": im.get("credito", ""), "titulo": a["titulo"],
                           "descricao": a.get("linha_fina", ""), "fonte": "", "data": a.get("publicado_em", "")})
             urls.add(im["url"])

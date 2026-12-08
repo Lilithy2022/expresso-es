@@ -84,17 +84,23 @@ _CREDITO = re.compile(r"(?:Foto|Fotos|Crédito|Imagem)\s*:\s*([^<\n\"]{3,90})", 
 
 def _foto_da_pagina(html: str) -> dict | None:
     """Foto principal da matéria (og:image) e o crédito que aparece na página."""
-    m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html, re.I) or \
-        re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', html, re.I)
+    import html as _html
+    m = re.search(r'<meta[^>]+property=["\']og:image(?::url|:secure_url)?["\'][^>]+content=["\']([^"\']+)', html, re.I) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image(?::url)?["\']', html, re.I)
     if not m:
         return None
-    url = m.group(1).strip()
+    url = _html.unescape(m.group(1).strip())
     arquivo = url.split("?")[0].rsplit("/", 1)[-1]
-    generica = re.search(r"imagem-padrao|imagens-compartilhamento|share-default|sem-imagem|placeholder", url, re.I)
+    generica = re.search(r"imagem-padrao|imagens-compartilhamento|share-default|sem-imagem|placeholder|design-sem-nome", url, re.I)
     if not url.startswith("http") or generica or re.search(r"logo|default-", arquivo, re.I):
         return None
-    c = _CREDITO.search(re.sub(r"<[^>]+>", " ", html))
-    credito = re.sub(r"\s+", " ", c.group(1)).strip(" .-–") if c else ""
+    bloco = re.search(r'class=["\'][^"\']*\bcredito\b[^"\']*["\'][^>]*>([^<]{3,90})<', html, re.I)
+    if bloco:
+        credito = re.sub(r"^\s*(?:Fotos?|Crédito|Imagem)\s*:?\s*", "", bloco.group(1), flags=re.I)
+    else:
+        c = _CREDITO.search(re.sub(r"<[^>]+>", " ", html))
+        credito = c.group(1) if c else ""
+    credito = re.sub(r"\s+", " ", _html.unescape(credito)).strip(" .-–")
     return {"url": url, "credito": credito}
 
 

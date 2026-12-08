@@ -54,6 +54,18 @@ def coletar_site(fonte: dict, maximo: int = 8) -> list[dict]:
                 data = datetime.fromisoformat(meta.date).replace(tzinfo=timezone.utc)
             except ValueError:
                 data = None
+        if not data:
+            d = re.search(r'article:published_time["\'][^>]+content=["\'](\d{4}-\d{2}-\d{2}T\d{2}:\d{2}[^"\']*)', pagina) \
+                or re.search(r'content=["\'](\d{4}-\d{2}-\d{2}T\d{2}:\d{2}[^"\']*)["\'][^>]+article:published_time', pagina)
+            b = re.search(r"Publicad[ao] em:?\s*(\d{2})/(\d{2})/(\d{4}),?\s*(?:às\s*)?(\d{1,2})h(\d{2})", pagina)
+            try:
+                if d:
+                    data = datetime.fromisoformat(d.group(1)).astimezone(timezone.utc)
+                elif b:
+                    dd, mm, aa, hh, mi = map(int, b.groups())
+                    data = datetime(aa, mm, dd, hh + 3, mi, tzinfo=timezone.utc) if hh + 3 < 24 else datetime(aa, mm, dd, 23, 59, tzinfo=timezone.utc)
+            except ValueError:
+                data = None
         # sem data ou antiga demais: provavelmente não é notícia (página institucional) — ignora
         if not data or (datetime.now(timezone.utc) - data).days > 3:
             continue
