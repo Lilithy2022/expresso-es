@@ -10,6 +10,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
 from .coleta import coletar, ler_completo
+from . import banco_fotos
 from .imagens import buscar_candidatas, registrar_uso
 from .redator import Redator
 from .util import ARTIGOS, VISTOS, agora_iso, carregar_config, hash_curto, ler_json, salvar_json, slugify
@@ -201,6 +202,38 @@ def executar(simular: bool = False) -> int:
             foto = next((f for f in (_foto_original(i) for i in escolhidos) if f), None)
             publicados.append(_artigo(dados, _editoria_final(cfg, ed, dados), "original", [_ref(i) for i in escolhidos], foto))
             feitas += 1
+
+    # Banco de fotos autorizadas: guarda as fotos originais das fontes liberadas
+    novas_fotos = []
+    for i in itens:
+        f = _foto_original(i) if i.get("fotos") and (i.get("foto_original") or i.get("imagem")) else None
+        if f:
+            novas_fotos.append({"url": f["url"], "credito": f["credito"], "titulo": i["titulo"],
+                                "descricao": (i.get("resumo_feed") or "")[:300], "fonte": i["fonte"], "data": i["data"]})
+    for a in publicados:
+        if a.get("imagem") and not a["imagem"].get("ilustrativa") and not a["imagem"].get("arquivo"):
+            novas_fotos.append({"url": a["imagem"]["url"], "credito": a["imagem"]["credito"], "titulo": a["titulo"],
+                                "descricao": a["linha_fina"], "fonte": a["fontes"][0]["nome"], "data": a["publicado_em"]})
+    banco = banco_fotos.guardar(banco_fotos.carregar(), novas_fotos)
+
+    # Matérias sem foto: procura uma foto relacionada no banco de fotos autorizadas
+    usadas_banco = {a["imagem"]["url"] for a in artigos[:60] if a.get("imagem")}
+    for a in publicados:
+        if a.get("imagem"):
+            continue
+        cands = [c for c in banco_fotos.candidatas(banco, a["titulo"], a["linha_fina"] + " " + " ".join(a.get("corpo") or [])[:400]) if c["url"] not in usadas_banco]
+        if not cands:
+            continue
+        opcoes = [{"descricao": f'{c["titulo"]} — {c["descricao"][:200]} (foto: {c["credito"]})'} for c in cands]
+        try:
+            k = redator.escolher_foto(a["titulo"], a["linha_fina"], opcoes)
+        except Exception as e:  # noqa: BLE001
+            log.warning("Falha ao escolher foto do banco: %s", e)
+            k = None
+        if k is not None:
+            c = cands[k]
+            a["imagem"] = {"url": c["url"], "credito": c["credito"], "ilustrativa": False, "arquivo": True}
+            usadas_banco.add(c["url"])
 
     # Fotos ilustrativas para as matérias que não trouxeram foto de fonte oficial
     fonte_fotos = (cfg.get("imagens") or {}).get("fonte", "nenhuma")

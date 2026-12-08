@@ -100,10 +100,12 @@ class Redator:
         lista = "\n".join(f"[{i}] {c.get('descricao') or c.get('alt')}" for i, c in enumerate(candidatas))
         prompt = (
             f"Matéria do portal {self.portal} (Espírito Santo, Brasil):\nTítulo: {titulo}\nLinha fina: {linha_fina}\n\n"
-            f"Fotos disponíveis num banco de imagens (descrição e local):\n{lista}\n\n"
-            "Escolha a foto que ilustra o tema de forma coerente, sem enganar o leitor. Rejeite fotos de outro país ou "
-            "cultura quando a matéria for local, fotos que pareçam mostrar o próprio fato (com pessoas, multidões ou "
-            "eventos que o leitor confundiria com o real), e qualquer foto só vagamente relacionada. "
+            f"Fotos disponíveis (descrição, contexto e local):\n{lista}\n\n"
+            "Escolha a foto que ilustra o assunto de forma coerente, sem enganar o leitor. Uma foto de arquivo do mesmo "
+            "tema serve (ex.: ônibus do Transcol para uma matéria sobre greve do Transcol; fachada de hospital para "
+            "matéria sobre esse hospital). Rejeite fotos de outro país ou cultura quando a matéria for local, fotos de "
+            "outro evento que o leitor confundiria com o fato noticiado (ex.: foto de uma festa para outra festa, "
+            "pessoas identificáveis que não fazem parte da notícia), e qualquer foto só vagamente relacionada. "
             'Responda só JSON: {"indice": número} ou {"indice": null} se nenhuma servir.'
         )
         resp = self.cliente.messages.create(model=self.cfg["ia"]["modelo_resumo"], max_tokens=50,

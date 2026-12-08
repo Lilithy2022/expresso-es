@@ -36,6 +36,13 @@ def coletar(fontes: list[dict], por_fonte: int = 15) -> list[dict]:
     """Lê todos os feeds e devolve uma lista de itens normalizados."""
     itens = []
     for fonte in fontes:
+        if fonte.get("lista"):  # site oficial sem RSS
+            from .sites import coletar_site
+            try:
+                itens.extend(coletar_site(fonte))
+            except Exception as e:  # noqa: BLE001
+                log.warning("Fonte ignorada (%s): %s", fonte["nome"], e)
+            continue
         try:
             feed = feedparser.parse(fonte["url"], agent=AGENTE)
             if feed.bozo and not feed.entries:
@@ -83,7 +90,8 @@ def _foto_da_pagina(html: str) -> dict | None:
         return None
     url = m.group(1).strip()
     arquivo = url.split("?")[0].rsplit("/", 1)[-1]
-    if not url.startswith("http") or re.search(r"logo|placeholder|default-|sem-imagem|share-default", arquivo, re.I):
+    generica = re.search(r"imagem-padrao|imagens-compartilhamento|share-default|sem-imagem|placeholder", url, re.I)
+    if not url.startswith("http") or generica or re.search(r"logo|default-", arquivo, re.I):
         return None
     c = _CREDITO.search(re.sub(r"<[^>]+>", " ", html))
     credito = re.sub(r"\s+", " ", c.group(1)).strip(" .-–") if c else ""

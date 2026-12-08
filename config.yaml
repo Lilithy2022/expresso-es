@@ -26,7 +26,7 @@ ia:
   modelo_original: "claude-sonnet-5-5"
   # Limites por execução (o robô roda 1x por hora). Controlam o custo.
   max_resumos_por_execucao: 12   # matérias reescritas a partir de uma fonte
-  max_oficiais_por_execucao: 6
+  max_oficiais_por_execucao: 8
   max_originais_por_execucao: 2
   # Quantas matérias manter publicadas no total
   max_artigos_no_site: 600
@@ -76,8 +76,13 @@ fontes:
   - { nome: "A Gazeta",       editoria: es,             tipo: resumo,  url: "https://www.agazeta.com.br/rss" }
   - { nome: "Tribuna Online", editoria: es,             tipo: resumo,  url: "https://tribunaonline.com.br/feed" }
   - { nome: "Folha Vitória",  editoria: es,             tipo: resumo,  url: "https://www.folhavitoria.com.br/feed/" }  # confirmar endereço
-  # Dica: inclua aqui feeds do governo do ES, Assembleia, prefeituras e TJES como tipo "oficial",
-  # se o site publicar RSS e permitir reprodução com crédito.
+  # Fontes oficiais capixabas (uso de conteúdo e fotos com crédito autorizado pelos órgãos).
+  # Esses sites não têm RSS: o robô lê a página de notícias ("lista") e as matérias cujo endereço segue o "padrao".
+  - { nome: "Governo do ES",  editoria: es, tipo: oficial, fotos: true, lista: "https://www.es.gov.br/Noticias", padrao: '^https://www\.es\.gov\.br/[a-z0-9]+(-[a-z0-9]+){3,}/?$' }
+  - { nome: "Prefeitura de Vitória",    editoria: es, tipo: oficial, fotos: true, lista: "https://www.vitoria.es.gov.br/noticias", padrao: '/noticias?/.*[a-z0-9]+(-[a-z0-9]+){3,}' }
+  - { nome: "Prefeitura de Vila Velha", editoria: es, tipo: oficial, fotos: true, lista: "https://www.vilavelha.es.gov.br/noticias", padrao: '/noticias/\d{4}/\d{2}/' }
+  - { nome: "Prefeitura da Serra",      editoria: es, tipo: oficial, fotos: true, lista: "https://www.serra.es.gov.br/noticias", padrao: '/noticias/[a-z0-9]+(-[a-z0-9]+){3,}' }
+  - { nome: "Prefeitura de Cariacica",  editoria: es, tipo: oficial, fotos: true, lista: "https://www.cariacica.es.gov.br/noticias", padrao: '/noticias/\d+' }
 
   # ---------- Nacional e internacional ----------
   - { nome: "Agência Brasil", editoria: brasil,         tipo: oficial, fotos: true, url: "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml" }
