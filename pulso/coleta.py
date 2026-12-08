@@ -114,6 +114,10 @@ def ler_completo(item: dict, foto: bool = False) -> dict:
             item["texto"] = texto[:12000]
         if foto and html:
             item["foto_original"] = _foto_da_pagina(html)
+            t = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)', html, re.I)
+            if t:
+                import html as _h
+                item["titulo_pagina"] = _h.unescape(t.group(1)).strip()
             log.info("Foto original %s: %s", "encontrada" if item["foto_original"] else "não encontrada", item["link"])
     except Exception as e:  # noqa: BLE001
         log.info("Página indisponível (%s): %s", item["link"], e)

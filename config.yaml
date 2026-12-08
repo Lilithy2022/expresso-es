@@ -41,6 +41,9 @@ ia:
 imagens:
   fonte: unsplash
   legenda: ""   # texto opcional antes do crédito da foto (ex.: "Imagem ilustrativa")
+  # Sites cujas fotos podem ser usadas com crédito (autorização do Governo do ES e prefeituras; Agência Brasil é livre com crédito).
+  # Quando uma matéria vem sem foto, o robô procura nesses sites uma notícia do mesmo tema e usa a foto dela, marcada "(arquivo)".
+  sites_autorizados: [es.gov.br, vitoria.es.gov.br, vilavelha.es.gov.br, serra.es.gov.br, cariacica.es.gov.br, agenciabrasil.ebc.com.br]
 
 # Editorias: slug -> nome, cor e grupo.
 #  grupo "es"     -> aparece primeiro, com destaque, na home e no menu

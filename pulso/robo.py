@@ -94,6 +94,33 @@ def _foto_original(item: dict) -> dict | None:
     return {"url": f["url"], "credito": credito or item["fonte"], "ilustrativa": False}
 
 
+def _orgao(url: str) -> str:
+    host = re.sub(r"^www\.", "", url.split("/")[2]) if "//" in url else url
+    nomes = {"es.gov.br": "Governo do ES", "vitoria.es.gov.br": "Prefeitura de Vitória",
+             "vilavelha.es.gov.br": "Prefeitura de Vila Velha", "serra.es.gov.br": "Prefeitura da Serra",
+             "cariacica.es.gov.br": "Prefeitura de Cariacica", "agenciabrasil.ebc.com.br": "Agência Brasil"}
+    return nomes.get(host, host)
+
+
+def _do_banco(redator, a: dict, cands: list[dict], usadas: set) -> dict | None:
+    """A IA escolhe, entre as fotos autorizadas, uma que combine com a matéria."""
+    cands = [c for c in cands if c["url"] not in usadas][:10]
+    if not cands:
+        return None
+    opcoes = [{"descricao": f'{c["titulo"]} — {c["descricao"][:200]} (foto: {c["credito"]})'} for c in cands]
+    try:
+        k = redator.escolher_foto(a["titulo"], a["linha_fina"], opcoes)
+    except Exception as e:  # noqa: BLE001
+        log.warning("Falha ao escolher foto do banco: %s", e)
+        return None
+    if k is None:
+        return None
+    c = cands[k]
+    usadas.add(c["url"])
+    credito = c["credito"] if (c.get("fonte") or "").lower() in c["credito"].lower() or not c.get("fonte") else f'{c["credito"]} / {c["fonte"]}'
+    return {"url": c["url"], "credito": credito, "ilustrativa": False, "arquivo": True}
+
+
 def _ref(item: dict) -> dict:
     return {"nome": item["fonte"], "titulo": item["titulo"], "url": item["link"]}
 
@@ -218,24 +245,48 @@ def executar(simular: bool = False) -> int:
                                 "descricao": a["linha_fina"], "fonte": a["fontes"][0]["nome"], "data": a["publicado_em"]})
     banco = banco_fotos.guardar(banco_fotos.carregar(), novas_fotos)
 
-    # Matérias sem foto: procura uma foto relacionada no banco de fotos autorizadas
+    # Matérias sem foto (as novas e as dos últimos 3 dias): procura uma foto relacionada nas fontes autorizadas
+    limite_rec = (datetime.now(timezone.utc) - timedelta(days=3)).isoformat()
+    alvos = [a for a in publicados if not a.get("imagem")]
+    alvos += [a for a in artigos if not a.get("imagem") and a.get("publicado_em", "") >= limite_rec][:12]
+    fontes_foto = {f["nome"]: f for f in cfg["fontes"] if f.get("fotos")}
+    dominios = (cfg.get("imagens") or {}).get("sites_autorizados", [])
     usadas_banco = {a["imagem"]["url"] for a in artigos[:60] if a.get("imagem")}
-    for a in publicados:
-        if a.get("imagem"):
-            continue
-        cands = [c for c in banco_fotos.candidatas(banco, a["titulo"], a["linha_fina"] + " " + " ".join(a.get("corpo") or [])[:400]) if c["url"] not in usadas_banco]
-        if not cands:
-            continue
-        opcoes = [{"descricao": f'{c["titulo"]} — {c["descricao"][:200]} (foto: {c["credito"]})'} for c in cands]
-        try:
-            k = redator.escolher_foto(a["titulo"], a["linha_fina"], opcoes)
-        except Exception as e:  # noqa: BLE001
-            log.warning("Falha ao escolher foto do banco: %s", e)
-            k = None
-        if k is not None:
-            c = cands[k]
-            a["imagem"] = {"url": c["url"], "credito": c["credito"], "ilustrativa": False, "arquivo": True}
-            usadas_banco.add(c["url"])
+    buscas = 0
+    for a in alvos:
+        # 1) a própria matéria original (fonte autorizada) tem foto? (corrige matérias antigas)
+        ref = (a.get("fontes") or [{}])[0]
+        if ref.get("nome") in fontes_foto and ref.get("url"):
+            item = {"link": ref["url"], "fonte": ref["nome"], "fotos": True, "texto": ""}
+            ler_completo(item, foto=True)
+            f = _foto_original(item)
+            if f:
+                a["imagem"] = f
+                continue
+        texto_ref = a["linha_fina"] + " " + " ".join(a.get("corpo") or [])[:400]
+        # 2) banco de fotos autorizadas
+        foto = _do_banco(redator, a, banco_fotos.candidatas(banco, a["titulo"], texto_ref), usadas_banco)
+        # 3) busca na web, só nos sites autorizados, por notícias do mesmo tema
+        if not foto and dominios and buscas < 6:
+            buscas += 1
+            achadas = []
+            try:
+                for url in redator.buscar_paginas(a["titulo"], a["linha_fina"], dominios):
+                    pag = {"link": url, "fonte": "", "fotos": True, "texto": "", "titulo": ""}
+                    ler_completo(pag, foto=True)
+                    fo = pag.get("foto_original")
+                    if fo and not credito_bloqueado(fo["credito"]) and not banco_fotos.GENERICA.search(fo["url"]):
+                        achadas.append({"url": fo["url"], "credito": fo["credito"] or _orgao(url),
+                                        "titulo": pag.get("titulo_pagina") or url.rsplit("/", 1)[-1].replace("-", " "),
+                                        "descricao": (pag.get("texto") or "")[:300], "fonte": _orgao(url), "data": ""})
+            except Exception as e:  # noqa: BLE001
+                log.warning("Falha na busca de foto relacionada: %s", e)
+            if achadas:
+                banco = banco_fotos.guardar(banco, achadas)
+                foto = _do_banco(redator, a, achadas, usadas_banco)
+        if foto:
+            a["imagem"] = foto
+    log.info("Fotos relacionadas: %d matérias analisadas, %d buscas na web", len(alvos), buscas)
 
     # Fotos ilustrativas para as matérias que não trouxeram foto de fonte oficial
     fonte_fotos = (cfg.get("imagens") or {}).get("fonte", "nenhuma")

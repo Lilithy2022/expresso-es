@@ -119,6 +119,29 @@ class Redator:
         return i if isinstance(i, int) and 0 <= i < len(candidatas) else None
 
     # ------------------------------------------------------------- modos
+    def buscar_paginas(self, titulo: str, linha_fina: str, dominios: list[str]) -> list[str]:
+        """Busca na web, só nos sites autorizados, notícias do mesmo assunto (que costumam ter foto)."""
+        if self.simular or not dominios:
+            return []
+        prompt = (
+            f"Matéria: {titulo}\n{linha_fina}\n\n"
+            "Procure notícias publicadas nesses sites sobre o MESMO assunto ou tema (podem ser de outras datas; "
+            "ex.: para uma matéria sobre regras dos blocos de carnaval de Vitória, procure notícias sobre blocos de "
+            "carnaval em Vitória). Faça no máximo 2 buscas curtas em português e liste os endereços encontrados."
+        )
+        resp = self.cliente.messages.create(
+            model=self.cfg["ia"]["modelo_resumo"], max_tokens=600,
+            tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 2, "allowed_domains": dominios}],
+            messages=[{"role": "user", "content": prompt}],
+        )
+        urls = []
+        for bloco in resp.content:
+            for r in (getattr(bloco, "content", None) or []) if getattr(bloco, "type", "") == "web_search_tool_result" else []:
+                u = getattr(r, "url", None)
+                if u and u not in urls:
+                    urls.append(u)
+        return urls[:8]
+
     def resumir(self, item: dict) -> dict | None:
         """Modo 'resumo': nota curta própria, com crédito e link para o original."""
         if self.simular:
