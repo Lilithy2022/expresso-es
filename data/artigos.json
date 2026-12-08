@@ -1,5 +1,37 @@
 [
  {
+  "id": "86033da1e3",
+  "slug": "influenciador-de-22-anos-e-preso-suspeito-de-planejar-assalto-a-loja-e-86033d",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Influenciador de 22 anos é preso suspeito de planejar assalto a loja em Linhares",
+  "linha_fina": "Polícia Civil identificou quatro envolvidos em roubo de 16 iPhones; dois suspeitos seguem foragidos e são procurados.",
+  "corpo": [
+   "A Polícia Civil prendeu, em Vila Velha, o influenciador digital Matheus Souza, de 22 anos, apontado como articulador do assalto a uma loja de celulares no bairro Gaivotas, em Linhares, no Norte do Espírito Santo. Segundo a corporação, ele foi detido dentro de casa, no bairro Barramares. Matheus tinha mais de 120 mil seguidores em uma rede social, onde publicava vídeos de humor e divulgação de festas.",
+   "De acordo com a investigação, o crime ocorreu em 29 de outubro. Dois homens chegaram à loja de moto e abordaram a funcionária, que estava sozinha no estabelecimento. Um deles exibiu uma arma e mandou a vítima ir para os fundos. Em seguida, os suspeitos levaram 16 aparelhos da linha iPhone que estavam expostos. O prejuízo foi estimado em mais de R$ 100 mil. Todos os celulares foram recuperados e devolvidos ao dono da loja.",
+   "Outro suspeito, Gustavo Gomes França, de 28 anos, também foi preso em Linhares, com apoio da Guarda Civil Municipal. Conforme a polícia, ele teria emprestado a motocicleta usada no roubo. Ao todo, a investigação identificou quatro pessoas envolvidas no caso.",
+   "Carlos Henrique Armondo Santos, conhecido como CH, de 21 anos, e William Vasconcelos Eufrázio, de 22 anos, ainda são procurados. A Polícia Civil afirma que ambos aparecem nas imagens de videomonitoramento que registraram a ação e pede que quem tiver informações entre em contato pelo Disque-Denúncia 181."
+  ],
+  "tags": [
+   "Linhares",
+   "assalto",
+   "Polícia Civil",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Influenciador é preso suspeito de planejar assalto em Linhares",
+    "url": "https://www.folhavitoria.com.br/policia/influenciador-e-preso-suspeito-de-planejar-assalto-em-linhares/"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-08T21:14:31+00:00",
+  "_aviso": 1,
+  "_aviso_em": "2026-12-08T21:18:50+00:00",
+  "_aviso_fechado": true
+ },
+ {
   "id": "abb26aac27",
   "slug": "caminhao-bate-em-poste-na-br-262-e-deixa-18-clientes-sem-energia-em-vi-abb26a",
   "editoria": "grande-vitoria",
@@ -321,7 +353,12 @@
     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/08/fluminense-estende-emprestimo-de-santi-moreno-ao-dallas-fc-ate-o-fim-de-2027.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-08T20:17:12+00:00"
  },
  {
