@@ -1,0 +1,37 @@
+name: Novo banner
+description: Colocar ou trocar um banner de publicidade no site
+title: "Banner: "
+labels: ["banner"]
+body:
+  - type: dropdown
+    id: espaco
+    attributes:
+      label: Espaço
+      description: "Onde o banner aparece. Tamanhos: topo 970x90 (celular 320x100) · lateral 300x600 (celular 300x250) · lateral_2 300x250 · meio 970x250 (celular 300x250) · materia 728x90 (celular 300x250) · rodape 970x90 (celular 320x100)"
+      options: [topo, lateral, lateral_2, meio, materia, rodape]
+    validations:
+      required: true
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do anunciante
+  - type: input
+    id: link
+    attributes:
+      label: Link do anunciante
+      description: "Para onde a pessoa vai ao clicar (ex.: https://www.loja.com.br)"
+  - type: textarea
+    id: computador
+    attributes:
+      label: Imagem para computador
+      description: Arraste a imagem aqui
+    validations:
+      required: true
+  - type: textarea
+    id: celular
+    attributes:
+      label: Imagem para celular
+      description: Opcional. Se não enviar, o celular usa a mesma imagem
+  - type: markdown
+    attributes:
+      value: "Para **tirar** um banner do ar, escolha o espaço e escreva `remover` no campo da imagem para computador."
