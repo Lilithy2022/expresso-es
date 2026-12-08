@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% from "_macros.html" import capa, modo with context %}
+{% block titulo %}{{ ed.nome }} — {{ portal.nome }}{% endblock %}
+{% block conteudo %}
+<section class="editoria-pagina" style="--cor:{{ ed.cor }}">
+  <h1 class="editoria-nome">{{ ed.nome }}</h1>
+  <div class="com-lateral">
+  <div>
+  {% if not artigos %}
+  <p class="vazio-texto">Em breve, as primeiras notícias de {{ ed.nome }}. Enquanto isso, confira as mais recentes:</p>
+  {% if outras %}
+  <ol class="editoria-lista">
+    {% for a in outras %}
+    <li>
+      <a href="../materia/{{ a.slug }}.html">
+        {{ capa(a, False) }}
+        <div>
+          <p class="meta"><time datetime="{{ a.publicado_em }}" data-rel>{{ a.publicado_em|hora }}</time> {{ editorias[a.editoria].nome }}</p>
+          <h2>{{ a.titulo }}</h2>
+          <p>{{ a.linha_fina }}</p>
+        </div>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+  {% else %}
+  <ol class="editoria-lista">
+    {% for a in artigos %}
+    <li>
+      <a href="../materia/{{ a.slug }}.html">
+        {{ capa(a, False) }}
+        <div>
+          <p class="meta"><time datetime="{{ a.publicado_em }}" data-rel>{{ a.publicado_em|hora }}</time> {{ modo(a) }}</p>
+          <h2>{{ a.titulo }}</h2>
+          <p>{{ a.linha_fina }}</p>
+        </div>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+  </div>
+  <div class="lateral"><div class="lateral-fixa">{{ anuncio('lateral', raiz) }}{{ anuncio('lateral_2', raiz) }}</div></div>
+  </div>
+</section>
+{% endblock %}
