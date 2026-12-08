@@ -247,9 +247,15 @@ def executar(simular: bool = False) -> int:
 
     # Matérias sem foto (as novas e as dos últimos 3 dias): procura uma foto relacionada nas fontes autorizadas
     limite_rec = (datetime.now(timezone.utc) - timedelta(days=3)).isoformat()
-    alvos = [a for a in publicados if not a.get("imagem")]
-    alvos += [a for a in artigos if not a.get("imagem") and a.get("publicado_em", "") >= limite_rec][:12]
     fontes_foto = {f["nome"]: f for f in cfg["fontes"] if f.get("fotos")}
+    grupo_es = {k for k, v in cfg["editorias"].items() if v.get("grupo") == "es"}
+    recentes = [a for a in artigos if not a.get("imagem") and a.get("publicado_em", "") >= limite_rec]
+    # primeiro as que vieram de fonte autorizada (basta reler a página), depois as do ES, depois o resto
+    alvos = [a for a in publicados if not a.get("imagem")]
+    alvos += [a for a in recentes if (a.get("fontes") or [{}])[0].get("nome") in fontes_foto]
+    alvos += [a for a in recentes if a not in alvos and a.get("editoria") in grupo_es][:10]
+    alvos += [a for a in recentes if a not in alvos][:6]
+    alvos.sort(key=lambda a: (a.get("editoria") not in grupo_es))
     dominios = (cfg.get("imagens") or {}).get("sites_autorizados", [])
     usadas_banco = {a["imagem"]["url"] for a in artigos[:60] if a.get("imagem")}
     buscas = 0
@@ -262,6 +268,7 @@ def executar(simular: bool = False) -> int:
             f = _foto_original(item)
             if f:
                 a["imagem"] = f
+                log.info("Foto original recuperada para '%s': %s", a["titulo"][:60], f["credito"])
                 continue
         texto_ref = a["linha_fina"] + " " + " ".join(a.get("corpo") or [])[:400]
         # 2) banco de fotos autorizadas
@@ -281,11 +288,13 @@ def executar(simular: bool = False) -> int:
                                         "descricao": (pag.get("texto") or "")[:300], "fonte": _orgao(url), "data": ""})
             except Exception as e:  # noqa: BLE001
                 log.warning("Falha na busca de foto relacionada: %s", e)
+            log.info("Busca de foto para '%s': %d páginas com foto", a["titulo"][:60], len(achadas))
             if achadas:
                 banco = banco_fotos.guardar(banco, achadas)
                 foto = _do_banco(redator, a, achadas, usadas_banco)
         if foto:
             a["imagem"] = foto
+            log.info("Foto relacionada para '%s': %s", a["titulo"][:60], foto["credito"])
     log.info("Fotos relacionadas: %d matérias analisadas, %d buscas na web", len(alvos), buscas)
 
     # Fotos ilustrativas para as matérias que não trouxeram foto de fonte oficial
