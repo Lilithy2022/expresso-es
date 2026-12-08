@@ -83,10 +83,13 @@ class Redator:
         """Para fontes capixabas gerais, a IA escolhe a editoria do grupo ES."""
         if editoria != "es":
             return ""
-        opcoes = ", ".join(f'"{s}" ({e["nome"]})' for s, e in self.cfg["editorias"].items() if e.get("grupo") == "es")
-        return (f'\nInclua também a chave "editoria" com UMA destas opções: {opcoes}. '
-                '"grande-vitoria" vale para Vitória, Vila Velha, Serra, Cariacica, Viana, Guarapari e Fundão; '
-                '"interior" para os demais municípios capixabas.')
+        es = ", ".join(f'"{s}" ({e["nome"]})' for s, e in self.cfg["editorias"].items() if e.get("grupo") == "es")
+        br = ", ".join(f'"{s}" ({e["nome"]})' for s, e in self.cfg["editorias"].items() if e.get("grupo") != "es")
+        return (f'\nInclua também a chave "editoria". Se o fato acontece no Espírito Santo ou afeta diretamente o estado, '
+                f'escolha uma destas: {es}. "grande-vitoria" vale para Vitória, Vila Velha, Serra, Cariacica, Viana, '
+                'Guarapari e Fundão; "interior" para os demais municípios capixabas. '
+                f'Se NÃO for um fato do Espírito Santo (notícia nacional, internacional, celebridades, cultura de fora), '
+                f'escolha uma destas: {br}.')
 
     def escolher_foto(self, titulo: str, linha_fina: str, candidatas: list[dict]) -> int | None:
         """A IA confere se alguma foto do banco de imagens combina de verdade com a matéria."""

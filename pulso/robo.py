@@ -41,9 +41,9 @@ def _editoria_final(cfg: dict, editoria: str, dados: dict) -> str:
     if editoria != "es":
         return editoria
     escolha = (dados.get("editoria") or "").strip()
-    validas = [s for s, e in cfg["editorias"].items() if e.get("grupo") == "es"]
-    if escolha in validas:
+    if escolha in cfg["editorias"]:
         return escolha
+    validas = [s for s, e in cfg["editorias"].items() if e.get("grupo") == "es"]
     return validas[hash(dados["titulo"]) % len(validas)] if dados.get("_simulado") else validas[0]
 
 
@@ -215,6 +215,10 @@ def executar(simular: bool = False) -> int:
             usados.add(foto["url"])
     for a in publicados:
         a.pop("_busca_imagem", None)
+    log.info("Fotos: %d originais, %d de banco conferidas, %d com capa desenhada",
+             sum(1 for a in publicados if a.get("imagem") and not a["imagem"].get("ilustrativa")),
+             sum(1 for a in publicados if a.get("imagem") and a["imagem"].get("ilustrativa")),
+             sum(1 for a in publicados if not a.get("imagem")))
 
     # Salva (mais novos primeiro), corta o excesso e limpa a memória de itens vistos
     ids = {a["id"] for a in artigos}

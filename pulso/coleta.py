@@ -82,7 +82,8 @@ def _foto_da_pagina(html: str) -> dict | None:
     if not m:
         return None
     url = m.group(1).strip()
-    if not url.startswith("http") or re.search(r"logo|default|placeholder", url, re.I):
+    arquivo = url.split("?")[0].rsplit("/", 1)[-1]
+    if not url.startswith("http") or re.search(r"logo|placeholder|default-|sem-imagem|share-default", arquivo, re.I):
         return None
     c = _CREDITO.search(re.sub(r"<[^>]+>", " ", html))
     credito = re.sub(r"\s+", " ", c.group(1)).strip(" .-–") if c else ""
@@ -99,6 +100,7 @@ def ler_completo(item: dict, foto: bool = False) -> dict:
             item["texto"] = texto[:12000]
         if foto and html:
             item["foto_original"] = _foto_da_pagina(html)
+            log.info("Foto original %s: %s", "encontrada" if item["foto_original"] else "não encontrada", item["link"])
     except Exception as e:  # noqa: BLE001
         log.info("Página indisponível (%s): %s", item["link"], e)
     return item
