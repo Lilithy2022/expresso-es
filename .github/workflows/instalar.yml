@@ -1,0 +1,24 @@
+# Descompacta o expresso-es-site.zip enviado ao repositório e instala os arquivos do site.
+name: Instalar site
+on:
+  push:
+    paths: ["expresso-es-site.zip"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  instalar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descompactar e instalar
+        run: |
+          unzip -o -q expresso-es-site.zip -d /tmp/site
+          rm -rf /tmp/site/pulso/.github
+          cp -r /tmp/site/pulso/. .
+          rm -f expresso-es-site.zip
+          git config user.name "expresso-bot"
+          git config user.email "expresso-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Instala o site do Expresso ES" || echo "Nada para atualizar"
+          git push
