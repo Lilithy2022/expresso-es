@@ -75,8 +75,10 @@ def _foto_original(item: dict) -> dict | None:
     if not f or not f.get("url"):
         return None
     credito = (f.get("credito") or "").strip()
-    if "direitos reservados" in credito.lower():
-        return None  # foto de agência parceira: exige autorização própria
+    bloqueados = ("direitos reservados", "depositphotos", "shutterstock", "getty", "istock", "adobe stock",
+                  "freepik", "reuters", "afp", "associated press", "ap photo", "efe", "alamy", "123rf")
+    if any(b in credito.lower() for b in bloqueados):
+        return None  # foto de banco pago ou agência parceira: a licença não vale para outros sites
     if credito and item["fonte"].lower() not in credito.lower():
         credito = f"{credito} / {item['fonte']}"
     return {"url": f["url"], "credito": credito or item["fonte"], "ilustrativa": False}
