@@ -91,31 +91,46 @@ class Redator:
                 f'Se NÃO for um fato do Espírito Santo (notícia nacional, internacional, celebridades, cultura de fora), '
                 f'escolha uma destas: {br}.')
 
-    def escolher_foto(self, titulo: str, linha_fina: str, candidatas: list[dict]) -> int | None:
-        """A IA confere se alguma foto do banco de imagens combina de verdade com a matéria."""
+    def escolher_foto(self, titulo: str, linha_fina: str, candidatas: list[dict], arquivo: bool = False) -> int | None:
+        """A IA confere se alguma foto combina de verdade com a matéria.
+        arquivo=True: fotos de arquivo de órgãos públicos (critério de tema); False: banco de imagens genérico (mais rígido)."""
         if not candidatas:
             return None
         if self.simular:
             return _escolha_simulada(candidatas)
         lista = "\n".join(f"[{i}] {c.get('descricao') or c.get('alt')}" for i, c in enumerate(candidatas))
+        if arquivo:
+            criterio = (
+                "Essas fotos são de arquivo, de outras notícias de órgãos públicos, e serão publicadas com a marca "
+                "'(arquivo)' no crédito. Escolha uma que mostre o MESMO TEMA, LUGAR, SERVIÇO ou INSTITUIÇÃO da matéria, "
+                "mesmo que seja de outra data (ex.: ônibus ou terminal do Transcol para uma matéria sobre greve do "
+                "Transcol; blocos de carnaval de Vitória para regras dos desfiles; fachada de um hospital para matéria "
+                "sobre ele; viatura da polícia para uma ocorrência policial genérica). Rejeite só se a foto puder "
+                "enganar o leitor: mostrar outra tragédia, acidente ou crime específico como se fosse este, mostrar "
+                "autoridade ou pessoa identificável que não tem relação com a matéria, ou ser de outro tema."
+            )
+        else:
+            criterio = (
+                "Escolha a foto que ilustra o assunto de forma coerente, sem enganar o leitor. Rejeite fotos de outro "
+                "país ou cultura quando a matéria for local, fotos de outro evento que o leitor confundiria com o fato "
+                "noticiado (ex.: foto de uma festa para outra festa, pessoas identificáveis que não fazem parte da "
+                "notícia), e qualquer foto só vagamente relacionada."
+            )
         prompt = (
             f"Matéria do portal {self.portal} (Espírito Santo, Brasil):\nTítulo: {titulo}\nLinha fina: {linha_fina}\n\n"
-            f"Fotos disponíveis (descrição, contexto e local):\n{lista}\n\n"
-            "Escolha a foto que ilustra o assunto de forma coerente, sem enganar o leitor. Uma foto de arquivo do mesmo "
-            "tema serve (ex.: ônibus do Transcol para uma matéria sobre greve do Transcol; fachada de hospital para "
-            "matéria sobre esse hospital). Rejeite fotos de outro país ou cultura quando a matéria for local, fotos de "
-            "outro evento que o leitor confundiria com o fato noticiado (ex.: foto de uma festa para outra festa, "
-            "pessoas identificáveis que não fazem parte da notícia), e qualquer foto só vagamente relacionada. "
-            'Responda só JSON: {"indice": número} ou {"indice": null} se nenhuma servir.'
+            f"Fotos disponíveis (descrição, contexto e local):\n{lista}\n\n{criterio}\n"
+            'Responda só JSON, sem texto antes: {"indice": número ou null, "motivo": "frase curta"}'
         )
-        resp = self.cliente.messages.create(model=self.cfg["ia"]["modelo_resumo"], max_tokens=50,
+        resp = self.cliente.messages.create(model=self.cfg["ia"]["modelo_resumo"], max_tokens=300,
                                             messages=[{"role": "user", "content": prompt}])
         texto = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
         m = re.search(r"\{.*\}", texto, re.S)
         try:
-            i = json.loads(m.group(0)).get("indice") if m else None
+            dados = json.loads(m.group(0)) if m else {}
         except json.JSONDecodeError:
-            return None
+            dados = {}
+        i = dados.get("indice")
+        log.info("Escolha de foto para '%s' (%d opções): %s — %s", titulo[:50], len(candidatas), i, dados.get("motivo", texto[:120]))
         return i if isinstance(i, int) and 0 <= i < len(candidatas) else None
 
     # ------------------------------------------------------------- modos

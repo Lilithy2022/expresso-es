@@ -109,7 +109,7 @@ def _do_banco(redator, a: dict, cands: list[dict], usadas: set) -> dict | None:
         return None
     opcoes = [{"descricao": f'{c["titulo"]} — {c["descricao"][:200]} (foto: {c["credito"]})'} for c in cands]
     try:
-        k = redator.escolher_foto(a["titulo"], a["linha_fina"], opcoes)
+        k = redator.escolher_foto(a["titulo"], a["linha_fina"], opcoes, arquivo=True)
     except Exception as e:  # noqa: BLE001
         log.warning("Falha ao escolher foto do banco: %s", e)
         return None
