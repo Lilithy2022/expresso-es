@@ -102,6 +102,12 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     artigos = ler_json(arquivo_dados or ARTIGOS, [])
     artigos = [a for a in artigos if a.get("editoria") in editorias]
     artigos.sort(key=lambda a: a["publicado_em"], reverse=True)
+    from .robo import _palavras, _repetida
+    unicos, vistos_t = [], []
+    for a in sorted(artigos, key=lambda a: a["publicado_em"]):  # mantém a primeira versão do fato
+        if not _repetida(a["titulo"], vistos_t):
+            unicos.append(a); vistos_t.append(_palavras(a["titulo"]))
+    artigos = sorted(unicos, key=lambda a: a["publicado_em"], reverse=True)
 
     def dt(iso):
         return datetime.fromisoformat(iso).astimezone(fuso)
@@ -126,7 +132,8 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
         "oculto": cfg["portal"].get("creditos", "discreto") == "oculto",
         "assinatura": cfg["portal"].get("assinatura") or f"Redação {cfg['portal']['nome']}",
         "contato": (cfg.get("publicidade") or {}).get("contato", ""),
-        "fotos_pexels": (cfg.get("imagens") or {}).get("fonte") == "pexels",
+        "banco_fotos": {"unsplash": ("Unsplash", "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral"),
+                        "pexels": ("Pexels", "https://www.pexels.com")}.get((cfg.get("imagens") or {}).get("fonte")),
         "legenda_foto": (cfg.get("imagens") or {}).get("legenda", "Imagem ilustrativa"),
         "nomes_previa": cfg["portal"].get("nomes_previa") or [cfg["portal"]["nome"]],
         "grupo_es": {k: v for k, v in editorias.items() if v.get("grupo") == "es"},

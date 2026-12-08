@@ -32,11 +32,13 @@ ia:
   max_artigos_no_site: 600
 
 # Fotos das matérias
-#   pexels  -> o robô busca uma foto ilustrativa de uso livre no Pexels (precisa de PEXELS_API_KEY, gratuita)
-#   nenhuma -> só as capas desenhadas (ondas)
+#   unsplash -> foto ilustrativa de uso livre do Unsplash (precisa do secret UNSPLASH_ACCESS_KEY, gratuito).
+#               O Unsplash exige o crédito do fotógrafo, que aparece pequeno abaixo da foto na matéria.
+#   pexels   -> mesmo esquema com o Pexels (secret PEXELS_API_KEY)
+#   nenhuma  -> só as capas desenhadas (ondas)
 # Fotos de fontes oficiais (ex.: Agência Brasil) vêm do próprio feed e sempre têm prioridade.
 imagens:
-  fonte: pexels
+  fonte: unsplash
   legenda: "Imagem ilustrativa"   # aparece abaixo da foto na matéria
 
 # Editorias: slug -> nome, cor e grupo.

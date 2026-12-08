@@ -47,6 +47,26 @@ def _editoria_final(cfg: dict, editoria: str, dados: dict) -> str:
     return validas[hash(dados["titulo"]) % len(validas)] if dados.get("_simulado") else validas[0]
 
 
+_VAZIAS = set("a o as os de da do das dos e em no na nos nas por para com um uma que se ao à é diz após sobre".split())
+
+
+def _palavras(titulo: str) -> set:
+    import re, unicodedata
+    t = unicodedata.normalize("NFKD", titulo.lower()).encode("ascii", "ignore").decode()
+    return {w for w in re.findall(r"[a-z0-9]+", t) if len(w) > 2 and w not in _VAZIAS}
+
+
+def _repetida(titulo: str, existentes: list[set]) -> bool:
+    """True se o título fala do mesmo fato que uma matéria já publicada (palavras muito parecidas)."""
+    p = _palavras(titulo)
+    if not p:
+        return False
+    for e in existentes:
+        if e and len(p & e) / len(p | e) >= 0.45:
+            return True
+    return False
+
+
 def _ref(item: dict) -> dict:
     return {"nome": item["fonte"], "titulo": item["titulo"], "url": item["link"]}
 
@@ -67,16 +87,28 @@ def executar(simular: bool = False) -> int:
 
     publicados = []
     titulos_existentes = {a["titulo"].lower() for a in artigos}
+    palavras_existentes = [_palavras(a["titulo"]) for a in artigos[:300]]
+    # o mesmo fato vindo de duas fontes no mesmo lote: fica só o primeiro
+    novos_unicos = []
+    for i in novos:
+        if not _repetida(i["titulo"], [_palavras(x["titulo"]) for x in novos_unicos]):
+            novos_unicos.append(i)
+        else:
+            vistos[i["id"]] = i["data"]
+    novos = novos_unicos
 
     # 1) Matérias oficiais (reescrita completa de fonte pública)
     for item in [i for i in novos if i["tipo"] == "oficial"][: ia["max_oficiais_por_execucao"]]:
         vistos[item["id"]] = item["data"]
+        if _repetida(item["titulo"], palavras_existentes):
+            continue
         try:
             dados = redator.reescrever_oficial(item)
         except Exception as e:  # noqa: BLE001
             log.error("Falha ao reescrever %s: %s", item["link"], e)
             continue
-        if dados and dados["titulo"].lower() not in titulos_existentes:
+        if dados and dados["titulo"].lower() not in titulos_existentes and not _repetida(dados["titulo"], palavras_existentes):
+            palavras_existentes.append(_palavras(dados["titulo"]))
             img = {"url": item["imagem"], "credito": item["fonte"]} if item.get("imagem") else None
             publicados.append(_artigo(dados, _editoria_final(cfg, item["editoria"], dados), "oficial", [_ref(item)], img))
             titulos_existentes.add(dados["titulo"].lower())
@@ -86,7 +118,8 @@ def executar(simular: bool = False) -> int:
     for i in novos:
         if i["tipo"] == "resumo":
             por_editoria[i["editoria"]].append(i)
-    fila = []
+    # foco no ES: até metade das vagas vai primeiro para as fontes capixabas
+    fila = por_editoria.pop("es", [])[: max(1, ia["max_resumos_por_execucao"] // 2)]
     while any(por_editoria.values()) and len(fila) < ia["max_resumos_por_execucao"]:
         for ed in list(por_editoria):
             # foco no ES: as fontes capixabas ganham 3 vagas por rodada
@@ -95,6 +128,8 @@ def executar(simular: bool = False) -> int:
                     fila.append(por_editoria[ed].pop(0))
     for item in fila:
         vistos[item["id"]] = item["data"]
+        if _repetida(item["titulo"], palavras_existentes):
+            continue
         if cfg["portal"].get("ler_texto_completo") and not redator.simular:
             ler_completo(item)
         try:
@@ -102,7 +137,8 @@ def executar(simular: bool = False) -> int:
         except Exception as e:  # noqa: BLE001
             log.error("Falha ao resumir %s: %s", item["link"], e)
             continue
-        if dados and dados["titulo"].lower() not in titulos_existentes:
+        if dados and dados["titulo"].lower() not in titulos_existentes and not _repetida(dados["titulo"], palavras_existentes):
+            palavras_existentes.append(_palavras(dados["titulo"]))
             publicados.append(_artigo(dados, _editoria_final(cfg, item["editoria"], dados), "resumo", [_ref(item)]))
             titulos_existentes.add(dados["titulo"].lower())
 
@@ -141,12 +177,13 @@ def executar(simular: bool = False) -> int:
             feitas += 1
 
     # Fotos ilustrativas para as matérias que não trouxeram foto de fonte oficial
-    if (cfg.get("imagens") or {}).get("fonte") == "pexels":
+    fonte_fotos = (cfg.get("imagens") or {}).get("fonte", "nenhuma")
+    if fonte_fotos in ("unsplash", "pexels"):
         usados = {a["imagem"]["url"] for a in artigos[:200] if a.get("imagem")}
         for a in publicados:
             if a.get("imagem") or not a.get("_busca_imagem"):
                 continue
-            foto = buscar_foto(a["_busca_imagem"], usados)
+            foto = buscar_foto(a["_busca_imagem"], usados, fonte_fotos)
             if foto:
                 a["imagem"] = foto
                 usados.add(foto["url"])

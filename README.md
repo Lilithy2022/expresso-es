@@ -23,8 +23,8 @@ Tudo roda de graça no GitHub (Actions + Pages). Você só paga o uso da API do 
 2. **Crie um repositório** no GitHub (pode ser público ou privado) e envie esta pasta para ele.
 3. No repositório, vá em **Settings → Secrets and variables → Actions → New repository secret**:
    nome `ANTHROPIC_API_KEY`, valor = sua chave.
-4. **Fotos (gratuito):** crie uma conta em https://www.pexels.com/api/, copie a chave e cadastre outro secret
-   com o nome `PEXELS_API_KEY`. Sem ela, o site usa só as capas desenhadas.
+4. **Fotos (gratuito):** em https://unsplash.com/oauth/applications crie um aplicativo, copie a "Access Key" e
+   cadastre outro secret com o nome `UNSPLASH_ACCESS_KEY`. Sem ela, o site usa só as capas desenhadas.
 5. Em **Settings → Actions → General → Workflow permissions**, marque **Read and write permissions** e salve
    (o robô precisa disso para guardar as matérias novas no repositório).
 6. Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
