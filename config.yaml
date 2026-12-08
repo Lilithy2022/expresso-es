@@ -19,6 +19,7 @@ portal:
   assinatura: "Redação Expresso ES"
   # O robô abre a página de cada notícia para ler o texto completo antes de reescrever
   ler_texto_completo: true
+  exigir_foto: true        # só publica matéria com foto; sem foto, o robô avisa o administrador no GitHub (Issues)
 
 ia:
   # Modelo barato e rápido para resumos; modelo mais forte para matérias originais.

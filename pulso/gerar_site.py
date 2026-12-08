@@ -69,7 +69,9 @@ def _dim(t):
 def criar_anuncio(cfg: dict):
     """Devolve a função usada nos templates: {{ anuncio('topo') }}."""
     pub = cfg.get("publicidade") or {}
-    espacos = pub.get("espacos") or {}
+    espacos = dict(pub.get("espacos") or {})
+    from .util import DADOS, ler_json
+    espacos.update(ler_json(DADOS / "banners.json", {}))  # banners enviados pelo painel
     contato = pub.get("contato", "")
 
     def anuncio(nome: str, raiz: str = "") -> Markup:
@@ -112,6 +114,9 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
         # fotos de bancos pagos ou agências internacionais nunca aparecem
         elif credito_bloqueado(img.get("credito", "")):
             a["imagem"] = None
+    # Só vai ao ar matéria com foto (ou que o administrador liberou sem foto)
+    if cfg["portal"].get("exigir_foto"):
+        artigos = [a for a in artigos if a.get("imagem") or a.get("sem_foto_ok")]
     artigos.sort(key=lambda a: a["publicado_em"], reverse=True)
     from .robo import _palavras, _repetida
     unicos, vistos_t = [], []
@@ -156,6 +161,9 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     (SAIDA / "materia").mkdir(parents=True)
     (SAIDA / "editoria").mkdir()
     shutil.copytree(AQUI / "estatico", SAIDA / "estatico")
+    from .util import DADOS as _D
+    if (_D / "midia").exists():  # fotos e banners enviados pelo administrador
+        shutil.copytree(_D / "midia", SAIDA / "midia")
 
     def escrever(rel: str, tpl: str, **ctx):
         raiz = "../" * rel.count("/")

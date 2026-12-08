@@ -11,7 +11,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
 from .coleta import coletar, ler_completo
-from . import banco_fotos
+from . import admin, banco_fotos
 from .imagens import buscar_candidatas, registrar_uso
 from .redator import Redator
 from .util import ARTIGOS, VISTOS, agora_iso, carregar_config, hash_curto, ler_json, salvar_json, slugify
@@ -323,6 +323,13 @@ def executar(simular: bool = False) -> int:
              sum(1 for a in publicados if a.get("imagem") and not a["imagem"].get("ilustrativa")),
              sum(1 for a in publicados if a.get("imagem") and a["imagem"].get("ilustrativa")),
              sum(1 for a in publicados if not a.get("imagem")))
+
+    # Painel do administrador: matérias novas sem foto viram aviso; as que ganharam foto têm o aviso fechado
+    if admin.ativo():
+        admin.garantir_rotulos()
+        admin.fechar_resolvidos(artigos + publicados)
+        if cfg["portal"].get("exigir_foto"):
+            admin.abrir_avisos([a for a in publicados if not a.get("imagem")], cfg)
 
     # Salva (mais novos primeiro), corta o excesso e limpa a memória de itens vistos
     ids = {a["id"] for a in artigos}
