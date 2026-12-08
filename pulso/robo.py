@@ -10,7 +10,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
 from .coleta import coletar, ler_completo
-from .imagens import buscar_foto
+from .imagens import buscar_candidatas, registrar_uso
 from .redator import Redator
 from .util import ARTIGOS, VISTOS, agora_iso, carregar_config, hash_curto, ler_json, salvar_json, slugify
 
@@ -67,6 +67,21 @@ def _repetida(titulo: str, existentes: list[set]) -> bool:
     return False
 
 
+def _foto_original(item: dict) -> dict | None:
+    """Foto da própria matéria, só para fontes que liberam o uso com crédito (fotos: true no config)."""
+    if not item.get("fotos"):
+        return None
+    f = item.get("foto_original") or ({"url": item["imagem"], "credito": item.get("imagem_credito", "")} if item.get("imagem") else None)
+    if not f or not f.get("url"):
+        return None
+    credito = (f.get("credito") or "").strip()
+    if "direitos reservados" in credito.lower():
+        return None  # foto de agência parceira: exige autorização própria
+    if credito and item["fonte"].lower() not in credito.lower():
+        credito = f"{credito} / {item['fonte']}"
+    return {"url": f["url"], "credito": credito or item["fonte"], "ilustrativa": False}
+
+
 def _ref(item: dict) -> dict:
     return {"nome": item["fonte"], "titulo": item["titulo"], "url": item["link"]}
 
@@ -102,6 +117,8 @@ def executar(simular: bool = False) -> int:
         vistos[item["id"]] = item["data"]
         if _repetida(item["titulo"], palavras_existentes):
             continue
+        if item.get("fotos") and not redator.simular:
+            ler_completo(item, foto=True)
         try:
             dados = redator.reescrever_oficial(item)
         except Exception as e:  # noqa: BLE001
@@ -109,8 +126,7 @@ def executar(simular: bool = False) -> int:
             continue
         if dados and dados["titulo"].lower() not in titulos_existentes and not _repetida(dados["titulo"], palavras_existentes):
             palavras_existentes.append(_palavras(dados["titulo"]))
-            img = {"url": item["imagem"], "credito": item["fonte"]} if item.get("imagem") else None
-            publicados.append(_artigo(dados, _editoria_final(cfg, item["editoria"], dados), "oficial", [_ref(item)], img))
+            publicados.append(_artigo(dados, _editoria_final(cfg, item["editoria"], dados), "oficial", [_ref(item)], _foto_original(item)))
             titulos_existentes.add(dados["titulo"].lower())
 
     # 2) Resumos com crédito, distribuídos entre editorias
@@ -131,7 +147,7 @@ def executar(simular: bool = False) -> int:
         if _repetida(item["titulo"], palavras_existentes):
             continue
         if cfg["portal"].get("ler_texto_completo") and not redator.simular:
-            ler_completo(item)
+            ler_completo(item, foto=item.get("fotos", False))
         try:
             dados = redator.resumir(item)
         except Exception as e:  # noqa: BLE001
@@ -139,7 +155,7 @@ def executar(simular: bool = False) -> int:
             continue
         if dados and dados["titulo"].lower() not in titulos_existentes and not _repetida(dados["titulo"], palavras_existentes):
             palavras_existentes.append(_palavras(dados["titulo"]))
-            publicados.append(_artigo(dados, _editoria_final(cfg, item["editoria"], dados), "resumo", [_ref(item)]))
+            publicados.append(_artigo(dados, _editoria_final(cfg, item["editoria"], dados), "resumo", [_ref(item)], _foto_original(item)))
             titulos_existentes.add(dados["titulo"].lower())
 
     # 3) Matérias originais: explicadores que cruzam várias fontes
@@ -167,13 +183,14 @@ def executar(simular: bool = False) -> int:
             escolhidos = [lista[i] for i in pauta["indices"]][:6]
             if cfg["portal"].get("ler_texto_completo") and not redator.simular:
                 for it in escolhidos:
-                    ler_completo(it)
+                    ler_completo(it, foto=it.get("fotos", False))
             dados = redator.escrever_original(escolhidos, pauta["angulo"], ed)
         except Exception as e:  # noqa: BLE001
             log.error("Falha no explicador de %s: %s", ed, e)
             continue
         if dados:
-            publicados.append(_artigo(dados, _editoria_final(cfg, ed, dados), "original", [_ref(i) for i in escolhidos]))
+            foto = next((f for f in (_foto_original(i) for i in escolhidos) if f), None)
+            publicados.append(_artigo(dados, _editoria_final(cfg, ed, dados), "original", [_ref(i) for i in escolhidos], foto))
             feitas += 1
 
     # Fotos ilustrativas para as matérias que não trouxeram foto de fonte oficial
@@ -183,10 +200,19 @@ def executar(simular: bool = False) -> int:
         for a in publicados:
             if a.get("imagem") or not a.get("_busca_imagem"):
                 continue
-            foto = buscar_foto(a["_busca_imagem"], usados, fonte_fotos)
-            if foto:
-                a["imagem"] = foto
-                usados.add(foto["url"])
+            candidatas = buscar_candidatas(a["_busca_imagem"], usados, fonte_fotos)
+            try:
+                i = redator.escolher_foto(a["titulo"], a["linha_fina"], candidatas)
+            except Exception as e:  # noqa: BLE001
+                log.warning("Falha ao escolher foto: %s", e)
+                i = None
+            if i is None:
+                continue  # nenhuma foto combina: a matéria fica com a capa desenhada
+            foto = candidatas[i]
+            registrar_uso(foto)
+            foto["conferida"] = True
+            a["imagem"] = foto
+            usados.add(foto["url"])
     for a in publicados:
         a.pop("_busca_imagem", None)
 

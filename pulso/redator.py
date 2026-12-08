@@ -27,7 +27,7 @@ FORMATO = """Formato da resposta:
   "linha_fina": "uma frase que complementa o título, até 160 caracteres",
   "corpo": ["parágrafo 1", "parágrafo 2", ...],
   "tags": ["até 4 palavras-chave"],
-  "busca_imagem": "2 a 4 palavras EM INGLÊS para buscar uma foto ilustrativa genérica do tema (ex.: 'city bus terminal', 'beach new year fireworks'). Nada de nomes de pessoas, marcas ou lugares específicos."
+  "busca_imagem": "2 a 4 palavras EM INGLÊS para buscar uma foto ilustrativa genérica do tema (ex.: 'city bus terminal', 'hospital emergency room'). DEIXE VAZIO (\"\") quando a notícia for sobre um evento, festa, pessoa, lugar ou instituição específicos que uma foto genérica de banco de imagens não representaria bem (ex.: uma festa religiosa local, um político, um time, um prédio conhecido)."
 }}
 O corpo deve ter {paragrafos}."""
 
@@ -87,6 +87,31 @@ class Redator:
         return (f'\nInclua também a chave "editoria" com UMA destas opções: {opcoes}. '
                 '"grande-vitoria" vale para Vitória, Vila Velha, Serra, Cariacica, Viana, Guarapari e Fundão; '
                 '"interior" para os demais municípios capixabas.')
+
+    def escolher_foto(self, titulo: str, linha_fina: str, candidatas: list[dict]) -> int | None:
+        """A IA confere se alguma foto do banco de imagens combina de verdade com a matéria."""
+        if not candidatas:
+            return None
+        if self.simular:
+            return _escolha_simulada(candidatas)
+        lista = "\n".join(f"[{i}] {c.get('descricao') or c.get('alt')}" for i, c in enumerate(candidatas))
+        prompt = (
+            f"Matéria do portal {self.portal} (Espírito Santo, Brasil):\nTítulo: {titulo}\nLinha fina: {linha_fina}\n\n"
+            f"Fotos disponíveis num banco de imagens (descrição e local):\n{lista}\n\n"
+            "Escolha a foto que ilustra o tema de forma coerente, sem enganar o leitor. Rejeite fotos de outro país ou "
+            "cultura quando a matéria for local, fotos que pareçam mostrar o próprio fato (com pessoas, multidões ou "
+            "eventos que o leitor confundiria com o real), e qualquer foto só vagamente relacionada. "
+            'Responda só JSON: {"indice": número} ou {"indice": null} se nenhuma servir.'
+        )
+        resp = self.cliente.messages.create(model=self.cfg["ia"]["modelo_resumo"], max_tokens=50,
+                                            messages=[{"role": "user", "content": prompt}])
+        texto = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
+        m = re.search(r"\{.*\}", texto, re.S)
+        try:
+            i = json.loads(m.group(0)).get("indice") if m else None
+        except json.JSONDecodeError:
+            return None
+        return i if isinstance(i, int) and 0 <= i < len(candidatas) else None
 
     # ------------------------------------------------------------- modos
     def resumir(self, item: dict) -> dict | None:
@@ -180,6 +205,10 @@ class Redator:
             + self._instrucao_editoria(editoria)
         )
         return self._chamar(self.cfg["ia"]["modelo_original"], prompt, 2500)
+
+
+def _escolha_simulada(candidatas):
+    return 0 if candidatas else None
 
 
 def _simulado(item: dict, n: int) -> dict:

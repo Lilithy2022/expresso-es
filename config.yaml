@@ -36,7 +36,8 @@ ia:
 #               O Unsplash exige o crédito do fotógrafo, que aparece pequeno abaixo da foto na matéria.
 #   pexels   -> mesmo esquema com o Pexels (secret PEXELS_API_KEY)
 #   nenhuma  -> só as capas desenhadas (ondas)
-# Fotos de fontes oficiais (ex.: Agência Brasil) vêm do próprio feed e sempre têm prioridade.
+# Ordem das fotos: 1) foto original da matéria, se a fonte tiver "fotos: true";
+#                 2) foto de banco de imagens, só se a IA confirmar que combina; 3) capa desenhada.
 imagens:
   fonte: unsplash
   legenda: ""   # texto opcional antes do crédito da foto (ex.: "Imagem ilustrativa")
@@ -64,6 +65,10 @@ editorias:
 #  tipo "oficial" -> fontes públicas que permitem reprodução com crédito (ex.: Agência Brasil);
 #                    a IA reescreve uma matéria completa, sempre citando a fonte
 #  editoria "es"  -> fonte capixaba geral; a IA escolhe sozinha a editoria do grupo "es" de cada notícia
+#  fotos: true    -> usa a foto original da matéria, com crédito ("Foto: Fulano / Agência Brasil").
+#                    SÓ ligue para fontes que liberam o uso com crédito (agências públicas, governos)
+#                    ou com as quais vocês tenham autorização por escrito (parceria ou licença).
+#                    Jornais privados (A Gazeta, Tribuna, Folha Vitória...) exigem autorização.
 # Todas as fontes alimentam também as matérias "originais" (explicadores que cruzam vários veículos).
 # Se um endereço parar de funcionar, o robô apenas pula essa fonte e avisa no log.
 fontes:
@@ -75,16 +80,16 @@ fontes:
   # se o site publicar RSS e permitir reprodução com crédito.
 
   # ---------- Nacional e internacional ----------
-  - { nome: "Agência Brasil", editoria: brasil,         tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml" }
+  - { nome: "Agência Brasil", editoria: brasil,         tipo: oficial, fotos: true, url: "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml" }
   - { nome: "g1",             editoria: brasil,         tipo: resumo,  url: "https://g1.globo.com/rss/g1/" }
   - { nome: "BBC News Brasil",editoria: brasil,         tipo: resumo,  url: "https://feeds.bbci.co.uk/portuguese/rss.xml" }
 
-  - { nome: "Agência Brasil", editoria: politica,       tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml" }
-  - { nome: "Agência Câmara", editoria: politica,       tipo: oficial, url: "https://www.camara.leg.br/noticias/rss/ultimas-noticias" }
+  - { nome: "Agência Brasil", editoria: politica,       tipo: oficial, fotos: true, url: "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml" }
+  - { nome: "Agência Câmara", editoria: politica,       tipo: oficial, fotos: true, url: "https://www.camara.leg.br/noticias/rss/ultimas-noticias" }
   - { nome: "g1",             editoria: politica,       tipo: resumo,  url: "https://g1.globo.com/rss/g1/politica/" }
   - { nome: "Folha",          editoria: politica,       tipo: resumo,  url: "https://feeds.folha.uol.com.br/poder/rss091.xml" }
 
-  - { nome: "Agência Brasil", editoria: economia,       tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" }
+  - { nome: "Agência Brasil", editoria: economia,       tipo: oficial, fotos: true, url: "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" }
   - { nome: "g1",             editoria: economia,       tipo: resumo,  url: "https://g1.globo.com/rss/g1/economia/" }
   - { nome: "Folha",          editoria: economia,       tipo: resumo,  url: "https://feeds.folha.uol.com.br/mercado/rss091.xml" }
 
@@ -92,22 +97,22 @@ fontes:
   - { nome: "Folha",          editoria: tecnologia,     tipo: resumo,  url: "https://feeds.folha.uol.com.br/tec/rss091.xml" }
   - { nome: "Tecmundo",       editoria: tecnologia,     tipo: resumo,  url: "https://rss.tecmundo.com.br/feed" }
 
-  - { nome: "Agência Brasil", editoria: esportes,       tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/esportes/feed.xml" }
+  - { nome: "Agência Brasil", editoria: esportes,       tipo: oficial, fotos: true, url: "https://agenciabrasil.ebc.com.br/rss/esportes/feed.xml" }
   - { nome: "Folha",          editoria: esportes,       tipo: resumo,  url: "https://feeds.folha.uol.com.br/esporte/rss091.xml" }
   - { nome: "ge",             editoria: esportes,       tipo: resumo,  url: "https://ge.globo.com/rss/ge/" }
 
   - { nome: "g1",             editoria: entretenimento, tipo: resumo,  url: "https://g1.globo.com/rss/g1/pop-arte/" }
   - { nome: "Folha",          editoria: entretenimento, tipo: resumo,  url: "https://feeds.folha.uol.com.br/ilustrada/rss091.xml" }
 
-  - { nome: "Agência Brasil", editoria: mundo,          tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml" }
+  - { nome: "Agência Brasil", editoria: mundo,          tipo: oficial, fotos: true, url: "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml" }
   - { nome: "g1",             editoria: mundo,          tipo: resumo,  url: "https://g1.globo.com/rss/g1/mundo/" }
   - { nome: "Folha",          editoria: mundo,          tipo: resumo,  url: "https://feeds.folha.uol.com.br/mundo/rss091.xml" }
 
-  - { nome: "Agência Brasil", editoria: ciencia-saude,tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/pesquisa-e-inovacao/feed.xml" }
+  - { nome: "Agência Brasil", editoria: ciencia-saude,tipo: oficial, fotos: true, url: "https://agenciabrasil.ebc.com.br/rss/pesquisa-e-inovacao/feed.xml" }
   - { nome: "Folha",          editoria: ciencia-saude,tipo: resumo,  url: "https://feeds.folha.uol.com.br/ciencia/rss091.xml" }
   - { nome: "g1",             editoria: ciencia-saude,tipo: resumo,  url: "https://g1.globo.com/rss/g1/ciencia-e-saude/" }
 
-  - { nome: "Agência Brasil", editoria: ciencia-saude,tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/saude/feed.xml" }
+  - { nome: "Agência Brasil", editoria: ciencia-saude,tipo: oficial, fotos: true, url: "https://agenciabrasil.ebc.com.br/rss/saude/feed.xml" }
   - { nome: "Folha",          editoria: ciencia-saude,tipo: resumo,  url: "https://feeds.folha.uol.com.br/equilibrioesaude/rss091.xml" }
 
 # =============================================================

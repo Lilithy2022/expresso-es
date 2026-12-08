@@ -1,5 +1,6 @@
 """Coleta de itens dos feeds RSS configurados."""
 import logging
+import re
 import time
 from datetime import datetime, timezone
 
@@ -63,20 +64,41 @@ def coletar(fontes: list[dict], por_fonte: int = 15) -> list[dict]:
                 "link": link,
                 "data": _data(e),
                 "imagem": _imagem(e),
+                "imagem_credito": (e.get("media_credit") or [{}])[0].get("content", "") if isinstance(e.get("media_credit"), list) else "",
+                "fotos": bool(fonte.get("fotos", False)),
             })
         log.info("%-16s %-15s %3d itens", fonte["nome"], fonte["editoria"], len(feed.entries[:por_fonte]))
     itens.sort(key=lambda i: i["data"], reverse=True)
     return itens
 
 
-def ler_completo(item: dict) -> dict:
-    """Abre a página da notícia e guarda o texto completo em item["texto"] (se conseguir)."""
+_CREDITO = re.compile(r"(?:Foto|Fotos|Crédito|Imagem)\s*:\s*([^<\n\"]{3,90})", re.I)
+
+
+def _foto_da_pagina(html: str) -> dict | None:
+    """Foto principal da matéria (og:image) e o crédito que aparece na página."""
+    m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html, re.I) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', html, re.I)
+    if not m:
+        return None
+    url = m.group(1).strip()
+    if not url.startswith("http") or re.search(r"logo|default|placeholder", url, re.I):
+        return None
+    c = _CREDITO.search(re.sub(r"<[^>]+>", " ", html))
+    credito = re.sub(r"\s+", " ", c.group(1)).strip(" .-–") if c else ""
+    return {"url": url, "credito": credito}
+
+
+def ler_completo(item: dict, foto: bool = False) -> dict:
+    """Abre a página da notícia: guarda o texto completo e, se permitido para a fonte, a foto original."""
     try:
         import trafilatura
         html = trafilatura.fetch_url(item["link"])
         texto = trafilatura.extract(html, include_comments=False, include_tables=False) if html else None
         if texto and len(texto) > len(item.get("texto") or ""):
             item["texto"] = texto[:12000]
+        if foto and html:
+            item["foto_original"] = _foto_da_pagina(html)
     except Exception as e:  # noqa: BLE001
-        log.info("Texto completo indisponível (%s): %s", item["link"], e)
+        log.info("Página indisponível (%s): %s", item["link"], e)
     return item

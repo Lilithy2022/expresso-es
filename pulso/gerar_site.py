@@ -101,6 +101,9 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     editorias = cfg["editorias"]
     artigos = ler_json(arquivo_dados or ARTIGOS, [])
     artigos = [a for a in artigos if a.get("editoria") in editorias]
+    for a in artigos:  # fotos de banco de imagens só aparecem se a IA conferiu que combinam com a matéria
+        if a.get("imagem") and a["imagem"].get("ilustrativa") and not a["imagem"].get("conferida"):
+            a["imagem"] = None
     artigos.sort(key=lambda a: a["publicado_em"], reverse=True)
     from .robo import _palavras, _repetida
     unicos, vistos_t = [], []
