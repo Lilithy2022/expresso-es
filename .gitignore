@@ -1,0 +1,5 @@
+publico/
+__pycache__/
+*.tmp
+.env
+.venv/

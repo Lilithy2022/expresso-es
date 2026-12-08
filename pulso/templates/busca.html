@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block titulo %}Busca — {{ portal.nome }}{% endblock %}
+{% block conteudo %}
+<section class="editoria-pagina" style="--cor:#1F4FA8">
+  <h1 class="editoria-nome">Busca</h1>
+  <form class="busca-grande" role="search">
+    <label class="sr" for="bq">Buscar notícias</label>
+    <input id="bq" name="q" type="search" placeholder="Digite um assunto, pessoa ou lugar" autofocus>
+  </form>
+  <p id="bstatus" class="vazio-texto" aria-live="polite"></p>
+  <ol id="bres" class="busca-lista"></ol>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>
+(function(){
+  var cores={ {% for s,e in editorias.items() %}"{{ s }}":["{{ e.nome }}","{{ e.cor }}"]{% if not loop.last %},{% endif %}{% endfor %} };
+  var inp=document.getElementById('bq'),res=document.getElementById('bres'),st=document.getElementById('bstatus'),dados=[];
+  function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();}
+  function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+  function buscar(){
+    var q=norm(inp.value.trim());res.innerHTML='';
+    if(!q){st.textContent='';return;}
+    var termos=q.split(/\s+/),achados=dados.filter(function(d){var t=norm(d.t+' '+d.l);return termos.every(function(x){return t.indexOf(x)>-1;});}).slice(0,50);
+    st.textContent=achados.length?achados.length+' resultado'+(achados.length>1?'s':''):'Nenhuma matéria encontrada. Tente outra palavra.';
+    res.innerHTML=achados.map(function(d){var c=cores[d.e]||['',''];return '<li style="--cor:'+c[1]+'"><a href="materia/'+d.s+'.html"><p class="meta">'+esc(c[0])+' · '+d.h+'</p><h2>'+esc(d.t)+'</h2><p>'+esc(d.l)+'</p></a></li>';}).join('');
+  }
+  var q=new URLSearchParams(location.search).get('q');if(q)inp.value=q;
+  fetch('busca.json').then(function(r){return r.json();}).then(function(j){dados=j;buscar();}).catch(function(){st.textContent='Não foi possível carregar a busca. Recarregue a página.';});
+  inp.addEventListener('input',buscar);
+  document.querySelector('.busca-grande').addEventListener('submit',function(e){e.preventDefault();});
+})();
+</script>
+{% endblock %}

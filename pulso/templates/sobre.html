@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block titulo %}{% if oculto %}Quem somos{% else %}Como o portal funciona{% endif %} — {{ portal.nome }}{% endblock %}
+{% block conteudo %}
+{% if oculto %}
+<article class="materia materia-larga" style="--cor:#1F4FA8">
+  <header class="materia-cab">
+    <h1>Quem somos</h1>
+    <p class="linha-fina">O <span class="nome-portal">{{ portal.nome }}</span> é um portal de notícias com foco no Espírito Santo, atualizado a cada hora.</p>
+  </header>
+  <div class="materia-corpo">
+    <p>As notícias capixabas vêm em primeiro lugar: Grande Vitória, interior, política, economia e esporte do estado. Na sequência, o portal acompanha os principais fatos do Brasil e do mundo.</p>
+    <p>Na seção Para entender, os assuntos mais importantes do dia ganham textos que reúnem contexto, números e próximos passos.</p>
+    <h2>Fale com a redação</h2>
+    <p>Sugestões de pauta, correções e pedidos de direito de resposta: <a href="mailto:{{ contato }}">{{ contato }}</a>.</p>
+  </div>
+</article>
+{% else %}
+<article class="materia" style="--cor:#1F4FA8">
+  <header class="materia-cab">
+    <h1>Como o <span class="nome-portal">{{ portal.nome }}</span> funciona</h1>
+    <p class="linha-fina">Um portal capixaba escrito por inteligência artificial, com as fontes sempre à vista.</p>
+  </header>
+  <div class="materia-corpo">
+    <p>A cada hora, um robô lê os feeds dos principais veículos do Espírito Santo, de veículos nacionais e de fontes públicas. As notícias capixabas têm prioridade e abrem a página inicial. Uma inteligência artificial seleciona o que é novo e escreve o texto que você lê aqui.</p>
+    <h2>Três tipos de matéria</h2>
+    <p><strong>Resumos.</strong> Notas curtas sobre uma reportagem de outro veículo. A apuração é dele: por isso cada resumo traz o crédito e um link para a matéria completa.</p>
+    <p><strong>Matérias de fontes públicas.</strong> Textos completos reescritos a partir de agências públicas que permitem a reprodução com crédito, como a Agência Brasil e a Agência Câmara.</p>
+    <p><strong>Explicadores.</strong> Textos que reúnem o que vários veículos publicaram sobre o mesmo assunto, organizam o contexto e mostram onde as versões divergem.</p>
+    <h2>Regras que a IA segue</h2>
+    <p>A IA só usa fatos presentes nas fontes, não inventa números nem falas, escreve com as próprias palavras, atribui cada informação a quem a publicou e não emite opinião sobre política. Quando o material é insuficiente, a matéria não é publicada.</p>
+    <h2>Limites</h2>
+    <p>Inteligência artificial erra. Para decisões importantes, consulte sempre a fonte original indicada no fim de cada matéria.</p>
+  </div>
+</article>
+{% endif %}
+{% endblock %}

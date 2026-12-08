@@ -1,0 +1,134 @@
+# =============================================================
+#  PULSO — configuração do portal
+#  Edite este arquivo para mudar nome, editorias, fontes e custos.
+# =============================================================
+
+portal:
+  nome: "Expresso ES"
+  slogan: "Notícia capixaba no ritmo da hora"
+  # Endereço final do site (usado no RSS e no sitemap). Ex.: https://seuusuario.github.io/pulso
+  url: "https://esexpresso.com.br"
+  idioma: "pt-BR"
+  fuso: "America/Sao_Paulo"
+  # Como mostrar as fontes nas matérias:
+  #   oculto   -> nenhuma fonte, crédito ou menção a IA no site; matérias assinadas pela redação
+  #               (os links das fontes ficam guardados só em data/artigos.json, para conferência interna)
+  #   discreto -> uma linha curta no fim do texto ("Com informações de A Gazeta"), com os links recolhidos
+  #   completo -> caixa "Fontes" com todos os links e botão "Ler a matéria completa"
+  creditos: oculto
+  assinatura: "Redação Expresso ES"
+  # O robô abre a página de cada notícia para ler o texto completo antes de reescrever
+  ler_texto_completo: true
+
+ia:
+  # Modelo barato e rápido para resumos; modelo mais forte para matérias originais.
+  modelo_resumo: "claude-haiku-5-5"
+  modelo_original: "claude-sonnet-5-5"
+  # Limites por execução (o robô roda 1x por hora). Controlam o custo.
+  max_resumos_por_execucao: 12   # matérias reescritas a partir de uma fonte
+  max_oficiais_por_execucao: 6
+  max_originais_por_execucao: 2
+  # Quantas matérias manter publicadas no total
+  max_artigos_no_site: 600
+
+# Fotos das matérias
+#   pexels  -> o robô busca uma foto ilustrativa de uso livre no Pexels (precisa de PEXELS_API_KEY, gratuita)
+#   nenhuma -> só as capas desenhadas (ondas)
+# Fotos de fontes oficiais (ex.: Agência Brasil) vêm do próprio feed e sempre têm prioridade.
+imagens:
+  fonte: pexels
+  legenda: "Imagem ilustrativa"   # aparece abaixo da foto na matéria
+
+# Editorias: slug -> nome, cor e grupo.
+#  grupo "es"     -> aparece primeiro, com destaque, na home e no menu
+#  grupo "brasil" -> notícias nacionais e internacionais
+editorias:
+  grande-vitoria: { nome: "Grande Vitória",  cor: "#1F4FA8", grupo: es }
+  interior:       { nome: "Interior",        cor: "#2E7D4F", grupo: es }
+  politica-es:    { nome: "Política ES",     cor: "#B3124E", grupo: es }
+  economia-es:    { nome: "Economia ES",     cor: "#9A6A00", grupo: es }
+  esporte-es:     { nome: "Esporte capixaba",cor: "#D9480F", grupo: es }
+  brasil:         { nome: "Brasil",          cor: "#0B7A55", grupo: brasil }
+  politica:       { nome: "Política",        cor: "#8E1240", grupo: brasil }
+  economia:       { nome: "Economia",        cor: "#7A5600", grupo: brasil }
+  tecnologia:     { nome: "Tecnologia",      cor: "#4B3BE0", grupo: brasil }
+  esportes:       { nome: "Esportes",        cor: "#B8410E", grupo: brasil }
+  entretenimento: { nome: "Entretenimento",  cor: "#8E2BC2", grupo: brasil }
+  mundo:          { nome: "Mundo",           cor: "#1060B0", grupo: brasil }
+  ciencia-saude:  { nome: "Ciência e Saúde", cor: "#00808A", grupo: brasil }
+
+# Fontes RSS.
+#  tipo "resumo"  -> a IA escreve um resumo curto próprio, com crédito e link para a matéria original
+#  tipo "oficial" -> fontes públicas que permitem reprodução com crédito (ex.: Agência Brasil);
+#                    a IA reescreve uma matéria completa, sempre citando a fonte
+#  editoria "es"  -> fonte capixaba geral; a IA escolhe sozinha a editoria do grupo "es" de cada notícia
+# Todas as fontes alimentam também as matérias "originais" (explicadores que cruzam vários veículos).
+# Se um endereço parar de funcionar, o robô apenas pula essa fonte e avisa no log.
+fontes:
+  # ---------- Espírito Santo (foco do portal) ----------
+  - { nome: "A Gazeta",       editoria: es,             tipo: resumo,  url: "https://www.agazeta.com.br/rss" }
+  - { nome: "Tribuna Online", editoria: es,             tipo: resumo,  url: "https://tribunaonline.com.br/feed" }
+  - { nome: "Folha Vitória",  editoria: es,             tipo: resumo,  url: "https://www.folhavitoria.com.br/feed/" }  # confirmar endereço
+  # Dica: inclua aqui feeds do governo do ES, Assembleia, prefeituras e TJES como tipo "oficial",
+  # se o site publicar RSS e permitir reprodução com crédito.
+
+  # ---------- Nacional e internacional ----------
+  - { nome: "Agência Brasil", editoria: brasil,         tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml" }
+  - { nome: "g1",             editoria: brasil,         tipo: resumo,  url: "https://g1.globo.com/rss/g1/" }
+  - { nome: "BBC News Brasil",editoria: brasil,         tipo: resumo,  url: "https://feeds.bbci.co.uk/portuguese/rss.xml" }
+
+  - { nome: "Agência Brasil", editoria: politica,       tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml" }
+  - { nome: "Agência Câmara", editoria: politica,       tipo: oficial, url: "https://www.camara.leg.br/noticias/rss/ultimas-noticias" }
+  - { nome: "g1",             editoria: politica,       tipo: resumo,  url: "https://g1.globo.com/rss/g1/politica/" }
+  - { nome: "Folha",          editoria: politica,       tipo: resumo,  url: "https://feeds.folha.uol.com.br/poder/rss091.xml" }
+
+  - { nome: "Agência Brasil", editoria: economia,       tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" }
+  - { nome: "g1",             editoria: economia,       tipo: resumo,  url: "https://g1.globo.com/rss/g1/economia/" }
+  - { nome: "Folha",          editoria: economia,       tipo: resumo,  url: "https://feeds.folha.uol.com.br/mercado/rss091.xml" }
+
+  - { nome: "g1",             editoria: tecnologia,     tipo: resumo,  url: "https://g1.globo.com/rss/g1/tecnologia/" }
+  - { nome: "Folha",          editoria: tecnologia,     tipo: resumo,  url: "https://feeds.folha.uol.com.br/tec/rss091.xml" }
+  - { nome: "Tecmundo",       editoria: tecnologia,     tipo: resumo,  url: "https://rss.tecmundo.com.br/feed" }
+
+  - { nome: "Agência Brasil", editoria: esportes,       tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/esportes/feed.xml" }
+  - { nome: "Folha",          editoria: esportes,       tipo: resumo,  url: "https://feeds.folha.uol.com.br/esporte/rss091.xml" }
+  - { nome: "ge",             editoria: esportes,       tipo: resumo,  url: "https://ge.globo.com/rss/ge/" }
+
+  - { nome: "g1",             editoria: entretenimento, tipo: resumo,  url: "https://g1.globo.com/rss/g1/pop-arte/" }
+  - { nome: "Folha",          editoria: entretenimento, tipo: resumo,  url: "https://feeds.folha.uol.com.br/ilustrada/rss091.xml" }
+
+  - { nome: "Agência Brasil", editoria: mundo,          tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml" }
+  - { nome: "g1",             editoria: mundo,          tipo: resumo,  url: "https://g1.globo.com/rss/g1/mundo/" }
+  - { nome: "Folha",          editoria: mundo,          tipo: resumo,  url: "https://feeds.folha.uol.com.br/mundo/rss091.xml" }
+
+  - { nome: "Agência Brasil", editoria: ciencia-saude,tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/pesquisa-e-inovacao/feed.xml" }
+  - { nome: "Folha",          editoria: ciencia-saude,tipo: resumo,  url: "https://feeds.folha.uol.com.br/ciencia/rss091.xml" }
+  - { nome: "g1",             editoria: ciencia-saude,tipo: resumo,  url: "https://g1.globo.com/rss/g1/ciencia-e-saude/" }
+
+  - { nome: "Agência Brasil", editoria: ciencia-saude,tipo: oficial, url: "https://agenciabrasil.ebc.com.br/rss/saude/feed.xml" }
+  - { nome: "Folha",          editoria: ciencia-saude,tipo: resumo,  url: "https://feeds.folha.uol.com.br/equilibrioesaude/rss091.xml" }
+
+# =============================================================
+#  PUBLICIDADE
+#  Cada espaço pode ser de um destes tipos:
+#   reserva -> mostra o espaço vazio com "Anuncie aqui" (bom enquanto não há anunciante)
+#   imagem  -> banner próprio vendido direto: informe imagem (e imagem_celular, opcional), link e alt
+#   codigo  -> cole o código do Google AdSense ou de outra rede de anúncios em "html"
+#   desligado -> o espaço some do site
+#  Tamanhos em pixels (largura x altura) seguem os formatos padrão do mercado (IAB).
+# =============================================================
+publicidade:
+  contato: "comercial@esexpresso.com.br"   # aparece no "Anuncie aqui" e na página Anuncie
+  espacos:
+    topo:       { tipo: reserva, tamanho: "970x90",  tamanho_celular: "320x100" }  # abaixo do menu, em todas as páginas
+    lateral:    { tipo: reserva, tamanho: "300x600", tamanho_celular: "300x250" }                           # coluna lateral fixa (home, editorias e matérias)
+    lateral_2:  { tipo: reserva, tamanho: "300x250" }                              # segundo banner lateral
+    meio:       { tipo: reserva, tamanho: "970x250", tamanho_celular: "300x250" }  # entre o bloco do ES e o restante da home
+    materia:    { tipo: reserva, tamanho: "728x90",  tamanho_celular: "300x250" }  # no meio do texto das matérias
+    rodape:     { tipo: reserva, tamanho: "970x90",  tamanho_celular: "320x100" }  # acima do rodapé, em todas as páginas
+
+  # Exemplos de preenchimento:
+  #   topo: { tipo: imagem, tamanho: "970x90", tamanho_celular: "320x100",
+  #           imagem: "https://.../banner-970x90.jpg", imagem_celular: "https://.../banner-320x100.jpg",
+  #           link: "https://anunciante.com.br", alt: "Nome do anunciante" }
+  #   lateral: { tipo: codigo, tamanho: "300x600", html: '<ins class="adsbygoogle" ...></ins><script>...</script>' }

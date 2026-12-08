@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block titulo %}Anuncie — {{ portal.nome }}{% endblock %}
+{% block conteudo %}
+<article class="materia materia-larga" style="--cor:#1F4FA8">
+  <header class="materia-cab">
+    <h1>Anuncie no <span class="nome-portal">{{ portal.nome }}</span></h1>
+    <p class="linha-fina">Fale com o público capixaba em um portal atualizado a cada hora, com notícias do Espírito Santo em primeiro lugar.</p>
+  </header>
+  <div class="materia-corpo">
+    <h2>Formatos disponíveis</h2>
+    <table class="formatos">
+      <thead><tr><th scope="col">Posição</th><th scope="col">Computador</th><th scope="col">Celular</th></tr></thead>
+      <tbody>
+      {% set nomes = {"topo": "Topo de todas as páginas", "lateral": "Lateral fixa", "lateral_2": "Lateral secundária", "meio": "Meio da página inicial", "materia": "Dentro das matérias", "rodape": "Rodapé de todas as páginas"} %}
+      {% for f in formatos %}
+        <tr><td>{{ nomes.get(f.nome, f.nome) }}</td><td class="num">{{ f.tamanho|replace('x', ' × ') }} px</td><td class="num">{{ (f.tamanho_celular or f.tamanho)|replace('x', ' × ') }} px</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <h2>Como contratar</h2>
+    <p>Envie um e-mail para <a href="mailto:{{ contato }}">{{ contato }}</a> com o período, as posições de interesse e as cidades que você quer alcançar. Os banners são aceitos em JPG, PNG, WebP ou GIF animado.</p>
+  </div>
+</article>
+{% endblock %}

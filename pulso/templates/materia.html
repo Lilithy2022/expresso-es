@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% from "_macros.html" import capa %}
+{% block titulo %}{{ a.titulo }} — {{ portal.nome }}{% endblock %}
+{% block descricao %}{{ a.linha_fina }}{% endblock %}
+{% block og_imagem %}<meta property="og:image" content="{{ a.imagem.url if a.imagem else portal.url ~ '/estatico/marca/expresso-es-avatar.png' }}">{% endblock %}
+{% block cabeca %}
+<meta property="og:title" content="{{ a.titulo }}">
+<meta property="og:description" content="{{ a.linha_fina }}">
+<meta property="og:type" content="article">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":{{ a.titulo|tojson }},"description":{{ a.linha_fina|tojson }},"datePublished":"{{ a.publicado_em }}","articleSection":{{ ed.nome|tojson }},"author":{"@type":"Organization","name":{{ assinatura|tojson }}},"publisher":{"@type":"Organization","name":{{ portal.nome|tojson }}}}</script>
+{% endblock %}
+{% block conteudo %}
+<div class="com-lateral com-lateral-materia">
+<article class="materia" style="--cor:{{ ed.cor }}">
+  <header class="materia-cab">
+    <a class="tag" href="{{ raiz }}editoria/{{ a.editoria }}.html">{{ ed.nome }}</a>
+    <h1>{{ a.titulo }}</h1>
+    {% if a.linha_fina %}<p class="linha-fina">{{ a.linha_fina }}</p>{% endif %}
+    <p class="materia-meta">
+      <time datetime="{{ a.publicado_em }}">{{ a.publicado_em|data_longa }}</time><br>
+      {% if oculto %}Por {{ assinatura }}{% elif discreto %}Produzido com inteligência artificial{% else %}Escrito por IA {% if a.modo == 'original' %}a partir de {{ a.fontes|length }} veículos{% else %}com base em {{ a.fontes[0].nome }}{% endif %}{% endif %} · {{ ((a|palavras) / 200)|round(0, 'ceil')|int }} min de leitura
+    </p>
+  </header>
+
+  <figure class="materia-capa">
+    {{ capa(a) }}
+    {% if a.imagem %}<figcaption>{% if a.imagem.ilustrativa %}{{ legenda_foto }}{% else %}Foto: {{ a.imagem.credito }}{% endif %}</figcaption>{% endif %}
+  </figure>
+
+  <div class="materia-corpo">
+    {% for p in a.corpo %}<p>{{ p }}</p>{% if loop.index == 2 and not loop.last %}{{ anuncio('materia', raiz) }}{% endif %}{% endfor %}
+    {% if a.corpo|length <= 2 %}{{ anuncio('materia', raiz) }}{% endif %}
+
+    {% if oculto %}
+    {% elif discreto %}
+    {% set nomes = a.fontes|map(attribute='nome')|unique|list %}
+    <details class="credito">
+      <summary>Com informações de {{ nomes[:-1]|join(', ') }}{% if nomes|length > 1 %} e {% endif %}{{ nomes[-1] }}</summary>
+      <ul>{% for f in a.fontes %}<li><a href="{{ f.url }}" rel="noopener" target="_blank">{{ f.titulo }}</a> ({{ f.nome }})</li>{% endfor %}</ul>
+    </details>
+    {% else %}
+    {% if a.modo == 'resumo' %}
+    <a class="ler-original" href="{{ a.fontes[0].url }}" rel="noopener" target="_blank">Ler a matéria completa em {{ a.fontes[0].nome }}</a>
+    {% endif %}
+
+    <section class="fontes" aria-labelledby="fontes-titulo">
+      <h2 id="fontes-titulo">Fontes</h2>
+      <ul>
+        {% for f in a.fontes %}<li><strong>{{ f.nome }}</strong> <a href="{{ f.url }}" rel="noopener" target="_blank">{{ f.titulo }}</a></li>{% endfor %}
+      </ul>
+      <p class="como">
+        {% if a.modo == 'original' %}Este explicador foi escrito por IA cruzando as reportagens acima. Cada informação é atribuída ao veículo que a publicou.
+        {% elif a.modo == 'oficial' %}Esta matéria foi reescrita por IA a partir de uma fonte pública que permite reprodução com crédito.
+        {% else %}Esta nota foi escrita por IA a partir do trecho publicado pela fonte. A apuração é do veículo original.{% endif %}
+        <a href="{{ raiz }}sobre.html">Saiba como funciona</a>.
+      </p>
+    </section>
+    {% endif %}
+  </div>
+</article>
+<div class="lateral"><div class="lateral-fixa">{{ anuncio('lateral', raiz) }}{{ anuncio('lateral_2', raiz) }}</div></div>
+</div>
+
+{% if relacionadas %}
+<section class="relacionadas" aria-labelledby="rel-titulo">
+  <h2 id="rel-titulo">Mais de {{ ed.nome }}</h2>
+  <div class="relacionadas-grade">
+    {% for r in relacionadas %}
+    <article style="--cor:{{ ed.cor }}"><a href="{{ r.slug }}.html">{{ capa(r, False) }}<h3>{{ r.titulo }}</h3></a></article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

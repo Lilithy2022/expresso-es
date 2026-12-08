@@ -1,0 +1,173 @@
+"""O robô: coleta os feeds, decide o que publicar, pede os textos à IA e salva em data/artigos.json.
+
+Uso:
+    python -m pulso.robo              # execução normal (precisa de ANTHROPIC_API_KEY)
+    python -m pulso.robo --simular    # testa o fluxo sem gastar com IA
+"""
+import argparse
+import logging
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+
+from .coleta import coletar, ler_completo
+from .imagens import buscar_foto
+from .redator import Redator
+from .util import ARTIGOS, VISTOS, agora_iso, carregar_config, hash_curto, ler_json, salvar_json, slugify
+
+log = logging.getLogger("pulso.robo")
+
+
+def _artigo(dados: dict, editoria: str, modo: str, fontes: list[dict], imagem=None) -> dict:
+    titulo = dados["titulo"].strip()
+    chave = "|".join(f["url"] for f in fontes)
+    return {
+        "id": hash_curto(chave + modo),
+        "slug": f"{slugify(titulo, 70)}-{hash_curto(chave + modo)[:6]}",
+        "editoria": editoria,
+        "modo": modo,  # resumo | oficial | original
+        "titulo": titulo,
+        "linha_fina": (dados.get("linha_fina") or "").strip(),
+        "corpo": [p.strip() for p in dados["corpo"] if p and p.strip()],
+        "tags": dados.get("tags", [])[:4],
+        "fontes": fontes,
+        "imagem": imagem,
+        "publicado_em": agora_iso(),
+        "_busca_imagem": (dados.get("busca_imagem") or "").strip(),
+    }
+
+
+def _editoria_final(cfg: dict, editoria: str, dados: dict) -> str:
+    """Fontes capixabas gerais ('es') recebem a editoria escolhida pela IA."""
+    if editoria != "es":
+        return editoria
+    escolha = (dados.get("editoria") or "").strip()
+    validas = [s for s, e in cfg["editorias"].items() if e.get("grupo") == "es"]
+    if escolha in validas:
+        return escolha
+    return validas[hash(dados["titulo"]) % len(validas)] if dados.get("_simulado") else validas[0]
+
+
+def _ref(item: dict) -> dict:
+    return {"nome": item["fonte"], "titulo": item["titulo"], "url": item["link"]}
+
+
+def executar(simular: bool = False) -> int:
+    cfg = carregar_config()
+    ia = cfg["ia"]
+    redator = Redator(cfg, simular=simular)
+
+    artigos = ler_json(ARTIGOS, [])
+    vistos = ler_json(VISTOS, {})  # id do item -> data em que foi visto
+
+    itens = coletar(cfg["fontes"])
+    log.info("Coletados %d itens", len(itens))
+    recentes_limite = (datetime.now(timezone.utc) - timedelta(hours=36)).isoformat()
+    novos = [i for i in itens if i["id"] not in vistos and i["data"] >= recentes_limite]
+    log.info("Novos e recentes: %d", len(novos))
+
+    publicados = []
+    titulos_existentes = {a["titulo"].lower() for a in artigos}
+
+    # 1) Matérias oficiais (reescrita completa de fonte pública)
+    for item in [i for i in novos if i["tipo"] == "oficial"][: ia["max_oficiais_por_execucao"]]:
+        vistos[item["id"]] = item["data"]
+        try:
+            dados = redator.reescrever_oficial(item)
+        except Exception as e:  # noqa: BLE001
+            log.error("Falha ao reescrever %s: %s", item["link"], e)
+            continue
+        if dados and dados["titulo"].lower() not in titulos_existentes:
+            img = {"url": item["imagem"], "credito": item["fonte"]} if item.get("imagem") else None
+            publicados.append(_artigo(dados, _editoria_final(cfg, item["editoria"], dados), "oficial", [_ref(item)], img))
+            titulos_existentes.add(dados["titulo"].lower())
+
+    # 2) Resumos com crédito, distribuídos entre editorias
+    por_editoria = defaultdict(list)
+    for i in novos:
+        if i["tipo"] == "resumo":
+            por_editoria[i["editoria"]].append(i)
+    fila = []
+    while any(por_editoria.values()) and len(fila) < ia["max_resumos_por_execucao"]:
+        for ed in list(por_editoria):
+            # foco no ES: as fontes capixabas ganham 3 vagas por rodada
+            for _ in range(3 if ed == "es" else 1):
+                if por_editoria[ed] and len(fila) < ia["max_resumos_por_execucao"]:
+                    fila.append(por_editoria[ed].pop(0))
+    for item in fila:
+        vistos[item["id"]] = item["data"]
+        if cfg["portal"].get("ler_texto_completo") and not redator.simular:
+            ler_completo(item)
+        try:
+            dados = redator.resumir(item)
+        except Exception as e:  # noqa: BLE001
+            log.error("Falha ao resumir %s: %s", item["link"], e)
+            continue
+        if dados and dados["titulo"].lower() not in titulos_existentes:
+            publicados.append(_artigo(dados, _editoria_final(cfg, item["editoria"], dados), "resumo", [_ref(item)]))
+            titulos_existentes.add(dados["titulo"].lower())
+
+    # 3) Matérias originais: explicadores que cruzam várias fontes
+    janela = (datetime.now(timezone.utc) - timedelta(hours=18)).isoformat()
+    ultimos_originais = {a["editoria"] for a in artigos if a["modo"] == "original" and a["publicado_em"] >= janela}
+    if any(cfg["editorias"].get(e, {}).get("grupo") == "es" for e in ultimos_originais):
+        ultimos_originais.add("es")
+    candidatas = defaultdict(list)
+    for i in itens:
+        if i["data"] >= janela and i["editoria"] not in ultimos_originais:
+            candidatas[i["editoria"]].append(i)
+    feitas = 0
+    # o ES vem sempre primeiro na fila dos explicadores
+    for ed, lista in sorted(candidatas.items(), key=lambda kv: (kv[0] != "es", -len({i["fonte"] for i in kv[1]}))):
+        if feitas >= ia["max_originais_por_execucao"]:
+            break
+        lista = lista[:40]
+        if len({i["fonte"] for i in lista}) < 2:
+            continue
+        try:
+            nome_ed = "Espírito Santo" if ed == "es" else cfg["editorias"][ed]["nome"]
+            pauta = redator.escolher_pauta(nome_ed, lista)
+            if not pauta:
+                continue
+            escolhidos = [lista[i] for i in pauta["indices"]][:6]
+            if cfg["portal"].get("ler_texto_completo") and not redator.simular:
+                for it in escolhidos:
+                    ler_completo(it)
+            dados = redator.escrever_original(escolhidos, pauta["angulo"], ed)
+        except Exception as e:  # noqa: BLE001
+            log.error("Falha no explicador de %s: %s", ed, e)
+            continue
+        if dados:
+            publicados.append(_artigo(dados, _editoria_final(cfg, ed, dados), "original", [_ref(i) for i in escolhidos]))
+            feitas += 1
+
+    # Fotos ilustrativas para as matérias que não trouxeram foto de fonte oficial
+    if (cfg.get("imagens") or {}).get("fonte") == "pexels":
+        usados = {a["imagem"]["url"] for a in artigos[:200] if a.get("imagem")}
+        for a in publicados:
+            if a.get("imagem") or not a.get("_busca_imagem"):
+                continue
+            foto = buscar_foto(a["_busca_imagem"], usados)
+            if foto:
+                a["imagem"] = foto
+                usados.add(foto["url"])
+    for a in publicados:
+        a.pop("_busca_imagem", None)
+
+    # Salva (mais novos primeiro), corta o excesso e limpa a memória de itens vistos
+    ids = {a["id"] for a in artigos}
+    novos_artigos = [a for a in publicados if a["id"] not in ids]
+    artigos = (novos_artigos + artigos)[: ia["max_artigos_no_site"]]
+    limite_vistos = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
+    vistos = {k: v for k, v in vistos.items() if v >= limite_vistos}
+    salvar_json(ARTIGOS, artigos)
+    salvar_json(VISTOS, vistos)
+    log.info("Publicadas %d matérias novas (%d no site)", len(novos_artigos), len(artigos))
+    return len(novos_artigos)
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description="Robô de notícias do Pulso")
+    p.add_argument("--simular", action="store_true", help="não chama a IA; gera texto de teste")
+    a = p.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s")
+    executar(simular=a.simular)

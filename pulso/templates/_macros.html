@@ -1,0 +1,17 @@
+{% macro tag(a, editorias, raiz) -%}
+<a class="tag" href="{{ raiz }}editoria/{{ a.editoria }}.html" style="--cor:{{ editorias[a.editoria].cor }}">{{ editorias[a.editoria].nome }}</a>
+{%- endmacro %}
+
+{% macro modo(a) -%}
+{%- if discreto -%}{%- if a.modo == 'original' -%}<span class="modo modo-original">Explicador</span>{%- endif -%}
+{%- elif a.modo == 'original' -%}<span class="modo modo-original">Explicador · {{ a.fontes|length }} fontes</span>
+{%- elif a.modo == 'oficial' -%}<span class="modo">Com {{ a.fontes[0].nome }}</span>
+{%- else -%}<span class="modo">Resumo de {{ a.fontes[0].nome }}</span>{%- endif -%}
+{%- endmacro %}
+
+{% macro capa(a, densa=True) -%}
+<div class="capa">
+  {%- if a.imagem -%}<img src="{{ a.imagem.url if densa else (a.imagem.url_pequena or a.imagem.url) }}" alt="{{ a.imagem.alt or '' }}" loading="lazy">
+  {%- else -%}{{ a|onda(densa) }}{%- endif -%}
+</div>
+{%- endmacro %}

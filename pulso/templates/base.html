@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titulo %}{{ portal.nome }} — {{ portal.slogan }}{% endblock %}</title>
+{% if previa %}<meta name="claude:search" content="Portal de notícias do Espírito Santo, o Expresso ES. Tem home com destaque, linha do tempo de atualizações, explicadores e nove editorias, além de páginas de matéria com fontes citadas e busca. Visual com capas em forma de onda de pulso coloridas por editoria.">{% endif %}
+<meta name="description" content="{% block descricao %}{{ portal.slogan }}{% endblock %}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ raiz }}estatico/estilo.css">
+<link rel="alternate" type="application/rss+xml" title="{{ portal.nome }}" href="{{ raiz }}rss.xml">
+<link rel="icon" href="{{ raiz }}estatico/marca/expresso-es-simbolo-cor.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ raiz }}estatico/marca/apple-touch-icon.png">
+<meta name="theme-color" content="#13203D">
+<meta property="og:site_name" content="{{ portal.nome }}">
+{% block og_imagem %}<meta property="og:image" content="{{ portal.url }}/estatico/marca/expresso-es-avatar.png">{% endblock %}
+{% block cabeca %}{% endblock %}
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+{% if aviso %}<div class="aviso-previa"><span>{{ aviso }}</span></div>{% endif %}
+<header class="topo">
+  <div class="topo-linha">
+    <a class="marca" href="{{ raiz }}index.html" aria-label="{{ portal.nome }}, página inicial">
+      <img class="marca-img" src="{{ raiz }}estatico/marca/expresso-es-logo-cor.svg" alt="{{ portal.nome }}" width="1058" height="168">
+    </a>
+    <p class="topo-data">{{ hoje }}<br><span>Atualizado às {{ atualizado }}</span></p>
+    <form class="topo-busca" action="{{ raiz }}busca.html" role="search">
+      <label class="sr" for="q">Buscar notícias</label>
+      <input id="q" name="q" type="search" placeholder="Buscar notícias">
+    </form>
+  </div>
+  <nav class="editorias" aria-label="Editorias">
+    <span class="grupo grupo-es">ES</span>
+    {% for s, e in grupo_es.items() %}<a href="{{ raiz }}editoria/{{ s }}.html" style="--cor:{{ e.cor }}"{% if slug is defined and slug == s %} aria-current="page"{% endif %}>{{ e.nome }}</a>{% endfor %}
+    <span class="grupo">Brasil e mundo</span>
+    {% for s, e in grupo_br.items() %}<a href="{{ raiz }}editoria/{{ s }}.html" style="--cor:{{ e.cor }}"{% if slug is defined and slug == s %} aria-current="page"{% endif %}>{{ e.nome }}</a>{% endfor %}
+  </nav>
+</header>
+
+<div class="faixa-anuncio">{{ anuncio('topo', raiz) }}</div>
+<main id="conteudo">{% block conteudo %}{% endblock %}</main>
+<div class="faixa-anuncio faixa-rodape">{{ anuncio('rodape', raiz) }}</div>
+
+<footer class="rodape">
+  <div class="rodape-grade">
+    <div>
+      <img class="rodape-marca" src="{{ raiz }}estatico/marca/expresso-es-logo-branco.svg" alt="{{ portal.nome }}" width="1058" height="168">
+      <p>{{ portal.slogan }}.</p>
+    </div>
+    <div>
+      {% if oculto %}<p>Portal de notícias do Espírito Santo, atualizado a cada hora. Sugestões de pauta e correções: {{ contato }}.</p>
+      <p><a href="{{ raiz }}sobre.html">Quem somos</a>{% else %}<p>Todas as matérias são escritas por inteligência artificial a partir de veículos de imprensa e fontes públicas, sempre com crédito e link para o original. Encontrou um erro? Confira a fonte citada em cada matéria.</p>
+      <p><a href="{{ raiz }}sobre.html">Como o portal funciona</a>{% endif %} · <a href="{{ raiz }}anuncie.html">Anuncie</a> · <a href="{{ raiz }}rss.xml">RSS</a>{% if fotos_pexels %} · <a href="https://www.pexels.com" rel="noopener" target="_blank">Fotos ilustrativas: Pexels</a>{% endif %}</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var a=document.querySelectorAll('time[data-rel]'),n=Date.now();a.forEach(function(t){var m=Math.round((n-new Date(t.getAttribute('datetime')))/6e4);if(m<0)return;t.textContent=m<1?'agora':m<60?'há '+m+' min':m<1440?'há '+Math.floor(m/60)+' h':t.textContent;});})();
+</script>
+{% if previa and nomes_previa|length > 1 %}<script>
+(function(){
+  var bt=document.querySelectorAll('.troca-nome button'),padrao={{ portal.nome|tojson }},n=padrao;
+  try{n=localStorage.getItem('nomePortal')||padrao;}catch(e){}
+  function aplicar(nome){
+    document.querySelectorAll('.nome-portal').forEach(function(el){el.textContent=nome;});
+    document.title=document.title.split(padrao).join(nome);padrao=nome;
+    document.documentElement.dataset.nome=nome.indexOf('027')===0?'027':'expresso';
+    bt.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.nome===nome?'true':'false');});
+  }
+  bt.forEach(function(b){b.addEventListener('click',function(){aplicar(b.dataset.nome);try{localStorage.setItem('nomePortal',b.dataset.nome);}catch(e){}});});
+  aplicar(n);
+})();
+</script>{% endif %}
+{% block scripts %}{% endblock %}
+</body>
+</html>
