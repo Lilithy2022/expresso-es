@@ -182,7 +182,9 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
 
     # Editorias
     for slug, ed in editorias.items():
-        escrever(f"editoria/{slug}.html", "editoria.html", slug=slug, ed=ed, artigos=por_ed[slug][:60])
+        mesmo_grupo = [a for a in artigos if editorias[a["editoria"]].get("grupo") == ed.get("grupo")]
+        escrever(f"editoria/{slug}.html", "editoria.html", slug=slug, ed=ed, artigos=por_ed[slug][:60],
+                 outras=(mesmo_grupo or artigos)[:10])
 
     # Matérias
     for a in artigos:

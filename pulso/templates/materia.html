@@ -25,7 +25,7 @@
 
   <figure class="materia-capa">
     {{ capa(a) }}
-    {% if a.imagem %}<figcaption>{% if a.imagem.ilustrativa %}{{ legenda_foto }}{% if a.imagem.autor %}. Foto: <a href="{{ a.imagem.autor_url }}" rel="noopener" target="_blank">{{ a.imagem.autor }}</a> / <a href="{{ a.imagem.banco_url }}" rel="noopener" target="_blank">{{ a.imagem.banco }}</a>{% endif %}{% else %}Foto: {{ a.imagem.credito }}{% endif %}</figcaption>{% endif %}
+    {% if a.imagem %}<figcaption>{% if a.imagem.ilustrativa %}{% if legenda_foto %}{{ legenda_foto }}. {% endif %}{% if a.imagem.autor %}Foto: <a href="{{ a.imagem.autor_url }}" rel="noopener" target="_blank">{{ a.imagem.autor }}</a> / <a href="{{ a.imagem.banco_url }}" rel="noopener" target="_blank">{{ a.imagem.banco }}</a>{% endif %}{% else %}Foto: {{ a.imagem.credito }}{% endif %}</figcaption>{% endif %}
   </figure>
 
   <div class="materia-corpo">

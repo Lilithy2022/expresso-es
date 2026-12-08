@@ -39,7 +39,7 @@ ia:
 # Fotos de fontes oficiais (ex.: Agência Brasil) vêm do próprio feed e sempre têm prioridade.
 imagens:
   fonte: unsplash
-  legenda: "Imagem ilustrativa"   # aparece abaixo da foto na matéria
+  legenda: ""   # texto opcional antes do crédito da foto (ex.: "Imagem ilustrativa")
 
 # Editorias: slug -> nome, cor e grupo.
 #  grupo "es"     -> aparece primeiro, com destaque, na home e no menu
