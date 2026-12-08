@@ -56,8 +56,22 @@ class Redator:
             self.cliente = anthropic.Anthropic()
 
     # ---------------------------------------------------------------- base
-    def _chamar(self, modelo: str, prompt: str, max_tokens: int = 1500) -> dict | None:
-        resp = self.cliente.messages.create(
+    def _criar(self, **kw):
+        """Chamada à IA sem "pensamento estendido" (que consome o limite de texto e cortava as respostas)."""
+        kw["max_tokens"] = max(kw.get("max_tokens", 0), 2000)
+        try:
+            resp = self.cliente.messages.create(thinking={"type": "disabled"}, **kw)
+        except Exception as e:  # noqa: BLE001
+            if "thinking" not in str(e).lower():
+                raise
+            kw["max_tokens"] = max(kw["max_tokens"], 8000)
+            resp = self.cliente.messages.create(**kw)
+        if getattr(resp, "stop_reason", "") == "max_tokens":
+            log.warning("Resposta da IA cortada pelo limite de tamanho")
+        return resp
+
+    def _chamar(self, modelo: str, prompt: str, max_tokens: int = 3000) -> dict | None:
+        resp = self._criar(
             model=modelo,
             max_tokens=max_tokens,
             system=REGRAS.format(portal=self.portal, regra_fonte=REGRA_FONTE_OCULTA if self.oculto else REGRA_FONTE_VISIVEL),
@@ -121,7 +135,7 @@ class Redator:
             f"Fotos disponíveis (descrição, contexto e local):\n{lista}\n\n{criterio}\n"
             'Responda só JSON, sem texto antes: {"indice": número ou null, "motivo": "frase curta"}'
         )
-        resp = self.cliente.messages.create(model=self.cfg["ia"]["modelo_resumo"], max_tokens=300,
+        resp = self._criar(model=self.cfg["ia"]["modelo_resumo"], max_tokens=300,
                                             messages=[{"role": "user", "content": prompt}])
         texto = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
         m = re.search(r"\{.*\}", texto, re.S)
@@ -144,7 +158,7 @@ class Redator:
             "ex.: para uma matéria sobre regras dos blocos de carnaval de Vitória, procure notícias sobre blocos de "
             "carnaval em Vitória). Faça no máximo 2 buscas curtas em português e liste os endereços encontrados."
         )
-        resp = self.cliente.messages.create(
+        resp = self._criar(
             model=self.cfg["ia"]["modelo_resumo"], max_tokens=600,
             tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 2, "allowed_domains": dominios}],
             messages=[{"role": "user", "content": prompt}],
@@ -210,7 +224,7 @@ class Redator:
             '{"indices": [números das manchetes sobre esse assunto], "angulo": "a pergunta que o explicador responde"} '
             'ou {"pular": true} se não houver assunto assim.'
         )
-        resp = self.cliente.messages.create(
+        resp = self._criar(
             model=self.cfg["ia"]["modelo_resumo"], max_tokens=300,
             messages=[{"role": "user", "content": prompt}],
         )
