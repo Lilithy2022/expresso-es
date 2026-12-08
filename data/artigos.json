@@ -1,5 +1,150 @@
 [
  {
+  "id": "6d1c98b8e4",
+  "slug": "comissao-da-camara-debate-enquadramento-automatico-na-tarifa-hora-cert-6d1c98",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara debate enquadramento automático na Tarifa Hora Certa",
+  "linha_fina": "Audiência pública discute proposta da Aneel que torna a tarifa horária obrigatória para consumidores com consumo acima de 500 kWh por mês.",
+  "corpo": [
+   "A Comissão de Minas e Energia da Câmara dos Deputados realiza nesta quarta-feira (9), às 16h, no plenário 14, audiência pública para discutir a proposta de enquadramento automático de consumidores na chamada Tarifa Hora Certa, o modelo de cobrança de energia elétrica por faixas de horário. A reunião atende a pedido do deputado Luiz Gastão (PSD-CE).",
+   "A proposta é da Agência Nacional de Energia Elétrica (Aneel), divulgada em novembro de 2026. Pelo texto, a tarifa horária passaria a ser obrigatória para unidades consumidoras residenciais, rurais e comerciais com consumo médio superior a 500 quilowatts-hora (kWh) por mês. Segundo a agência, cerca de 5,7 milhões de unidades seriam enquadradas de forma gradual.",
+   "Pelo modelo, os dias úteis passariam a ter três faixas de cobrança: ponta, intermediária e fora de ponta. O horário de ponta corresponde a três horas consecutivas, geralmente no início da noite, período em que a energia tem tarifa mais alta.",
+   "A proposta também prevê o enquadramento automático de novas instalações de micro e minigeração distribuída, incluindo as unidades que recebem créditos de energia, além de novas estações comerciais de recarga de veículos elétricos. Nesses casos, o enquadramento não depende do nível de consumo.",
+   "Ao justificar o pedido de audiência, o deputado Luiz Gastão afirmou que a medida tem alcance amplo, com efeitos sobre o orçamento das famílias, sobre os custos do comércio, dos serviços e do setor produtivo e sobre a geração distribuída. Para ele, cabe à comissão, no exercício de sua competência de acompanhamento e fiscalização, ouvir a agência reguladora, o Poder Executivo e os setores afetados antes de uma decisão final."
+  ],
+  "tags": [
+   "Tarifa Hora Certa",
+   "Aneel",
+   "energia elétrica",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão debate enquadramento automático de consumidores na Tarifa Hora Certa",
+    "url": "https://www.camara.leg.br/noticias/1326913-comissao-debate-enquadramento-automatico-de-consumidores-na-tarifa-hora-certa"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-08T18:13:11+00:00"
+ },
+ {
+  "id": "92579c39d6",
+  "slug": "icvc-aest-e-selca-sao-campeoes-estaduais-de-volei-sub-17-e-sub-19-92579c",
+  "editoria": "esporte-es",
+  "modo": "resumo",
+  "titulo": "ICVC, Aest e Selca são campeões estaduais de vôlei sub-17 e sub-19",
+  "linha_fina": "Em finais disputadas na Sesport, em Vitória, o ICVC conquistou dois títulos e a Aest e o Selca venceram uma categoria cada.",
+  "corpo": [
+   "As decisões dos Campeonatos Estaduais de vôlei sub-17 e sub-19 foram disputadas no fim de semana, na Sesport, em Vitória, e definiram os campeões das categorias de base do Espírito Santo. O ICVC, de Vitória, foi o destaque, com os títulos do sub-19 masculino e do sub-19 feminino.",
+   "No sub-17, o Selca, de Cachoeiro de Itapemirim, ficou com o troféu masculino após vencer o ICVC por 3 sets a 2, com parciais de 21/25, 25/22, 19/25, 25/23 e 15/8 no tie-break. No feminino, a Aest, de Serra, venceu o Vôlei Vida por 3 sets a 0 (25/21, 25/22 e 25/10) e conquistou o tricampeonato consecutivo da categoria.",
+   "No sub-19, o ICVC bateu a Aest por 3 sets a 0 (25/18, 25/17 e 25/8) na final feminina e, na sequência, superou o Selca pelo mesmo placar (25/21, 25/23 e 25/16) na disputa masculina, fechando a dobradinha. Também subiram ao pódio o Álvares Cabral, em terceiro nas duas categorias do sub-19, e o IPE, quarto no feminino.",
+   "Ao comentar os resultados, o presidente da Federação Espírito-Santense de Voleibol, Celso Silva Jantorno, afirmou que as categorias são importantes para o desenvolvimento dos atletas antes do alto rendimento. Ele destacou que os times campeões representam três municípios diferentes e disse que a entidade já trabalha em um calendário ainda melhor para 2027."
+  ],
+  "tags": [
+   "vôlei",
+   "campeonato estadual",
+   "ICVC",
+   "Sesport"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "ICVC, Aest e Selca são campeões estaduais de vôlei; confira a classificação",
+    "url": "https://www.folhavitoria.com.br/esportes/icvc-aest-e-selca-sao-campeoes-estaduais-de-volei-confira-a-classificacao/"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-08T18:13:20+00:00"
+ },
+ {
+  "id": "654a41e9df",
+  "slug": "ge-tv-supera-cazetv-e-tem-maior-audiencia-do-brasileirao-no-youtube-654a41",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "GE TV supera CazéTV e tem maior audiência do Brasileirão no YouTube",
+  "linha_fina": "Plataforma da Globo fechou a temporada 2026 como a transmissão gratuita mais vista no streaming, segundo dados do YouTube.",
+  "corpo": [
+   "A GE TV superou a CazéTV e encerrou o Campeonato Brasileiro de 2026 com a maior audiência entre as plataformas de transmissão gratuita no streaming, de acordo com dados do YouTube.",
+   "Segundo o mesmo levantamento, o projeto digital da Globo cresceu 34% em um ano. Entre os jogos da temporada, a partida entre Santos e Botafogo, que resultou no rebaixamento do clube carioca, foi a mais assistida."
+  ],
+  "tags": [
+   "GE TV",
+   "CazéTV",
+   "Brasileirão",
+   "audiência"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "GE TV bate CazéTV e tem recorde de audiência com jogos do Brasileirão no YouTube",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/ge-tv-bate-cazetv-e-tem-recorde-de-audiencia-com-jogos-do-brasileirao-no-youtube.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-08T18:14:13+00:00"
+ },
+ {
+  "id": "3ee0dccd31",
+  "slug": "governo-frances-recorre-a-mecanismo-controverso-para-aprovar-parte-do-3ee0dc",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Governo francês recorre a mecanismo controverso para aprovar parte do orçamento",
+  "linha_fina": "Primeiro-ministro Sébastien Lecornu usa o artigo 49.3 sem votação na Assembleia Nacional, em meio à falta de maioria no Parlamento.",
+  "corpo": [
+   "O primeiro-ministro da França, Sébastien Lecornu, recorreu nesta terça-feira (8) a um mecanismo constitucional controverso para aprovar parte do orçamento de 2027 sem que o texto fosse submetido à votação da Assembleia Nacional. Sem maioria suficiente no Parlamento, o governo busca garantir a aprovação das contas públicas a menos de cinco meses da eleição presidencial.",
+   "Lecornu acionou o artigo 49.3 da Constituição para aprovar o trecho do orçamento relacionado à Seguridade Social. Segundo a informação disponível, a expectativa é que o governo use o mesmo instrumento para aprovar o restante das contas e concluir a tramitação antes do Natal. Antes do anúncio, o premiê apresentou alterações ao texto, entre elas a correção das aposentadorias pela inflação, o que, de acordo com a apuração, buscava reduzir o risco de derrota do governo diante da oposição.",
+   "Ao discursar para os deputados, Lecornu afirmou: \"Comprometo a responsabilidade do governo\". Na mesma fala, criticou os partidos que, segundo ele, apoiaram a agitação nas ruas e agora se dispõem a apoiar a instabilidade nos mercados financeiros. O governo enfrenta pressão para reduzir o déficit e conter o avanço da dívida pública.",
+   "Pelo mecanismo, o governo aprova um projeto sem votação parlamentar, a menos que deputados aprovem uma moção de censura. Caso uma moção obtenha apoio suficiente, o governo cai. O Partido Socialista e o França Insubmissa, de esquerda radical, anunciaram que apresentarão moções de censura, que poderão ser debatidas na próxima sexta-feira (11). O principal grupo de oposição, o Reagrupamento Nacional, de extrema direita, sinalizou que não pretende apoiar a queda do governo. Sua líder, Marine Le Pen, uma das favoritas nas pesquisas para a eleição presidencial de maio, afirmou preferir \"um orçamento ruim\", que poderia alterar caso chegasse ao poder, a ficar sem orçamento. A França já viveu crises semelhantes: em dezembro de 2024, o governo de Michel Barnier caiu por moção de censura, e, em setembro de 2025, François Bayrou deixou o cargo após perder um voto de confiança."
+  ],
+  "tags": [
+   "Sébastien Lecornu",
+   "orçamento francês",
+   "moção de censura",
+   "Assembleia Nacional"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Governo da França faz manobra para aprovar orçamento sem votação no Parlamento",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/08/governo-da-franca-faz-manobra-para-aprovar-orcamento-sem-votacao-no-parlamento.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-08T18:14:21+00:00"
+ },
+ {
+  "id": "f77796cf1f",
+  "slug": "festival-em-santa-teresa-reune-receitas-italianas-e-pratos-de-r-13-50-f77796",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Festival em Santa Teresa reúne receitas italianas e pratos de R$ 13,50 a R$ 340",
+  "linha_fina": "Na 7ª edição do Festival Nostra Cultura, 27 estabelecimentos criam pratos que misturam a gastronomia italiana com ingredientes brasileiros, de 11 a 13 de dezembro.",
+  "corpo": [
+   "A 7ª edição do Festival Nostra Cultura acontece de 11 a 13 de dezembro de 2026, em Santa Teresa, na região Serrana do Espírito Santo. Ao todo, 27 estabelecimentos participam, entre restaurantes, bares, cafés, confeitarias e queijarias, com 33 opções gastronômicas. Os preços variam de R$ 13,50 a R$ 340.",
+   "As receitas foram criadas especialmente para o evento e combinam referências da culinária italiana com ingredientes e preparos brasileiros. Entre os destaques está o Arancini de Moqueca Capixaba, do Restaurante W.O., um bolinho de risoto recheado com moqueca de camarão e badejo, servido com mousseline de banana-da-terra, por R$ 90. O Fabrício Restaurante oferece um risoni com ragu de costela e figo, por R$ 98. Já o Magazzino Fioravante traz uma Pasta alla Gricia com linguine, guanciale e Pecorino Romano, por R$ 130. Na faixa mais acessível, a Santa Sfiha vende uma esfiha com salame italiano, tomate seco e muçarela, por R$ 13,50.",
+   "No segmento doce, a Pepe Chocolates prepara um affogato de pistache com caramelo salgado, por R$ 39. O Opa! Açaí oferece duas opções: o Sorvetone, com panetone ou chocotone aquecido e duas bolas de sorvete, por R$ 32, e a Taça Sorvebrownie, por R$ 38.",
+   "Além da parte gastronômica, o festival terá programação cultural gratuita, com shows, apresentações de dança, oficinas, aulas-show com chefs e atividades ligadas às tradições dos imigrantes italianos. Entre as atrações listadas para o sábado, 12, estão uma minicarreata com carros antigos, aulas-show de biscoitos para crianças e uma palestra sobre imigração italiana. No domingo, 13, há apresentações de cantoria italiana e de um grupo folclórico.",
+   "Santa Teresa, a cerca de 80 quilômetros de Vitória, tem sua história ligada à imigração italiana iniciada na região no século XIX. O festival usa essa herança para reunir gastronomia, música e atividades voltadas à valorização das tradições dos imigrantes."
+  ],
+  "tags": [
+   "Santa Teresa",
+   "Festival Nostra Cultura",
+   "gastronomia italiana",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "ES recebe festival com receitas italianas e pratos inusitados de R$ 13,50 a R$ 340",
+    "url": "https://www.folhavitoria.com.br/gastronomia/es-recebe-festival-com-receitas-italianas-e-pratos-inusitados-de-r-1350-a-r-340/"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-08T18:14:32+00:00"
+ },
+ {
   "id": "f2a368e4a4",
   "slug": "homem-ameaca-atear-fogo-a-si-e-a-caminhonete-na-esplanada-via-e-fechad-f2a368",
   "editoria": "brasil",
