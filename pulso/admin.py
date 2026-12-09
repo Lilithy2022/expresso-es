@@ -76,13 +76,18 @@ def _abertos(rotulo: str) -> list[dict]:
 
 # ----------------------------------------------------------------- imagens enviadas
 def _urls_imagens(texto: str) -> list[str]:
-    urls = re.findall(r"!\[[^\]]*\]\((https?://[^)\s]+)\)", texto or "")
+    # imagens já enviadas pelo painel ficam no repositório (data/midia/...)
+    urls = [m for m in re.findall(r"(?<![\w/])(midia/[\w.\-]+\.(?:jpe?g|png|webp|gif))", texto or "", re.I)
+            if (DADOS / m).exists()]
+    urls += re.findall(r"!\[[^\]]*\]\((https?://[^)\s]+)\)", texto or "")
     urls += re.findall(r'<img[^>]+src="(https?://[^"]+)"', texto or "", re.I)
     return urls
 
 
 def _baixar(url: str, nome: str, largura_max: int = 1600) -> str | None:
     """Baixa a imagem anexada no GitHub e guarda em data/midia. Devolve o caminho público (/midia/...)."""
+    if url.startswith("midia/"):  # já está no repositório (enviada pelo painel)
+        return "/" + url
     dados, tipo = None, ""
     for com_token in (False, True):
         hdr = {"User-Agent": "expresso-es-robo"}

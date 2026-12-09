@@ -161,6 +161,8 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     (SAIDA / "materia").mkdir(parents=True)
     (SAIDA / "editoria").mkdir()
     shutil.copytree(AQUI / "estatico", SAIDA / "estatico")
+    (SAIDA / "admin").mkdir()
+    shutil.copy(AQUI / "estatico" / "admin.html", SAIDA / "admin" / "index.html")  # painel do administrador
     from .util import DADOS as _D
     if (_D / "midia").exists():  # fotos e banners enviados pelo administrador
         shutil.copytree(_D / "midia", SAIDA / "midia")

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Painel — Expresso ES</title>
+<link rel="icon" href="/estatico/marca/expresso-es-simbolo-cor.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --fundo:#F4F6FB; --papel:#fff; --tinta:#13203D; --suave:#565A75; --linha:#DCDFEC;
+    --pulso:#1F4FA8; --rosa:#D2477F; --rosa-claro:#F6DCE7; --painel:#E9EEF8; --ok:#16794A; --ok-claro:#DDF2E6;
+    --titulo:"Archivo","Arial Narrow",system-ui,sans-serif; --texto:"Source Serif 4",Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--titulo);font-size:16px;line-height:1.45}
+  button,input{font:inherit}
+  a{color:var(--pulso)}
+  .topo{background:var(--tinta);color:#fff}
+  .topo-in{max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .topo img{height:30px;display:block}
+  .topo .rotulo{font-stretch:80%;font-weight:700;font-size:18px;color:#B9C6E8;border-left:1px solid #34446b;padding-left:14px}
+  .robo{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:14px;color:#C9D2EA}
+  .ponto{width:9px;height:9px;border-radius:50%;background:#8a93ad;display:inline-block}
+  .ponto.ok{background:#3FD089}.ponto.rodando{background:#F5B83D;animation:pisca 1s infinite}.ponto.erro{background:#FF6B6B}
+  @keyframes pisca{50%{opacity:.3}}
+  @media (prefers-reduced-motion:reduce){.ponto.rodando{animation:none}}
+  .btn{border:0;border-radius:8px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--pulso);color:#fff}
+  .btn:hover{filter:brightness(1.08)} .btn:disabled{opacity:.5;cursor:wait}
+  .btn.fantasma{background:transparent;color:var(--tinta);border:1.5px solid var(--linha)}
+  .btn.perigo{background:transparent;color:#B4233C;border:1.5px solid #F0C4CD}
+  .btn.claro{background:#2B3A61;color:#fff;padding:8px 14px;font-size:14px}
+  :focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+
+  nav.abas{max-width:1080px;margin:0 auto;padding:0 20px;display:flex;gap:4px;border-bottom:1px solid var(--linha)}
+  nav.abas button{background:none;border:0;padding:16px 16px 13px;font-weight:700;font-size:17px;color:var(--suave);cursor:pointer;border-bottom:3px solid transparent}
+  nav.abas button[aria-selected=true]{color:var(--tinta);border-bottom-color:var(--rosa)}
+  .conta{display:inline-block;min-width:24px;padding:1px 7px;margin-left:6px;border-radius:20px;background:var(--rosa);color:#fff;font-size:13px;text-align:center}
+  main{max-width:1080px;margin:0 auto;padding:24px 20px 80px}
+  .intro{font-family:var(--texto);color:var(--suave);margin:0 0 20px;max-width:62ch}
+  .vazio{background:var(--papel);border:1px dashed var(--linha);border-radius:12px;padding:40px;text-align:center;color:var(--suave)}
+
+  .cartao{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px;margin-bottom:16px;display:grid;grid-template-columns:1fr 280px;gap:24px}
+  .cartao h3{margin:0 0 6px;font-size:21px;font-stretch:88%;line-height:1.2}
+  .cartao .fina{font-family:var(--texto);color:var(--suave);margin:0 0 10px}
+  .meta{font-size:13px;color:var(--suave);display:flex;gap:12px;flex-wrap:wrap}
+  .selo{display:inline-block;padding:2px 8px;border-radius:4px;font-size:12px;font-weight:700;background:var(--painel);color:var(--pulso)}
+  .selo.es{background:var(--rosa-claro);color:#9E2A5A}
+  .foto-area{display:flex;flex-direction:column;gap:10px}
+  .soltar{border:2px dashed var(--linha);border-radius:10px;min-height:140px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--suave);cursor:pointer;padding:10px;background:#FAFBFE;position:relative;overflow:hidden}
+  .soltar:hover,.soltar.sobre{border-color:var(--pulso);color:var(--pulso)}
+  .soltar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .soltar input{display:none}
+  label.campo{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--suave)}
+  label.campo input{border:1.5px solid var(--linha);border-radius:8px;padding:9px 11px;font-size:15px;color:var(--tinta);font-weight:400}
+  .acoes{display:flex;gap:8px;flex-wrap:wrap}
+  .acoes .btn{flex:1}
+  .feito{grid-column:1/-1;background:var(--ok-claro);color:var(--ok);border-radius:8px;padding:12px 14px;font-weight:600}
+  .erro-msg{color:#B4233C;font-size:14px}
+
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+  .espaco{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:12px}
+  .espaco h3{margin:0;font-size:19px;font-stretch:88%}
+  .espaco .tam{font-size:13px;color:var(--suave);margin-top:-8px}
+  .atual{background:var(--painel);border-radius:8px;min-height:70px;display:flex;align-items:center;justify-content:center;color:var(--suave);font-size:14px;overflow:hidden}
+  .atual img{max-width:100%;max-height:140px;display:block}
+  details summary{cursor:pointer;font-weight:700;color:var(--pulso)}
+  details[open] summary{margin-bottom:10px}
+  .form-banner{display:flex;flex-direction:column;gap:10px}
+  .form-banner .soltar{min-height:80px}
+
+  .lista-pub{background:var(--papel);border:1px solid var(--linha);border-radius:12px;overflow:hidden}
+  .pub{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:12px 14px;border-bottom:1px solid var(--linha);align-items:center;text-decoration:none;color:inherit}
+  .pub:last-child{border-bottom:0}
+  .pub:hover{background:#FAFBFE}
+  .pub img,.pub .sem{width:96px;height:64px;border-radius:6px;object-fit:cover;background:var(--painel)}
+  .pub strong{display:block;font-size:16px;line-height:1.25}
+
+  .login{max-width:520px;margin:60px auto;background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:30px}
+  .login h1{font-size:28px;font-stretch:85%;margin:0 0 8px}
+  .login ol{font-family:var(--texto);color:var(--suave);padding-left:20px}
+  .login li{margin-bottom:6px}
+  .aviso-topo{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--tinta);color:#fff;padding:12px 18px;border-radius:10px;font-weight:600;box-shadow:0 8px 30px rgba(19,32,61,.25);display:none;z-index:9}
+  @media (max-width:760px){.cartao{grid-template-columns:1fr}.robo{margin-left:0;width:100%}nav.abas button{padding:14px 10px 11px;font-size:15px}}
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-in">
+  <img src="/estatico/marca/expresso-es-logo-branco.svg" alt="Expresso ES">
+  <span class="rotulo">Painel</span>
+  <div class="robo" id="robo" hidden><span class="ponto" id="ponto"></span><span id="robo-txt">…</span>
+    <button class="btn claro" id="rodar">Atualizar notícias agora</button>
+    <button class="btn claro" id="sair" title="Sair deste aparelho">Sair</button></div>
+</div></header>
+
+<section id="tela-login" class="login" hidden>
+  <h1>Entrar no painel</h1>
+  <p class="intro">Na primeira vez, este aparelho precisa de uma chave de acesso do GitHub. Ela fica guardada só aqui, neste navegador.</p>
+  <ol>
+    <li><a id="link-chave" target="_blank" rel="noopener">Clique aqui para criar a chave</a> (abre o GitHub).</li>
+    <li>Em <b>Repository access</b>, escolha <b>Only select repositories</b> → <b>expresso-es</b>.</li>
+    <li>Em <b>Permissions</b>, confira: <b>Actions</b>, <b>Contents</b> e <b>Issues</b> como <b>Read and write</b>.</li>
+    <li>Clique em <b>Generate token</b>, copie a chave e cole abaixo.</li>
+  </ol>
+  <label class="campo">Chave de acesso<input id="chave" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+  <p class="erro-msg" id="login-erro"></p>
+  <button class="btn" id="entrar">Entrar</button>
+</section>
+
+<div id="app" hidden>
+  <nav class="abas" role="tablist">
+    <button role="tab" aria-selected="true" data-aba="fotos">Esperando foto<span class="conta" id="conta-fotos">0</span></button>
+    <button role="tab" aria-selected="false" data-aba="banners">Banners</button>
+    <button role="tab" aria-selected="false" data-aba="publicadas">Publicadas</button>
+  </nav>
+  <main>
+    <section id="aba-fotos">
+      <p class="intro">Estas matérias estão prontas, mas só vão ao ar com foto. Escolha uma imagem e escreva o crédito — ou publique sem foto, ou descarte. Sem resposta em 24 horas, a matéria é descartada.</p>
+      <div id="lista-fotos"></div>
+    </section>
+    <section id="aba-banners" hidden>
+      <p class="intro">Clique em <b>Colocar banner</b> no espaço desejado, escolha a imagem e o link. O banner entra no site em poucos minutos.</p>
+      <div class="grade" id="grade-banners"></div>
+    </section>
+    <section id="aba-publicadas" hidden>
+      <p class="intro">As últimas matérias no ar. Clique para abrir no site.</p>
+      <div class="lista-pub" id="lista-pub"></div>
+    </section>
+  </main>
+</div>
+<div class="aviso-topo" id="toast" role="status"></div>
+
+<script>
+const REPO = "Lilithy2022/expresso-es";
+const SITE = location.origin.includes("localhost") ? "https://esexpresso.com.br" : location.origin;
+const ESPACOS = [
+  ["topo","Topo da página","970 × 90 no computador · 320 × 100 no celular"],
+  ["lateral","Lateral (grande)","300 × 600 no computador · 300 × 250 no celular"],
+  ["lateral_2","Lateral (pequeno)","300 × 250"],
+  ["meio","Meio da página inicial","970 × 250 no computador · 300 × 250 no celular"],
+  ["materia","Dentro das matérias","728 × 90 no computador · 300 × 250 no celular"],
+  ["rodape","Rodapé","970 × 90 no computador · 320 × 100 no celular"],
+];
+const $ = s => document.querySelector(s);
+let TOKEN = "";
+try { TOKEN = localStorage.getItem("expresso_chave") || ""; } catch (e) {}
+
+function toast(t){ const el=$("#toast"); el.textContent=t; el.style.display="block"; clearTimeout(toast.t); toast.t=setTimeout(()=>el.style.display="none",4500); }
+function esc(s){ return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+async function gh(caminho, opcoes={}){
+  const r = await fetch(`https://api.github.com/repos/${REPO}${caminho}`, {
+    ...opcoes, headers:{ "Authorization":`Bearer ${TOKEN}`, "Accept":opcoes.raw?"application/vnd.github.raw+json":"application/vnd.github+json",
+      "X-GitHub-Api-Version":"2022-11-28", ...(opcoes.body?{"Content-Type":"application/json"}:{}) }});
+  if (!r.ok) { const e = new Error(`GitHub respondeu ${r.status}`); e.status=r.status; throw e; }
+  if (r.status===204) return null;
+  return opcoes.raw ? r.text() : r.json();
+}
+
+// ---------- imagens: reduz no próprio aparelho e envia para o repositório
+function lerArquivo(f){ return new Promise((ok,erro)=>{ const r=new FileReader(); r.onload=()=>ok(r.result); r.onerror=erro; r.readAsDataURL(f); }); }
+async function prepararImagem(f, largura=1600, reduzir=true){
+  const dataUrl = await lerArquivo(f);
+  if (!reduzir || f.type==="image/gif") return { b64:dataUrl.split(",")[1], ext:(f.type.split("/")[1]||"jpg").replace("jpeg","jpg") };
+  const img = new Image(); img.src = dataUrl; await img.decode();
+  const k = Math.min(1, largura/img.width);
+  const c = document.createElement("canvas"); c.width=Math.round(img.width*k); c.height=Math.round(img.height*k);
+  c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+  return { b64:c.toDataURL("image/jpeg",0.85).split(",")[1], ext:"jpg" };
+}
+async function enviarImagem(f, nome, reduzir=true, largura=1600){
+  const {b64,ext} = await prepararImagem(f, largura, reduzir);
+  const caminho = `data/midia/${nome}-${Date.now().toString(36)}.${ext}`;
+  await gh(`/contents/${caminho}`, {method:"PUT", body:JSON.stringify({message:`Painel: imagem ${nome}`, content:b64})});
+  return caminho.replace("data/","");   // midia/arquivo.jpg
+}
+
+function areaSoltar(el, aoEscolher){
+  const inp = el.querySelector("input");
+  el.addEventListener("click", ()=>inp.click());
+  el.addEventListener("keydown", e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); inp.click(); }});
+  el.addEventListener("dragover", e=>{ e.preventDefault(); el.classList.add("sobre"); });
+  el.addEventListener("dragleave", ()=>el.classList.remove("sobre"));
+  el.addEventListener("drop", e=>{ e.preventDefault(); el.classList.remove("sobre"); if(e.dataTransfer.files[0]) escolher(e.dataTransfer.files[0]); });
+  inp.addEventListener("change", ()=>inp.files[0] && escolher(inp.files[0]));
+  function escolher(f){
+    if(!f.type.startsWith("image/")) return toast("Escolha um arquivo de imagem (JPG, PNG ou GIF).");
+    el.arquivo=f; let img=el.querySelector("img"); if(!img){ img=document.createElement("img"); el.appendChild(img); }
+    img.src=URL.createObjectURL(f); img.alt="Prévia"; aoEscolher&&aoEscolher(f);
+  }
+}
+
+// ---------- aba: esperando foto
+function lerAviso(issue){
+  const b = issue.body||"";
+  const fina = (b.match(/\n_(.+?)_\n/)||[])[1]||"";
+  const ref = (b.match(/Matéria de referência: (\S+)/)||[])[1]||"";
+  const ed = (b.match(/Editoria: (.+)/)||[])[1]||"";
+  const es = issue.labels.some(l=>l.name==="ES");
+  return { n:issue.number, titulo:issue.title.replace(/^Foto pendente:\s*/,""), fina, ref, ed, es, criado:new Date(issue.created_at) };
+}
+function restante(d){ const h = 24-(Date.now()-d)/36e5; return h<=0 ? "expira em instantes" : h<1 ? `expira em ${Math.round(h*60)} min` : `expira em ${Math.floor(h)} h`; }
+
+async function carregarFotos(){
+  const lista=$("#lista-fotos"); lista.innerHTML='<p class="intro">Carregando…</p>';
+  const issues = (await gh("/issues?state=open&labels=foto-pendente&per_page=100")).map(lerAviso);
+  issues.sort((a,b)=>(b.es-a.es)||(a.criado-b.criado));
+  $("#conta-fotos").textContent = issues.length;
+  if(!issues.length){ lista.innerHTML='<div class="vazio">Nenhuma matéria esperando foto. Tudo em dia.</div>'; return; }
+  lista.innerHTML="";
+  for(const m of issues){
+    const c=document.createElement("article"); c.className="cartao";
+    c.innerHTML=`<div>
+        <div class="meta"><span class="selo ${m.es?"es":""}">${m.es?"Espírito Santo":"Nacional"}</span><span>${esc(m.ed)}</span><span>${restante(m.criado)}</span></div>
+        <h3>${esc(m.titulo)}</h3><p class="fina">${esc(m.fina)}</p>
+        ${m.ref?`<div class="meta"><a href="${esc(m.ref)}" target="_blank" rel="noopener">Ver matéria de referência</a></div>`:""}
+      </div>
+      <div class="foto-area">
+        <div class="soltar" tabindex="0" role="button" aria-label="Escolher foto"><span>Toque para escolher a foto<br><small>ou arraste o arquivo aqui</small></span><input type="file" accept="image/*"></div>
+        <label class="campo">Crédito da foto<input type="text" placeholder="Ex.: João Silva/Secom-ES"></label>
+        <div class="acoes"><button class="btn" data-a="foto">Publicar com foto</button></div>
+        <div class="acoes"><button class="btn fantasma" data-a="sem">Publicar sem foto</button><button class="btn perigo" data-a="descartar">Descartar</button></div>
+        <p class="erro-msg"></p>
+      </div>`;
+    const soltar=c.querySelector(".soltar"); areaSoltar(soltar);
+    c.querySelectorAll("button[data-a]").forEach(b=>b.addEventListener("click",()=>agir(m,c,b.dataset.a,soltar)));
+    lista.appendChild(c);
+  }
+}
+async function agir(m,c,acao,soltar){
+  const erro=c.querySelector(".erro-msg"); erro.textContent="";
+  const credito=c.querySelector("input[type=text]").value.trim();
+  if(acao==="foto"){
+    if(!soltar.arquivo){ erro.textContent="Escolha a foto primeiro."; return; }
+    if(!credito){ erro.textContent="Escreva o crédito da foto (quem fez a foto / órgão)."; return; }
+  }
+  if(acao==="descartar" && !confirm("Descartar esta matéria? Ela não vai ao ar.")) return;
+  c.querySelectorAll("button").forEach(b=>b.disabled=true);
+  try{
+    let texto;
+    if(acao==="foto"){ const p=await enviarImagem(soltar.arquivo,`foto-${m.n}`); texto=`Foto enviada pelo painel: ${p}\nCrédito: ${credito}`; }
+    else texto = acao==="sem" ? "publicar" : "descartar";
+    await gh(`/issues/${m.n}/comments`,{method:"POST",body:JSON.stringify({body:texto})});
+    const msg = acao==="descartar" ? "Descartada." : "Pronto! A matéria entra no site em alguns minutos.";
+    c.innerHTML=`<div class="feito">${esc(m.titulo)} — ${msg}</div>`;
+    const n=$("#conta-fotos"); n.textContent=Math.max(0,+n.textContent-1);
+    setTimeout(atualizarRobo,4000);
+  }catch(e){ erro.textContent="Não deu certo: "+e.message+". Tente de novo."; c.querySelectorAll("button").forEach(b=>b.disabled=false); }
+}
+
+// ---------- aba: banners
+async function carregarBanners(){
+  const grade=$("#grade-banners"); grade.innerHTML="";
+  let atuais={}; try{ atuais=JSON.parse(await gh("/contents/data/banners.json",{raw:true})); }catch(e){}
+  let pendentes=[]; try{ pendentes=(await gh("/issues?state=open&labels=banner&per_page=50")).map(i=>i.title); }catch(e){}
+  for(const [id,nome,tam] of ESPACOS){
+    const b=atuais[id]; const esperando=pendentes.some(t=>t.toLowerCase().includes(id));
+    const el=document.createElement("div"); el.className="espaco";
+    el.innerHTML=`<h3>${nome}</h3><div class="tam">${tam}</div>
+      <div class="atual">${b&&b.imagem?`<img src="${esc(b.imagem)}" alt="${esc(b.alt||"")}">`:esperando?"Enviando… aparece em alguns minutos":"Vazio — mostra “Anuncie aqui”"}</div>
+      ${b&&b.alt?`<div class="meta">${esc(b.alt)}${b.link&&b.link!=="#"?` · <a href="${esc(b.link)}" target="_blank" rel="noopener">link</a>`:""}</div>`:""}
+      <details><summary>${b?"Trocar banner":"Colocar banner"}</summary>
+        <div class="form-banner">
+          <div class="soltar" tabindex="0" role="button" data-q="pc"><span>Imagem para computador</span><input type="file" accept="image/*"></div>
+          <div class="soltar" tabindex="0" role="button" data-q="cel"><span>Imagem para celular <small>(opcional)</small></span><input type="file" accept="image/*"></div>
+          <label class="campo">Nome do anunciante<input type="text" data-c="nome"></label>
+          <label class="campo">Link (para onde vai ao clicar)<input type="url" data-c="link" placeholder="https://"></label>
+          <button class="btn" data-a="enviar">Publicar banner</button>
+          <p class="erro-msg"></p>
+        </div></details>
+      ${b?`<button class="btn perigo" data-a="remover">Tirar banner do ar</button>`:""}`;
+    el.querySelectorAll(".soltar").forEach(s=>areaSoltar(s));
+    el.querySelector('[data-a=enviar]').addEventListener("click",()=>enviarBanner(id,el));
+    const rm=el.querySelector('[data-a=remover]'); if(rm) rm.addEventListener("click",()=>removerBanner(id,el));
+    grade.appendChild(el);
+  }
+}
+async function enviarBanner(id,el){
+  const erro=el.querySelector(".erro-msg"); erro.textContent="";
+  const pc=el.querySelector('[data-q=pc]').arquivo, cel=el.querySelector('[data-q=cel]').arquivo;
+  const nome=el.querySelector('[data-c=nome]').value.trim(), link=el.querySelector('[data-c=link]').value.trim();
+  if(!pc){ erro.textContent="Escolha a imagem para computador."; return; }
+  if(link && !/^https?:\/\//.test(link)){ erro.textContent="O link precisa começar com https://"; return; }
+  const btn=el.querySelector('[data-a=enviar]'); btn.disabled=true; btn.textContent="Enviando…";
+  try{
+    const p1=await enviarImagem(pc,`banner-${id}`,false);
+    const p2=cel?await enviarImagem(cel,`banner-${id}-celular`,false):"";
+    const corpo=`### Espaço\n\n${id}\n\n### Nome do anunciante\n\n${nome||"Publicidade"}\n\n### Link do anunciante\n\n${link||"_No response_"}\n\n### Imagem para computador\n\n${p1}\n\n### Imagem para celular\n\n${p2||"_No response_"}\n`;
+    await gh("/issues",{method:"POST",body:JSON.stringify({title:`Banner: ${id}`,body:corpo,labels:["banner"]})});
+    el.querySelector(".atual").textContent="Enviando… aparece em alguns minutos";
+    el.querySelector("details").open=false; toast("Banner enviado! Aparece no site em alguns minutos.");
+  }catch(e){ erro.textContent="Não deu certo: "+e.message; }
+  btn.disabled=false; btn.textContent="Publicar banner";
+}
+async function removerBanner(id,el){
+  if(!confirm("Tirar este banner do ar?")) return;
+  try{
+    await gh("/issues",{method:"POST",body:JSON.stringify({title:`Banner: ${id} (remover)`,body:`### Espaço\n\n${id}\n\n### Imagem para computador\n\nremover\n`,labels:["banner"]})});
+    el.querySelector(".atual").textContent="Removendo… em alguns minutos volta a mostrar “Anuncie aqui”";
+  }catch(e){ toast("Não deu certo: "+e.message); }
+}
+
+// ---------- aba: publicadas
+async function carregarPublicadas(){
+  const lista=$("#lista-pub"); lista.innerHTML='<p class="intro" style="padding:14px">Carregando…</p>';
+  const artigos=JSON.parse(await gh("/contents/data/artigos.json",{raw:true}));
+  const no_ar=artigos.filter(a=>a.imagem||a.sem_foto_ok).sort((a,b)=>b.publicado_em.localeCompare(a.publicado_em)).slice(0,40);
+  lista.innerHTML=no_ar.map(a=>`<a class="pub" href="${SITE}/materia/${a.slug}.html" target="_blank" rel="noopener">
+      ${a.imagem?`<img src="${esc(a.imagem.url_pequena||a.imagem.url)}" alt="" loading="lazy">`:'<span class="sem"></span>'}
+      <span><strong>${esc(a.titulo)}</strong><span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}</span></span></a>`).join("")
+    || '<div class="vazio">Nenhuma matéria ainda.</div>';
+}
+
+// ---------- robô
+async function atualizarRobo(){
+  try{
+    const r=(await gh("/actions/workflows/publicar.yml/runs?per_page=1")).workflow_runs[0];
+    const p=$("#ponto"), t=$("#robo-txt");
+    if(!r){ t.textContent="Robô ainda não rodou"; return; }
+    const quando=new Date(r.updated_at).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
+    if(r.status!=="completed"){ p.className="ponto rodando"; t.textContent="Robô trabalhando agora…"; setTimeout(atualizarRobo,30000); }
+    else if(r.conclusion==="success"){ p.className="ponto ok"; t.textContent=`Site atualizado às ${quando}`; }
+    else { p.className="ponto erro"; t.textContent=`Última rodada falhou (${quando})`; }
+  }catch(e){}
+}
+$("#rodar").addEventListener("click",async e=>{
+  e.target.disabled=true;
+  try{ await gh("/actions/workflows/publicar.yml/dispatches",{method:"POST",body:JSON.stringify({ref:"main"})}); toast("Robô acionado. Em cerca de 8 minutos o site está atualizado."); setTimeout(atualizarRobo,5000); }
+  catch(err){ toast("Não deu certo: "+err.message); }
+  e.target.disabled=false;
+});
+
+// ---------- abas e login
+const carregadas={};
+document.querySelectorAll("nav.abas button").forEach(b=>b.addEventListener("click",()=>abrir(b.dataset.aba)));
+function abrir(aba){
+  document.querySelectorAll("nav.abas button").forEach(b=>b.setAttribute("aria-selected",b.dataset.aba===aba));
+  ["fotos","banners","publicadas"].forEach(a=>$("#aba-"+a).hidden=a!==aba);
+  const f={fotos:carregarFotos,banners:carregarBanners,publicadas:carregarPublicadas}[aba];
+  f().catch(e=>{ $("#aba-"+aba).insertAdjacentHTML("beforeend",`<p class="erro-msg">Não consegui carregar (${esc(e.message)}).</p>`); });
+}
+async function iniciar(){
+  if(!TOKEN){ $("#tela-login").hidden=false; return; }
+  try{ await gh(""); }catch(e){
+    $("#tela-login").hidden=false; $("#login-erro").textContent = e.status===401 ? "Essa chave não funcionou (expirada ou incompleta). Crie outra." : "Não consegui conferir a chave: "+e.message; return;
+  }
+  $("#tela-login").hidden=true; $("#app").hidden=false; $("#robo").hidden=false;
+  atualizarRobo(); abrir("fotos");
+}
+$("#link-chave").href="https://github.com/settings/personal-access-tokens/new?name=painel-expresso&description=Painel%20do%20Expresso%20ES&target_name=Lilithy2022&expires_in=365&contents=write&issues=write&actions=write";
+$("#entrar").addEventListener("click",()=>{
+  TOKEN=$("#chave").value.trim();
+  if(!TOKEN.startsWith("github_pat_")&&!TOKEN.startsWith("ghp_")){ $("#login-erro").textContent="A chave começa com github_pat_ — confira se copiou inteira."; return; }
+  try{ localStorage.setItem("expresso_chave",TOKEN); }catch(e){}
+  iniciar();
+});
+$("#sair").addEventListener("click",()=>{ try{ localStorage.removeItem("expresso_chave"); }catch(e){} location.reload(); });
+iniciar();
+</script>
+</body>
+</html>
