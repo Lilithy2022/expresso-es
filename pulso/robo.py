@@ -340,6 +340,12 @@ def executar(simular: bool = False) -> int:
             if cfg["portal"].get("exigir_foto"):
                 admin.abrir_avisos([a], cfg) if admin.ativo() else None
 
+    # Nacionais/mundo sem foto saem com a capa da marca; só as do ES esperam a foto do administrador
+    if cfg["portal"].get("exigir_foto") and not cfg["portal"].get("exigir_foto_nacional", False):
+        for a in publicados + artigos:
+            if not a.get("imagem") and a.get("editoria") not in grupo_es:
+                a["sem_foto_ok"] = True
+
     # Painel do administrador: matérias novas sem foto viram aviso; as que ganharam foto têm o aviso fechado
     if admin.ativo():
         admin.garantir_rotulos()
@@ -347,7 +353,7 @@ def executar(simular: bool = False) -> int:
         admin.expirar(artigos)
         admin.sincronizar_avisos(artigos)
         if cfg["portal"].get("exigir_foto"):
-            admin.abrir_avisos([a for a in publicados if not a.get("imagem")], cfg)
+            admin.abrir_avisos([a for a in publicados if not a.get("imagem") and not a.get("sem_foto_ok")], cfg)
 
     # Salva (mais novos primeiro), corta o excesso e limpa a memória de itens vistos
     ids = {a["id"] for a in artigos}

@@ -29,6 +29,33 @@ MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
 DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
 
 
+def capa_marca(semente: str, cor: str, editoria: str) -> Markup:
+    """Capa da marca para matéria sem foto: as três faixas do símbolo do Expresso ES, o nome da editoria e o logo."""
+    rnd = random.Random(semente)
+    faixas, cores = [], ["#5B8DEF", "#FFFFFF", "#D2477F"]
+    inclinacao = 34
+    for k, (y, h) in enumerate([(62, 62), (149, 62), (236, 62)]):
+        x0 = rnd.uniform(330, 420) - k * 26          # cada faixa começa um pouco mais à esquerda, como no símbolo
+        pts = f"{x0 + inclinacao:.0f},{y} 700,{y} {700 - inclinacao},{y + h} {x0:.0f},{y + h}"
+        faixas.append(f'<polygon points="{pts}" fill="{cores[k]}"{"" if k != 1 else " fill-opacity=\"0.94\""}/>')
+    nome = escape(editoria)
+    return Markup(
+        f'<svg class="capa-marca" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" '
+        f'aria-label="Expresso ES — {nome}" xmlns="http://www.w3.org/2000/svg">'
+        f'<defs><linearGradient id="g{semente[:6]}" x1="0" y1="1" x2="0.7" y2="0">'
+        f'<stop offset="0" stop-color="{cor}" stop-opacity="0.55"/><stop offset="1" stop-color="{cor}" stop-opacity="0"/>'
+        f'</linearGradient></defs>'
+        f'<rect width="640" height="360" fill="#13203D"/><rect width="640" height="360" fill="url(#g{semente[:6]})"/>'
+        + "".join(faixas) +
+        f'<rect x="40" y="132" width="44" height="6" rx="3" fill="{cor}"/>'
+        f'<rect x="40" y="132" width="44" height="6" rx="3" fill="#fff" fill-opacity="0.25"/>'
+        f'<text x="40" y="186" fill="#fff" font-family="Archivo, Arial Narrow, sans-serif" font-weight="800" '
+        f'font-size="40"{' textLength="265" lengthAdjust="spacingAndGlyphs"' if len(editoria) > 12 else ''}>{nome}</text>'
+        f'<image href="/estatico/marca/expresso-es-logo-branco.svg" x="40" y="272" width="190" height="30"/>'
+        f'</svg>'
+    )
+
+
 def onda(semente: str, cor: str, largura: int = 640, altura: int = 360, densa: bool = True) -> Markup:
     """Capa gerada: uma onda de pulso única para cada matéria (sem fotos de terceiros)."""
     rnd = random.Random(semente)
@@ -134,7 +161,7 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     env = Environment(loader=FileSystemLoader(AQUI / "templates"), autoescape=select_autoescape(["html"]))
     env.filters["hora"] = lambda iso: dt(iso).strftime("%H:%M")
     env.filters["data_longa"] = lambda iso: f"{dt(iso).day} de {MESES[dt(iso).month - 1]} de {dt(iso).year}, {dt(iso):%H:%M}"
-    env.filters["onda"] = lambda a, densa=True: onda(a["id"], editorias[a["editoria"]]["cor"], densa=densa)
+    env.filters["onda"] = lambda a, densa=True: capa_marca(a["id"], editorias[a["editoria"]]["cor"], editorias[a["editoria"]]["nome"])
     anuncio, espacos, contato = criar_anuncio(cfg)
     env.globals["anuncio"] = anuncio
     env.filters["palavras"] = lambda a: sum(len(p.split()) for p in a["corpo"])
