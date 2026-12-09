@@ -105,6 +105,8 @@ def criar_anuncio(cfg: dict):
         e = espacos.get(nome)
         if not e or e.get("tipo", "reserva") == "desligado":
             return Markup("")
+        if e.get("tipo", "reserva") == "reserva" and not pub.get("mostrar_vazios", True):  # espaço vazio: não aparece
+            return Markup("")
         w, h = _dim(e.get("tamanho"))
         wc, hc = _dim(e.get("tamanho_celular") or e.get("tamanho"))
         tipo = e.get("tipo", "reserva")
