@@ -6,5 +6,12 @@
   "imagem": "https://esexpresso.com.br/midia/banner-topo-mxg9dkxi.gif",
   "link": "#",
   "alt": "Publicidade"
+ },
+ "lateral_2": {
+  "tamanho": "300x250",
+  "tipo": "imagem",
+  "imagem": "https://esexpresso.com.br/midia/banner-lateral_2-mxg9gagh.gif",
+  "link": "https://youtu.be/jLc6zOxFVek",
+  "alt": "Publicidade"
  }
 }
