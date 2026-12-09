@@ -171,7 +171,10 @@ def processar_pendentes(artigos: list[dict], cfg: dict) -> int:
     """Lê as respostas do administrador nos avisos abertos e aplica (foto, publicar, descartar, expirar)."""
     if not ativo():
         return 0
-    por_aviso = {a["_aviso"]: a for a in artigos if a.get("_aviso") and not a.get("_aviso_fechado")}
+    # avisos em aberto + avisos fechados à mão nas últimas 48h cuja resposta ainda não foi lida
+    recente = (datetime.now(timezone.utc) - timedelta(hours=48)).isoformat()
+    por_aviso = {a["_aviso"]: a for a in artigos if a.get("_aviso") and not a.get("_aviso_lido") and (
+        not a.get("_aviso_fechado") or (not a.get("imagem") and not a.get("sem_foto_ok") and (a.get("_aviso_em") or "") >= recente))}
     if not por_aviso:
         return 0
     url_site = cfg["portal"]["url"].rstrip("/")
@@ -180,9 +183,11 @@ def processar_pendentes(artigos: list[dict], cfg: dict) -> int:
     mudou, remover = 0, set()
     for n, a in por_aviso.items():
         issue = abertos.get(n)
-        if issue is None:  # fechado à mão pelo administrador
+        fechado_a_mao = issue is None
+        if fechado_a_mao:  # o administrador fechou o aviso: ainda assim vale a resposta que deixou nele
             a["_aviso_fechado"] = True
-            continue
+            a["_aviso_lido"] = True
+            issue = {"comments": 1}
         acao = None
         if issue.get("comments"):
             for c in reversed(_api("GET", f"/issues/{n}/comments?per_page=100") or []):
@@ -206,7 +211,10 @@ def processar_pendentes(artigos: list[dict], cfg: dict) -> int:
             a["imagem"] = {"url": url_site + caminho, "credito": acao[2] or "Divulgação", "ilustrativa": False, "manual": True}
             a["publicado_em"] = agora_iso()
             a["_aviso_fechado"] = True
-            _fechar(n, f"Foto recebida. Matéria publicada: {url_site}/materia/{a['slug']}.html")
+            if fechado_a_mao:
+                _comentar(n, f"Foto recebida. Matéria publicada: {url_site}/materia/{a['slug']}.html")
+            else:
+                _fechar(n, f"Foto recebida. Matéria publicada: {url_site}/materia/{a['slug']}.html")
             mudou += 1
         elif acao and acao[0] == "publicar":
             a["sem_foto_ok"] = True
@@ -218,7 +226,7 @@ def processar_pendentes(artigos: list[dict], cfg: dict) -> int:
             remover.add(a["id"])
             _fechar(n, "Matéria descartada.")
             mudou += 1
-        elif (a.get("_aviso_em") or "") < limite:
+        elif not fechado_a_mao and (a.get("_aviso_em") or "") < limite:
             remover.add(a["id"])
             _fechar(n, "Sem foto em 24 horas: matéria descartada.")
             mudou += 1
