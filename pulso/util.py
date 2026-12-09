@@ -12,6 +12,27 @@ RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data"
 ARTIGOS = DADOS / "artigos.json"
 VISTOS = DADOS / "vistos.json"
+AJUSTES = DADOS / "ajustes.json"  # mudanças feitas pelo painel (fotos, edições, novas, retiradas)
+
+
+def carregar_artigos() -> list:
+    """Matérias do robô com as mudanças do painel aplicadas por cima.
+    O robô escreve artigos.json; o painel só escreve ajustes.json — assim os dois nunca brigam pelo mesmo arquivo."""
+    artigos = ler_json(ARTIGOS, [])
+    aj = ler_json(AJUSTES, {"artigos": {}, "novas": []})
+    ids = {a["id"] for a in artigos}
+    for nova in aj.get("novas", []):
+        if nova["id"] not in ids:
+            artigos.insert(0, dict(nova))
+    saida = []
+    for a in artigos:
+        o = aj.get("artigos", {}).get(a["id"])
+        if o and o.get("remover"):
+            continue
+        if o:
+            a.update({k: v for k, v in o.items() if k != "remover"})
+        saida.append(a)
+    return saida
 
 
 def carregar_config() -> dict:

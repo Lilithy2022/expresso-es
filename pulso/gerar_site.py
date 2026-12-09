@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
-from .util import ARTIGOS, RAIZ, carregar_config, ler_json
+from .util import ARTIGOS, RAIZ, carregar_artigos, carregar_config, ler_json
 
 AQUI = Path(__file__).resolve().parent
 SAIDA = RAIZ / "publico"
@@ -101,7 +101,7 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     cfg = carregar_config()
     fuso = ZoneInfo(cfg["portal"].get("fuso", "America/Sao_Paulo"))
     editorias = cfg["editorias"]
-    artigos = ler_json(arquivo_dados or ARTIGOS, [])
+    artigos = ler_json(arquivo_dados, []) if arquivo_dados else carregar_artigos()
     artigos = [a for a in artigos if a.get("editoria") in editorias]
     from .robo import credito_bloqueado
     for a in artigos:

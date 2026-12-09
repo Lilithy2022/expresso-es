@@ -14,7 +14,7 @@ from .coleta import coletar, ler_completo
 from . import admin, banco_fotos
 from .imagens import buscar_candidatas, registrar_uso
 from .redator import Redator
-from .util import ARTIGOS, VISTOS, agora_iso, carregar_config, hash_curto, ler_json, salvar_json, slugify
+from .util import ARTIGOS, VISTOS, agora_iso, carregar_artigos, carregar_config, hash_curto, ler_json, salvar_json, slugify
 
 log = logging.getLogger("pulso.robo")
 
@@ -137,7 +137,7 @@ def executar(simular: bool = False) -> int:
     ia = cfg["ia"]
     redator = Redator(cfg, simular=simular)
 
-    artigos = ler_json(ARTIGOS, [])
+    artigos = carregar_artigos()
     vistos = ler_json(VISTOS, {})  # id do item -> data em que foi visto
 
     itens = coletar(cfg["fontes"])
@@ -344,6 +344,7 @@ def executar(simular: bool = False) -> int:
     if admin.ativo():
         admin.garantir_rotulos()
         admin.fechar_resolvidos(artigos + publicados)
+        admin.expirar(artigos)
         if cfg["portal"].get("exigir_foto"):
             admin.abrir_avisos([a for a in publicados if not a.get("imagem")], cfg)
 

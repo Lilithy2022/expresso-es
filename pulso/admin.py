@@ -15,7 +15,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-from .util import ARTIGOS, DADOS, agora_iso, carregar_config, hash_curto, ler_json, salvar_json, slugify
+from .util import AJUSTES, ARTIGOS, DADOS, carregar_artigos, agora_iso, carregar_config, hash_curto, ler_json, salvar_json, slugify
 
 log = logging.getLogger("pulso.admin")
 
@@ -165,6 +165,20 @@ def fechar_resolvidos(artigos: list[dict]) -> None:
                                  "A matéria foi publicada; não precisa fazer nada.")
             a["_aviso_fechado"] = True
             a["publicado_em"] = agora_iso()
+
+
+def expirar(artigos: list[dict]) -> None:
+    """Usado pelo robô de hora em hora: matéria sem foto há mais de 24h sai e o aviso é fechado."""
+    if not ativo():
+        return
+    limite = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
+    vencidas = [a for a in artigos if a.get("_aviso") and not a.get("_aviso_fechado") and not a.get("imagem")
+                and not a.get("sem_foto_ok") and (a.get("_aviso_em") or "9") < limite]
+    for a in vencidas:
+        _fechar(a["_aviso"], "Sem foto em 24 horas: matéria descartada.")
+    if vencidas:
+        ids = {a["id"] for a in vencidas}
+        artigos[:] = [a for a in artigos if a["id"] not in ids]
 
 
 def processar_pendentes(artigos: list[dict], cfg: dict) -> int:
@@ -379,17 +393,43 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
 
 
 # ----------------------------------------------------------------- execução avulsa (respostas do administrador)
+def _guardar_ajustes(antes: dict, depois: list[dict]) -> None:
+    """Grava só o que o painel mudou em ajustes.json (o robô continua dono de artigos.json)."""
+    aj = ler_json(AJUSTES, {"artigos": {}, "novas": []})
+    aj.setdefault("artigos", {}); aj.setdefault("novas", [])
+    ids_depois = {a["id"] for a in depois}
+    for i in antes:
+        if i not in ids_depois:
+            aj["artigos"][i] = {"remover": True, "em": agora_iso()}
+    for a in depois:
+        if a["id"] not in antes:
+            if not any(n["id"] == a["id"] for n in aj["novas"]):
+                aj["novas"].insert(0, a)
+            continue
+        mudou = {k: v for k, v in a.items() if antes[a["id"]].get(k) != v}
+        if mudou:
+            aj["artigos"].setdefault(a["id"], {}).update(mudou)
+            aj["artigos"][a["id"]]["em"] = agora_iso()
+    # limpeza: guarda no máximo 15 dias de ajustes e 100 matérias novas
+    corte = (datetime.now(timezone.utc) - timedelta(days=15)).isoformat()
+    aj["artigos"] = {k: v for k, v in aj["artigos"].items() if v.get("em", "") >= corte}
+    aj["novas"] = aj["novas"][:100]
+    salvar_json(AJUSTES, aj)
+
+
 def executar() -> None:
+    import copy
     cfg = carregar_config()
     if not ativo():
         log.info("Painel do GitHub desligado (sem GITHUB_TOKEN).")
         return
     garantir_rotulos()
-    artigos = ler_json(ARTIGOS, [])
+    artigos = carregar_artigos()
+    antes = {a["id"]: copy.deepcopy(a) for a in artigos}
     p = processar_pendentes(artigos, cfg)
     b = processar_banners(cfg)
     e = processar_edicoes(artigos, cfg)
-    salvar_json(ARTIGOS, artigos)
+    _guardar_ajustes(antes, artigos)
     log.info("Painel: %d matérias resolvidas, %d banners atualizados, %d edições", p, b, e)
 
 
