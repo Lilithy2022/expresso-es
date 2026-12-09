@@ -15,14 +15,14 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-from .util import ARTIGOS, DADOS, agora_iso, carregar_config, hash_curto, ler_json, salvar_json
+from .util import ARTIGOS, DADOS, agora_iso, carregar_config, hash_curto, ler_json, salvar_json, slugify
 
 log = logging.getLogger("pulso.admin")
 
 MIDIA = DADOS / "midia"
 BANNERS = DADOS / "banners.json"
 AUTORIZADOS = {"OWNER", "MEMBER", "COLLABORATOR"}
-ROTULOS = {"foto-pendente": "D93F0B", "banner": "1F4FA8", "ES": "0E8A16", "Nacional": "5319E7"}
+ROTULOS = {"foto-pendente": "D93F0B", "banner": "1F4FA8", "edicao": "FBCA04", "ES": "0E8A16", "Nacional": "5319E7"}
 ESPACOS_VALIDOS = ("topo", "lateral", "lateral_2", "meio", "materia", "rodape")
 
 
@@ -298,6 +298,86 @@ def processar_banners(cfg: dict) -> int:
     return feitos
 
 
+# ----------------------------------------------------------------- edições pelo painel (corrigir, criar, tirar do ar)
+def _paragrafos(texto: str) -> list[str]:
+    partes = re.split(r"\n\s*\n", (texto or "").strip())
+    if len(partes) == 1:
+        partes = (texto or "").strip().split("\n")
+    return [re.sub(r"\s+", " ", p).strip() for p in partes if p.strip()]
+
+
+def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
+    if not ativo():
+        return 0
+    url_site = cfg["portal"]["url"].rstrip("/")
+    feitos = 0
+    for issue in _abertos("edicao"):
+        n = issue["number"]
+        if issue.get("author_association") not in AUTORIZADOS:
+            continue
+        m = re.search(r"```json\s*(\{.*?\})\s*```", issue.get("body") or "", re.S)
+        try:
+            pedido = json.loads(m.group(1)) if m else None
+        except json.JSONDecodeError:
+            pedido = None
+        if not pedido:
+            _fechar(n, "Não entendi este pedido de edição. Use o painel em /admin.")
+            continue
+        acao = pedido.get("acao")
+        foto = None
+        if pedido.get("foto"):
+            caminho = _baixar(pedido["foto"], f"edicao-{hash_curto(pedido['foto'])[:8]}")
+            if caminho:
+                foto = {"url": url_site + caminho, "credito": (pedido.get("credito") or "Divulgação").strip(),
+                        "ilustrativa": False, "manual": True}
+        if acao == "nova":
+            titulo = (pedido.get("titulo") or "").strip()
+            corpo = _paragrafos(pedido.get("texto"))
+            editoria = pedido.get("editoria") if pedido.get("editoria") in cfg["editorias"] else "grande-vitoria"
+            if not titulo or not corpo:
+                _fechar(n, "Faltou título ou texto. A matéria não foi criada.")
+                continue
+            ident = hash_curto(f"manual|{titulo}|{agora_iso()}")
+            artigos.insert(0, {
+                "id": ident, "slug": f"{slugify(titulo, 70)}-{ident[:6]}", "editoria": editoria, "modo": "oficial",
+                "titulo": titulo, "linha_fina": (pedido.get("linha_fina") or "").strip(), "corpo": corpo, "tags": [],
+                "fontes": [{"nome": cfg["portal"].get("assinatura") or "Redação", "titulo": titulo, "url": url_site}],
+                "imagem": foto, "sem_foto_ok": not foto, "publicado_em": agora_iso(), "manual": True,
+            })
+            _fechar(n, f"Matéria publicada: {url_site}/materia/{artigos[0]['slug']}.html (aparece em alguns minutos)")
+            feitos += 1
+            continue
+        a = next((x for x in artigos if x["id"] == pedido.get("id")), None)
+        if not a:
+            _fechar(n, "Não encontrei essa matéria (talvez já tenha saído do site).")
+            continue
+        if acao == "tirar":
+            artigos[:] = [x for x in artigos if x["id"] != a["id"]]
+            _fechar(n, f"Matéria retirada do site: {a['titulo']}")
+        elif acao == "editar":
+            if (pedido.get("titulo") or "").strip():
+                a["titulo"] = pedido["titulo"].strip()
+            if "linha_fina" in pedido:
+                a["linha_fina"] = (pedido.get("linha_fina") or "").strip()
+            if (pedido.get("texto") or "").strip():
+                a["corpo"] = _paragrafos(pedido["texto"])
+            if pedido.get("editoria") in cfg["editorias"]:
+                a["editoria"] = pedido["editoria"]
+            if foto:
+                a["imagem"] = foto
+            elif pedido.get("sem_foto"):
+                a["imagem"], a["sem_foto_ok"] = None, True
+            elif a.get("imagem") and (pedido.get("credito") or "").strip():
+                a["imagem"]["credito"] = pedido["credito"].strip()
+            a["editado_em"] = agora_iso()
+            _fechar(n, f"Alterações salvas: {url_site}/materia/{a['slug']}.html (aparecem em alguns minutos)")
+        else:
+            _fechar(n, "Pedido de edição desconhecido.")
+            continue
+        feitos += 1
+    return feitos
+
+
 # ----------------------------------------------------------------- execução avulsa (respostas do administrador)
 def executar() -> None:
     cfg = carregar_config()
@@ -308,8 +388,9 @@ def executar() -> None:
     artigos = ler_json(ARTIGOS, [])
     p = processar_pendentes(artigos, cfg)
     b = processar_banners(cfg)
+    e = processar_edicoes(artigos, cfg)
     salvar_json(ARTIGOS, artigos)
-    log.info("Painel: %d matérias resolvidas, %d banners atualizados", p, b)
+    log.info("Painel: %d matérias resolvidas, %d banners atualizados, %d edições", p, b, e)
 
 
 if __name__ == "__main__":

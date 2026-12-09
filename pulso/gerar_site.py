@@ -163,6 +163,9 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     shutil.copytree(AQUI / "estatico", SAIDA / "estatico")
     (SAIDA / "admin").mkdir()
     shutil.copy(AQUI / "estatico" / "admin.html", SAIDA / "admin" / "index.html")  # painel do administrador
+    import json as _json
+    (SAIDA / "admin" / "editorias.json").write_text(_json.dumps(
+        [{"id": k, "nome": v["nome"], "grupo": v.get("grupo", "")} for k, v in editorias.items()], ensure_ascii=False), encoding="utf-8")
     from .util import DADOS as _D
     if (_D / "midia").exists():  # fotos e banners enviados pelo administrador
         shutil.copytree(_D / "midia", SAIDA / "midia")

@@ -79,6 +79,19 @@
   .pub img,.pub .sem{width:96px;height:64px;border-radius:6px;object-fit:cover;background:var(--painel)}
   .pub strong{display:block;font-size:16px;line-height:1.25}
 
+  .pub-linha{display:grid;grid-template-columns:96px 1fr auto;gap:14px;padding:12px 14px;border-bottom:1px solid var(--linha);align-items:center}
+  .pub-linha:last-child{border-bottom:0}
+  .pub-linha img,.pub-linha .sem{width:96px;height:64px;border-radius:6px;object-fit:cover;background:var(--painel);display:block}
+  .pub-linha strong{display:block;font-size:16px;line-height:1.25}
+  .pub-linha strong a{color:inherit;text-decoration:none}.pub-linha strong a:hover{text-decoration:underline}
+  .editor{grid-column:1/-1;background:#FAFBFE;border:1px solid var(--linha);border-radius:10px;padding:16px;display:grid;grid-template-columns:1fr 260px;gap:18px}
+  .editor .col{display:flex;flex-direction:column;gap:10px}
+  label.campo textarea,label.campo select{border:1.5px solid var(--linha);border-radius:8px;padding:9px 11px;font-size:15px;color:var(--tinta);font-weight:400;font-family:var(--texto);line-height:1.5;background:#fff}
+  label.campo textarea{min-height:220px;resize:vertical}
+  .dica{font-size:13px;color:var(--suave);margin:0}
+  .form-nova{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px;display:grid;grid-template-columns:1fr 280px;gap:24px}
+  .form-nova .col{display:flex;flex-direction:column;gap:12px}
+  @media (max-width:760px){.editor,.form-nova{grid-template-columns:1fr}.pub-linha{grid-template-columns:72px 1fr}.pub-linha img,.pub-linha .sem{width:72px;height:52px}.pub-linha .btn{grid-column:1/-1}}
   .login{max-width:520px;margin:60px auto;background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:30px}
   .login h1{font-size:28px;font-stretch:85%;margin:0 0 8px}
   .login ol{font-family:var(--texto);color:var(--suave);padding-left:20px}
@@ -115,6 +128,7 @@
     <button role="tab" aria-selected="true" data-aba="fotos">Esperando foto<span class="conta" id="conta-fotos">0</span></button>
     <button role="tab" aria-selected="false" data-aba="banners">Banners</button>
     <button role="tab" aria-selected="false" data-aba="publicadas">Publicadas</button>
+    <button role="tab" aria-selected="false" data-aba="nova">Nova matéria</button>
   </nav>
   <main>
     <section id="aba-fotos">
@@ -126,8 +140,12 @@
       <div class="grade" id="grade-banners"></div>
     </section>
     <section id="aba-publicadas" hidden>
-      <p class="intro">As últimas matérias no ar. Clique para abrir no site.</p>
+      <p class="intro">As últimas matérias no ar. Clique no título para abrir no site, ou em <b>Editar</b> para corrigir o texto, trocar a foto ou tirar a matéria do ar.</p>
       <div class="lista-pub" id="lista-pub"></div>
+    </section>
+    <section id="aba-nova" hidden>
+      <p class="intro">Escreva uma matéria sua. Ela sai assinada pela Redação Expresso ES.</p>
+      <div class="form-nova" id="form-nova"></div>
     </section>
   </main>
 </div>
@@ -137,12 +155,12 @@
 const REPO = "Lilithy2022/expresso-es";
 const SITE = location.origin.includes("localhost") ? "https://esexpresso.com.br" : location.origin;
 const ESPACOS = [
-  ["topo","Topo da página","970 × 90 no computador · 320 × 100 no celular"],
-  ["lateral","Lateral (grande)","300 × 600 no computador · 300 × 250 no celular"],
-  ["lateral_2","Lateral (pequeno)","300 × 250"],
-  ["meio","Meio da página inicial","970 × 250 no computador · 300 × 250 no celular"],
-  ["materia","Dentro das matérias","728 × 90 no computador · 300 × 250 no celular"],
-  ["rodape","Rodapé","970 × 90 no computador · 320 × 100 no celular"],
+  ["topo","Topo da página","1140 × 140 no computador · 320 × 100 no celular"],
+  ["lateral","Lateral","300 × 200"],
+  ["lateral_2","Lateral (segundo)","300 × 200"],
+  ["meio","Meio da página inicial","970 × 250 no computador · 300 × 200 no celular"],
+  ["materia","Dentro das matérias","728 × 90 no computador · 320 × 100 no celular"],
+  ["rodape","Rodapé","1140 × 140 no computador · 320 × 100 no celular"],
 ];
 const $ = s => document.querySelector(s);
 let TOKEN = "";
@@ -303,15 +321,105 @@ async function removerBanner(id,el){
   }catch(e){ toast("Não deu certo: "+e.message); }
 }
 
-// ---------- aba: publicadas
+// ---------- aba: publicadas (ver, corrigir, trocar foto, tirar do ar)
+let EDITORIAS=[];
+async function carregarEditorias(){ if(EDITORIAS.length) return; try{ EDITORIAS=await (await fetch("/admin/editorias.json")).json(); }catch(e){ EDITORIAS=[]; } }
+function opcoesEditoria(atual){ return EDITORIAS.map(e=>`<option value="${e.id}" ${e.id===atual?"selected":""}>${esc(e.nome)}${e.grupo==="es"?" (ES)":""}</option>`).join(""); }
+async function pedirEdicao(titulo, pedido){
+  const corpo="Pedido feito pelo painel.\n\n```json\n"+JSON.stringify(pedido,null,1)+"\n```\n";
+  await gh("/issues",{method:"POST",body:JSON.stringify({title:titulo,body:corpo,labels:["edicao"]})});
+}
+let ARTIGOS=[];
 async function carregarPublicadas(){
+  await carregarEditorias();
   const lista=$("#lista-pub"); lista.innerHTML='<p class="intro" style="padding:14px">Carregando…</p>';
-  const artigos=JSON.parse(await gh("/contents/data/artigos.json",{raw:true}));
-  const no_ar=artigos.filter(a=>a.imagem||a.sem_foto_ok).sort((a,b)=>b.publicado_em.localeCompare(a.publicado_em)).slice(0,40);
-  lista.innerHTML=no_ar.map(a=>`<a class="pub" href="${SITE}/materia/${a.slug}.html" target="_blank" rel="noopener">
-      ${a.imagem?`<img src="${esc(a.imagem.url_pequena||a.imagem.url)}" alt="" loading="lazy">`:'<span class="sem"></span>'}
-      <span><strong>${esc(a.titulo)}</strong><span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}</span></span></a>`).join("")
-    || '<div class="vazio">Nenhuma matéria ainda.</div>';
+  ARTIGOS=JSON.parse(await gh("/contents/data/artigos.json",{raw:true}));
+  const no_ar=ARTIGOS.filter(a=>a.imagem||a.sem_foto_ok).sort((a,b)=>b.publicado_em.localeCompare(a.publicado_em)).slice(0,60);
+  if(!no_ar.length){ lista.innerHTML='<div class="vazio">Nenhuma matéria ainda.</div>'; return; }
+  lista.innerHTML="";
+  for(const a of no_ar){
+    const el=document.createElement("div"); el.className="pub-linha";
+    el.innerHTML=`${a.imagem?`<img src="${esc(a.imagem.url_pequena||a.imagem.url)}" alt="" loading="lazy">`:'<span class="sem"></span>'}
+      <span><strong><a href="${SITE}/materia/${a.slug}.html" target="_blank" rel="noopener">${esc(a.titulo)}</a></strong>
+      <span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})} · ${esc((EDITORIAS.find(e=>e.id===a.editoria)||{}).nome||a.editoria)}${a.imagem?` · Foto: ${esc(a.imagem.credito||a.imagem.autor||"")}`:""}</span></span>
+      <button class="btn fantasma">Editar</button>`;
+    el.querySelector("button").addEventListener("click",()=>abrirEditor(a,el));
+    lista.appendChild(el);
+  }
+}
+function abrirEditor(a,el){
+  const aberto=el.querySelector(".editor"); if(aberto){ aberto.remove(); return; }
+  const ed=document.createElement("div"); ed.className="editor";
+  ed.innerHTML=`<div class="col">
+      <label class="campo">Título<input type="text" data-c="titulo" value="${esc(a.titulo)}"></label>
+      <label class="campo">Linha fina (resumo abaixo do título)<input type="text" data-c="linha_fina" value="${esc(a.linha_fina||"")}"></label>
+      <label class="campo">Editoria<select data-c="editoria">${opcoesEditoria(a.editoria)}</select></label>
+      <label class="campo">Texto<textarea data-c="texto">${esc((a.corpo||[]).join("\n\n"))}</textarea></label>
+      <p class="dica">Deixe uma linha em branco entre os parágrafos.</p>
+    </div>
+    <div class="col">
+      <div class="soltar" tabindex="0" role="button" aria-label="Trocar foto">${a.imagem?`<img src="${esc(a.imagem.url)}" alt="Foto atual">`:""}<span>Toque para trocar a foto</span><input type="file" accept="image/*"></div>
+      <label class="campo">Crédito da foto<input type="text" data-c="credito" value="${esc(a.imagem?.credito||"")}" placeholder="Ex.: João Silva/Secom-ES"></label>
+      ${a.imagem?'<label class="dica"><input type="checkbox" data-c="sem_foto"> Tirar a foto (fica a capa desenhada)</label>':""}
+      <button class="btn" data-a="salvar">Salvar alterações</button>
+      <button class="btn perigo" data-a="tirar">Tirar matéria do ar</button>
+      <p class="erro-msg"></p>
+    </div>`;
+  el.appendChild(ed);
+  const soltar=ed.querySelector(".soltar"); areaSoltar(soltar);
+  const v=c=>ed.querySelector(`[data-c=${c}]`);
+  ed.querySelector("[data-a=salvar]").addEventListener("click",async e=>{
+    const erro=ed.querySelector(".erro-msg"); erro.textContent="";
+    if(!v("titulo").value.trim()||!v("texto").value.trim()){ erro.textContent="Título e texto não podem ficar vazios."; return; }
+    if(soltar.arquivo && !v("credito").value.trim()){ erro.textContent="Escreva o crédito da nova foto."; return; }
+    e.target.disabled=true; e.target.textContent="Salvando…";
+    try{
+      const pedido={acao:"editar",id:a.id,titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value};
+      if(soltar.arquivo) pedido.foto=await enviarImagem(soltar.arquivo,`edicao-${a.id}`);
+      if(v("sem_foto")?.checked) pedido.sem_foto=true;
+      await pedirEdicao(`Edição: ${a.titulo.slice(0,120)}`,pedido);
+      ed.innerHTML='<div class="feito">Alterações enviadas. Aparecem no site em alguns minutos.</div>';
+    }catch(err){ erro.textContent="Não deu certo: "+err.message; e.target.disabled=false; e.target.textContent="Salvar alterações"; }
+  });
+  ed.querySelector("[data-a=tirar]").addEventListener("click",async e=>{
+    if(!confirm("Tirar esta matéria do site?")) return;
+    e.target.disabled=true;
+    try{ await pedirEdicao(`Tirar do ar: ${a.titulo.slice(0,120)}`,{acao:"tirar",id:a.id}); ed.innerHTML='<div class="feito">A matéria sai do site em alguns minutos.</div>'; el.style.opacity=.5; }
+    catch(err){ ed.querySelector(".erro-msg").textContent="Não deu certo: "+err.message; e.target.disabled=false; }
+  });
+}
+
+// ---------- aba: nova matéria
+async function carregarNova(){
+  await carregarEditorias();
+  const f=$("#form-nova");
+  f.innerHTML=`<div class="col">
+      <label class="campo">Título<input type="text" data-c="titulo" placeholder="Ex.: Prefeitura de Vitória abre inscrições para…"></label>
+      <label class="campo">Linha fina (resumo abaixo do título)<input type="text" data-c="linha_fina"></label>
+      <label class="campo">Editoria<select data-c="editoria">${opcoesEditoria("grande-vitoria")}</select></label>
+      <label class="campo">Texto<textarea data-c="texto" placeholder="Escreva a matéria aqui. Deixe uma linha em branco entre os parágrafos."></textarea></label>
+    </div>
+    <div class="col">
+      <div class="soltar" tabindex="0" role="button" aria-label="Escolher foto"><span>Toque para escolher a foto<br><small>opcional</small></span><input type="file" accept="image/*"></div>
+      <label class="campo">Crédito da foto<input type="text" data-c="credito" placeholder="Ex.: João Silva/Secom-ES"></label>
+      <button class="btn" data-a="publicar">Publicar matéria</button>
+      <p class="erro-msg"></p>
+    </div>`;
+  const soltar=f.querySelector(".soltar"); areaSoltar(soltar);
+  const v=c=>f.querySelector(`[data-c=${c}]`);
+  f.querySelector("[data-a=publicar]").addEventListener("click",async e=>{
+    const erro=f.querySelector(".erro-msg"); erro.textContent="";
+    if(!v("titulo").value.trim()||!v("texto").value.trim()){ erro.textContent="Escreva pelo menos o título e o texto."; return; }
+    if(soltar.arquivo && !v("credito").value.trim()){ erro.textContent="Escreva o crédito da foto."; return; }
+    e.target.disabled=true; e.target.textContent="Publicando…";
+    try{
+      const pedido={acao:"nova",titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value};
+      if(soltar.arquivo) pedido.foto=await enviarImagem(soltar.arquivo,"nova");
+      await pedirEdicao(`Nova matéria: ${pedido.titulo.slice(0,120)}`,pedido);
+      f.innerHTML='<div class="feito" style="grid-column:1/-1">Matéria enviada! Ela aparece no site em alguns minutos. <a href="#" id="outra">Escrever outra</a></div>';
+      $("#outra").addEventListener("click",ev=>{ ev.preventDefault(); carregarNova(); });
+    }catch(err){ erro.textContent="Não deu certo: "+err.message; e.target.disabled=false; e.target.textContent="Publicar matéria"; }
+  });
 }
 
 // ---------- robô
@@ -338,8 +446,8 @@ const carregadas={};
 document.querySelectorAll("nav.abas button").forEach(b=>b.addEventListener("click",()=>abrir(b.dataset.aba)));
 function abrir(aba){
   document.querySelectorAll("nav.abas button").forEach(b=>b.setAttribute("aria-selected",b.dataset.aba===aba));
-  ["fotos","banners","publicadas"].forEach(a=>$("#aba-"+a).hidden=a!==aba);
-  const f={fotos:carregarFotos,banners:carregarBanners,publicadas:carregarPublicadas}[aba];
+  ["fotos","banners","publicadas","nova"].forEach(a=>$("#aba-"+a).hidden=a!==aba);
+  const f={fotos:carregarFotos,banners:carregarBanners,publicadas:carregarPublicadas,nova:carregarNova}[aba];
   f().catch(e=>{ $("#aba-"+aba).insertAdjacentHTML("beforeend",`<p class="erro-msg">Não consegui carregar (${esc(e.message)}).</p>`); });
 }
 async function iniciar(){

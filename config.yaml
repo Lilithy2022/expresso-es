@@ -136,12 +136,13 @@ fontes:
 publicidade:
   contato: "comercial@esexpresso.com.br"   # aparece no "Anuncie aqui" e na página Anuncie
   espacos:
-    topo:       { tipo: reserva, tamanho: "970x90",  tamanho_celular: "320x100" }  # abaixo do menu, em todas as páginas
-    lateral:    { tipo: reserva, tamanho: "300x600", tamanho_celular: "300x250" }                           # coluna lateral fixa (home, editorias e matérias)
-    lateral_2:  { tipo: reserva, tamanho: "300x250" }                              # segundo banner lateral
-    meio:       { tipo: reserva, tamanho: "970x250", tamanho_celular: "300x250" }  # entre o bloco do ES e o restante da home
-    materia:    { tipo: reserva, tamanho: "728x90",  tamanho_celular: "300x250" }  # no meio do texto das matérias
-    rodape:     { tipo: reserva, tamanho: "970x90",  tamanho_celular: "320x100" }  # acima do rodapé, em todas as páginas
+    topo:       { tipo: reserva, tamanho: "1140x140", tamanho_celular: "320x100" }  # abaixo do menu, em todas as páginas
+    lateral:    { tipo: reserva, tamanho: "300x200" }                               # coluna lateral (home, editorias e matérias)
+    lateral_2:  { tipo: reserva, tamanho: "300x200" }                               # segundo banner lateral
+    meio:       { tipo: reserva, tamanho: "970x250", tamanho_celular: "300x200" }   # entre o bloco do ES e o restante da home
+    materia:    { tipo: reserva, tamanho: "728x90",  tamanho_celular: "320x100" }   # no meio do texto das matérias
+    rodape:     { tipo: reserva, tamanho: "1140x140", tamanho_celular: "320x100" }  # acima do rodapé, em todas as páginas
+    # Medidas padrão dos banners: 1140x140, 970x250, 728x90, 320x100 e 300x200.
 
   # Exemplos de preenchimento:
   #   topo: { tipo: imagem, tamanho: "970x90", tamanho_celular: "320x100",
