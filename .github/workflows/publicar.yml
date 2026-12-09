@@ -17,8 +17,9 @@ permissions:
   id-token: write
   issues: write
 
+# duas filas separadas: o robô de hora em hora e as ações do painel não se cancelam mais
 concurrency:
-  group: pulso
+  group: pulso-${{ (github.event_name == 'issues' || github.event_name == 'issue_comment') && 'painel' || 'robo' }}
   cancel-in-progress: false
 
 jobs:
@@ -55,6 +56,7 @@ jobs:
         run: python -m pulso.robo
 
       - name: Painel (fotos e banners enviados pelo administrador)
+        if: github.event_name == 'issues' || github.event_name == 'issue_comment'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m pulso.admin
@@ -68,8 +70,8 @@ jobs:
           git config user.email "pulso-bot@users.noreply.github.com"
           git add data/
           git diff --cached --quiet || git commit -m "Novas matérias $(date -u +'%Y-%m-%d %H:%M')"
-          git pull --rebase --autostash || true
-          git push
+          for i in 1 2 3 4; do git pull --rebase && git push && break; sleep 5; done
+          python -m pulso.gerar_site   # gera de novo com o que há de mais recente no repositório
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
