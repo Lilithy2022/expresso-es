@@ -3408,8 +3408,13 @@
     "url": "https://www.folhavitoria.com.br/justica/juri-de-ex-secretaria-acusada-de-envenenar-medico-de-90-anos-e-remarcado-no-es/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T22:02:12+00:00",
+  "imagem": {
+   "url": "https://esexpresso.com.br/midia/foto-3-mxg9klwk.jpg",
+   "credito": "Divulgação Hucam",
+   "ilustrativa": false,
+   "manual": true
+  },
+  "publicado_em": "2026-12-09T15:19:40+00:00",
   "_aviso": 3,
   "_aviso_em": "2026-12-08T22:06:23+00:00",
   "_aviso_fechado": true
