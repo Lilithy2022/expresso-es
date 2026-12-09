@@ -3305,8 +3305,13 @@
     "url": "https://www.agazeta.com.br/hz/tv-e-famosos/roberto-carlos-defende-viuva-de-erasmo-carlos-em-disputa-por-heranca-1226"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T22:02:00+00:00",
+  "imagem": {
+   "url": "https://esexpresso.com.br/midia/foto-2-mxg9lzmt.jpg",
+   "credito": "Crédito: Globo/Bob Paulino e Reprodução/Instagram",
+   "ilustrativa": false,
+   "manual": true
+  },
+  "publicado_em": "2026-12-09T15:20:30+00:00",
   "_aviso": 2,
   "_aviso_em": "2026-12-08T22:06:22+00:00",
   "_aviso_fechado": true
