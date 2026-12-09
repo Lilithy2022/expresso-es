@@ -224,7 +224,14 @@ function restante(d){ const h = 24-(Date.now()-d)/36e5; return h<=0 ? "expira em
 
 async function carregarFotos(){
   const lista=$("#lista-fotos"); lista.innerHTML='<p class="intro">Carregando…</p>';
-  const issues = (await gh("/issues?state=open&labels=foto-pendente&per_page=100")).map(lerAviso);
+  let issues = (await gh("/issues?state=open&labels=foto-pendente&per_page=100")).map(lerAviso);
+  try{ // esconde avisos de matérias que já têm foto (o robô fecha esses avisos na próxima rodada)
+    const arts=JSON.parse(await gh("/contents/data/artigos.json",{raw:true}));
+    let aj={artigos:{}}; try{ aj=JSON.parse(await gh("/contents/data/ajustes.json",{raw:true})); }catch(e){}
+    const resolvido=new Set(arts.filter(a=>{ const o=(aj.artigos||{})[a.id]||{}; return o.remover||o.imagem||o.sem_foto_ok||a.imagem||a.sem_foto_ok; }).map(a=>a._aviso).filter(Boolean));
+    const existe=new Set(arts.map(a=>a._aviso).filter(Boolean));
+    issues=issues.filter(m=>existe.has(m.n)&&!resolvido.has(m.n));
+  }catch(e){}
   issues.sort((a,b)=>(b.es-a.es)||(a.criado-b.criado));
   $("#conta-fotos").textContent = issues.length;
   if(!issues.length){ lista.innerHTML='<div class="vazio">Nenhuma matéria esperando foto. Tudo em dia.</div>'; return; }

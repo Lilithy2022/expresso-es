@@ -345,6 +345,7 @@ def executar(simular: bool = False) -> int:
         admin.garantir_rotulos()
         admin.fechar_resolvidos(artigos + publicados)
         admin.expirar(artigos)
+        admin.sincronizar_avisos(artigos)
         if cfg["portal"].get("exigir_foto"):
             admin.abrir_avisos([a for a in publicados if not a.get("imagem")], cfg)
 

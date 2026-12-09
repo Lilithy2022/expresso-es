@@ -117,9 +117,35 @@ def _baixar(url: str, nome: str, largura_max: int = 1600) -> str | None:
     return f"/midia/{destino.name}"
 
 
+def limpar_credito(c: str) -> str:
+    c = re.sub(r"(?i)\.{0,3}\s*leia mais.*$", "", c or "")          # "... Leia mais em https://..."
+    c = re.sub(r"https?://\S+", "", c)
+    c = re.sub(r"(?i)^\s*(fotos?|cr[eé]dito)\s*:\s*", "", c)
+    return re.sub(r"\s+", " ", c).strip(" .-–")[:90]
+
+
 def _credito(texto: str) -> str:
-    m = re.search(r"(?:cr[eé]dito|foto)\s*:\s*([^\n<]{2,90})", texto or "", re.I)
-    return re.sub(r"\s+", " ", m.group(1)).strip(" .") if m else ""
+    m = re.search(r"(?:cr[eé]dito|foto)\s*:\s*([^\n<]{2,200})", texto or "", re.I)
+    return limpar_credito(m.group(1)) if m else ""
+
+
+def sincronizar_avisos(artigos: list[dict]) -> int:
+    """Fecha avisos de foto que já não precisam de resposta (a matéria ganhou foto, foi liberada ou saiu do site)."""
+    if not ativo():
+        return 0
+    por_aviso = {a["_aviso"]: a for a in artigos if a.get("_aviso")}
+    fechados = 0
+    for issue in _abertos("foto-pendente"):
+        a = por_aviso.get(issue["number"])
+        if a is None:
+            _fechar(issue["number"], "Esta matéria não está mais esperando foto.")
+        elif a.get("imagem") or a.get("sem_foto_ok"):
+            _fechar(issue["number"], "Resolvido: a matéria já está publicada.")
+            a["_aviso_fechado"] = True
+        else:
+            continue
+        fechados += 1
+    return fechados
 
 
 # ----------------------------------------------------------------- matérias sem foto
@@ -342,7 +368,7 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
         if pedido.get("foto"):
             caminho = _baixar(pedido["foto"], f"edicao-{hash_curto(pedido['foto'])[:8]}")
             if caminho:
-                foto = {"url": url_site + caminho, "credito": (pedido.get("credito") or "Divulgação").strip(),
+                foto = {"url": url_site + caminho, "credito": limpar_credito(pedido.get("credito")) or "Divulgação",
                         "ilustrativa": False, "manual": True}
         if acao == "nova":
             titulo = (pedido.get("titulo") or "").strip()
@@ -379,10 +405,11 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
                 a["editoria"] = pedido["editoria"]
             if foto:
                 a["imagem"] = foto
+                a["_aviso_fechado"] = True
             elif pedido.get("sem_foto"):
                 a["imagem"], a["sem_foto_ok"] = None, True
             elif a.get("imagem") and (pedido.get("credito") or "").strip():
-                a["imagem"]["credito"] = pedido["credito"].strip()
+                a["imagem"] = {**a["imagem"], "credito": limpar_credito(pedido["credito"])}
             a["editado_em"] = agora_iso()
             _fechar(n, f"Alterações salvas: {url_site}/materia/{a['slug']}.html (aparecem em alguns minutos)")
         else:
@@ -429,6 +456,7 @@ def executar() -> None:
     p = processar_pendentes(artigos, cfg)
     b = processar_banners(cfg)
     e = processar_edicoes(artigos, cfg)
+    sincronizar_avisos(artigos)
     _guardar_ajustes(antes, artigos)
     log.info("Painel: %d matérias resolvidas, %d banners atualizados, %d edições", p, b, e)
 

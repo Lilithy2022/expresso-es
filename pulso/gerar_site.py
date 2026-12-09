@@ -112,7 +112,10 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
         if img.get("ilustrativa") and not img.get("conferida"):
             a["imagem"] = None
         # fotos de bancos pagos ou agências internacionais nunca aparecem
-        elif credito_bloqueado(img.get("credito", "")):
+        if img.get("manual"):
+            from .admin import limpar_credito
+            a["imagem"] = {**img, "credito": limpar_credito(img.get("credito", "")) or "Divulgação"}
+        elif not img.get("manual") and credito_bloqueado(img.get("credito", "")):  # foto enviada pelo administrador: decisão dele
             a["imagem"] = None
     # Só vai ao ar matéria com foto (ou que o administrador liberou sem foto)
     if cfg["portal"].get("exigir_foto"):
