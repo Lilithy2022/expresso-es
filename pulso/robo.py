@@ -69,14 +69,14 @@ def _repetida(titulo: str, existentes: list[set]) -> bool:
     return False
 
 
-BLOQUEADOS = ("direitos reservados", "depositphotos", "shutterstock", "getty", "istock", "adobe stock",
+BLOQUEADOS = ("direitos reserv", "reservados", "reprodução", "reproducao", "instagram", "redes sociais", "depositphotos", "shutterstock", "getty", "istock", "adobe stock",
               "freepik", "reuters", "afp", "associated press", "ap photo", "efe", "alamy", "123rf")
 
 
 def credito_bloqueado(credito: str) -> bool:
     """Fotos de bancos pagos e agências internacionais: a licença não vale para outros sites."""
     c = (credito or "").lower()
-    return any(re.search(r"\b" + re.escape(b) + r"\b", c) for b in BLOQUEADOS)
+    return any(re.search(r"\b" + re.escape(b), c) for b in BLOQUEADOS)
 
 
 def _foto_original(item: dict) -> dict | None:
@@ -98,8 +98,15 @@ def _orgao(url: str) -> str:
     host = re.sub(r"^www\.", "", url.split("/")[2]) if "//" in url else url
     nomes = {"es.gov.br": "Governo do ES", "vitoria.es.gov.br": "Prefeitura de Vitória",
              "vilavelha.es.gov.br": "Prefeitura de Vila Velha", "serra.es.gov.br": "Prefeitura da Serra",
-             "cariacica.es.gov.br": "Prefeitura de Cariacica", "agenciabrasil.ebc.com.br": "Agência Brasil"}
-    return nomes.get(host, host)
+             "cariacica.es.gov.br": "Prefeitura de Cariacica", "agenciabrasil.ebc.com.br": "Agência Brasil",
+             "pc.es.gov.br": "Polícia Civil do ES", "sesp.es.gov.br": "Sesp-ES", "pm.es.gov.br": "PMES",
+             "saude.es.gov.br": "Sesa-ES", "sedu.es.gov.br": "Sedu-ES", "detran.es.gov.br": "Detran-ES",
+             "bombeiros.es.gov.br": "Corpo de Bombeiros do ES", "der.es.gov.br": "DER-ES"}
+    if host in nomes:
+        return nomes[host]
+    if host.endswith(".es.gov.br") and host.split(".")[0] not in ("www",):
+        return f"{host.split('.')[0].upper()}-ES" if host.count(".") == 3 else "Governo do ES"
+    return host
 
 
 def _do_banco(redator, a: dict, cands: list[dict], usadas: set) -> dict | None:
@@ -323,6 +330,15 @@ def executar(simular: bool = False) -> int:
              sum(1 for a in publicados if a.get("imagem") and not a["imagem"].get("ilustrativa")),
              sum(1 for a in publicados if a.get("imagem") and a["imagem"].get("ilustrativa")),
              sum(1 for a in publicados if not a.get("imagem")))
+
+    # Limpeza única: fotos de arquivo escolhidas por engano na rodada de 08/12 às 19h (a IA disse "nenhuma serve")
+    erradas = ("Caminhão bate em poste na BR 262", "Marataízes abre processo seletivo", "Ituano anuncia o atacante",
+               "Santos inicia troca de gramado", "Comissão da Câmara debate enquadramento automático")
+    for a in artigos:
+        if a.get("imagem", {}) and a["imagem"].get("arquivo") and a["titulo"].startswith(erradas) and not a.get("_limpo"):
+            a["imagem"], a["_limpo"] = None, True
+            if cfg["portal"].get("exigir_foto"):
+                admin.abrir_avisos([a], cfg) if admin.ativo() else None
 
     # Painel do administrador: matérias novas sem foto viram aviso; as que ganharam foto têm o aviso fechado
     if admin.ativo():

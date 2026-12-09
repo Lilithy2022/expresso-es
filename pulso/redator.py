@@ -144,6 +144,9 @@ class Redator:
         except json.JSONDecodeError:
             dados = {}
         i = dados.get("indice")
+        motivo = str(dados.get("motivo") or "")
+        if re.match(r"\s*(nenhum|não há|nao ha|sem foto)", motivo, re.I):
+            i = None  # a própria IA disse que nenhuma serve
         log.info("Escolha de foto para '%s' (%d opções): %s — %s", titulo[:50], len(candidatas), i, dados.get("motivo", texto[:120]))
         return i if isinstance(i, int) and 0 <= i < len(candidatas) else None
 
