@@ -104,9 +104,16 @@
    "em": "2026-12-09T19:25:15+00:00"
   },
   "fc37ceadc4": {
-   "editoria": "brasil",
-   "editado_em": "2026-12-09T19:25:10+00:00",
-   "em": "2026-12-09T19:25:15+00:00"
+   "editoria": "mundo",
+   "editado_em": "2026-12-09T19:26:51+00:00",
+   "em": "2026-12-09T19:26:54+00:00",
+   "imagem": {
+    "url": "https://esexpresso.com.br/midia/edicao-fc37ceadc4-mxgiewq8.jpg",
+    "credito": "Frederic J. Brown/AFP",
+    "ilustrativa": false,
+    "manual": true
+   },
+   "_aviso_fechado": true
   }
  },
  "novas": []
