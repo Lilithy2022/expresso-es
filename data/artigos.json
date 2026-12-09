@@ -3767,10 +3767,12 @@
    }
   ],
   "imagem": null,
-  "publicado_em": "2026-12-08T20:53:11+00:00",
+  "publicado_em": "2026-12-09T15:21:51+00:00",
   "_limpo": true,
   "_aviso": 12,
-  "_aviso_em": "2026-12-09T14:16:04+00:00"
+  "_aviso_em": "2026-12-09T14:16:04+00:00",
+  "sem_foto_ok": true,
+  "_aviso_fechado": true
  },
  {
   "id": "df132d31b5",
