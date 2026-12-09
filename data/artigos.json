@@ -1,5 +1,397 @@
 [
  {
+  "id": "c017bbed33",
+  "slug": "primeira-morte-por-intoxicacao-pela-fumaca-das-queimadas-e-confirmada-c017bb",
+  "editoria": "ciencia-saude",
+  "modo": "oficial",
+  "titulo": "Primeira morte por intoxicação pela fumaça das queimadas é confirmada em Santarém",
+  "linha_fina": "Prefeitura registra óbito na terça-feira (8) e atendimentos a outras dez pessoas no mesmo dia, em meio à piora da qualidade do ar na cidade.",
+  "corpo": [
+   "A Prefeitura de Santarém, no Pará, confirmou a primeira morte por intoxicação causada pela fumaça das queimadas que atingem a Região Norte do país. O óbito foi registrado na terça-feira (8).",
+   "No mesmo dia, dez pessoas foram atendidas no município com sintomas do mesmo problema. Sete tinham entre 20 e 59 anos, duas tinham de 1 a 19 anos e uma criança tinha menos de 1 ano.",
+   "Segundo o balanço municipal, somam 482 os casos de intoxicação por fumaça contabilizados em Santarém ao longo de 2026. De acordo com o boletim diário que avalia a qualidade do ar na cidade, a média medida entre as 7h de terça-feira e as 7h de quarta-feira (9) foi classificada como muito ruim.",
+   "No fim de novembro, o município decretou situação de emergência em saúde pública por causa dos impactos da fumaça de incêndios florestais. Como resposta, o Ministério da Saúde inaugurou na última quinta-feira (3) a Unidade Básica de Saúde (UBS) Ipanema/Cambuquira, com o objetivo de ampliar o atendimento à população exposta à fumaça.",
+   "Na última semana, uma comitiva de seis ministros do governo federal esteve em Santarém para acompanhar as ações de combate ao fogo e prestar apoio às localidades atingidas na Região Norte. A Força Nacional do SUS também reforçou o atendimento às vítimas dos incêndios."
+  ],
+  "tags": [
+   "Santarém",
+   "queimadas",
+   "intoxicação",
+   "Pará"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Pessoa intoxicada por fumaça das queimadas morre em Santarém, no Pará",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pessoa-intoxicada-por-fumaca-das-queimadas-morre-em-santarem-no-para"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD",
+   "credito": "© Agência Santarém/Divulgação / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-09T15:43:15+00:00"
+ },
+ {
+  "id": "634852faf2",
+  "slug": "sul-e-sudeste-concentram-70-dos-data-centers-do-pais-aponta-pesquisa-634852",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "Sul e Sudeste concentram 70% dos data centers do país, aponta pesquisa",
+  "linha_fina": "Levantamento do Cetic.br e do NIC.br mapeia 535 unidades em 128 municípios e aponta busca por boa conectividade, energia e água.",
+  "corpo": [
+   "O Brasil possui 535 data centers em funcionamento, distribuídos em 128 municípios, segundo um mapeamento inédito divulgado nesta quarta-feira (9) pelo Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br) e pelo Núcleo de Informação e Coordenação do Ponto BR (NIC.br). O estudo indica que essas instalações se concentram próximas às melhores redes de internet, água e energia elétrica do país.",
+   "De acordo com a pesquisa Data centers no Brasil: análises para o fortalecimento da infraestrutura digital, as regiões Sul e Sudeste reúnem 70% dos centros de processamento, incluindo os de maior porte e a maior parte dos mais recentes. Mais de 90% estão em municípios com alta densidade populacional e dinamismo econômico, além de melhor cobertura de internet. O Nordeste abriga cerca de duas em cada dez instalações.",
+   "Segundo o levantamento, a decisão de onde instalar uma estrutura desse tipo considera fatores como demanda, conectividade, proximidade de mercados, infraestrutura, modelo de negócio e características do território. Por isso, os autores avaliam que apenas incentivos locacionais teriam alcance limitado para desconcentrar a distribuição desses centros.",
+   "A pesquisa também aponta que os data centers buscam regiões com fornecimento de energia sem interrupções e com maior disponibilidade hídrica, já que a água é usada no resfriamento dos equipamentos. Ao analisar a energia contratada, o estudo verificou que cerca de 70 unidades ainda se preparam para operar com carga total.",
+   "Classificadas como de grande ou pequeno porte conforme o consumo de energia, 89 unidades de maior porte estão concentradas em São Paulo, Campinas e Rio de Janeiro. Campinas reúne a maior proporção das novas instalações, enquanto Fortaleza se consolida como principal polo do Nordeste.",
+   "Os pesquisadores destacam ainda que a demanda por data centers e serviços de nuvem cresce de forma acelerada no país, impulsionada pela inteligência artificial e pela computação de alto desempenho. Segundo o estudo, a comunidade científica reclamou de filas de espera para acesso à infraestrutura pública de alto desempenho, da oferta limitada de equipamentos modernos, da rápida obsolescência tecnológica e de problemas de sustentabilidade financeira, enquanto a estrutura disponível para uso comercial foi considerada adequada.",
+   "Apesar da expansão, o número de empregos diretos não cresceu de forma significativa. Entre 2015 e 2024, os vínculos empregatícios no setor passaram de 85.658 para 95.061, alta de cerca de 11%, sendo a maioria de profissionais altamente qualificados de Tecnologia da Informação. A publicação contou com contribuições de pesquisadores do Cebrap, do Ipea, da EPE e da Brasscom, além de especialistas de governo, sociedade civil, academia e setor privado."
+  ],
+  "tags": [
+   "data centers",
+   "infraestrutura digital",
+   "Cetic.br",
+   "inteligência artificial"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Sul e Sudeste concentram data centers no país, mostra pesquisa",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/g9EL2CEID30ld7xm-cJi6YNX86I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/image-1200-7b1750e9ddf236b8ed5b32b5197a5316.jpeg?itok=ogpjHs-q",
+   "credito": "© Divulgação/Gov.Br / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-09T15:43:20+00:00"
+ },
+ {
+  "id": "21de74ebb9",
+  "slug": "familia-fundadora-tentou-recomprar-casa-do-adubo-mas-nutrien-recusou-n-21de74",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Família fundadora tentou recomprar Casa do Adubo, mas Nutrien recusou negociação",
+  "linha_fina": "Varejista centenária fecha as portas após crise da multinacional canadense no Brasil, com estoques sendo auditados para encerrar as operações.",
+  "corpo": [
+   "A família Covre, que comandou a tradicional Casa do Adubo até 2022, tentou recomprar a varejista do agronegócio, que está encerrando suas atividades. Segundo a coluna, o contato com a Nutrien, multinacional canadense que adquiriu a empresa há quatro anos em uma operação bilionária, foi feito nas últimas semanas, mas os canadenses não quiseram conversar. Uma boutique de negócios de São Paulo chegou a ser procurada para intermediar a proposta, e fundos de investimento também avaliaram a aquisição, sem sucesso.",
+   "Nesta quarta-feira (09), a loja da Casa do Adubo no bairro Alto Lage, em Cariacica, não abriu as portas, e funcionários presentes no local não sabiam como proceder. De acordo com a informação apurada, as últimas entregas ocorrerão ainda nesta quarta, e uma auditoria foi contratada para contabilizar os estoques e encerrar a operação. A empresa foi fundada em 1937, em Afonso Cláudio, e chegou a faturar mais de R$ 2 bilhões por ano, mas não vinha obtendo lucro.",
+   "Fontes que acompanharam de perto a trajetória da Nutrien no país, que se tornou a maior fornecedora mundial de insumos e serviços agrícolas, avaliam que a multinacional enfrentou um mercado desafiador e cometeu erros estratégicos. Segundo essas fontes, a companhia investiu cerca de US$ 2,5 bilhões em aquisições e outros aportes desde 2018, mas teria subestimado o funcionamento do varejo na ponta, ao tentar implantar um modelo de grande plataforma digital, com investimentos em sistemas, executivos externos ao setor e 60 centros de experiência, sem considerar as práticas tradicionais do agricultor.",
+   "Pelo lado do mercado, a desvalorização de grãos como milho e soja no cenário internacional, os juros elevados e o avanço das recuperações judiciais no setor são apontados como fatores de pressão. Outra fonte afirmou que a Nutrien se assustou com a situação, inclusive com o início da transição da reforma tributária, e decidiu deixar o varejo brasileiro o mais rápido possível. A coluna tentou contato com a Nutrien, mas não obteve resposta."
+  ],
+  "tags": [
+   "Casa do Adubo",
+   "Nutrien",
+   "Cariacica",
+   "agronegócio"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Família fundadora tentou comprar a Casa do Adubo de volta, mas...",
+    "url": "https://www.agazeta.com.br/colunas/abdo-filho/familia-fundadora-tentou-comprar-a-casa-do-adubo-de-volta-mas-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://jucees.es.gov.br/media/Noticias/2025/22-junho/22-06.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=LuUWFgiU5wPYMDFLeNq%2FDfJgb%2B1jX9D2OFHD139TBA0%3D",
+   "credito": "JUCEES-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-09T15:43:25+00:00"
+ },
+ {
+  "id": "150f8c1d67",
+  "slug": "campinense-anuncia-o-meia-carlos-vitor-para-a-temporada-de-2027-150f8c",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Campinense anuncia o meia Carlos Vitor para a temporada de 2027",
+  "linha_fina": "Jogador de 33 anos, com passagem pelo Ceará e títulos no Espírito Santo, é o quarto reforço do clube para o próximo ano.",
+  "corpo": [
+   "O Campinense anunciou nesta quarta-feira (9) a contratação do meia Carlos Vitor para a temporada de 2027. Trata-se do quarto reforço confirmado pelo clube para o próximo ano.",
+   "Natural de Vitória, no Espírito Santo, o atleta tem 33 anos e começou a carreira na Desportiva Ferroviária. Em 2014, integrou o elenco do Ceará que conquistou o Campeonato Cearense. Também já defendeu Itabaiana, Macaé, Rio Branco-ES, Nova Venécia-ES e Serra-ES.",
+   "Esta será a segunda passagem do jogador pelo futebol paraibano. Em 2023, ele atuou pelo Sousa, equipe que chegou ao vice-campeonato da elite estadual. Seu último clube foi o Vitória-ES, pelo qual disputou 27 partidas e marcou quatro gols na temporada atual.",
+   "No currículo do meia constam títulos do Campeonato Capixaba (2013, 2019 e 2024), da segunda divisão capixaba (2012, 2021, 2023 e 2025) e da Copa Espírito Santo (2012, 2018, 2021, 2022 e 2025).",
+   "A pré-temporada do Campinense, voltada ao Campeonato Paraibano e à Série D do Campeonato Brasileiro, começa no dia 14 de dezembro, uma segunda-feira, no Estádio Renatão."
+  ],
+  "tags": [
+   "Campinense",
+   "Carlos Vitor",
+   "futebol paraibano",
+   "temporada 2027"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Campinense acerta com meia Carlos Vitor, ex-Ceará e multicampeão no Espírito Santo",
+    "url": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/09/campinense-acerta-com-meia-carlos-vitor-ex-ceara-e-multicampeao-no-espirito-santo.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-09T15:43:29+00:00",
+  "_aviso": 65,
+  "_aviso_em": "2026-12-09T15:47:45+00:00"
+ },
+ {
+  "id": "5f74bbabf4",
+  "slug": "camara-aprova-projeto-que-facilita-cancelamento-de-assinaturas-apos-pe-5f74bb",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Câmara aprova projeto que facilita cancelamento de assinaturas após período grátis",
+  "linha_fina": "Texto segue para o Senado e prevê aviso prévio ao consumidor e cancelamento simplificado em serviços com renovação automática.",
+  "corpo": [
+   "A Câmara dos Deputados aprovou nesta terça-feira (8) um projeto de lei que obriga empresas a tornar mais simples o cancelamento de serviços por assinatura com renovação automática. A proposta agora será analisada pelo Senado.",
+   "Pelo texto, plataformas de streaming de filmes e séries, por exemplo, deverão avisar o consumidor sobre o fim do período de teste ou do mês gratuito com pelo menos três dias de antecedência em relação à cobrança. A comunicação precisará trazer a opção de cancelamento simplificado, além de informações sobre o contrato e os pagamentos.",
+   "O pedido de cancelamento passaria a ter efeito imediato, com suspensão das cobranças futuras. A única exceção envolve o encerramento antecipado de contratos com prazo determinado, em que continuam valendo as multas previstas em contrato. Quando a assinatura for paga com cartão de crédito, a empresa deverá repassar de imediato os dados do cancelamento às operadoras para que as cobranças sejam interrompidas.",
+   "A proposta também classifica como prática abusiva a criação de barreiras artificiais para dificultar o encerramento do serviço, como exigir que o consumidor use um canal de atendimento diferente daquele usado na contratação. Essa exigência só seria admitida mediante justificativa técnica ou de segurança devidamente comprovada.",
+   "Nos contratos com renovação automática por prazo igual ou superior a 12 meses, a empresa terá de comunicar o cliente com antecedência mínima de 30 dias antes do vencimento, informando a renovação e oferecendo a opção de cancelamento simplificado.",
+   "O projeto é de autoria da deputada Adriana Ventura (Novo-SP) e altera o Código de Defesa do Consumidor. Foi aprovado na forma de um substitutivo apresentado pelo relator, deputado Kim Kataguiri (Missão-SP). Caso receba aval do Senado e seja sancionado, a nova norma entrará em vigor 30 dias após a publicação, segundo o texto do relator."
+  ],
+  "tags": [
+   "assinaturas",
+   "Código de Defesa do Consumidor",
+   "Câmara dos Deputados",
+   "cancelamento"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Câmara aprova projeto que facilita cancelar assinatura depois do mês grátis",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-projeto-que-facilita-cancelar-assinatura-depois-do-mes-gratis.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1526045612212-70caf35c14df?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8c3Vic2NyaXB0aW9uJTIwY2FuY2VsJTIwc21hcnRwaG9uZXxlbnwxfDB8fHwxNzk2ODMxMjYwfDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1526045612212-70caf35c14df?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8c3Vic2NyaXB0aW9uJTIwY2FuY2VsJTIwc21hcnRwaG9uZXxlbnwxfDB8fHwxNzk2ODMxMjYwfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "freestocks / Unsplash",
+   "autor": "freestocks",
+   "autor_url": "https://unsplash.com/@freestocks?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "selective focus photography of person using smartphone",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-09T15:43:34+00:00"
+ },
+ {
+  "id": "6ce26b4f18",
+  "slug": "policia-deflagra-operacao-gasoleo-contra-quadrilha-de-roubo-de-46-mil-6ce26b",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Polícia deflagra Operação Gasóleo contra quadrilha de roubo de 46 mil litros de diesel em PE",
+  "linha_fina": "Três mandados de prisão preventiva e quatro de busca e apreensão são cumpridos no Recife e em Abreu e Lima.",
+  "corpo": [
+   "A Polícia Civil de Pernambuco deflagrou nesta quarta-feira (9) a Operação Gasóleo, que tem como alvo uma quadrilha suspeita de roubar 46 mil litros de óleo diesel na Zona da Mata Sul do estado. Foram cumpridos três mandados de prisão preventiva e quatro de busca e apreensão domiciliar no Recife e em Abreu e Lima, na Região Metropolitana.",
+   "O roubo ocorreu em 29 de dezembro de 2025, na BR-232, no município de Vitória de Santo Antão. Segundo o delegado Mamedes Xavier, responsável pela operação, o motorista do caminhão foi rendido por criminosos armados, que levaram o veículo e o abandonaram, sem a carga, em um canavial no município de Amaraji. A polícia não divulgou nomes nem idades dos alvos.",
+   "De acordo com o delegado, as investigações começaram no mesmo mês do crime e já identificaram pelo menos três pessoas diretamente envolvidas no roubo. Ainda segundo a Polícia Civil, o grupo atuou em etapas que incluíram o monitoramento do caminhão, a abordagem armada que manteve a vítima sob restrição de liberdade, a transferência do combustível para outro local e a comercialização ou destinação econômica da carga.",
+   "As investigações seguem em andamento para identificar os receptores do combustível roubado."
+  ],
+  "tags": [
+   "Operação Gasóleo",
+   "roubo de diesel",
+   "Polícia Civil PE",
+   "Zona da Mata Sul"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Operação mira quadrilha que rendeu motorista de caminhão e roubou 46 mil litros de óleo diesel",
+    "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/operacao-mira-quadrilha-que-rendeu-motorista-de-caminhao-e-roubou-46-mil-litros-de-oleo-diesel.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/dhpp2-1.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "pc.es.gov.br",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-09T15:43:38+00:00"
+ },
+ {
+  "id": "1178c58a0a",
+  "slug": "politburo-chines-define-prioridades-economicas-para-2027-com-foco-em-e-1178c5",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Politburo chinês define prioridades econômicas para 2027 com foco em emprego e imóveis",
+  "linha_fina": "Reunião do partido aprovou diretrizes que colocam o emprego no mesmo nível da demanda interna, antes de encontro econômico fechado previsto para esta semana.",
+  "corpo": [
+   "O Politburo do Partido Comunista Chinês aprovou na segunda-feira (7) as diretrizes da política econômica para 2027. A reunião foi presidida pelo líder Xi Jinping e antecede a Conferência Central de Trabalho Econômico, encontro fechado que deve ocorrer nesta semana, quando as prioridades do ano serão detalhadas.",
+   "Segundo o comunicado divulgado pela agência Xinhua, o texto mantém boa parte da orientação de 2026: a política monetária continua \"moderadamente frouxa\" e a fiscal deve ser \"mais proativa e eficaz\". A inclusão do termo \"eficaz\" sinaliza cobrança por resultados, e não apenas por aumento de gastos.",
+   "A principal mudança está na ordem de prioridades. O emprego passou a ocupar o mesmo patamar da expansão da demanda interna, tema que há anos encabeça a agenda oficial. Pequim também prometeu conter a queda dos investimentos, estabilizar o mercado imobiliário e liderar uma nova rodada de revolução tecnológica.",
+   "O sinal para o setor imobiliário repercutiu no mercado: após a divulgação do comunicado, o índice CSI300 de imóveis subiu 5%, puxado por uma alta de 9% da Vanke. Pela primeira vez, a estabilidade do mercado de ações também aparece no plano econômico anual, com a proposta de transformar em regra as compras feitas pela chamada \"equipe nacional\", grupo de investidores estatais liderado pelo fundo Central Huijin que entra no mercado quando as vendas se intensificam. Em novembro, o governo reduziu de 100% para 80% a margem exigida para compras de ações a crédito, mas gatilhos, valores e regras de saída ainda não foram divulgados.",
+   "O contexto ajuda a explicar o tom das diretrizes. A economia cresceu 4,6% nos primeiros nove meses do ano, em direção à meta de 4,5% a 5%. Analistas projetam que a meta para 2027 fique perto de 4,5%, mas o número oficial só será anunciado em março, na sessão anual do Legislativo. O comunicado também pede que o país chegue ao 21º Congresso do partido, previsto para o ano que vem, com \"conquistas concretas\".",
+   "Para analistas, o movimento mostra que Pequim reconhece a necessidade de ampliar o consumo, mas segue apostando em indústria e tecnologia. A elevação do emprego ao topo da agenda indica que o governo passou a tratar a desaceleração como risco social. O desafio, apontado no material, é a dependência das exportações, que amplia o excedente de produção enviado a mercados como o brasileiro e alimenta novas barreiras comerciais."
+  ],
+  "tags": [
+   "China",
+   "Politburo",
+   "economia chinesa",
+   "emprego"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "O que a China prioriza para 2027? Emprego e mercado imobiliário estão na lista",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-a-china-prioriza-para-2027-emprego-e-mercado-imobiliario-estao-na-lista.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/XTKSDBh44tza5P3sWZdkDU5FN98=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/49061549638_7e7571c051_k.jpg?itok=04nouIxa",
+   "credito": "© Marcos Corrêa/PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-09T15:43:44+00:00"
+ },
+ {
+  "id": "0320c07910",
+  "slug": "janja-se-emociona-em-evento-sobre-feminicidio-e-defende-mulheres-no-st-0320c0",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Janja se emociona em evento sobre feminicídio e defende mulheres no STF",
+  "linha_fina": "Primeira-dama citou casos de violência contra a mulher e afirmou que é preciso ocupar cadeiras de decisão, incluindo o Supremo.",
+  "corpo": [
+   "A primeira-dama Rosângela da Silva, a Janja, emocionou-se ao discursar no evento dos 300 dias do Pacto Nacional Contra o Feminicídio, realizado no Palácio do Planalto. Durante a fala, ela citou casos de violência contra a mulher e defendeu que mulheres ocupem posições de decisão e poder, inclusive cadeiras no Supremo Tribunal Federal (STF).",
+   "Segundo Janja, é preciso que as mulheres estejam vivas e protegidas para seguir defendendo a democracia. \"Precisamos estar atentas e fortes, fortalecidas, protegidas pelo Estado e pelas sociedades\", disse. Ao citar casos de violência, mencionou o de Juliana Soares, que sofreu 61 socos de um ex-namorado no elevador de um prédio. A estudante participou da cerimônia.",
+   "A primeira-dama afirmou que o pacto trouxe resultados no enfrentamento ao feminicídio. De acordo com ela, o tempo médio para a emissão de medidas protetivas era de 16 dias e, atualmente, em 86% dos casos, elas são expedidas em até 48 horas. Janja também pediu ao vice-presidente Geraldo Alckmin, anunciado como futuro ministro da Segurança Pública, a criação de uma secretaria de Proteção à Vida das Mulheres.",
+   "A declaração ocorre em meio à discussão sobre a vaga aberta no STF com a saída de Luís Roberto Barroso, livre desde outubro do ano passado. Há pressão de parte da esquerda para a indicação de uma mulher negra à corte, mas o presidente Lula decidiu adiar a escolha para 2027. Na semana passada, ao comentar um cartaz que pedia uma mulher negra no tribunal, Lula disse que não há pressa e afirmou que indicará \"muitas mulheres\". Nunca uma mulher negra ocupou uma cadeira no Supremo.",
+   "O presidente cancelou sua participação no evento, que havia sido anunciada em aviso de pauta. Segundo a recomendação médica, Lula deve poupar a voz, que ainda não se recuperou desde as eleições. No fim de semana, ele passou por dois procedimentos cirúrgicos: a retirada de uma lesão no braço e uma blefaroplastia. No dia seguinte, em uma transmissão ao vivo, disse ter removido cinco manchas de câncer de pele."
+  ],
+  "tags": [
+   "Janja",
+   "feminicídio",
+   "STF",
+   "Pacto Nacional"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Janja se emociona e cita 'cadeiras para mulheres no STF' em evento sobre feminicídio",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janja-se-emociona-e-cita-cadeiras-para-mulheres-no-stf-em-evento-sobre-feminicidio.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-09T15:43:49+00:00",
+  "_aviso": 66,
+  "_aviso_em": "2026-12-09T15:47:45+00:00"
+ },
+ {
+  "id": "70c9e1f225",
+  "slug": "insercoes-do-implante-implanon-superam-as-de-diu-no-sus-em-2026-70c9e1",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Inserções do implante Implanon superam as de DIU no SUS em 2026",
+  "linha_fina": "Levantamento com dados do Datasus mostra salto no número de implantes após a ampliação da oferta gratuita pelo Ministério da Saúde.",
+  "corpo": [
+   "O SUS registrou 447 mil inserções do implante contraceptivo de etonogestrel, conhecido como Implanon, entre janeiro e julho de 2026. No mesmo período, foram realizadas 97,6 mil inserções de DIU, o que coloca o implante em patamar cerca de 4,6 vezes superior. Os dados foram levantados a partir do Datasus, que reúne os registros de atendimentos ambulatoriais, hospitalares e da atenção primária.",
+   "Na comparação com 2025, o crescimento é expressivo. No mesmo intervalo do ano anterior, o sistema público havia feito 29,3 mil procedimentos com o implante, o que indica um aumento de cerca de 15 vezes. O Ministério da Saúde oficializou a ampliação da oferta gratuita do método em julho de 2025 e começou a distribuir as unidades dessa nova etapa em outubro daquele ano.",
+   "Já as inserções de DIU caíram 11% entre janeiro e julho de 2026 em relação ao mesmo período de 2025. Nos anos completos, o total se manteve praticamente estável entre 2023 e 2024, com 211,7 mil e 210,9 mil procedimentos, e recuou para 200,7 mil em 2025. Os registros, porém, não permitem identificar quantas pacientes trocaram o DIU pelo implante nem qual era a primeira opção de cada uma.",
+   "Para Rogério Bonassi Machado, secretário-geral da Sogesp (Associação de Obstetrícia e Ginecologia do Estado de São Paulo), a ampliação do acesso e a divulgação do método ajudam a explicar o avanço. Segundo ele, o procedimento de inserção do implante é mais simples que o do DIU, o que também facilita sua adoção. Machado afirma que o receio de dor, mitos sobre o DIU e a necessidade de profissionais capacitados podem dificultar o acesso ao dispositivo.",
+   "A paciente Caroline Andrade, de 19 anos, do Rio de Janeiro, relata ter usado o DIU de cobre por cerca de dois anos e buscado o SUS para trocar de método após sangramentos que, segundo ela, chegavam a durar três semanas. Ela disse ter ouvido na unidade de saúde que a espera por um DIU hormonal poderia ser de um ano ou mais, e recebeu o implante cerca de dois meses após entrar na fila. Ela afirma ter se adaptado melhor ao método.",
+   "Em 26 de outubro, a Anvisa (Agência Nacional de Vigilância Sanitária) ampliou de três para cinco anos o prazo de uso do Implanon para prevenir a gravidez, com base em dados sobre eficácia e segurança no quarto e quinto anos de uso. Segundo a agência, quem já usa o implante pode mantê-lo até o novo limite, sob orientação médica. Em nota, o Ministério da Saúde afirma que a usuária pode pedir a retirada do implante a qualquer momento, inclusive durante a adaptação, e que o procedimento deve ser feito por profissional habilitado em unidade básica de saúde ou, quando necessário, em serviço especializado."
+  ],
+  "tags": [
+   "Implanon",
+   "SUS",
+   "contraceptivo",
+   "DIU"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Implanon supera DIU em inserções após ampliação da oferta no SUS",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/implanon-supera-diu-em-insercoes-apos-ampliacao-da-oferta-no-sus.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/6wgSadncUuV3hEq0s2HiA2Wqxl0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20220404123829_mg_4172.jpg?itok=tbCKsoeN",
+   "credito": "© Edu Kapps fotografia / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-09T15:43:55+00:00"
+ },
+ {
+  "id": "118aa4a995",
+  "slug": "spotify-demite-400-funcionarios-e-reorganiza-lideranca-e-escritorios-118aa4",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Spotify demite 400 funcionários e reorganiza liderança e escritórios",
+  "linha_fina": "Corte atinge cerca de 5% do quadro global; empresa diz que os negócios vão bem e que a mudança não é motivada por problemas econômicos.",
+  "corpo": [
+   "O Spotify confirmou nesta quarta-feira (9) a demissão de 400 funcionários em todo o mundo, o equivalente a cerca de 5% do seu quadro de colaboradores. A informação foi divulgada pela própria empresa em comunicado oficial.",
+   "No texto, os co-CEOs Alex Norström e Gustav Söderström afirmam que é preciso mudar a forma como a liderança é organizada e simplificar o modo de trabalho em toda a companhia. A empresa informou que oferecerá suporte aos desligados, incluindo o pagamento da rescisão, a manutenção temporária do plano de saúde e apoio específico para casos de imigrantes. Segundo o comunicado, mudanças pontuais em alguns países podem ainda afetar cerca de 250 postos de trabalho em 2027.",
+   "Apesar do corte, a companhia afirma que \"os negócios estão indo bem\" e que a decisão não tem relação com problemas econômicos. Na última estimativa operacional, o Spotify previu lucro acima do esperado no quarto trimestre de 2026, de 820 milhões de euros. Antes disso, a empresa já havia reduzido prestadores de serviço, encerrado vagas em aberto e feito economias em imóveis, softwares e fornecedores.",
+   "Além das demissões, o Spotify anunciou a concentração de talentos em cidades consideradas estratégicas, como Estocolmo, Londres, Nova York, Singapura, Los Angeles e São Paulo, e a atualização do programa de trabalho remoto para equilibrar flexibilidade com mais tempo de convivência entre as equipes. A empresa também informou que fechará o escritório nos Países Baixos e reduzirá atividades de engenharia na Alemanha, além de promover mudanças em lideranças e na organização de divisões. Os co-CEOs passarão a liderar uma nova equipe interna, chamada \"LTeam\", voltada a estratégias de longo prazo e à análise da situação financeira.",
+   "Esta é a primeira grande demissão em massa do Spotify desde o fim de 2023, quando a plataforma dispensou cerca de 1,5 mil pessoas."
+  ],
+  "tags": [
+   "Spotify",
+   "demissões",
+   "reestruturação",
+   "streaming"
+  ],
+  "fontes": [
+   {
+    "nome": "Tecmundo",
+    "titulo": "Spotify faz demissão em massa de 400 funcionários em reestruturação",
+    "url": "https://www.estadao.com.br/tecmundo/big-techs/spotify-faz-demissao-em-massa-de-400-funcionarios-em-reestruturacao/"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1702047149248-a6049168d2a8?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8bXVzaWMlMjBzdHJlYW1pbmclMjBvZmZpY2V8ZW58MXwwfHx8MTc5NjgzMTI2MXww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1702047149248-a6049168d2a8?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8bXVzaWMlMjBzdHJlYW1pbmclMjBvZmZpY2V8ZW58MXwwfHx8MTc5NjgzMTI2MXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Creatopy / Unsplash",
+   "autor": "Creatopy",
+   "autor_url": "https://unsplash.com/@creatopy?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "a group of people sitting around a table with laptops",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-09T15:44:02+00:00"
+ },
+ {
+  "id": "2e2b992bf6",
+  "slug": "celina-leao-defende-federalizacao-do-brb-e-aprovacao-de-projeto-na-cam-2e2b99",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Celina Leão defende federalização do BRB e aprovação de projeto na Câmara Legislativa",
+  "linha_fina": "Governadora do DF afirma que a transferência do banco à União é a melhor saída para a crise, enquanto projeto que prevê eventual venda ao setor privado segue para os deputados distritais.",
+  "corpo": [
+   "A governadora do Distrito Federal, Celina Leão (PP), afirmou nesta quarta-feira (9) que a federalização do Banco de Brasília (BRB) é a melhor alternativa para resolver a crise financeira enfrentada pela instituição. Ao ser questionada sobre o assunto, à margem da cerimônia de posse de Jorge Oliveira na presidência do Tribunal de Contas da União (TCU), em Brasília, ela disse que o governo \"está trabalhando nisso\".",
+   "Na véspera, o Executivo local encaminhou à Câmara Legislativa do Distrito Federal um projeto de lei que autoriza a transferência do controle acionário do BRB. A proposta dá preferência à federalização, com a passagem do controle para a União ou outra entidade estatal, mas também prevê a venda do banco à iniciativa privada caso essa primeira opção não se concretize.",
+   "A crise está ligada às operações do BRB com o Banco Master, cujos dirigentes são investigados pela Polícia Federal por suspeitas de fraudes na comercialização de carteiras de crédito. Segundo o material disponível, uma possível federalização está em discussão com a Caixa Econômica Federal, que analisa a situação financeira e patrimonial do BRB após aval do presidente Luiz Inácio Lula da Silva (PT). Uma das alternativas em estudo é a Caixa manter o BRB como subsidiária e captar recursos para fazer um aporte de capital na instituição e formar uma reserva para absorver perdas futuras.",
+   "Em reunião na Câmara Legislativa, o presidente do BRB, Nelson Antônio de Souza, afirmou aos deputados distritais que a privatização não está em pauta e que o foco agora é negociar com a Caixa, após a assinatura de um acordo de confidencialidade entre as duas instituições. Segundo relato feito à Folha por um interlocutor presente na conversa, não há negociação aberta com agentes privados no momento.",
+   "Celina afirmou que o governo trabalha para concluir as medidas necessárias e evitar que os problemas do banco se transformem em uma crise para o Distrito Federal. \"Para o problema do banco não ser um problema da cidade, a gente precisa finalizar, fechar isso\", disse. A governadora também demonstrou confiança na aprovação das propostas pelos deputados distritais: \"Eu acredito no espírito público dos parlamentares\"."
+  ],
+  "tags": [
+   "BRB",
+   "Celina Leão",
+   "Banco Master",
+   "federalização"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Governadora do DF diz que melhor saída para BRB é federalização e defende aprovação do projeto de lei",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/governadora-do-df-diz-que-melhor-saida-para-brb-e-federalizacao-e-defende-aprovacao-do-projeto-de-lei.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Z-3GzrSFWQDx2S8STkRob64vJFM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/19/0d4a9209.jpg?itok=0TulD7G5",
+   "credito": "© Joédson Alves/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-09T15:44:11+00:00"
+ },
+ {
   "id": "8b63012322",
   "slug": "comissao-da-camara-debate-regras-para-producao-e-venda-de-suplementos-8b6301",
   "editoria": "politica",
@@ -196,7 +588,12 @@
     "url": "https://www.folhavitoria.com.br/saude/simulador-aproxima-estudantes-de-enfermagem-da-rotina-hospitalar/"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/g9EL2CEID30ld7xm-cJi6YNX86I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/image-1200-7b1750e9ddf236b8ed5b32b5197a5316.jpeg?itok=ogpjHs-q",
+   "credito": "© Divulgação/Gov.Br / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-09T15:25:41+00:00",
   "_aviso": 50,
   "_aviso_em": "2026-12-09T15:29:54+00:00",
@@ -686,7 +1083,12 @@
     "url": "https://www.agazeta.com.br/brasil/bicheiro-foi-atacado-com-tiro-pelas-costas-em-ataque-de-poucos-segundos-no-rj-mostra-video-1226"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2025/WhatsApp%20Image%202025-09-04%20at%2010.37.57.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "pc.es.gov.br",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-09T15:00:24+00:00",
   "_aviso": 37,
   "_aviso_em": "2026-12-09T15:04:02+00:00",
