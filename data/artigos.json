@@ -4223,11 +4223,18 @@
     "url": "https://www.folhavitoria.com.br/trabalho/concursos/marataizes-abre-selecao-com-57-vagas-e-salarios-de-ate-r-42-mil/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T20:02:23+00:00",
+  "imagem": {
+   "url": "https://esexpresso.com.br/midia/marataizes-abre-processo-seletivo-com-57-vagas-e-salarios-de-b14f7d.jpg",
+   "credito": "Internet",
+   "ilustrativa": false,
+   "manual": true
+  },
+  "publicado_em": "2026-12-09T15:04:48+00:00",
   "_limpo": true,
   "_aviso": 14,
-  "_aviso_em": "2026-12-09T14:16:05+00:00"
+  "_aviso_em": "2026-12-09T14:16:05+00:00",
+  "_aviso_fechado": true,
+  "_aviso_lido": true
  },
  {
   "id": "bf696851ff",
