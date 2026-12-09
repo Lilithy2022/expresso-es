@@ -13,5 +13,21 @@
   "imagem": "https://esexpresso.com.br/midia/banner-lateral_2-mxg9gagh.gif",
   "link": "https://youtu.be/jLc6zOxFVek",
   "alt": "Publicidade"
+ },
+ "rodape": {
+  "tamanho": "970x90",
+  "tamanho_celular": "320x100",
+  "tipo": "imagem",
+  "imagem": "https://esexpresso.com.br/midia/banner-rodape-mxg9hk7f.gif",
+  "link": "https://youtu.be/jLc6zOxFVek",
+  "alt": "Publicidade"
+ },
+ "meio": {
+  "tamanho": "970x250",
+  "tamanho_celular": "300x250",
+  "tipo": "imagem",
+  "imagem": "https://esexpresso.com.br/midia/banner-meio-mxg9hazu.gif",
+  "link": "https://youtu.be/jLc6zOxFVek",
+  "alt": "Publicidade"
  }
 }
