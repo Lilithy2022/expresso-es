@@ -1,5 +1,456 @@
 [
  {
+  "id": "e6223be3a9",
+  "slug": "camara-cancela-audiencia-sobre-cumprimento-do-eca-digital-pelas-plataf-e6223b",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara cancela audiência sobre cumprimento do ECA Digital pelas plataformas",
+  "linha_fina": "Debate que avaliaria os primeiros meses de vigência da lei de proteção de crianças e adolescentes no ambiente digital não tem nova data definida.",
+  "corpo": [
+   "A Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil da Câmara dos Deputados cancelou a audiência pública que estava marcada para esta quinta-feira (10), na qual seria avaliado o início de vigência do Estatuto Digital da Criança e do Adolescente (ECA Digital). Até a publicação desta reportagem, não havia nova data para o debate.",
+   "A audiência havia sido solicitada pelo coordenador do colegiado, deputado Fernando Rodolfo (PRD-PE). A proposta era verificar se as plataformas digitais que atuam no Brasil estão cumprindo as obrigações previstas na legislação, além de medir o andamento da implementação dessas medidas e identificar eventuais lacunas.",
+   "Segundo o parlamentar, o encontro também serviria para discutir a necessidade de aperfeiçoamentos legislativos ou regulatórios. A norma atinge aplicativos, jogos eletrônicos, redes sociais e outros serviços digitais.",
+   "A lei entrou em vigor em março e estabelece proteções para crianças e adolescentes no ambiente online. Entre as medidas estão o design protetivo dos serviços, a verificação de idade, ferramentas de supervisão familiar e a remoção de conteúdos relacionados a abuso ou exploração infantil. A legislação também trata das regras para o tratamento de dados e da publicidade voltada a menores."
+  ],
+  "tags": [
+   "ECA Digital",
+   "Câmara dos Deputados",
+   "proteção infantil",
+   "plataformas digitais"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Cancelado debate sobre cumprimento das regras do ECA Digital pelas plataformas",
+    "url": "https://www.camara.leg.br/noticias/1327049-cancelado-debate-sobre-cumprimento-das-regras-do-eca-digital-pelas-plataformas"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/y5f_aiQJUphYfCthKZchYQ1NLFA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/22/pzzb9895.jpg?itok=IxpB5y7d",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:43:23+00:00"
+ },
+ {
+  "id": "0612bbc5b4",
+  "slug": "senado-aprova-regulacao-do-streaming-e-texto-segue-para-sancao-preside-0612bb",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Senado aprova regulação do streaming e texto segue para sanção presidencial",
+  "linha_fina": "Projeto cria cota de conteúdo nacional e taxa de até 3% sobre o faturamento das plataformas de vídeo sob demanda.",
+  "corpo": [
+   "O plenário do Senado aprovou, na noite da última quarta-feira (9), o projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda, como as plataformas de streaming, no mercado brasileiro. A proposta, identificada como PL 2.331/2022, foi votada em regime de urgência e agora segue para sanção presidencial.",
+   "Pelo texto aprovado, as empresas passam a pagar a Condecine, contribuição destinada ao desenvolvimento da indústria cinematográfica nacional, com alíquota anual de até 3% sobre o faturamento bruto no mercado brasileiro. A cobrança é progressiva, começando em zero, e empresas de pequeno porte, com faturamento abaixo do teto do Simples Nacional (R$ 4,8 milhões), ficam isentas. Para as plataformas de compartilhamento de vídeos, a alíquota máxima é de 0,8%.",
+   "A lei também estabelece uma cota de catálogo. As plataformas de vídeo sob demanda deverão ter, no mínimo, 10% de obras brasileiras, sendo ao menos metade de produtoras independentes. A exigência será implantada gradualmente, começando em 2% um ano após a entrada em vigor da norma e subindo 1,6 ponto percentual por ano até atingir o patamar final. Estão livres da cota as plataformas com menos de 200 mil usuários no Brasil e as que já oferecem mais de 700 títulos nacionais.",
+   "Os recursos arrecadados serão destinados ao Fundo Setorial do Audiovisual (FSA), com divisões obrigatórias: no mínimo 30% para produtoras independentes das regiões Norte, Nordeste e Centro-Oeste; 20% para o Sul, Minas Gerais e Espírito Santo; 10% para capacitação técnica; e 5% para obras produzidas ou dirigidas por grupos sociais minorizados. As plataformas poderão abater até 60% do imposto devido se investirem diretamente no licenciamento de obras brasileiras independentes ou na capacitação de profissionais, percentual que cai para 50% caso mais da metade do catálogo seja nacional.",
+   "O projeto alcança plataformas de vídeo sob demanda, de compartilhamento de vídeos e serviços de TV linear via internet que atendam usuários no Brasil, mesmo quando a empresa tem sede no exterior. Ficam de fora conteúdos jornalísticos, eventos esportivos ao vivo, jogos eletrônicos, conteúdos religiosos, videoaulas educacionais e vídeos amadores e não remunerados publicados por usuários comuns. As empresas terão prazo de 180 dias para se credenciar junto à Agência Nacional do Cinema (Ancine).",
+   "Outro ponto do texto trata dos aparelhos de televisão. Pelas regras aprovadas, os fabricantes não poderão esconder ou dificultar o acesso direto aos canais de TV aberta na tela inicial, nem privilegiar apenas seus próprios aplicativos em detrimento dos concorrentes."
+  ],
+  "tags": [
+   "streaming",
+   "Senado",
+   "Condecine",
+   "audiovisual"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Senado aprova regulação do streaming, que vai à sanção presidencial",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/D2FVcemt9N1mrY-zqpHxCpJg9FE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/19/pzzb6051.jpg?itok=j7ZXGSGD",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:43:27+00:00"
+ },
+ {
+  "id": "5438a37b4b",
+  "slug": "alerj-aprova-politica-estadual-contra-furto-e-receptacao-de-cabos-meta-5438a3",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Alerj aprova política estadual contra furto e receptação de cabos metálicos",
+  "linha_fina": "Projeto obriga ferros-velhos e sucateiros a registrar procedência, emitir notas fiscais e se credenciar junto aos órgãos competentes.",
+  "corpo": [
+   "A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou nesta quarta-feira (9) um projeto de lei que institui a Política Estadual de Prevenção e Combate aos Crimes de Furto, Roubo e Receptação de Cabos e Fios Metálicos. A proposta busca impedir a venda de materiais de origem ilícita por meio de regras para estabelecimentos que negociam metais.",
+   "Pelo texto, ferros-velhos e empresas de sucata passam a ter de informar a procedência de tudo o que compram ou vendem, prestar dados precisos sobre cada operação e emitir notas fiscais de compra e venda. Esses estabelecimentos também precisarão se credenciar junto aos órgãos estaduais e municipais competentes.",
+   "A norma alcança pessoas físicas e jurídicas que adquiram, comercializem, armazenem, beneficiem, reciclem ou transportem metais vindos de imóveis residenciais, comerciais e industriais, além de empresas prestadoras de serviços públicos. A regra vale mesmo quando o material é recebido de graça. Cabos de fibra óptica e fios de cobre usados na transmissão de energia estão incluídos.",
+   "O autor do projeto, deputado Rodrigo Amorim (PL), afirmou que a medida pretende coibir a comercialização ilegal desses itens. Segundo ele, o material é furtado, trocado por drogas e levado para revenda em ferros-velhos. Ele defendeu o endurecimento das penas e uma política permanente de combate ao crime, com atuação integrada de equipes multidisciplinares.",
+   "Os prejuízos com esse tipo de crime são expressivos. Conforme a concessionária de energia Light, o montante perdido com furtos de cabos no estado já passa de R$ 12 milhões em 2026. Entre janeiro e outubro deste ano, a empresa registrou 905 ocorrências e cerca de 94 quilômetros de fios levados."
+  ],
+  "tags": [
+   "Alerj",
+   "furto de cabos",
+   "receptação",
+   "ferro-velho"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Rio aprova medida de combate a roubos de cabos metálicos",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-aprova-medida-de-combate-roubos-de-cabos-metalicos"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/zv5-NbfQgsGLZQHNwmQS41DeNfg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/02/27/cables-2147450.jpg?itok=QsJjJsyr",
+   "credito": "© Bru-nO/Pixabay / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T11:43:31+00:00"
+ },
+ {
+  "id": "381f2556c2",
+  "slug": "suspeito-de-envolvimento-no-desaparecimento-de-padre-e-preso-em-guarap-381f25",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Suspeito de envolvimento no desaparecimento de padre é preso em Guarapari",
+  "linha_fina": "Romulo Teixeira Pinto, de 26 anos, foi baleado na perna durante operação; investigação passou a tratar o caso como crime contra a vida.",
+  "corpo": [
+   "Romulo Teixeira Pinto, de 26 anos, foi preso nesta quinta-feira (10), em Guarapari, suspeito de envolvimento no desaparecimento do padre Paulo Régis Silvestre, de 65 anos. A prisão foi confirmada pela Polícia Civil. Durante a operação, o suspeito foi baleado na perna.",
+   "O padre desapareceu na segunda-feira (7), e a família registrou o caso naquele dia. Na terça-feira (8), o carro utilizado pelo religioso, um Volkswagen T-Cross, foi encontrado completamente carbonizado no loteamento Setiba Ville, em Guarapari. Dentro do veículo, policiais reconheceram óculos pertencentes ao padre, quebrados e parcialmente queimados.",
+   "Ainda na terça-feira, a Polícia Civil divulgou imagens de videomonitoramento em que aparece um homem no banco do carona do carro do padre. Segundo a corporação, trata-se de Romulo. Após as gravações, a Justiça decretou a prisão temporária do suspeito por 30 dias, mas, na ocasião, ele era considerado foragido.",
+   "De acordo com a Polícia Civil, informações obtidas pelas equipes durante as diligências levaram à mudança na linha de investigação, que passou a tratar o caso como crime contra a vida. O procedimento será encaminhado à Delegacia de Homicídios e Proteção à Pessoa (DHPP) de Guarapari, que dará continuidade às apurações. O delegado Tarcísio Otoni, titular da Delegacia Especializada de Pessoas Desaparecidas (DEPD), responsável pelo caso até então, não detalhou as buscas pelo padre, que seguem em andamento.",
+   "Paulo Régis Silvestre preside as celebrações da Paróquia Santa Mãe de Deus, no bairro Ibes, em Vila Velha, há cerca de dez meses. Ele tem 34 anos de vida sacerdotal e já atuou em uma igreja em Goiabeiras, em Vitória. Desde o desaparecimento, fiéis e a comunidade paroquial se uniram em orações pela vida do religioso."
+  ],
+  "tags": [
+   "padre desaparecido",
+   "Guarapari",
+   "Polícia Civil",
+   "Paulo Régis Silvestre"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Suspeito de envolvimento no desaparecimento de padre é preso em Guarapari",
+    "url": "https://www.agazeta.com.br/es/policia/suspeito-de-envolvimento-no-desaparecimento-de-padre-e-preso-em-guarapari-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/Cachoeiro%20de%20itapemirim.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:43:40+00:00"
+ },
+ {
+  "id": "11198b8c2a",
+  "slug": "rota-dos-queijos-reune-cerca-de-20-paradas-em-joao-neiva-no-es-11198b",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Rota dos Queijos reúne cerca de 20 paradas em João Neiva, no ES",
+  "linha_fina": "Circuito de cerca de 9 km, criado em 2019, combina queijarias, cervejarias, chocolateria e casarão histórico na região.",
+  "corpo": [
+   "A Rota dos Queijos, circuito turístico de João Neiva, no Espírito Santo, vem ganhando espaço entre as opções de turismo do estado. Criada em 2019, a rota tem aproximadamente 9 quilômetros e percorre uma região que começa às margens da BR-101 e segue em direção aos acessos para Linhares e Colatina, pelas BRs 101 e 259.",
+   "Apesar do nome, o roteiro não se limita às queijarias. Ao longo do caminho há cerca de 20 estabelecimentos, entre cervejarias, chocolaterias, orquidários e empreendimentos ligados ao agroturismo, com produtos como cafés especiais, massas e biscoitos.",
+   "Entre as paradas está a Vila Veneto Queijaria e Bistrô, que reúne cafeteria, adega e queijaria. Segundo a reportagem, o espaço foi premiado no Queijo Brasil 2026 pelo melhor doce de leite do Espírito Santo e tem reconhecimento de Ouro Mundial. Funciona todos os dias, inclusive feriados, das 7h às 17h30.",
+   "Os Queijos Giacomin, com produtos premiados em competições nacionais, oferecem experiências de harmonização guiada com cafés e vinhos. A casa abre de segunda a sábado, das 8h às 18h, e aos domingos, das 8h às 17h.",
+   "A Três Torres Cervejaria combina rótulos artesanais com petiscos e pratos, incluindo opções na parrilla. O horário varia conforme o dia da semana, com funcionamento de terça a sexta, das 18h às 23h; aos sábados, das 11h às 23h; e aos domingos, das 11h às 15h.",
+   "Localizado na comunidade de Demétrio Ribeiro, o Casarão dos Violinos foi construído em 1925 com arquitetura italiana. Além de museu, o espaço oferece hospedagem e restaurante. Já a Divino Cacau Chocolate Artesanal trabalha com o conceito Tree to Bar, acompanhando a produção do chocolate desde a árvore, e funciona de segunda a sexta, das 8h às 17h, e aos sábados, das 8h às 16h."
+  ],
+  "tags": [
+   "Rota dos Queijos",
+   "João Neiva",
+   "turismo ES",
+   "gastronomia capixaba"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Rota dos Queijos: cinco paradas para conhecer e saborear em João Neiva",
+    "url": "https://www.agazeta.com.br/hz/turismo/rota-dos-queijos-cinco-paradas-para-conhecer-e-saborear-em-joao-neiva-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Noticias/Rota%20do%20Queijo%20em%20Jo%C3%A3o%20Neiva.%20Foto%20Divulga%C3%A7%C3%A3o.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Divulgação / Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:43:43+00:00"
+ },
+ {
+  "id": "c37169dd2f",
+  "slug": "saulo-fernandes-e-silva-fazem-shows-de-pre-carnaval-em-vitoria-em-jane-c37169",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Saulo Fernandes e Silva fazem shows de pré-Carnaval em Vitória em janeiro",
+  "linha_fina": "Apresentações acontecem no Na Vista, em frente ao mar, nos dias 16 e 22 de janeiro de 2027, com ingressos a partir de R$ 100.",
+  "corpo": [
+   "O clima de Carnaval chega mais cedo a Vitória em janeiro de 2027, com dois shows marcados no Na Vista, espaço de frente para o mar na Enseada do Suá. Saulo Fernandes apresenta sua festa de pré-Carnaval no dia 16, a partir das 16h, e Silva comanda o Bloco do Silva no dia 22, a partir das 20h.",
+   "Os ingressos custam a partir de R$ 100 no caso do Bloco do Silva e a partir de R$ 140 no show de Saulo Fernandes, e já estão à venda pelo site da Blueticket ou presencialmente na Loja Democrata, no Shopping Vitória. Não há cobrança de taxa de serviço nas duas modalidades de compra.",
+   "Saulo Fernandes, ex-vocalista da Banda Eva, segue com repertório de sucessos do axé e da música brasileira. Ele iniciou a carreira solo em 2013 e mantém no setlist músicas como \"Minha Pequena Eva\", \"Não Precisa Mudar\", \"Raiz de Todo Bem\" e \"Preta\". A apresentação aposta na percussão e em canções típicas dos trios elétricos do Carnaval baiano.",
+   "Na semana seguinte, Silva sobe ao palco com o projeto que criou para revisitar canções brasileiras marcantes em diferentes gerações e carnavais. O cantor, natural do Espírito Santo, reúne releituras de composições associadas a Caetano Veloso, Olodum, Ara Ketu e Banda Eva, além de músicas de sua própria trajetória, como \"A Cor é Rosa\", \"Beija Eu\" e \"Fica Tudo Bem\"."
+  ],
+  "tags": [
+   "Saulo Fernandes",
+   "Silva",
+   "pré-Carnaval",
+   "Vitória"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Saulo Fernandes e Silva fazem shows de pré-Carnaval em Vitória",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/saulo-fernandes-e-silva-fazem-shows-de-pre-carnaval-em-vitoria/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ZdUUux0z1QcOnl_SouefzzpJsvk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53525509777_b3a987eb97_o.jpg?itok=03kt6prE",
+   "credito": "© Marco Terranova/Riotur / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:43:47+00:00"
+ },
+ {
+  "id": "edd71002e7",
+  "slug": "camara-aprova-projeto-de-ajuste-fiscal-com-tributacao-de-bancos-big-te-edd710",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Câmara aprova projeto de ajuste fiscal com tributação de bancos, big techs e títulos isentos",
+  "linha_fina": "Texto segue ao Senado e integra o pacote de arrecadação do governo Lula; votação barrou trecho sobre cigarros eletrônicos.",
+  "corpo": [
+   "A Câmara dos Deputados aprovou nesta quarta-feira (9) o projeto de lei com medidas de arrecadação que faz parte do pacote de ajuste fiscal do governo federal. O texto-base foi aprovado por 361 votos a 122, com duas abstenções, e agora segue para análise do Senado. Pela proposta, sobe a tributação sobre bancos, cria uma nova contribuição para big techs e passa a cobrar Imposto de Renda sobre títulos que hoje são isentos.",
+   "Entre as mudanças, a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos sobe de 20% para 25%, com expectativa de arrecadar R$ 21,2 bilhões até 2030. Também foi mantida a Cide-Digital, com alíquota geral de 5%, cobrada de grandes plataformas digitais, estimada em R$ 29,6 bilhões até 2030. Já as Letras de Crédito Imobiliário (LCI), de Crédito do Agronegócio (LCA), além de CRI, CRA e LIG, passam a ter cobrança de 5% de Imposto de Renda na fonte para pessoas físicas a partir de 1º de janeiro de 2027. Títulos emitidos e integralizados até 31 de dezembro de 2026 seguem isentos, mesmo se negociados depois.",
+   "O relator, deputado Cláudio Cajado (PP-BA), também retirou do parecer o trecho que ampliava a tributação sobre altas rendas da atividade rural, o que reduz em R$ 25,4 bilhões o impacto previsto até 2030. A medida havia sido criticada pela Frente Parlamentar da Agropecuária.",
+   "Durante a votação de destaques, os deputados retiraram um dispositivo que autorizava a fabricação e a comercialização de cigarros eletrônicos destinados à exportação. Em 2024, a Anvisa manteve a proibição desses dispositivos no país.",
+   "O projeto tramita paralelamente a uma proposta de emenda à Constituição que pretende equilibrar as contas públicas por meio de gatilhos que limitam o crescimento das despesas."
+  ],
+  "tags": [
+   "ajuste fiscal",
+   "Câmara dos Deputados",
+   "tributação",
+   "bancos"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Câmara aprova projeto de ajuste fiscal que tributa bancos e big techs e cobra IR de LCI e LCA",
+    "url": "https://www.agazeta.com.br/economia/camara-aprova-projeto-de-ajuste-fiscal-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Dno21uT388zduEjPgYl7LNOASSQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/0d9a5339.jpg?itok=27unCJnR",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:43:51+00:00"
+ },
+ {
+  "id": "8627a72cb4",
+  "slug": "bombeiros-resgatam-mae-e-crianca-presas-em-carro-alagado-em-taubate-8627a7",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Bombeiros resgatam mãe e criança presas em carro alagado em Taubaté",
+  "linha_fina": "Uma mulher e uma menina de 6 anos foram retiradas em segurança de veículo ilhado pela água na Avenida Independência.",
+  "corpo": [
+   "Uma mulher e uma criança de 6 anos foram resgatadas pelo Corpo de Bombeiros depois que o carro em que estavam ficou ilhado em um alagamento na Avenida Independência, em Taubaté, nesta quarta-feira (9). A ocorrência foi registrada na altura do número 2.491 da via.",
+   "Segundo a corporação, a água havia atingido a altura das portas do veículo. As imagens divulgadas mostram o momento em que uma viatura dos bombeiros se aproxima e realiza a retirada das duas vítimas, que foram levadas para fora do carro em segurança.",
+   "De acordo com a Defesa Civil, as chuvas provocaram pontos de alagamento em diferentes áreas do município, e a Avenida Independência foi um dos locais afetados."
+  ],
+  "tags": [
+   "Taubaté",
+   "alagamento",
+   "Corpo de Bombeiros",
+   "Defesa Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "VÍDEO: Bombeiros resgatam mulher e criança em carro após alagamento, em Taubaté",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/video-bombeiros-resgatam-mulher-e-crianca-em-carro-apos-alagamento-em-taubate.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Wk5e5N6amcRr07y5V-QSbrQhXKg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/09/3gua_2.jpg?itok=_2WgKELW",
+   "credito": "© Corpo Bombeiros RS / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:43:55+00:00"
+ },
+ {
+  "id": "585d645e21",
+  "slug": "amigos-do-romario-e-amigos-de-floripa-se-enfrentam-na-ressacada-neste-585d64",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Amigos do Romário e Amigos de Floripa se enfrentam na Ressacada neste sábado",
+  "linha_fina": "Partida beneficente reúne ex-jogadores, personalidades do futebol e influencers, com ingressos por doação de alimentos ou R$ 30.",
+  "corpo": [
+   "Florianópolis recebe, neste sábado, às 19h (horário de Brasília), na Ressacada, o amistoso entre as equipes Amigos do Romário e Amigos de Floripa. O confronto reúne ex-jogadores, personalidades do futebol e influenciadores digitais, e tem entre os nomes confirmados o próprio Romário, além de Alan Ruschel, Sidão e Marquinhos Santos.",
+   "Os ingressos poderão ser obtidos de duas formas: com a doação de 2 kg de alimento por pessoa, destinados à Associação de Pais e Amigos dos Excepcionais (APAE), ou com o pagamento de R$ 30. Quem possui o passaporte da Copa Floripa, competição de base que começa no dia 12, terá entrada livre.",
+   "Pelo lado dos Amigos de Floripa, aparecem como destaques o goleiro Sidão, ex-São Paulo e Botafogo, o ex-Borussia Dortmund Felipe Santanna, o ex-Avaí Marquinhos Santos e o ex-Figueirense Fernandes, além de Soares, ex-Fluminense, e do influenciador Henry Japa. A equipe dos Amigos do Romário tem Nei, ex-Corinthians, Alex Bruno, ex-São Paulo, Diguinho, ex-Fluminense, Alan Ruschel, ex-Chapecoense e Juventude, e o influenciador Churrasco, além de Romário e seu filho, Romarinho."
+  ],
+  "tags": [
+   "Amigos do Romário",
+   "Ressacada",
+   "futebol beneficente",
+   "APAE"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Amistoso 'Amigos do Romário x Amigos de Floripa' acontece neste final de semana",
+    "url": "https://ge.globo.com/sc/futebol/noticia/2026/12/10/amistoso-amigos-do-romario-x-amigos-de-floripa-acontece-neste-final-de-semana.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/celaTveH5hHouqfHFzino3etGgE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/dorival_jr_tecnico_brasil.jpg?itok=hjF29_lz",
+   "credito": "© RAFAEL RIBEIRO/CBF\\r\\r\\r\\r / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:43:59+00:00"
+ },
+ {
+  "id": "556cf53ac6",
+  "slug": "formula-1-na-globo-supera-cinco-anos-de-band-e-e-vista-por-92-milhoes-556cf5",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Fórmula 1 na Globo supera cinco anos de Band e é vista por 92 milhões",
+  "linha_fina": "Primeiro ano da categoria na emissora carioca eleva médias em São Paulo e no Rio e amplia público entre jovens e mulheres.",
+  "corpo": [
+   "A Fórmula 1 registrou um salto de audiência na televisão brasileira após o retorno da categoria à Globo, emissora que volta a transmitir as corridas depois de cinco temporadas na Band. Segundo o levantamento apresentado, a competição foi vista por 92 milhões de pessoas no primeiro ano de exibição na nova emissora.",
+   "O crescimento aparece principalmente nas médias de audiência de São Paulo e do Rio de Janeiro, onde a transmissão da Globo elevou os índices em relação ao período em que a corrida passava pela Band. O material também aponta ampliação do público da categoria entre jovens e entre mulheres.",
+   "A mudança de emissora marca o fim de um ciclo de cinco temporadas na Band e o início de um novo momento para a modalidade na TV aberta do país. Os dados disponíveis não detalham outros desdobramentos, como valores de contrato ou planos futuros para a transmissão."
+  ],
+  "tags": [
+   "Fórmula 1",
+   "Globo",
+   "audiência",
+   "televisão"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Em primeiro ano na Globo, Fórmula 1 supera cinco anos de Band e é vista por 92 milhões",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/em-primeiro-ano-na-globo-formula-1-supera-cinco-anos-de-band-e-e-vista-por-92-milhoes.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-10T11:44:08+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "cc100a57a8",
+  "slug": "relator-da-pec-do-ajuste-deve-retirar-artigo-sobre-receitas-do-pre-sal-cc100a",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Relator da PEC do ajuste deve retirar artigo sobre receitas do pré-sal após alerta do governo",
+  "linha_fina": "Camilo Santana (PT-CE) teria se comprometido a excluir do texto a antecipação de receitas do petróleo para um fundo fora do Orçamento, após críticas do mercado e impasse com aliados.",
+  "corpo": [
+   "O senador Camilo Santana (PT-CE), relator da proposta de emenda à Constituição de ajuste fiscal do governo Lula, deve retirar do texto o artigo que autoriza a União a antecipar receitas futuras com a venda de petróleo do pré-sal e destinar esses recursos a um fundo situado fora do Orçamento e das regras fiscais. A informação foi apurada com pessoas que acompanharam as discussões desta quarta-feira (9), em Brasília.",
+   "O dispositivo constava do primeiro parecer apresentado por Camilo e provocou repercussão imediata no mercado financeiro, onde parte dos analistas interpretou a medida como uma tentativa de ampliar gastos sem submetê-los às regras fiscais. Segundo fontes ouvidas pelo jornal, o próprio relator foi alertado de que o trecho poderia gerar confusão e enviar um sinal contrário ao pretendido pela equipe econômica, que busca reforçar o compromisso com a melhora das contas públicas.",
+   "Pela redação original, a União poderia leiloar direitos futuros decorrentes de contratos de partilha de produção ou de acordos de individualização do pré-sal, com o valor pago pelo comprador sendo aportado diretamente no fundo de investimentos estruturantes criado pela PEC. Antes da alteração, as fontes do fundo eram apenas a economia obtida com as medidas de ajuste e os rendimentos de aplicações financeiras. A oposição também contestou o trecho e apresentou destaque para votá-lo separadamente.",
+   "O tema gerou um impasse no plenário do Senado. Eduardo Braga (MDB-AM), líder do partido na Casa e um dos idealizadores do artigo, defendeu a medida como forma de reservar recursos para reverter a desaceleração econômica e manifestou descontentamento com as mudanças do relator, chegando a colocar em dúvida seu voto favorável à PEC. Também houve divergência sobre a retirada de outro dispositivo, que permitia o uso de recursos do Fundeb para despesas com alimentação e transporte escolar. Diante do impasse, o presidente do Senado, Davi Alcolumbre (União Brasil-AP), adiou a votação para esta quinta-feira (10).",
+   "Segundo um interlocutor do governo, o acordo prevê que Camilo retire o trecho e explique a Braga que a medida representaria um sinal trocado numa PEC voltada ao equilíbrio das contas, ressalvando que a discussão pode ser retomada no futuro. Camilo, que é líder do PT no Senado, também foi apontado por aliados do presidente Lula como escolhido para chefiar a Casa Civil no quarto mandato do petista."
+  ],
+  "tags": [
+   "PEC do ajuste",
+   "pré-sal",
+   "Camilo Santana",
+   "Senado"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Relator da PEC do ajuste deve retirar artigo visto como drible a regras fiscais após alerta do governo",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-da-pec-do-ajuste-deve-retirar-artigo-visto-como-drible-a-regras-fiscais-apos-alerta-do-governo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/k8dOx2ReoCG0-wuJFG7XK6vmwfQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/17/maioridade_12-11-26-11.jpg?itok=A4boXX9H",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:44:15+00:00"
+ },
+ {
+  "id": "025e206682",
+  "slug": "nova-york-usa-ia-da-anthropic-para-revisar-e-cortar-regras-estaduais-a-025e20",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Nova York usa IA da Anthropic para revisar e cortar regras estaduais antigas",
+  "linha_fina": "Projeto identificou 516 normas e 145 taxas para alteração ou exclusão, em um trabalho que levaria anos se fosse feito manualmente.",
+  "corpo": [
+   "O Estado de Nova York, nos Estados Unidos, está usando ferramentas de inteligência artificial para revisar leis desatualizadas ou repetidas. Até o momento, o trabalho levou à identificação de 516 regras e 145 taxas que podem ser modificadas ou excluídas, segundo informações divulgadas nesta quarta-feira (9). O objetivo declarado é reduzir a burocracia no funcionamento do governo estadual.",
+   "O projeto, batizado de “Reestruturação Regulatória”, começou em julho e se apoia em modelos Claude, desenvolvidos pela empresa Anthropic. Segundo a governadora Kathy Hochul, a análise de cerca de 18 milhões de palavras em documentos da legislação estadual levaria entre cinco e sete anos se fosse feita manualmente.",
+   "Entre os casos apontados pela ferramenta estão exigências consideradas ultrapassadas, como a apresentação de documento impresso com foto para licenças de desconto de cheques e o uso de telégrafo para notificar agências estaduais. Também foi citada uma regra que obriga o comparecimento presencial para contestar multas no estacionamento da Universidade Estadual de Nova York, para a qual a recomendação foi adotar a internet. Taxas como as cobradas para copiar listas telefônicas, para autorizar o cultivo de cannabis e para vendedores de sobremesas congeladas, que podem pagar até quatro tarifas de US$ 25 cada, também entraram na lista de revisão.",
+   "Segundo a governadora, a iniciativa é a mais abrangente do país nesse tipo de revisão, e a tecnologia deve ser usada nas próximas etapas, concentradas em relatórios de conselhos, comissões e órgãos administrativos. Em declaração, Hochul afirmou que sua administração busca tornar o estado melhor para quem vive ali e que desafiou a equipe a usar a tecnologia atual para modernizar o governo.",
+   "A análise não foi feita apenas pela IA. Pesquisadores humanos participaram do processo, entre eles Daniel Ho, professor de Ciência da Computação em Stanford e um dos líderes da equipe, que revisaram e complementaram o trabalho do sistema. Não foi divulgado quantas das sugestões finais partiram da IA e quantas foram descartadas."
+  ],
+  "tags": [
+   "Nova York",
+   "inteligência artificial",
+   "burocracia",
+   "legislação"
+  ],
+  "fontes": [
+   {
+    "nome": "Tecmundo",
+    "titulo": "Nova York usa IA para revisar regras antigas e modernizar leis estaduais",
+    "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/nova-york-usa-ia-para-revisar-regras-antigas-e-modernizar-leis-estaduais/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/JYYSp9E5YFcbyeY9MP7GoEdoLC8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fundo-humano-do-aperto-de-mao-do-robo-transformacao-digital-da-inteligencia-artificial.jpg?itok=0cnWzUaM",
+   "credito": "© Rawpick/Freepick / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:44:20+00:00"
+ },
+ {
+  "id": "dbbaf3580e",
+  "slug": "o-que-muda-no-caso-d4vd-apos-a-familia-de-celeste-rivas-retirar-a-acao-dbbaf3",
+  "editoria": "entretenimento",
+  "modo": "original",
+  "titulo": "O que muda no caso D4vd após a família de Celeste Rivas retirar a ação civil",
+  "linha_fina": "Desistência não afeta o processo criminal, em que o cantor responde por homicídio e aguarda julgamento; família pode voltar a pedir indenização.",
+  "corpo": [
+   "A família de Celeste Rivas Hernandez, morta aos 14 anos, desistiu da ação civil por morte injusta que havia movido contra o cantor D4vd, nome artístico de David Burke. O pedido foi apresentado à Justiça de Los Angeles em 1º de dezembro e processado na terça-feira (8). Segundo o advogado dos pais, Patrick Steinfeld, a intenção é concentrar os esforços no processo criminal até que seja feita justiça por Celeste.",
+   "Na prática, a mudança afeta apenas a frente cível, que trata de eventual reparação financeira. A desistência foi feita sem prejuízo, o que significa que a família pode apresentar uma nova ação no futuro, inclusive para buscar indenização. Há relato de que a retirada vale também para outros réus, além do cantor.",
+   "O processo criminal segue sem alteração. D4vd, hoje com 21 anos, é acusado de homicídio em primeiro grau, declarou-se inocente e continua à espera de julgamento, ainda sem data marcada. Ele está preso desde abril, sem direito a fiança.",
+   "A acusação sustenta que Celeste morreu esfaqueada na casa do cantor, em Hollywood, em 23 de abril de 2025, logo depois de chegar de Uber. Segundo os promotores, ele a conheceu quando ela tinha 11 anos e iniciou o relacionamento sexual quando ela tinha 13 e ele, 18. Eles afirmam que o crime ocorreu porque ela ameaçou revelar a relação e prejudicar a carreira dele. Ainda de acordo com a promotoria, os dois discutiram por mensagens na noite anterior.",
+   "O relatório do Gabinete do Médico Legista do Condado de Los Angeles classificou a morte como homicídio, com ferimentos penetrantes na parte superior do corpo como causa. A divulgação do documento ficou bloqueada por meses.",
+   "A defesa rebate a tese da promotoria. Após o depoimento da última testemunha, na segunda-feira, os advogados argumentaram que as provas são insuficientes e que a acusação de homicídio deveria ser rejeitada. Segundo eles, as mensagens entre os dois não mostram ameaça nem histórico de violência. Os advogados dizem ainda que o cantor não tinha malícia homicida em relação à jovem.",
+   "Ficam em aberto, portanto, a decisão sobre o pedido da defesa, a data do julgamento e a eventual volta da família à esfera cível. O material disponível não informa como a Justiça responderá ao pedido de rejeição da acusação nem quando uma nova ação de indenização poderia ser apresentada."
+  ],
+  "tags": [
+   "D4vd",
+   "Celeste Rivas",
+   "Justiça dos EUA",
+   "ação penal"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Família de Celeste Rivas desiste de ação civil contra D4vd, réu em ação penal",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/familia-de-celeste-rivas-desiste-de-acao-civil-contra-d4vd-reu-em-acao-penal.shtml"
+   },
+   {
+    "nome": "g1",
+    "titulo": "Família de adolescente assassinada retira um dos processos contra cantor D4vd, acusado do crime",
+    "url": "https://g1.globo.com/pop-arte/noticia/2026/12/09/familia-de-adolescente-assassinada-retira-processo-contra-cantor-d4vd-acusado-do-crime.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://esexpresso.com.br/midia/edicao-fc37ceadc4-mxgiewq8.jpg",
+   "credito": "Frederic J. Brown/AFP",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T11:44:41+00:00"
+ },
+ {
   "id": "f52ecd302f",
   "slug": "industria-do-es-cresce-14-3-ate-outubro-e-lidera-alta-entre-18-locais-f52ecd",
   "editoria": "economia-es",
@@ -10492,7 +10943,12 @@
     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brenda-freitas-e-cristian-ribera-levam-premio-brasil-paralimpico-2026"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/7Mr8WkgW3yQO39FG941BqLvrtaA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/09/01/gabrielzinho_-_douglas_magno_-_cpb.jpg?itok=W27t64U5",
+   "credito": "© Douglas Magno/CPB / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-09T16:32:06+00:00",
   "_aviso": 69,
   "_aviso_em": "2026-12-09T16:36:43+00:00",
@@ -10526,7 +10982,12 @@
     "url": "https://www.camara.leg.br/noticias/1327695-comissao-aprova-prioridade-para-onibus-com-passageiros-na-pesagem-em-rodovias"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/qH-_PZrximcJMesgl8V4i9cxVRo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/br-060_1.jpg?itok=1NcJwrjo",
+   "credito": "© Valter Campanato/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-09T16:32:09+00:00",
   "_aviso": 70,
   "_aviso_em": "2026-12-09T16:36:44+00:00",
