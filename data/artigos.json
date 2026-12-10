@@ -1,5 +1,662 @@
 [
  {
+  "id": "9eb999fa67",
+  "slug": "senado-aprova-pacote-fiscal-com-taxacao-de-big-techs-e-bancos-texto-vo-9eb999",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Senado aprova pacote fiscal com taxação de big techs e bancos; texto volta à Câmara",
+  "linha_fina": "Mudanças feitas pelo relator no Senado fazem o projeto retornar aos deputados, que estimam arrecadar R$ 18 bilhões no próximo ano.",
+  "corpo": [
+   "O Senado Federal aprovou nesta quinta-feira (10) o projeto de lei que institui parte do novo pacote fiscal do governo federal. A proposta foi aprovada por 47 votos a favor e 25 contra, e prevê a tributação das grandes plataformas digitais, conhecidas como big techs, e o aumento da contribuição sobre o lucro dos bancos. Como o relator no Senado, Renan Filho (MDB-AL), alterou o mérito do texto, a matéria terá de voltar para nova análise da Câmara dos Deputados, que já havia aprovado a versão original na noite de quarta-feira (9). O governo espera arrecadar cerca de R$ 18 bilhões no próximo ano com a medida.",
+   "Pelo texto, será criada a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital), com alíquota geral de 5% sobre a receita bruta obtida no Brasil. A cobrança atingirá empresas com faturamento global acima de R$ 3 bilhões por ano. Segundo Renan Filho, a medida equipara o tratamento tributário das plataformas ao de outros setores produtivos e alcança grandes conglomerados, e não startups. Ficaram de fora receitas de publicidade em serviços de conteúdo digital licenciados, intermediação de atividades físicas e de bem-estar e serviços de segurança da informação e cibernética, quando essa for a atividade principal. Já nos marketplaces, a contribuição incide apenas sobre a remuneração da plataforma, sem considerar os valores repassados a vendedores ou prestadores.",
+   "O projeto também permite redução de até 75% na alíquota, que cairia para 1,25%, para empresas que empregam intensivamente mão de obra no país. Foi nesse ponto que o senador ampliou o benefício com base na essencialidade dos serviços prestados, independentemente da contratação de trabalhadores formais. O conceito de essencialidade ainda deverá ser definido em regulamentação do governo federal.",
+   "No setor financeiro, a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos passará de 20% para 25%, com possibilidade de usar créditos tributários de perdas com empréstimos não pagos para compensar tributos federais até 2040, respeitados limites anuais. O texto também prevê cobrança de 5% de Imposto de Renda sobre pessoas físicas em quatro títulos hoje isentos: Letra de Crédito Imobiliário (LCI), Certificado de Recebíveis Imobiliários (CRI), Letra de Crédito do Agronegócio (LCA) e Certificado de Recebíveis do Agronegócio (CRA). Papéis emitidos até a publicação da lei seguem isentos, inclusive no mercado secundário. A medida, que antes seria feita por decreto, passará a ter força de lei com a sanção.",
+   "O projeto também altera o repasse ao Sistema S. A remuneração retida pela Receita Federal pelos serviços de arrecadação das contribuições de oito entidades, como Senai, Senar e Sesc, dobrou de 3,5% para 7%, sem aumento do tributo pago pelas empresas. Senadores tentaram excluir a mudança; o senador Izalci Lucas (PL-DF) calcula perdas de cerca de R$ 3,5 bilhões para essas entidades.",
+   "O texto ainda incorporou a Medida Provisória 1.399/2026, que define alíquotas do Imposto Seletivo sobre bens e serviços prejudiciais à saúde ou ao meio ambiente a partir de 2 de fevereiro de 2027. Um dispositivo incluído na Câmara para permitir a comercialização de cigarros eletrônicos foi retirado em votação simbólica, após pressão de bancadas da base e da oposição.",
+   "Mais cedo, o Senado também aprovou em dois turnos uma proposta de emenda constitucional (PEC) do mesmo pacote de ajuste fiscal. Com economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030, a PEC prevê cortes em emendas parlamentares e nos fundos Partidário e Eleitoral, além de limite para o crescimento dos gastos públicos quando a dívida estiver em alta. A PEC também seguirá para análise da Câmara."
+  ],
+  "tags": [
+   "pacote fiscal",
+   "big techs",
+   "Senado",
+   "Cide-Digital"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/sGFCjXYpwoM2PAkp1vLFbQWjPs0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/55699894352_174922551c_o.jpg?itok=oFOHYfGg",
+   "credito": "© Geraldo Magela/Agência Senado / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T20:43:21+00:00"
+ },
+ {
+  "id": "85d0200564",
+  "slug": "comissao-da-camara-aprova-fim-de-contribuicao-de-0-2-sobre-folha-desti-85d020",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara aprova fim de contribuição de 0,2% sobre folha destinada ao Incra",
+  "linha_fina": "Projeto de lei de autoria de Kim Kataguiri ainda precisa passar por outras comissões e pelo Senado para virar lei.",
+  "corpo": [
+   "A Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara dos Deputados aprovou o Projeto de Lei 596/26, que extingue a contribuição social destinada ao Instituto Nacional de Colonização e Reforma Agrária (Incra). A proposta é de autoria do deputado Kim Kataguiri (Missão-SP).",
+   "Hoje, a contribuição incide sobre a folha de salários das empresas, com alíquota de 0,2%. O projeto revoga os dispositivos legais que instituem e regulamentam o tributo.",
+   "O relator da matéria, deputado Rodrigo da Zaeli (PL-MT), apresentou parecer favorável. Segundo ele, a redução de encargos sobre a folha de pagamento tem relevância direta para o setor agropecuário, sobretudo em cadeias produtivas que empregam muita mão de obra, como a agricultura familiar, a agroindústria e as atividades de processamento primário. Para o parlamentar, a medida pode baratear a contratação formal e ampliar a competitividade do produtor rural brasileiro.",
+   "Pelo texto, a extinção não atinge a cobrança de créditos já constituídos até a data de entrada em vigor da nova lei. Os efeitos passariam a valer a partir do primeiro dia do exercício financeiro seguinte ao da publicação da norma.",
+   "O projeto tramita em caráter conclusivo e ainda será analisado pelas comissões de Finanças e Tributação e de Constituição e Justiça e de Cidadania. Para se tornar lei, precisa também ser aprovado pelo Senado Federal."
+  ],
+  "tags": [
+   "Incra",
+   "contribuição social",
+   "folha de salários",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova fim de contribuição social de 0,2% das empresas destinada ao Incra",
+    "url": "https://www.camara.leg.br/noticias/1328279-comissao-aprova-fim-de-contribuicao-social-de-02-das-empresas-destinada-ao-incra"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261104154020996-768x473.jpg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T20:43:24+00:00"
+ },
+ {
+  "id": "7a95ea7b36",
+  "slug": "calderano-vira-sobre-o-chines-zhou-qihao-e-avanca-as-quartas-do-wtt-fi-7a95ea",
+  "editoria": "esportes",
+  "modo": "oficial",
+  "titulo": "Calderano vira sobre o chinês Zhou Qihao e avança às quartas do WTT Finals",
+  "linha_fina": "Mesatenista carioca, número 7 do mundo, perdeu os dois primeiros sets e venceu por 4 a 2 em Hong Kong.",
+  "corpo": [
+   "O brasileiro Hugo Calderano conquistou uma virada diante do chinês Zhou Qihao e garantiu vaga nas quartas de final do simples masculino do WTT Finals, torneio que reúne os 16 melhores mesatenistas da temporada 2026. A partida terminou com placar de 4 sets a 2 para o carioca.",
+   "Atual número 7 do ranking mundial, Calderano começou em desvantagem, ao perder os dois primeiros sets e parte do terceiro para o asiático, que ocupa a 13ª posição. Mesmo assim, reagiu no momento certo e virou o confronto, com parciais de 9/11, 7/11, 12/10, 11/5, 11/9 e 11/9.",
+   "A competição segue até domingo (13), em Hong Kong, e pode ser acompanhada ao vivo no site da Federação Internacional de Tênis de Mesa (World Table Tennis). O adversário de Calderano nas quartas será definido em confronto desta sexta-feira (11) entre o líder do ranking, o japonês Sora Matsushima, e o esloveno Darko Jorgic, 15º colocado, marcado para as 7h40, no horário de Brasília.",
+   "Na mesma madrugada, Calderano e a parceira Bruna Takahashi disputam vaga na final das duplas mistas. Na estreia, na quarta-feira (9), a dupla superou os atuais campeões do torneio e líderes do ranking, os sul-coreanos Lim Jonghoon e Shin Yubin, por 3 sets a 1. Caso avancem, os brasileiros enfrentam nas semifinais os chineses Wang Chuqin e Sun Yingsha, campeões olímpicos e sétimos colocados no ranking.",
+   "Esta é a sexta participação seguida de Calderano no WTT Finals, competição criada em 2021. Seu melhor resultado no torneio foi a medalha de bronze conquistada em 2023."
+  ],
+  "tags": [
+   "Hugo Calderano",
+   "tênis de mesa",
+   "WTT Finals",
+   "Hong Kong"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Calderano vence chinês de virada e avança as quartas do WTT Finals",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-vence-chines-de-virada-e-avanca-quartas-do-wtt-finals"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/lrdqiwCrgYUAU2XLMKHcLy7tqwc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/hugo_calderano_wtt_finals_2026.jpg?itok=5VuSpPPB",
+   "credito": "© Divulgação/WTT / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T20:43:28+00:00"
+ },
+ {
+  "id": "9dd3b8306c",
+  "slug": "defensores-dos-animais-pedem-garantia-de-verba-federal-para-protecao-d-9dd3b8",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Defensores dos animais pedem garantia de verba federal para proteção de cães e gatos",
+  "linha_fina": "Em audiência na Comissão Mista de Orçamento, especialistas discutiram formas de financiar o ProPatinhas no Orçamento de 2027.",
+  "corpo": [
+   "Defensores dos direitos dos animais debateram, em audiência pública da Comissão Mista de Orçamento do Congresso Nacional, caminhos para assegurar recursos federais às políticas de proteção de cães e gatos. Entre as propostas discutidas está a inclusão dessas despesas na área da saúde, considerada uma das áreas com maior proteção orçamentária.",
+   "A ex-diretora do Departamento de Proteção, Defesa e Direitos Animais do Ministério do Meio Ambiente, Vanessa Negrini, afirmou que o manejo populacional dos animais pode ajudar a prevenir doenças como a leishmaniose e a esporotricose. Ela sugeriu que os recursos sejam custeados pelo Fundo Social do Pré-Sal, que prevê verbas extras para a saúde até 2030. Segundo ela, a proteção animal esteve entre as políticas mais votadas pela população durante a elaboração do Plano Plurianual 2024-2027.",
+   "A deputada Professora Luciene Cavalcante (Psol-SP), autora do requerimento para a audiência, disse que o objetivo é garantir mais recursos no Orçamento de 2027. Para ela, a relação da sociedade com os animais mudou e o orçamento precisa acompanhar essa mudança, inclusive em políticas de saúde, segurança pública e educação.",
+   "Já Cláudia Lins, da Confederação Nacional dos Municípios, lembrou que os recursos atualmente estão no Ministério do Meio Ambiente, pasta que pode sofrer cortes. Ela ponderou que a inclusão dessas despesas na saúde é difícil e só seria possível em casos excepcionais, como ocorrências de zoonoses. Segundo ela, recursos da saúde podem ser usados para tratamento, mas não para prevenção.",
+   "Dados apresentados na audiência indicam que mais de 2.600 ONGs atuam em resgate, castração e cuidados com animais, mas mais de 70% delas não conseguem firmar convênios com governos. Estima-se haver mais de 168 milhões de animais domésticos no país, além de cerca de 5 milhões de cães e gatos em situação de rua.",
+   "O ProPatinhas apoia estados e municípios em ações de proteção, identificação e controle populacional ético de cães e gatos, enquanto o SinPatinhas é a ferramenta pública de registro desses animais em todo o território nacional. De acordo com Vanessa Negrini, desde 2023 foram gastos R$ 236 milhões com microchipagem e registro, além de 675 mil castrações realizadas. A meta é alcançar 1,4 milhão de castrações por ano, o que demandaria cerca de R$ 400 milhões."
+  ],
+  "tags": [
+   "ProPatinhas",
+   "proteção animal",
+   "orçamento federal",
+   "castração"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Defensores dos animais querem garantir recursos federais para políticas de proteção de cães e gatos",
+    "url": "https://www.camara.leg.br/noticias/1328395-defensores-dos-animais-querem-garantir-recursos-federais-para-politicas-de-protecao-de-caes-e-gatos"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/55662380143-34666d8aa6-b-768x512.jpg",
+   "credito": "Saulo Cruz/Agência Senado / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T20:43:33+00:00"
+ },
+ {
+  "id": "ac873b2024",
+  "slug": "pec-do-novo-ajuste-fiscal-chega-a-camara-apos-aprovacao-no-senado-ac873b",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "PEC do novo ajuste fiscal chega à Câmara após aprovação no Senado",
+  "linha_fina": "Proposta prevê limite para gastos e cortes em custeio, emendas e incentivos fiscais quando a dívida pública sobe em relação ao PIB.",
+  "corpo": [
+   "A Proposta de Emenda à Constituição 26/2026, que integra o novo pacote de ajuste fiscal do governo federal, chegou à Câmara dos Deputados depois de ser aprovada pelo Senado nesta quinta-feira (10). O texto estabelece medidas de contenção de despesas acionadas quando a dívida pública cresce em relação ao Produto Interno Bruto (PIB). Na Câmara, a proposta foi apensada à PEC 287/2016, de autoria do Poder Executivo, e já consta na pauta do Plenário para a própria quinta-feira.",
+   "Segundo o governo, as novas medidas devem render economia de cerca de R$ 78 bilhões por ano. A esse montante somam-se R$ 56 bilhões previstos para 2027 com o primeiro conjunto de ajustes, aprovado pelo Senado em novembro e sancionado como Lei Complementar 239/2026. Considerando também as medidas de aumento de arrecadação previstas em projeto já aprovado pela Câmara, a equipe econômica calcula impacto fiscal superior a R$ 640 bilhões entre 2027 e 2030.",
+   "Pelas regras propostas, se o Banco Central constatar alta da dívida pública em relação ao PIB no ano anterior à elaboração do Orçamento, o crescimento real das despesas primárias do Executivo federal ficará limitado a menos de 1,8% ao ano. Nesse cenário, os gastos que não são pagamento de dívida poderão crescer acima da inflação, mas abaixo desse patamar. Também serão aplicados cortes de 30% nas despesas de custeio administrativo e no Fundo Eleitoral, de 20% nos incentivos fiscais e de 10% nas emendas parlamentares, com algumas exceções. A proposta ainda proíbe, até 2030, a criação de novas vinculações de receitas ou pisos de despesas.",
+   "O texto também altera regras sobre precatórios, valores devidos pelo poder público por decisões judiciais. Passará a haver verificação desses créditos antes da inclusão no Orçamento, e os casos de alto valor deverão passar por tentativa de negociação de desconto em câmara de conciliação. Quando o credor for estado ou município com dívida vencida com a União, o precatório será usado para abater essa dívida. Segundo o Conselho Nacional de Justiça, em 2026 foram expedidos 133 mil títulos, somando R$ 83 bilhões, em um estoque de cerca de 1,2 milhão de precatórios pendentes.",
+   "Outros pontos incluem a criação de uma contribuição sobre grandes empresas de serviços digitais, independentemente da evolução da dívida, a instituição de um programa permanente contra fraudes em benefícios sociais e a destinação de ao menos 8% dos recursos do Fundeb a matrículas em tempo integral a partir de 2027. Também está prevista a criação do Conselho Federal de Governança Fiscal, com participação dos chefes dos três Poderes, de ministros da área econômica e de representantes do sistema de justiça e da Defensoria Pública.",
+   "O relator, senador Camilo Santana, fez mudanças no texto após negociações com parlamentares. A pedido do senador Rogério Marinho, foi excluída a possibilidade de a União vender parte dos direitos sobre lucros do petróleo para um fundo de investimentos. A pedido do presidente do Senado, Davi Alcolumbre, foi incluída a retomada do financiamento de campanhas eleitorais por empresas, limitado a 30% do Fundo Especial de Financiamento de Campanha de 2026, corrigido pela inflação. Também foram retiradas do texto as alterações sobre a escala de trabalho 5x2 e a obrigação de usar parte da economia para equilibrar as contas. Para evitar um vácuo em janeiro de 2027, foi mantida a cobrança do IPI até a entrada em vigor do Imposto Seletivo, previsto para fevereiro.",
+   "Atualmente, a dívida bruta do governo geral corresponde a 83,7% do PIB, segundo dados do Banco Central. O maior patamar dos últimos dez anos foi de 87,66%, em 2020, durante a pandemia de covid-19. A PEC é um substitutivo ao texto original do senador Jaques Wagner."
+  ],
+  "tags": [
+   "ajuste fiscal",
+   "PEC",
+   "Câmara dos Deputados",
+   "dívida pública"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Chega à Câmara a proposta de emenda constitucional do novo ajuste fiscal",
+    "url": "https://www.camara.leg.br/noticias/1328430-chega-a-camara-a-proposta-de-emenda-constitucional-do-novo-ajuste-fiscal"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261209185704762-1-768x473.jpg",
+   "credito": "Thiago Cristino / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T20:43:41+00:00"
+ },
+ {
+  "id": "997bb4f27a",
+  "slug": "caminhos-da-reportagem-da-tv-brasil-vence-1o-premio-cofen-de-jornalism-997bb4",
+  "editoria": "ciencia-saude",
+  "modo": "oficial",
+  "titulo": "Caminhos da Reportagem, da TV Brasil, vence 1º Prêmio Cofen de Jornalismo",
+  "linha_fina": "Episódio sobre a pandemia de covid-19 foi premiado na categoria Televisão do Eixo I, em edição inaugural do prêmio do Conselho Federal de Enfermagem.",
+  "corpo": [
+   "O programa Caminhos da Reportagem, exibido pela TV Brasil, foi o vencedor na categoria Televisão do Eixo I – Jornalismo Profissional do 1º Prêmio Cofen de Jornalismo. A premiação foi conquistada pelo episódio \"Covid-19: entre ausências e memórias\".",
+   "O prêmio é promovido pelo Conselho Federal de Enfermagem (Cofen) e foi criado para valorizar reportagens que reconhecem o papel da enfermagem no país. Esta foi a primeira edição da iniciativa.",
+   "O episódio revisita a pandemia de covid-19, iniciada há cinco anos. A reportagem percorre desde a chegada do vírus e as primeiras mortes até o colapso do sistema de saúde, período marcado pela falta de equipamentos, pela crise de oxigênio em Manaus e pela sobrecarga de profissionais de saúde e de trabalhadores responsáveis pelos sepultamentos.",
+   "Com relatos de familiares de vítimas, de trabalhadores da linha de frente e de especialistas, a produção também destaca o avanço científico representado pela produção nacional da vacina pela Fiocruz. Em contraponto, aponta os efeitos duradouros da desinformação, que até hoje afeta a adesão vacinal entre crianças e idosos.",
+   "A equipe de São Paulo responsável pelo episódio é formada por Ana Graziela Aguiar, na reportagem, produção e edição, e Acácio Barros, na produção. JM Barboza atuou na reportagem cinematográfica, com apoio técnico de Eduardo Domingues, João Batista de Lima, Jone Ferreira e Rafael Carvalho, e colaboração de Caio Araújo. A edição e finalização de imagens ficou a cargo de Rodrigo Botosso, a pesquisa de acervo de Fábio Albuquerque e as artes de Aleixo Leite, Caroline Ramos e Wagner Maia."
+  ],
+  "tags": [
+   "Caminhos da Reportagem",
+   "Prêmio Cofen",
+   "covid-19",
+   "enfermagem"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Caminhos da Reportagem vence 1º Prêmio Cofen de Jornalismo",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/caminhos-da-reportagem-vence-1o-premio-cofen-de-jornalismo"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/z1OaAc8zLkrHbjc3_dPOwH2O6wU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img_6988-1_-_cofen.jpg?itok=IpNzwp1g",
+   "credito": "© Cofen/Divulgação / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T20:43:44+00:00"
+ },
+ {
+  "id": "e41f6ba294",
+  "slug": "govinho-reune-no-gov-br-servicos-de-saude-educacao-e-assistencia-para-e41f6b",
+  "editoria": "ciencia-saude",
+  "modo": "oficial",
+  "titulo": "Govinho reúne no Gov.br serviços de saúde, educação e assistência para crianças de até 6 anos",
+  "linha_fina": "Plataforma permite que pais e responsáveis acessem calendário vacinal, caderneta digital e notificações sem criar conta para a criança.",
+  "corpo": [
+   "Pais e responsáveis por crianças de até 6 anos já podem acessar o Govinho, ambiente digital que concentra informações sobre saúde, educação, assistência social e proteção social voltadas à primeira infância. Segundo o governo federal, a proposta é facilitar o acesso desses serviços públicos pelos adultos responsáveis, sem a necessidade de abrir contas em nome das crianças na plataforma.",
+   "O Govinho pode ser utilizado pela versão web do Gov.br, no endereço gov.br/govinho, ou pelo aplicativo Gov.br. No aplicativo, a ferramenta fica na mesma área em que o usuário assina documentos, baixa certidões e consulta a agenda de serviços públicos.",
+   "Na área da saúde, o serviço disponibiliza o calendário vacinal definido pelo Ministério da Saúde para cada faixa etária. Também é possível consultar a caderneta digital da criança, que reúne as vacinas já aplicadas e outras informações sobre saúde na infância.",
+   "Além disso, mães, pais e responsáveis passam a receber, na própria conta Gov.br, notificações personalizadas sobre as crianças vinculadas a eles. Entre os avisos citados estão vacinas pendentes, posição na fila de creche e empresas abertas em nome de crianças. No aplicativo, também é possível acessar a Carteira de Identidade Nacional (CIN) das crianças."
+  ],
+  "tags": [
+   "Govinho",
+   "Gov.br",
+   "primeira infância",
+   "vacinação"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Portal Govinho reúne informações sobre crianças de até 6 anos",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/portal-govinho-reune-informacoes-sobre-criancas-de-ate-6-anos"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/fT84aoxT3SFjKigEBFtX2dv3MgU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/15/15042025-pzzb3087_0.jpg?itok=SEwmvYA_",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T20:43:48+00:00"
+ },
+ {
+  "id": "51b6b3df68",
+  "slug": "reserva-de-tendas-para-o-reveillon-2027-em-camburi-abre-na-proxima-ter-51b6b3",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Reserva de tendas para o Réveillon 2027 em Camburi abre na próxima terça-feira",
+  "linha_fina": "Cadastro online vai até sexta-feira, com 530 áreas de 25 m² disponíveis na orla de Vitória.",
+  "corpo": [
+   "As reservas de espaços para tendas particulares na orla da Praia de Camburi, em Vitória, para o Réveillon 2027 começam na próxima terça-feira (15). Quem pretende acompanhar a virada de ano na areia, com família e amigos, precisará garantir o local antes do fechamento das inscrições.",
+   "A regulamentação foi publicada pela Prefeitura de Vitória no Diário Oficial, por meio da Secretaria de Desenvolvimento da Cidade e Habitação (Sedec). Ao todo, são 530 áreas destinadas à instalação de tendas, cada uma com 25 metros quadrados.",
+   "O cadastro será feito somente pela internet, na página Reserva Online, a partir das 0h01 de terça-feira (15) e até as 18h de sexta-feira (18). Caso mais de uma pessoa dispute o mesmo espaço, a prioridade será definida pela ordem de inscrição.",
+   "De acordo com a portaria, as tendas poderão ser montadas apenas no dia 31 de dezembro, das 8h às 16h. A desmontagem deverá ser concluída até as 18h de 1º de janeiro de 2027. Os custos de aluguel, montagem e desmontagem ficam sob responsabilidade de quem fizer a reserva.",
+   "Entre as regras estabelecidas, cada pessoa pode reservar apenas uma área, sendo permitido juntar no máximo duas. Também é proibido demarcar o espaço na areia com cordas, fitas, cercas ou materiais semelhantes. Cada tenda precisará ter um recipiente adequado para o lixo produzido.",
+   "O uso das tendas para venda ou qualquer atividade comercial não é permitido, sob pena das sanções previstas em lei. O responsável deve manter a autorização no local, em formato digital ou impresso, já que a fiscalização municipal poderá solicitá-la."
+  ],
+  "tags": [
+   "Réveillon 2027",
+   "Praia de Camburi",
+   "Vitória",
+   "reserva de tendas"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Réveillon 2027: reservas de espaço para tendas em Camburi abrem na próxima terça (15)",
+    "url": "https://www.vitoria.es.gov.br/noticia/reveillon-2027-reservas-de-espaco-para-tendas-em-camburi-abrem-na-proxima-terca-15-57939"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/01/02/135491/normal@2x.jpg",
+   "credito": "Jansen Lube / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-10T20:43:52+00:00"
+ },
+ {
+  "id": "fbc6e44ac8",
+  "slug": "eisenkot-recebe-voto-de-confianca-e-deve-substituir-netanyahu-em-israe-fbc6e4",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Eisenkot recebe voto de confiança e deve substituir Netanyahu em Israel",
+  "linha_fina": "Parlamento aprovou coalizão liderada pelo ex-chefe militar, que terá a tarefa de formar novo governo no país.",
+  "corpo": [
+   "O Parlamento de Israel aprovou um voto de confiança que permite ao ex-líder militar Gadi Eisenkot formar um novo governo. Com a decisão, o atual primeiro-ministro, Benjamin Netanyahu, deixará o poder.",
+   "Eisenkot, que lidera o partido de centro Yashar, obteve 58 dos 120 votos do Knesset, enquanto 50 parlamentares votaram contra e 11 se abstiveram. As eleições realizadas em outubro não deram maioria a nenhum dos dois líderes. Pela legislação israelense, o presidente escolheu Eisenkot para tentar compor o governo, tarefa que ele vinha costurando nas últimas semanas.",
+   "Antes da votação, os dois discursaram em meio a gritos, e parlamentares chegaram a ser retirados do plenário. Netanyahu, que governou o país por 19 anos em três períodos, acusou os deputados do Yashar de desonestidade e afirmou que a coalizão está sob influência de grupos que, segundo ele, não reconhecem Israel como Estado judeu. Eisenkot, por sua vez, disse que seu governo buscará acalmar os ânimos e iniciar um processo de recuperação do país.",
+   "Entre as promessas, o novo primeiro-ministro afirmou que determinará uma investigação sobre os ataques do Hamas de 7 de outubro de 2023. Ele também declarou que pretende se aproximar dos cidadãos árabes israelenses e trabalhar para ampliar sua participação na sociedade.",
+   "Novato na política, Eisenkot ingressou formalmente no meio em 2022, deixou a legenda Unidade Nacional e fundou o Yashar no ano passado. Sua candidatura foi impulsionada pela morte do filho caçula, Gal, em dezembro de 2023, durante uma missão em Gaza. Ele se opõe à solução de dois Estados e defende que o Hamas seja excluído de qualquer plano futuro para o território, além de propor redefinir a relação de Israel com a Autoridade Palestina."
+  ],
+  "tags": [
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu",
+   "Israel",
+   "Knesset"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Gadi Eisenkot consolida apoio no Parlamento de Israel e substituirá Netanyahu como primeiro-ministro",
+    "url": "https://www.agazeta.com.br/mundo/gadi-eisenkot-consolida-apoio-no-parlamento-de-israel-e-substituira-netanyahu-como-primeiro-ministro-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/zOFV2Qrq_8dVO3A6ZR0drULDL9U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/20/frame_video_tpi.jpg?itok=gL6zqKpt",
+   "credito": "© Frame TPI/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T20:43:56+00:00"
+ },
+ {
+  "id": "5dbf7c36cc",
+  "slug": "presentes-de-beleza-para-amigo-secreto-tem-opcoes-de-r-30-a-r-400-5dbf7c",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Presentes de beleza para amigo secreto têm opções de R$ 30 a R$ 400",
+  "linha_fina": "Hidratantes, maquiagens, produtos capilares e kits de skincare aparecem em quatro faixas de preço para as trocas de fim de ano.",
+  "corpo": [
+   "Com a chegada das festas de fim de ano, as confraternizações e as trocas de presentes ganham espaço nas agendas. Em amigos secretos, a escolha precisa combinar com o estilo da pessoa sorteada e respeitar o valor combinado. Para quem gosta de beleza, há alternativas que vão além dos perfumes tradicionais, como hidratantes, maquiagens, produtos para cabelo e itens de skincare.",
+   "Uma seleção de sugestões foi organizada em quatro faixas de preço: até R$ 100, até R$ 200, até R$ 300 e até R$ 400. Na faixa mais baixa, aparecem a Loção Desodorante Hidratante Kakadu Care, da Australian Gold, vendida a R$ 74,99; o Carmed Body Splash Brilho Tropical, a R$ 79,90; o Hidratante Desodorante Corporal Pudim, da L'Occitane au Brésil, a R$ 99,99; e o Duo Body Sprays da Eudora, a R$ 95,98, com duas fragrâncias de 100 ml. Também há o Kit Presenteável Gigi, da Avatim, a R$ 98, e a Secret Boom Box Metallic Edition, da MBOOM, a R$ 89,90.",
+   "Na faixa de até R$ 200, aparecem kits e produtos multifuncionais, como o Stick Tudo, a R$ 169, que pode ser usado nas bochechas, nos olhos e nos lábios, e a Lembrança Karité Confort, da L'Occitane, a R$ 139. Para cuidados com os cabelos, a Eudora indica o Kit Siàge Nutri Rosé, a R$ 122,90. Já o Kit Bio-Oil, a R$ 165, reúne loção hidratante e óleo corporal voltados a peles secas.",
+   "Nas faixas mais altas, o Sérum Vitamin C Boosting 63%, da Dr. Althea, sai por R$ 220 e é vendido nas lojas da Drogaria Discover e da Drogaria Iguatemi. A linha Latte Blends Collection, da In The Box, tem cinco fragrâncias a R$ 259 cada. Na faixa de até R$ 400, estão o Kit Presenteável TRUSS, a R$ 379,99, e a Manteiga Corporal Moroccanoil de 200 ml, a R$ 324. Os preços citados são os sugeridos nas descrições dos produtos."
+  ],
+  "tags": [
+   "amigo secreto",
+   "presentes de beleza",
+   "skincare",
+   "fim de ano"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "De maquiagem a kits capilares: veja presentes de beleza para amigo secreto a partir de R$ 30",
+    "url": "https://www.folhavitoria.com.br/beleza/de-maquiagem-a-kits-capilares-veja-presentes-de-beleza-para-amigo-secreto-a-partir-de-r-30/"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T20:44:01+00:00"
+ },
+ {
+  "id": "2aa815068a",
+  "slug": "especialistas-alertam-para-aumento-de-ataques-hackers-impulsionados-po-2aa815",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Especialistas alertam para aumento de ataques hackers impulsionados por IA e possíveis interrupções em serviços do dia a dia",
+  "linha_fina": "Segundo pesquisadores em cibersegurança, a tendência é de mais falhas de grande escala, e cidadãos são orientados a se preparar com medidas básicas de proteção.",
+  "corpo": [
+   "Especialistas em cibersegurança afirmam que a preocupação com uma onda de ataques digitais impulsionados por inteligência artificial é real, embora o cenário de paralisação permanente da vida moderna, frequentemente citado como \"apocalipse hacker\", não deva se concretizar na forma mais extrema. A avaliação foi feita por pesquisadores ouvidos pela reportagem da BBC News Brasil.",
+   "Entre os episódios recentes citados estão a interrupção do Microsoft Outlook, a suposta desativação de refrigeradores em redes nacionais de supermercados e a queda do portal de benefícios online do Reino Unido, possivelmente associada a um ataque com uso de IA. Também foi mencionado o roubo de cerca de US$ 3,6 bilhões em criptomoedas atribuído à Coreia do Norte, em uma invasão que durou cerca de 20 minutos. Segundo o material, os sistemas de seguro-desemprego de pelo menos 17 estados americanos foram alvo de ataques com IA na mesma semana.",
+   "Dmitri Alperovitch, presidente do Silverado Policy Accelerator, prevê que a situação deve piorar rapidamente, possivelmente em semanas ou meses, mas avalia que os sistemas sairão mais seguros ao fim do processo. Jason Healey, ex-autoridade de cibersegurança da Casa Branca, atribui parte das falhas à pressa das empresas em lançar atualizações sem testes adequados e ao acúmulo de pendências que retarda a recuperação.",
+   "Como medidas de preparo, especialistas recomendam manter algum dinheiro em espécie e reserva básica de alimentos em casa, guardar cópias impressas de documentos importantes, ativar atualizações automáticas e backups, usar um gerenciador de senhas e autenticação de dois fatores por aplicativo, além de combinar com familiares meios alternativos de comunicação caso os canais habituais falhem."
+  ],
+  "tags": [
+   "cibersegurança",
+   "inteligência artificial",
+   "ataques hackers",
+   "segurança digital"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
+    "url": "https://www.agazeta.com.br/mundo/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://procon.es.gov.br/media/Materias/Mat%C3%A9rias%20-%20mais%20usadas/closeup-woman-using-computer-credit-card-online-banking-evening-home.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=OkZhar%2BFcjIVAypbYaoxBR4WVv8x9wn2T47EkqgAmLw%3D",
+   "credito": "procon.es.gov.br",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T20:44:05+00:00"
+ },
+ {
+  "id": "dc1f424eaa",
+  "slug": "marinha-simula-invasao-e-resgate-de-refens-em-exercicio-no-litoral-cap-dc1f42",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Marinha simula invasão e resgate de reféns em exercício no litoral capixaba",
+  "linha_fina": "Operação Trindade/Dragão 2026 mobilizou cerca de 2.760 militares, incluindo 124 estrangeiros de 13 países, entre 3 e 9 de dezembro.",
+  "corpo": [
+   "A Marinha do Brasil realizou, entre os dias 3 e 9 de dezembro, um exercício militar no litoral sul do Espírito Santo que simulou a invasão de uma área, o desembarque de tropas e blindados, a conquista de instalações estratégicas e o resgate de pessoas mantidas como reféns. As atividades anfíbias e terrestres aconteceram na região de Itaoca, em Itapemirim.",
+   "O treinamento integrou a Operação Trindade/Dragão 2026, cujo objetivo central foi preparar as Forças Armadas para defender a Ilha da Trindade, território brasileiro no Oceano Atlântico. Segundo a Marinha, o cenário simulava situações que poderiam exigir resposta militar para proteger ilhas oceânicas e os interesses nacionais. Entre as metas previstas estavam a conquista de um aeroporto e de outras instalações consideradas estratégicas.",
+   "O ponto central da operação foi o chamado Dia D, em 7 de dezembro, quando militares e equipamentos deixaram os navios e chegaram à região de Itaoca. Veículos anfíbios saíram do navio de desembarque de carros de combate Almirante Saboia, enquanto tropas foram transportadas por helicópteros a partir do navio-aeródromo multipropósito Atlântico. As ações terrestres prosseguiram até o dia 9, com uso também de embarcações de desembarque, viaturas blindadas, aeronaves, atividades com paraquedistas e técnicas de infiltração.",
+   "Participaram cerca de 2.760 militares, dos quais mais de 1.300 eram fuzileiros navais brasileiros. Também tomaram parte 124 militares estrangeiros de 13 países: Chile, Bélgica, Espanha, Estados Unidos, Turquia, Polônia, Guatemala, Camarões, França, Argentina, Emirados Árabes Unidos e Bolívia. A estrutura incluiu os navios Atlântico, Almirante Saboia e as fragatas Independência e Defensora, além do submarino Riachuelo.",
+   "De acordo com a Marinha, a presença de militares de outros países permitiu o intercâmbio de experiências e o treinamento conjunto em ambiente multinacional. A força também informou que o exercício serviu para testar procedimentos e fortalecer a prontidão operacional da Esquadra e da Força de Fuzileiros da Esquadra. A Ilha da Trindade fica a cerca de 1.200 quilômetros da costa capixaba, e, embora as atividades terrestres tenham sido realizadas em Itapemirim, o cenário simulado tratava da defesa da ilha."
+  ],
+  "tags": [
+   "Marinha",
+   "Ilha da Trindade",
+   "Itapemirim",
+   "exercício militar"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Marinha simula invasão, resgate de reféns e defesa de ilha no ES; veja fotos",
+    "url": "https://www.folhavitoria.com.br/cotidiano/marinha-simula-invasao-resgate-de-refens-e-defesa-de-ilha-no-es-veja-fotos/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/O5O3TjYilLpay7S_5UIEAf33pf8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/30/toms2507.jpg?itok=n_hLXR8U",
+   "credito": "© Tomaz Silva/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T20:44:10+00:00"
+ },
+ {
+  "id": "cfdb7afd5d",
+  "slug": "retorno-da-rodovia-do-contorno-sera-interditado-a-partir-deste-sabado-cfdb7a",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Retorno da Rodovia do Contorno será interditado a partir deste sábado em Cariacica",
+  "linha_fina": "Bloqueio no km 287,4 da BR 101, em Nova Rosa da Penha, é necessário para o início das obras de um viaduto com entrega prevista para agosto de 2027.",
+  "corpo": [
+   "Um retorno da Rodovia do Contorno (BR 101), na altura da passarela de Nova Rosa da Penha, em Cariacica, será interditado a partir deste sábado (12). A informação foi divulgada pela concessionária Ecovias Capixaba.",
+   "Segundo a empresa, o trecho fica no km 287,4, no sentido sul da rodovia. O bloqueio atingirá somente os motoristas que pretendem retornar em direção à Serra. A interdição é necessária para o início das obras de construção de um viaduto na região, cuja entrega está prevista para agosto de 2027.",
+   "Com a mudança, quem precisar fazer o retorno em direção à Serra deverá seguir até o km 288,8, no sentido sul, e realizar a manobra na altura da empresa Consigaz. De acordo com a Ecovias Capixaba, o local será sinalizado. A concessionária orienta os motoristas a redobrarem a atenção e a planejarem seus deslocamentos por causa da alteração no trânsito.",
+   "Além da estrutura prevista para Nova Rosa da Penha, outro viaduto será construído no km 284,7 da Rodovia do Contorno, também em Cariacica, com previsão de entrega igualmente em agosto de 2027. Segundo a concessionária, as intervenções têm como objetivo substituir os atuais retornos, aumentar a segurança viária e melhorar a fluidez do trânsito na região."
+  ],
+  "tags": [
+   "Rodovia do Contorno",
+   "Cariacica",
+   "Ecovias Capixaba",
+   "BR 101"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Retorno da Rodovia do Contorno será interditado a partir do fim de semana",
+    "url": "https://www.agazeta.com.br/es/transito/retorno-da-rodovia-do-contorno-sera-interditado-a-partir-do-fim-de-semana-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Noticias/IMG_7011.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Leonardo Duarte/Secom-ES / Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T20:44:12+00:00"
+ },
+ {
+  "id": "7eb2b426ac",
+  "slug": "barra-do-jucu-recebe-fincada-de-mastro-de-sao-benedito-neste-domingo-7eb2b4",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Barra do Jucu recebe Fincada de Mastro de São Benedito neste domingo",
+  "linha_fina": "Celebração com a Banda de Congo Raízes da Barra terá concentração às 15h e cortejo a partir das 17h, com entrada gratuita.",
+  "corpo": [
+   "A tradição do congo vai tomar conta das ruas da Barra do Jucu, em Vila Velha, neste domingo (13), com a realização da Fincada de Mastro de São Benedito. A programação conta com a participação da Banda de Congo Raízes da Barra e é aberta ao público, sem cobrança de ingresso.",
+   "A concentração começa às 15h, na Rua Reginaldo Leão, perto da entrada principal do Campo do Esporte Clube Barrense. A partir das 17h, os participantes seguem em cortejo pelas ruas do bairro até a Praia do Barrão, onde será erguido o mastro, na Avenida Anderssem Pereira Fidalgo. O encerramento está previsto para as 19h, no Centro da Barra.",
+   "A celebração é organizada pela Associação Cultural Banda de Congo Raízes da Barra do Jucu. Segundo a programação divulgada, o evento reúne música, dança e a participação da comunidade.",
+   "A fincada do mastro é uma tradição presente nas festas em homenagem a São Benedito e faz parte da religiosidade popular ligada ao congo capixaba. O ritual consiste em erguer um mastro, geralmente enfeitado, como forma de devoção e celebração ao santo. O congo capixaba, por sua vez, é uma expressão da cultura popular com raízes nas tradições afro-brasileiras, marcada pelo som dos tambores, das casacas e dos cantos, e está presente em diversas comunidades do Espírito Santo."
+  ],
+  "tags": [
+   "Barra do Jucu",
+   "São Benedito",
+   "congo capixaba",
+   "Vila Velha"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Barra do Jucu recebe Fincada de Mastro de São Benedito neste domingo (13)",
+    "url": "https://www.agazeta.com.br/hz/cultura/barra-do-jucu-recebe-fincada-de-mastro-de-sao-benedito-neste-domingo-13-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/01/05/144355/normal@2x.jpg",
+   "credito": "Marcos Salles / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-10T20:44:15+00:00"
+ },
+ {
+  "id": "53e15b1781",
+  "slug": "rogerio-flausino-explica-cancelamento-de-show-do-jota-quest-em-casamen-53e15b",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Rogério Flausino explica cancelamento de show do Jota Quest em casamento de Viih Tube",
+  "linha_fina": "Vocalista da banda cita um 'incômodo' com a influenciadora e diz que o outro lado 'não compreendeu' a decisão.",
+  "corpo": [
+   "O vocalista do Jota Quest, Rogério Flausino, falou sobre o cancelamento da apresentação da banda no casamento dos influenciadores Viih Tube e Eliezer. Em entrevista ao programa g1 Ouviu, ele afirmou que a decisão foi tomada após um \"incômodo\" relacionado à influenciadora, sem detalhar qual seria exatamente o problema.",
+   "Segundo Flausino, a banda possui um compliance interno e um episódio ocorrido pouco antes da cerimônia gerou desconforto entre os integrantes. Ele disse que a equipe tentou conduzir a situação da melhor forma possível, mas que a outra parte não compreendeu a posição do grupo.",
+   "O caso ganhou repercussão semanas antes do evento, quando Viih Tube foi criticada por promover um reality show com funcionários de sua equipe, em que eles precisavam realizar desafios como procurar moedas em vasos sanitários. Pouco depois, a influenciadora afirmou em vídeo que uma banda \"muito cara e famosa\" havia cancelado a apresentação, sem citar o nome. Segundo a reportagem do g1 à época, tratava-se do Jota Quest, informação que a banda confirmou indiretamente na entrevista.",
+   "Ao relatar o episódio, Viih Tube disse que inicialmente a equipe da banda alegou atraso no pagamento, versão que negou. Ela afirmou ter recebido depois, por telefone, a informação de que o motivo seria o fato de estar \"cancelada\", e disse ter gravado a ligação. A influenciadora não apresentou documentos sobre as condições do contrato nem divulgou o áudio mencionado.",
+   "Após a repercussão, seguidores da influenciadora passaram a publicar críticas ao Jota Quest nas redes sociais da banda. No lugar do grupo, o casamento contou com apresentações da banda de louvor Celeiro Worship, da banda Menegato, da dupla sertaneja Thainara e Thatiane e do DJ Volpe."
+  ],
+  "tags": [
+   "Jota Quest",
+   "Viih Tube",
+   "Rogério Flausino",
+   "casamento"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Jota Quest cancelou show no casamento de Viih Tube por 'incômodo', explica Rogério Flausino",
+    "url": "https://g1.globo.com/pop-arte/noticia/2026/12/10/jota-quest-cancelou-show-no-casamento-de-viih-tube-por-incomodo-explica-rogerio-flausino.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-10T20:44:21+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "a7f5988611",
+  "slug": "justica-determina-abertura-de-cpi-na-camara-de-sorocaba-para-investiga-a7f598",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Justiça determina abertura de CPI na Câmara de Sorocaba para investigar contas públicas",
+  "linha_fina": "Decisão judicial dá 48 horas ao presidente do Legislativo para iniciar a instauração da comissão que vai apurar o déficit de 2024 a 2026.",
+  "corpo": [
+   "A Justiça determinou nesta quinta-feira (10) a abertura de uma Comissão Parlamentar de Inquérito (CPI) na Câmara Municipal de Sorocaba, no interior de São Paulo, para investigar o déficit das contas públicas do município entre 2024 e 2026. A Casa informou, em nota, que ainda não foi comunicada oficialmente da decisão.",
+   "Pela determinação, o presidente do Legislativo, vereador Luís Santos (Republicanos), tem prazo de 48 horas para iniciar os trâmites de instauração da comissão. O descumprimento pode resultar em multa diária de R$ 5 mil.",
+   "O caso chegou ao Judiciário após parlamentares reclamarem da demora na tramitação do requerimento dentro da Casa. O pedido de criação da CPI foi protocolado pelo vereador Vinícius Aith (Republicanos) e já contava com a assinatura eletrônica de 15 dos 25 vereadores.",
+   "Segundo a sentença, a recusa do presidente em instalar a comissão foi considerada ilegal. Ele havia argumentado que o pedido precisava passar antes pela análise da Secretaria Jurídica, mas o Judiciário entendeu que essa etapa foi um expediente desnecessário para atrasar as investigações. A decisão afirma ainda que, cumpridos os requisitos constitucionais, a criação da CPI é um direito da minoria parlamentar e não depende da vontade do presidente da Casa.",
+   "Após o início dos trabalhos, a comissão terá 90 dias para encaminhar suas conclusões ao Ministério Público."
+  ],
+  "tags": [
+   "Câmara de Sorocaba",
+   "CPI",
+   "contas públicas",
+   "Luís Santos"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Justiça manda Câmara de Sorocaba abrir CPI para investigar contas públicas do município",
+    "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/justica-manda-camara-de-sorocaba-abrir-cpi-para-investigar-contas-publicas-do-municipio.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-10T20:44:26+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "63d2f48dae",
+  "slug": "jensen-huang-pede-desculpas-a-parlamentares-e-propoe-mudanca-nos-negoc-63d2f4",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Jensen Huang pede desculpas a parlamentares e propõe mudança nos negócios da Nvidia",
+  "linha_fina": "Presidente-executivo da fabricante de chips admite erro pessoal grave em depoimento ao Congresso americano e apresenta plano para manter a propriedade dos equipamentos.",
+  "corpo": [
+   "O presidente-executivo da Nvidia, Jensen Huang, retornou a Washington nesta quinta-feira (10) para prestar depoimento pela terceira vez a parlamentares dos Estados Unidos. Ele será ouvido a portas fechadas pelo Comitê de Inteligência da Câmara dos Representantes, que investiga possíveis falhas de segurança nacional na empresa após revelações sobre seu relacionamento amoroso com Alice Huang, executiva da Megaspeed, companhia sediada em Cingapura e suspeita de ser espiã chinesa.",
+   "Em sua declaração inicial, Huang adotou um tom mais contrito do que nas audiências anteriores. Ele pediu desculpas por um \"erro pessoal grave\" e por um \"julgamento ruim em relação à segurança\" na liderança da empresa, avaliada em US$ 3 trilhões. Nas sessões anteriores, em comissões das duas Casas do Congresso, somando cerca de 15 horas, parlamentares de ambos os partidos criticaram suas respostas. Segundo os presidentes republicanos das comissões Brian Mast e John Moolenaar, Huang disse \"não me lembro\" 138 vezes e \"não sei\" 122 vezes.",
+   "A Megaspeed é investigada por contrabandear chips de inteligência artificial da Nvidia para a China. Na terça-feira (8), o Departamento de Justiça americano acusou um empresário chinês de conspirar com um cofundador da Super Micro para desviar esses chips em nome da empresa. A Megaspeed nega as acusações. Já a Nvidia revelou em relatório trimestral divulgado com atraso que recebera uma intimação de um grande júri ligada à Megaspeed um ano antes e que a empresa também analisa a conduta de um cliente em Taiwan quanto aos controles de exportação, admitindo que multas são \"razoavelmente possíveis\".",
+   "Como proposta, Huang anunciou uma mudança \"significativa\" no modelo de negócios: a Nvidia manteria a propriedade de chips avaliados em bilhões de dólares, que hoje são vendidos a clientes, e acompanharia quem os utiliza. A medida valeria para provedores regionais de computação em nuvem, e não para grandes empresas de tecnologia dos Estados Unidos. Segundo Huang, o modelo teria evitado o desvio de equipamentos no caso Megaspeed, já que um provedor \"não pode revender sistemas que não possui\". A mudança, porém, pode alterar o ritmo de reconhecimento de receitas da empresa e expô-la a novas dinâmicas financeiras, como a depreciação dos equipamentos."
+  ],
+  "tags": [
+   "Nvidia",
+   "Jensen Huang",
+   "chips",
+   "China"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Huang pede desculpas a parlamentares e propõe mudança nos negócios da Nvidia",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/huang-pede-desculpas-a-parlamentares-e-propoe-mudanca-nos-negocios-da-nvidia.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8c2VtaWNvbmR1Y3RvciUyMGNoaXAlMjBjaXJjdWl0fGVufDF8MHx8fDE3OTY5MzU4Njd8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8c2VtaWNvbmR1Y3RvciUyMGNoaXAlMjBjaXJjdWl0fGVufDF8MHx8fDE3OTY5MzU4Njd8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Igor Omilaev / Unsplash",
+   "autor": "Igor Omilaev",
+   "autor_url": "https://unsplash.com/@omilaev?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "a computer chip with the letter a on top of it",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-10T20:44:34+00:00"
+ },
+ {
+  "id": "d65d79ef05",
+  "slug": "eisenkot-e-empossado-primeiro-ministro-de-israel-e-encerra-era-netanya-d65d79",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Eisenkot é empossado primeiro-ministro de Israel e encerra era Netanyahu",
+  "linha_fina": "Ex-chefe das Forças Armadas assume o comando do país após coalizão de outras legendas substituir o governo de Netanyahu.",
+  "corpo": [
+   "Milhares de pessoas foram às ruas de Tel Aviv, em Israel, nesta quinta-feira (10), para celebrar a saída de Benjamin Netanyahu do poder. A mudança ocorreu após a posse de Gadi Eisenkot como novo primeiro-ministro, o que colocou fim a um governo comandado por Netanyahu, que acumulou mais de 18 anos no cargo.",
+   "Eisenkot, do partido Yashar, foi eleito pelo Parlamento israelense com 58 votos favoráveis e 50 contrários, enquanto 12 parlamentares se abstiveram. A cerimônia aconteceu durante uma sessão especial do Knesset, em Jerusalém, com a presença do presidente Isaac Herzog e do presidente da Suprema Corte, Isaac Amit.",
+   "Ex-chefe do Estado-Maior das Forças de Defesa de Israel, Eisenkot integrou o gabinete de guerra de Netanyahu após os ataques do Hamas em 7 de outubro de 2023. Depois, deixou o governo e passou a atuar na oposição.",
+   "A ascensão de Eisenkot se deu após as eleições parlamentares deste ano. Embora o Likud, partido de Netanyahu, tenha conquistado a maior bancada, o ex-militar reuniu apoio de outras legendas e formou a coalizão que assumiu o governo.",
+   "Netanyahu já governou Israel entre 1996 e 1999, entre 2009 e 2021, e novamente desde dezembro de 2022. Na Praça Habima, tradicional ponto de protestos contra ele, manifestantes se reuniram para comemorar a mudança de governo."
+  ],
+  "tags": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu",
+   "Knesset"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Com direito a espumante, israelenses comemoram fim do governo Netanyahu",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/10/israelenses-vao-as-ruas-comemorar-saida-de-netanyahu-e-formacao-de-novo-governo.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-10T20:44:38+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "100fd44f4c",
+  "slug": "amazon-luna-recebe-novo-jogo-gratis-nesta-quinta-10-veja-como-resgatar-100fd4",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Amazon Luna recebe novo jogo grátis nesta quinta (10); veja como resgatar",
+  "linha_fina": "Assinantes do Amazon Prime podem resgatar jogos gratuitos pelo Prime Gaming, cuja lista de dezembro tem seis títulos.",
+  "corpo": [
+   "O serviço Prime Gaming, agora integrado ao Amazon Luna, passou a oferecer aos assinantes do Amazon Prime a possibilidade de resgatar mensalmente uma série de jogos sem custo adicional. Em dezembro, o catálogo terá seis títulos disponíveis até o dia 29, entre eles Bloodshed e Warhammer 40.000: Space Marine – Master Crafted Edition. Um dos lançamentos do mês fica disponível nesta quinta-feira (10).",
+   "Segundo a reportagem apurou no material consultado, os jogos gratuitos estão incluídos na assinatura Amazon Prime, que também dá acesso ao Prime Video e a frete grátis na loja Amazon. O plano parte de R$ 19,90 por mês, e há um teste gratuito de 30 dias.",
+   "De acordo com as informações divulgadas, a plataforma não exige assinatura recorrente para o resgate dos títulos. Isso permite que o usuário obtenha os jogos durante o período de teste e cancele a assinatura em seguida, para evitar cobranças, ou mantenha o plano para continuar usando os demais benefícios.",
+   "Para resgatar, é preciso criar uma conta com e-mail e cartão de crédito válido pelo link do teste gratuito do Amazon Prime e, depois, acessar o site do Prime Gaming. Os jogos de dezembro são resgatados pela Epic Games Store, com exceção de Construction Simulator 3, que é oferecido pela GOG.",
+   "A programação de dezembro inclui ainda ABRISS - Build to Destroy, disponível a partir de 17 de dezembro; The Coma 2B: Catacomb, a partir de 22 de dezembro; e Unrailed!, a partir de 29 de dezembro."
+  ],
+  "tags": [
+   "Amazon Luna",
+   "Prime Gaming",
+   "jogos grátis",
+   "Amazon Prime"
+  ],
+  "fontes": [
+   {
+    "nome": "Tecmundo",
+    "titulo": "Amazon Luna, antigo Prime Gaming, recebe novo jogo grátis nesta quinta (10); veja como resgatar",
+    "url": "https://www.estadao.com.br/tecmundo/voxel/amazon-luna-antigo-prime-gaming-recebe-novo-jogo-gratis-nesta-quinta-10-veja-como-resgatar/"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1600861194942-f883de0dfe96?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8Z2FtaW5nJTIwY29udHJvbGxlciUyMGNvbnNvbGV8ZW58MXwwfHx8MTc5NjkzNTg2OHww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1600861194942-f883de0dfe96?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8Z2FtaW5nJTIwY29udHJvbGxlciUyMGNvbnNvbGV8ZW58MXwwfHx8MTc5NjkzNTg2OHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Sam Pak / Unsplash",
+   "autor": "Sam Pak",
+   "autor_url": "https://unsplash.com/@sampakpak?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "person holding black game controller",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-10T20:44:42+00:00"
+ },
+ {
   "id": "cf8d5b0ad4",
   "slug": "comissao-da-camara-aprova-projeto-que-reconhece-biologos-como-profissi-cf8d5b",
   "editoria": "politica",
@@ -20863,623 +21520,5 @@
    "ilustrativa": false
   },
   "publicado_em": "2026-12-08T20:16:19+00:00"
- },
- {
-  "id": "969d9d5c39",
-  "slug": "chuva-forte-faz-corrego-transbordar-e-invadir-quatro-casas-em-guacui-969d9d",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Chuva forte faz córrego transbordar e invadir quatro casas em Guaçuí",
-  "linha_fina": "Alagamentos atingiram também outros pontos da cidade, no Sul do Espírito Santo, e a Defesa Civil segue monitorando a situação.",
-  "corpo": [
-   "A forte chuva que atingiu Guaçuí, no Sul do Espírito Santo, na tarde desta terça-feira (8), fez o córrego do bairro Santa Cecília transbordar e invadiu quatro residências. Também foram registrados alagamentos em diferentes pontos da cidade.",
-   "De acordo com o coordenador da Defesa Civil de Guaçuí, Williams Ramos, a chuva começou por volta das 14h30 e ganhou intensidade às 15h, acompanhada de ventos fortes. Segundo ele, apesar do transbordamento, a quantidade de água que entrou nos imóveis foi pequena. A Defesa Civil avaliou que o sistema de drenagem do município não suportou o volume de chuva, o que contribuiu para os alagamentos em outros locais.",
-   "Até a publicação desta reportagem, não havia registro de outras ocorrências relacionadas à chuva no município. As equipes da Defesa Civil seguem monitorando a situação."
-  ],
-  "tags": [
-   "Guaçuí",
-   "chuva",
-   "alagamento",
-   "Defesa Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Chuva forte faz córrego transbordar e invadir casas em Guaçuí",
-    "url": "https://www.agazeta.com.br/agora/chuva-forte-faz-corrego-transbordar-e-invadir-casas-em-guacui-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/cez4HmqGk_2SiByHklQ8DlacEm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/03012024-img_1136.jpg?itok=Jxcq7E90",
-   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-08T20:16:25+00:00"
- },
- {
-  "id": "1cd27169db",
-  "slug": "greve-do-transcol-eleva-procura-por-bicicletas-e-patinetes-compartilha-1cd271",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Greve do Transcol eleva procura por bicicletas e patinetes compartilhados",
-  "linha_fina": "Empresas que operam os serviços na Grande Vitória relatam alta de quase 40% na demanda em relação à semana anterior.",
-  "corpo": [
-   "A paralisação dos rodoviários do Sistema Transcol aumentou a procura por bicicletas e patinetes compartilhados na Grande Vitória. Segundo dados divulgados pelas empresas responsáveis pelos serviços, a demanda subiu quase 40% em comparação com a semana anterior.",
-   "A Jet, que opera bicicletas e patinetes elétricos compartilhados em Vila Velha, Serra e Guarapari, registrou mais de 2,5 mil viagens na segunda-feira (7), primeiro dia da greve. De acordo com a empresa, Guarapari teve o maior crescimento, com uma demanda quase duas vezes superior à habitual. Já a Serttel, responsável pelas bicicletas compartilhadas em Vitória, Serra e Vila Velha, contabilizou 1.346 viagens no período, 342 a mais que na mesma referência da semana anterior, o que representa alta de 34,1%.",
-   "Enquanto isso, a circulação de ônibus segue abaixo do determinado pela Justiça. Decisão liminar do Tribunal Regional do Trabalho da 17ª Região (TRT-17) estabelece que, mesmo durante a greve, pelo menos 70% da frota do Transcol circule nos horários de pico, das 6h às 9h e das 17h às 20h, e 60% nos demais horários.",
-   "Na manhã desta terça-feira (8), segundo dia de paralisação, por volta das 7h, apenas 70 dos 1.156 ônibus previstos para o pico da manhã tinham saído das garagens. Segundo o Sindicato das Empresas de Transporte Metropolitano da Grande Vitória (GVBus), o número equivale a cerca de 6% da frota programada para o horário."
-  ],
-  "tags": [
-   "Transcol",
-   "greve rodoviários",
-   "bicicletas compartilhadas",
-   "Grande Vitória"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Greve do Transcol aumenta procura por bicicletas e patinetes compartilhados",
-    "url": "https://www.agazeta.com.br/es/cotidiano/greve-do-transcol-aumenta-procura-por-bicicletas-e-patinetes-compartilhados-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2019/02/01/74737/normal@2x.jpg",
-   "credito": "Jaldecy Pereira / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-08T20:16:54+00:00"
- },
- {
-  "id": "64585da6ea",
-  "slug": "fluminense-prorroga-emprestimo-de-santi-moreno-ao-dallas-fc-64585d",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Fluminense prorroga empréstimo de Santi Moreno ao Dallas FC",
-  "linha_fina": "Atacante colombiano, que não se firmou no Brasil, segue no clube norte-americano da MLS com contrato estendido e possibilidade de nova prorrogação.",
-  "corpo": [
-   "O Fluminense prorrogou o empréstimo do atacante colombiano Santi Moreno ao Dallas FC, clube da MLS, liga de futebol dos Estados Unidos. O jogador havia sido cedido ao time norte-americano em março deste ano, em uma operação estimada em cerca de US$ 660 mil, o equivalente a R$ 3,4 milhões. O acordo previa uma cláusula de opção de compra, mas o Dallas FC não a exerceu.",
-   "Pelo novo acordo, o vínculro de Santi Moreno com o clube norte-americano vai até o fim da próxima temporada, com possibilidade de nova extensão, desta vez até junho de 2028. Na equipe do Texas, o colombiano disputou 35 partidas, marcou seis gols e deu quatro assistências.",
-   "A contratação pelo Fluminense ocorreu no fim de 2025, em negociação com o Portland Timbers, também da MLS. Na ocasião, o clube carioca desembolsou aproximadamente US$ 5,6 milhões, cerca de R$ 29 milhões na cotação da época. Apesar do investimento, o atacante não teve o rendimento esperado e não repetiu, no Brasil, o desempenho que apresentou nos Estados Unidos. Nesta temporada, antes da saída por empréstimo, ele atuou em oito jogos pelo time carioca e deu uma assistência, no Campeonato Carioca.",
-   "Segundo a reportagem, o clube ofereceu apoio ao jogador para facilitar a adaptação ao futebol brasileiro, com acompanhamento do departamento de psicologia e a vinda da mãe do atleta ao Brasil. Além da questão técnica, a prorrogação também leva em conta a mudança nas regras para estrangeiros: a partir de 2027, o número de jogadores de fora do país por elenco no futebol brasileiro será reduzido. Com o elenco no limite de vagas e a possível volta de Lavega e Lezcano, o Fluminense precisará remanejar espaços para as próximas temporadas."
-  ],
-  "tags": [
-   "Fluminense",
-   "Santi Moreno",
-   "Dallas FC",
-   "empréstimo"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Fluminense estende empréstimo de Santi Moreno ao Dallas FC até o fim de 2027",
-    "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/08/fluminense-estende-emprestimo-de-santi-moreno-ao-dallas-fc-ate-o-fim-de-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-08T20:17:12+00:00"
- },
- {
-  "id": "a3c353fb68",
-  "slug": "rios-de-ms-sobem-ate-1-77-metro-em-24-horas-e-se-aproximam-de-cotas-de-a3c353",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Rios de MS sobem até 1,77 metro em 24 horas e se aproximam de cotas de alerta",
-  "linha_fina": "Boletim do Imasul aponta que o rio Aquidauana está perto da cota de alerta, e o Cemtec prevê novas chuvas até quinta-feira (10).",
-  "corpo": [
-   "Os níveis de rios de Mato Grosso do Sul subiram de forma acelerada nas últimas 24 horas. Segundo boletim do Instituto de Meio Ambiente de Mato Grosso do Sul (Imasul), divulgado nesta terça-feira (8), o rio Aquidauana avançou 1,77 metro no período e chegou a 5,94 metros na estação de monitoramento da cidade. Na segunda-feira (7), a medição era de 4,17 metros. A cota de alerta do ponto é de 6 metros, o que deixa o curso d'água a poucos centímetros do limite.",
-   "Outros pontos também acendem sinal de atenção. Na estação Estrada MT-738, o rio atingiu 6,16 metros, acima da cota de alerta, fixada em 4,70 metros. Nesse trecho, o nível de emergência é de 6,50 metros. No rio Pardo, na estação Fazenda Buriti, a medição chegou a 5,84 metros, também acima da cota de alerta, de 5,30 metros. Já no rio Taquari, em Coxim, o nível alcançou 4,95 metros, próximo da cota de emergência, de 5 metros.",
-   "A situação preocupa também pelas condições meteorológicas. De acordo com o Centro de Monitoramento do Tempo e do Clima (Cemtec), há possibilidade de chuva em todas as regiões do estado até quinta-feira (10), com os maiores acumulados previstos para as regiões leste, oeste, sudoeste, centro-sul, sudeste e nordeste. O órgão indica que os volumes podem ultrapassar 50 milímetros em 24 horas e que, em diversas áreas, o acumulado pode superar 100 milímetros.",
-   "Segundo o Cemtec, a soma das chuvas já registradas com as precipitações previstas eleva o risco de alagamentos, enxurradas e inundações, além de favorecer a subida rápida dos níveis de rios e córregos. O cenário segue sob monitoramento dos órgãos responsáveis, que acompanham as estações de medição em diferentes pontos do estado."
-  ],
-  "tags": [
-   "Mato Grosso do Sul",
-   "rios",
-   "cheias",
-   "chuvas"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Rios de MS sobem até 1,77 metro em 24 horas e entram em alerta para cheias",
-    "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/08/rios-de-ms-sobem-ate-177-metro-em-24-horas-e-entram-em-alerta-para-cheias.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/gq-CM6TLWDt4TPZyJbgCyakfixc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/incendio_pantanal.jpeg?itok=MjXpo98v",
-   "credito": "© Ascom/CBMMS / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-08T20:17:21+00:00"
- },
- {
-  "id": "aaf1c4c05a",
-  "slug": "bancada-do-agro-reage-a-pacote-fiscal-do-governo-e-tenta-reunir-oposic-aaf1c4",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Bancada do agro reage a pacote fiscal do governo e tenta reunir oposição",
-  "linha_fina": "Frente Parlamentar da Agropecuária critica cobrança de IOF sobre LCAs e LCIs e quer barrar medidas do ajuste fiscal.",
-  "corpo": [
-   "A bancada do agronegócio no Congresso Nacional pretende mobilizar frentes parlamentares de oposição ao governo do presidente Luiz Inácio Lula da Silva (PT) para tentar barrar o pacote fiscal preparado pela equipe econômica. A Frente Parlamentar da Agropecuária (FPA) classificou o plano como \"tarifaço fiscal\" e reagiu à decisão do governo de cobrar IOF sobre títulos incentivados, como as Letras de Crédito do Agronegócio (LCAs) e as Letras de Crédito Imobiliário (LCIs), além de incluir a renda rural no cálculo do imposto mínimo das pessoas físicas.",
-   "O presidente da FPA, deputado federal Pedro Lupion (Republicanos-PR), afirmou que esses títulos respondem por uma parcela relevante do financiamento da safra brasileira e que a tributação reduziria a atratividade desses instrumentos. Segundo cálculo da frente, apenas 20% da última safra de verão foi financiada com recursos públicos, e o restante veio de papéis privados emitidos por cooperativas, cerealistas, tradings, lojas e fornecedores de insumos, além de LCAs, CRAs, Fiagros e outros títulos. Lupion disse que o receio do setor é perder essas fontes de investimento.",
-   "Lupion avaliou que a oposição está em desvantagem diante da aproximação entre o governo reeleito, o centrão e o Congresso, em meio às negociações sobre a composição da Esplanada dos Ministérios. Já a senadora Tereza Cristina (PP-MS), vice-presidente da FPA, disse que, sem reação, a bancada \"vamos ser atropelados\". Ela afirmou que a estratégia será buscar que o impacto sobre o setor no pacote de ajuste seja o menor possível.",
-   "O pacote fiscal inclui ainda uma PEC que impõe limites mais rígidos ao crescimento das despesas e prevê corte de emendas parlamentares, um projeto que eleva a CSLL dos bancos e uma taxação sobre as big techs. Para a FPA, a proposta de reduzir em até 30% as emendas entrou no pacote como moeda de negociação. Lupion questionou qual seria a escolha dos líderes entre cortar emendas ou tributar as LCAs. Esta não é a primeira tentativa do governo de taxar essas aplicações: uma medida provisória enviada em 2025 previa cobrar Imposto de Renda de diversos títulos isentos, mas perdeu a validade sem ser votada no plenário."
-  ],
-  "tags": [
-   "pacote fiscal",
-   "agronegócio",
-   "FPA",
-   "LCA e LCI"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Bancada do agro chama pacote de Lula de 'tarifaço fiscal' e tenta mobilizar oposição",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancada-do-agro-chama-pacote-de-lula-de-tarifaco-fiscal-e-tenta-mobilizar-oposicao.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/CLYKPEnJXFGOAiWlrBLky98QU10=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/07/55695825766_3301e24922_o.jpg?itok=OgY59q3R",
-   "credito": "© Gabriela Pires/MPO / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-08T20:17:29+00:00"
- },
- {
-  "id": "5a5fc27792",
-  "slug": "whatsapp-lanca-alerta-de-golpe-com-ia-mas-recurso-nao-chega-ao-brasil-5a5fc2",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "WhatsApp lança Alerta de Golpe com IA, mas recurso não chega ao Brasil por enquanto",
-  "linha_fina": "Ferramenta opcional analisa mensagens de números fora da agenda e processa dados no próprio aparelho; Meta diz que pretende ampliar a oferta.",
-  "corpo": [
-   "O WhatsApp passou a oferecer o Alerta de Golpe, um recurso nativo do aplicativo que exibe um aviso na tela quando identifica comportamentos suspeitos em conversas. A função é opcional e precisa ser ativada manualmente pelo usuário, em Configurações > Conta > “Alerta de Golpe”. Segundo a empresa, ela está disponível, por enquanto, apenas para usuários em países de língua inglesa, o que deixa o Brasil fora da primeira fase de lançamento.",
-   "Quando ativado, o recurso baixa um modelo de linguagem leve, que roda localmente no aparelho e foi treinado com base em denúncias anteriores de golpes. Ele examina mensagens recebidas de números que não estão salvos na lista de contatos e faz uma classificação probabilística, considerando a estrutura da conversa e sinais linguísticos associados a fraudes já conhecidas. Quando a suspeita é considerada alta, um alerta aparece na tela e o usuário pode bloquear o contato, denunciá-lo ou seguir com a conversa.",
-   "Por ser probabilístico, o sistema pode errar. A Meta reconhece a possibilidade de falsos positivos e, por isso, permite que o usuário marque uma conversa como confiável. Também há a opção de enviar um relatório à empresa, com o objetivo de aprimorar a detecção. O recurso pode ser desativado a qualquer momento.",
-   "De acordo com o WhatsApp, as mensagens continuam protegidas pela criptografia de ponta a ponta mesmo com a função ligada. Como a análise é feita no próprio dispositivo, o conteúdo das conversas não precisa ser enviado aos servidores da empresa para essa verificação automática. A Meta afirma que trabalha para expandir o Alerta de Golpe a outras regiões, sem informar prazo para a chegada ao Brasil."
-  ],
-  "tags": [
-   "WhatsApp",
-   "golpes digitais",
-   "segurança digital",
-   "inteligência artificial"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "WhatsApp ganha ferramenta de IA para identificar possíveis golpes em conversas",
-    "url": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-ganha-ferramenta-de-ia-para-identificar-possiveis-golpes-em-conversas/"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T20:17:40+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "956dd3f1c8",
-  "slug": "marataizes-abre-processo-seletivo-com-57-vagas-e-salarios-de-ate-r-4-2-956dd3",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Marataízes abre processo seletivo com 57 vagas e salários de até R$ 4.285,18",
-  "linha_fina": "Inscrições vão até as 10h de quinta-feira (10), somente pelo site da prefeitura; contratos temporários têm duração de 12 meses.",
-  "corpo": [
-   "A Prefeitura de Marataízes está com inscrições abertas para um processo seletivo simplificado que oferece 57 vagas imediatas e cadastro de reserva para a Secretaria Municipal de Assistência Social, Habitação e Trabalho. Segundo o edital, os salários chegam a R$ 4.285,18. As inscrições podem ser feitas até as 10h de quinta-feira (10).",
-   "De acordo com o edital, os contratos serão temporários, com vigência de 12 meses. Os profissionais poderão atuar em unidades, programas, projetos e equipamentos públicos ligados à secretaria, conforme a necessidade do município. As oportunidades são abertas a candidatos com ensino fundamental, médio e superior. Os cargos de assistente social e psicólogo têm a maior remuneração, com jornada de 30 horas semanais. Há 10 vagas para cada uma dessas funções, além de cadastro de reserva.",
-   "Para assistente social e psicólogo, o edital exige curso superior na área e registro no respectivo conselho profissional. Os cargos de agente administrativo e educador social pedem ensino médio completo. Já a função de motorista exige ensino fundamental completo, Carteira Nacional de Habilitação na categoria D e experiência mínima de dois anos em atividades semelhantes. Também há vagas para pedagogo, cozinheiro e auxiliar de serviços de limpeza e conservação, com remunerações que variam de R$ 1.758,06 a R$ 2.991,68.",
-   "A inscrição deve ser feita exclusivamente pelo site da Prefeitura de Marataízes, em formulário eletrônico em que o candidato informa seus dados e escolhe o cargo compatível com sua formação. O edital permite que uma mesma pessoa se inscreva em todos os cargos. Depois de confirmada no sistema, porém, a inscrição não poderá ser alterada, nem incluídas ou excluídas informações.",
-   "A seleção ocorrerá em etapas de inscrição, classificação, convocação para comprovação dos dados declarados, exames médicos e formalização do contrato. A classificação será definida por uma pontuação de qualificação e experiência profissional, limitada a 100 pontos. A experiência específica na função pode render até 24 pontos, à razão de um ponto por mês trabalhado, com limite de 24 meses. Cursos, graduação, especialização, mestrado e doutorado também são considerados, conforme o nível de escolaridade exigido para cada cargo.",
-   "Os candidatos convocados deverão comprovar as informações declaradas. Quem não apresentar a documentação exigida poderá ser reclassificado ou eliminado, dependendo do motivo. A convocação seguirá a ordem de classificação e a necessidade da secretaria. O processo terá validade de 12 meses a partir da homologação, prazo que pode ser prorrogado pelo mesmo período."
-  ],
-  "tags": [
-   "processo seletivo",
-   "Marataízes",
-   "vagas de emprego",
-   "assistência social"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Marataízes abre seleção com 57 vagas e salários de até R$ 4,2 mil",
-    "url": "https://www.folhavitoria.com.br/trabalho/concursos/marataizes-abre-selecao-com-57-vagas-e-salarios-de-ate-r-42-mil/"
-   }
-  ],
-  "imagem": {
-   "url": "https://esexpresso.com.br/midia/marataizes-abre-processo-seletivo-com-57-vagas-e-salarios-de-b14f7d.jpg",
-   "credito": "Internet",
-   "ilustrativa": false,
-   "manual": true
-  },
-  "publicado_em": "2026-12-09T15:04:48+00:00",
-  "_limpo": true,
-  "_aviso": 14,
-  "_aviso_em": "2026-12-09T14:16:05+00:00",
-  "_aviso_fechado": true,
-  "_aviso_lido": true
- },
- {
-  "id": "bf696851ff",
-  "slug": "previdencia-nega-mudanca-na-idade-de-aposentadoria-ligada-a-reeleicao-bf6968",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Previdência nega mudança na idade de aposentadoria ligada à reeleição de Lula",
-  "linha_fina": "Aumento das idades mínimas em 2027 decorre de regras de transição aprovadas na reforma de 2019, segundo o ministério.",
-  "corpo": [
-   "Publicações que circulam nas redes sociais associam a reeleição do presidente Lula (PT) a uma mudança nas idades mínimas para aposentadoria a partir de 2026. A informação é falsa. Os posts, publicados desde 15 de novembro no Facebook, no X e no Instagram, usam um trecho de reportagem da TV Record que trata do aumento da idade mínima a partir de janeiro de 2027, com uma legenda que atribui a alteração ao governo federal.",
-   "Procurado, o Ministério da Previdência Social afirmou, em nota, que não houve novas alterações promovidas pelo governo na idade mínima. Segundo a pasta, \"as regras atuais de cálculo e os critérios de acesso permanecem os mesmos\". O que ocorre agora é a aplicação automática das regras de transição aprovadas pelo Congresso Nacional em 2019, que preveem ajustes graduais na idade e na pontuação a cada ano até o sistema se estabilizar.",
-   "A Emenda Constitucional 103, promulgada em 12 de novembro de 2019, estabeleceu idade mínima de 62 anos para mulheres e 65 anos para homens, além de regras de transição para quem já estava filiado ao INSS antes da reforma. Pela regra de transição por idade somada ao tempo de contribuição, o requisito sobe seis meses a cada ano. Para 2027, o ministério informa que mulheres precisam ter 60 anos de idade e 30 de contribuição, e homens, 65 anos de idade e 35 de contribuição.",
-   "Na regra por pontos, a soma de idade e tempo de contribuição também cresce um ponto por ano, chegando a 94 pontos para mulheres e 104 para homens em 2027, com os mínimos de 30 e 35 anos de contribuição, respectivamente. Já as regras de pedágio de 50% e de 100% não passam por ajuste anual de idade ou pontuação, segundo a pasta."
-  ],
-  "tags": [
-   "aposentadoria",
-   "reforma da Previdência",
-   "idade mínima",
-   "Lula"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "É #FAKE que mudanças nas regras previdenciárias para 2027 tenham a ver com reeleição de Lula",
-    "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T20:02:32+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "21a7d1d232",
-  "slug": "arthur-martins-e-apresentado-pelo-csa-e-fala-sobre-sua-versatilidade-e-21a7d1",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Arthur Martins é apresentado pelo CSA e fala sobre sua versatilidade em campo",
-  "linha_fina": "Atacante de 26 anos, que atuou pelo Figueirense em 2026, foi o primeiro reforço a vestir a camisa azulina para a temporada 2027.",
-  "corpo": [
-   "O CSA iniciou nesta terça-feira a apresentação dos reforços para a temporada 2027. O atacante Arthur Martins, de 26 anos, foi o primeiro a vestir a camisa azulina na cerimônia, realizada com a presença do presidente Cristiano Mendonça na coletiva de imprensa. A entrevista foi conduzida pelo diretor de futebol, Luciano Lessa, que detalhou como o clube chegou ao nome do jogador.",
-   "Segundo Lessa, o clube acompanha Arthur desde o período em que ele atuava na Bahia. Ao citar a passagem pelo Bahia de Feira, o dirigente lembrou que o atleta marcou cinco gols em sete jogos da competição e que o monitoramento foi mantido até a negociação. Arthur foi, de acordo com o diretor, um dos primeiros nomes procurados pelo clube para a nova temporada. Lessa também agradeceu a confiança do jogador no projeto.",
-   "Nesta temporada, Arthur disputou 22 partidas pelo Figueirense. Ao falar sobre seu estilo, ele afirmou ter atuado em diferentes posições, como meia, ponta e, em alguns momentos, como falso 9, tanto no Figueirense quanto no início do ano pelo Bahia de Feira. Além das funções ofensivas, o atacante disse que o objetivo principal segue sendo marcar gols e dar assistências.",
-   "Arthur também comentou o trabalho de pré-temporada com o técnico Felipe Surian. Ele explicou que, no começo, a equipe tem sido bastante exigida na parte física, e que já houve uma primeira etapa com atividades com bola. A expectativa do atleta é que, nas próximas semanas, o padrão de jogo do time comece a ficar mais evidente.",
-   "De acordo com o material divulgado pelo clube, Arthur deve começar a temporada como titular da equipe."
-  ],
-  "tags": [
-   "CSA",
-   "Arthur Martins",
-   "reforços 2027",
-   "futebol alagoano"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Na apresentação ao CSA, Arthur Martins explica como é seu estilo de jogo",
-    "url": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/08/na-apresentacao-ao-csa-arthur-martins-explica-como-e-seu-estilo-de-jogo.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T20:02:40+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "93490ca963",
-  "slug": "homem-e-preso-apos-tentar-incendiar-ex-companheira-e-filho-em-bh-93490c",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Homem é preso após tentar incendiar ex-companheira e filho em BH",
-  "linha_fina": "Suspeito de 34 anos jogou gasolina na mulher de 27 anos e na criança de 5 anos, segundo a PM; ambos foram levados para atendimento médico.",
-  "corpo": [
-   "Um homem de 34 anos foi preso em flagrante na manhã desta terça-feira (8), suspeito de tentar matar a ex-companheira, de 27 anos, e o filho dela, de 5. De acordo com a Polícia Militar, o suspeito teria jogado combustível nas vítimas e tentado atear fogo. Os militares o localizaram dentro da própria casa, no Aglomerado da Serra, na Região Centro-Sul de Belo Horizonte.",
-   "Segundo o relato da mulher à PM, a confusão começou na tarde de segunda-feira (7), quando ela foi buscar os filhos na casa do ex-companheiro e o encontrou alterado. Ele teria acompanhado a mulher até a residência dela e ameaçado agredi-la. As ameaças continuaram na terça-feira, por meio de mensagens de áudio e ligações telefônicas. Ainda conforme a vítima, o homem voltou ao imóvel, quebrou uma janela e entrou na casa, quando teria jogado gasolina na mulher e na criança e tentado incendiá-las.",
-   "A mãe da vítima, de 58 anos, estava no local e interveio. Segundo a PM, ela e o suspeito, que portava um pedaço de madeira, se envolveram em luta corporal que se estendeu até a porta da casa. Antes de deixar o imóvel, o homem teria dito que voltaria armado com uma faca. Ao chegar à casa, a polícia o encontrou com a camisa suja de sangue e com escoriações pelo corpo, e localizou uma faca próxima a ele. O suspeito foi levado para a UPA Leste, onde recebeu atendimento, e depois preso em flagrante.",
-   "A criança foi internada no Hospital São Camilo após ter ingerido a substância inflamável. A mulher também recebeu atendimento médico na unidade de saúde. O material não informa o estado de saúde atual das vítimas nem se o suspeito já teve a prisão convertida em preventiva."
-  ],
-  "tags": [
-   "violência doméstica",
-   "Belo Horizonte",
-   "Polícia Militar",
-   "prisão em flagrante"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Homem é preso após tentar colocar fogo na ex-companheira e no filho",
-    "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/08/homem-e-preso-apos-tentar-colocar-fogo-na-ex-companheira-e-no-filho.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T20:02:58+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "f3574e66d0",
-  "slug": "serie-de-concertos-cientificos-na-alemanha-investiga-efeitos-da-musica-f3574e",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Série de concertos científicos na Alemanha investiga efeitos da música no cérebro",
-  "linha_fina": "Projeto Notas e Neurônios combina apresentações de neurociência com execução musical e estuda se a música pode ajudar a memória e a saúde cerebral.",
-  "corpo": [
-   "Uma série de concertos científicos chamada Notas e Neurônios está sendo realizada em diferentes cidades da Alemanha para investigar se a música pode, de fato, contribuir para a memória e para a saúde do cérebro. O projeto reúne especialistas das áreas de música, medicina e neurologia, entre eles pesquisadores da Universidade de Bonn e do Hospital Universitário da mesma cidade. O concerto realizado na Filarmônica de Berlim teve lotação esgotada, com cerca de 2 mil participantes, segundo a diretora científica do projeto, a neuropsicóloga Daniela Sammler.",
-   "Os eventos misturam ciência e espetáculo. O repertório vai da música clássica ao hard rock e à música popular, e neurologistas apresentam, em linguagem acessível, temas de neurociência e tecnologia médica. A parte musical é conduzida pela Neuro-Orquestra, formada por neurologistas que também são músicos, com apoio do Coral UKB, grupo vocal da Universidade de Bonn, e de músicos e cantores profissionais. A plateia participa ativamente, seja cantando, seja votando pelo celular. Entre os assuntos discutidos estão a relação entre emoções despertadas pela música e a memória e a forma como as pessoas associam canções a fases diferentes da vida.",
-   "Segundo Sammler, o objetivo é aproximar o público da pesquisa sobre o cérebro e observar, em tempo real, o que acontece no organismo durante a experiência musical. Ela afirmou que a equipe estuda como a música pode ajudar a prevenir o declínio cognitivo, como as demências. Para a pesquisadora, a memória musical é construída desde a infância e, em casos de demência, as canções da juventude costumam ser as últimas a se perder.",
-   "Para medir a atividade cerebral, os organizadores utilizam um aparelho de ressonância magnética de alta resolução que, segundo eles, é o primeiro equipamento móvel desse tipo no mundo. Durante os concertos, ele é posicionado no palco para registrar o funcionamento do cérebro de músicos profissionais enquanto tocam. O responsável pelos experimentos, o neurorradiologista Alexander Radbruch, do Hospital Universitário de Bonn, disse ter observado alterações ao longo do tempo em músicos profissionais. Ele ressaltou, porém, que a ressonância não permite determinar se uma pessoa é um músico talentoso, e que é possível identificar diferenças típicas de grupos, como pianistas e instrumentistas de cordas.",
-   "Outros temas, como a chamada limpeza cerebral, mecanismo de remoção de proteínas nocivas ligadas à demência, ainda são hipóteses sem comprovação. Os dados coletados nos concertos só serão analisados para fins de pesquisa após o encerramento do projeto. O evento final está marcado para 11 de dezembro, no auditório Beethovenhalle, em Bonn, com a participação da Orquestra Beethoven de Bonn."
-  ],
-  "tags": [
-   "música e cérebro",
-   "neurociência",
-   "saúde cerebral",
-   "Alemanha"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Por que a música faz bem ao cérebro",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/por-que-a-musica-faz-bem-ao-cerebro.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T20:03:27+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "c0fff048ce",
-  "slug": "duas-mulheres-concebidas-por-doacao-anonima-de-semen-processam-a-dinam-c0fff0",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Duas mulheres concebidas por doação anônima de sêmen processam a Dinamarca",
-  "linha_fina": "Elas alegam que o anonimato dos doadores fere o direito de conhecer as origens biológicas e pedem mudança na legislação.",
-  "corpo": [
-   "Duas mulheres concebidas por meio de doação anônima de sêmen entraram com uma ação contra a Dinamarca em um tribunal de Copenhague nesta terça-feira (8). Elas argumentam que o sigilo da identidade do doador viola direitos humanos, pois impede o conhecimento de suas origens biológicas.",
-   "Segundo a ação, Ditte Brix Andersson, de 42 anos, e Nete Eldrup, de 30, sustentam que foram desrespeitados o direito ao respeito à vida privada e familiar, previsto no artigo 8º da Convenção Europeia dos Direitos Humanos, e os direitos garantidos pela Convenção da ONU sobre os Direitos da Criança. O processo foi apresentado em 2025, após elas serem procuradas por Bodil Skov, de 39 anos, presidente e fundadora da associação que levou o caso à Justiça. Skov também foi concebida por doação de sêmen, mas conhece a identidade do próprio doador.",
-   "Skov afirmou que organizações do grupo vêm pedindo ao Legislativo o fim do anonimato havia anos sem resultado. “Um processo judicial era nossa única opção”, disse ela. Para a presidente da associação, a lei em vigor não leva em conta a opinião das pessoas nascidas por meio de doação, o que caracterizaria, em sua avaliação, um problema de procedimento.",
-   "A legislação dinamarquesa atual, de 2012, permite que o doador escolha se deseja ou não revelar sua identidade. O país abriga alguns dos maiores bancos de criopreservação do mundo. Já a Suécia foi pioneira ao alterar sua lei, em 1985, para que filhos nascidos por doação de gametas possam obter, ao atingir a maioridade, informações que permitam identificar o doador. Na legislação sueca, os doadores não têm obrigações legais em relação à criança. O debate dinamarquês ganhou força em 2025, quando foi revelado que o sêmen de um doador portador saudável de uma mutação genética que aumenta o risco de câncer foi usado para conceber cerca de 200 crianças em diversos países."
-  ],
-  "tags": [
-   "doação de sêmen",
-   "Dinamarca",
-   "direitos humanos",
-   "anonimato de doadores"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Duas mulheres que nasceram por doação anônima de sêmen processam Dinamarca por violação de direitos humanos",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/08/duas-mulheres-concebidas-por-doacao-anonima-de-semen-processam-a-dinamarca-por-violacao-de-direitos-humanos.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T20:03:46+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "46af457408",
-  "slug": "vitoria-ultrapassa-pela-primeira-vez-r-1-bilhao-em-arrecadacao-de-iss-46af45",
-  "editoria": "grande-vitoria",
-  "modo": "oficial",
-  "titulo": "Vitória ultrapassa pela primeira vez R$ 1 bilhão em arrecadação de ISS",
-  "linha_fina": "Em novembro, o município entrou no grupo de 18 cidades brasileiras que superaram esse valor, segundo a Secretaria do Tesouro Nacional.",
-  "corpo": [
-   "A Prefeitura de Vitória informou que a arrecadação do Imposto Sobre Serviços (ISS) ultrapassou R$ 1 bilhão em novembro de 2026, pela primeira vez na história do município. Com o resultado, Vitória passa a integrar um grupo de apenas 18 cidades brasileiras que superaram esse patamar, de acordo com dados da Secretaria do Tesouro Nacional (STN).",
-   "Segundo o secretário municipal de Fazenda, Regis Mattos, o resultado é fruto da modernização da gestão tributária, com uso de inteligência fiscal, cruzamento de bases de dados e aperfeiçoamento da fiscalização. \"Essa marca demonstra o crescimento da arrecadação municipal sem aumento da carga tributária\", afirmou. Ele também declarou que os recursos arrecadados devem retornar à população na forma de serviços públicos.",
-   "O desempenho ocorre em um cenário de aquecimento da atividade econômica no setor de serviços, segundo a gestão municipal. Uma das frentes de trabalho da Secretaria Municipal da Fazenda foi o cruzamento de diferentes bases de dados, que apontou inconsistências na arrecadação. A partir dessa análise, os contribuintes foram notificados pelo Domicílio Tributário Eletrônico (DTE). O levantamento identificou R$ 62,9 milhões em valores em aberto, relacionados a 13.628 registros de empresas do regime geral e do Simples Nacional.",
-   "A arrecadação também tem peso adicional no contexto da Reforma Tributária. Durante a fase de transição para o novo sistema, a média da arrecadação do ISS entre 2019 e 2026 será considerada no cálculo da participação dos municípios na distribuição do Imposto sobre Bens e Serviços (IBS). Esse critério terá efeitos por 50 anos.",
-   "Para ampliar a regularização de débitos, a prefeitura mantém o programa REFIS Vitória 2026. Segundo o órgão, o programa oferece descontos de até 85% em multas e juros para pagamento à vista e de até 75% para parcelamento, além de um benefício adicional de 5% para adesões feitas pelo Portal do Cidadão. O prazo para adesão termina em 18 de dezembro, e a negociação pode ser feita pelo site refis.vitoria.es.gov.br."
-  ],
-  "tags": [
-   "ISS",
-   "Vitória",
-   "arrecadação municipal",
-   "REFIS Vitória"
-  ],
-  "fontes": [
-   {
-    "nome": "Prefeitura de Vitória",
-    "titulo": "Vitória ultrapassa pela primeira vez R$ 1 bilhão em arrecadação de ISS",
-    "url": "https://www.vitoria.es.gov.br/noticia/vitoria-ultrapassa-pela-primeira-vez-r-1-bilhao-em-arrecadacao-de-iss-57936"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/10/01/149598/normal@2x.jpg",
-   "credito": "Jansen Lube / Prefeitura de Vitória",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-08T19:55:17+00:00"
- },
- {
-  "id": "ce09d788c5",
-  "slug": "fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa-ce09d7",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
-  "linha_fina": "Levantamento do Instituto Ideia mostra que a maioria também dos apostadores é favorável à proibição, por medida provisória do governo federal.",
-  "corpo": [
-   "A proibição das casas de apostas online, as bets, tem apoio de 67% dos brasileiros, segundo pesquisa Mulheres & Bets 2. O percentual sobe para 72% entre as mulheres. O levantamento foi realizado pelo Instituto Ideia e divulgado pela Clarice Estúdio de Inteligência e Criação, organização da sociedade civil que estuda mulheres e poder.",
-   "A restrição foi determinada por medida provisória (MP) assinada pelo presidente Luiz Inácio Lula da Silva. Segundo a pesquisa, 58% dos próprios apostadores também se declaram favoráveis à medida. Para a fundadora e codiretora da Clarice, Beatriz Della Costa, o resultado indica que parte dos apostadores reconhece a própria dependência. Ela afirmou que o problema causado pelas bets é uma ludopatia, um processo de dependência que, segundo ela, \"não é simples de desfazer apenas com força de vontade\".",
-   "Ainda de acordo com o estudo, 61% dos entrevistados defendem que o Congresso Nacional vote e aprove o texto da MP de forma definitiva em 2026. Em 11 de novembro, o Congresso prorrogou por 60 días a validade da medida. Caso a votação não ocorra até o fim desse prazo, os efeitos da MP perdem a validade.",
-   "Entre as pessoas afetadas pelas apostas, 22% disseram que o dinheiro que antes ia para as bets passou a ser usado em compras de supermercado. Outros 13% afirmaram que a maior parte foi destinada ao pagamento de dívidas, e 12% disseram que os gastos passaram a ser direcionados ao lazer.",
-   "A pesquisa também aponta efeitos no ambiente familiar. Para 79% dos entrevistados, o fim das bets reduziu as brigas em casa, e 66% afirmaram ter percebido melhora na saúde mental de alguém próximo que deixou de apostar. Segundo Beatriz Della Costa, a percepção de melhora foi significativamente maior entre mulheres negras, que, de acordo com ela, concentram o maior peso do endividamento, do que entre mulheres brancas."
-  ],
-  "tags": [
-   "bets",
-   "apostas online",
-   "medida provisória",
-   "ludopatia"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/KAmYuzBruQs1l0GkJtvpGeSGESM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/15/cmbh-camara_de_bh.jpg?itok=dXuYUgap",
-   "credito": "© Wagner Ferreira/Divulgação / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-08T19:55:23+00:00"
- },
- {
-  "id": "b2fe1ebba4",
-  "slug": "nigeria-declara-fim-do-surto-de-ebola-apos-42-dias-sem-novos-casos-b2fe1e",
-  "editoria": "ciencia-saude",
-  "modo": "oficial",
-  "titulo": "Nigéria declara fim do surto de ebola após 42 dias sem novos casos",
-  "linha_fina": "Governo informa que o único caso confirmado no país, em outubro, não levou a nenhuma transmissão secundária do vírus.",
-  "corpo": [
-   "O Ministério da Saúde da Nigéria declarou o país livre do ebola nesta segunda-feira (7), após 42 dias consecutivos sem casos confirmados da doença. Em comunicado, a pasta informou que nenhum novo caso foi registrado desde o isolamento de um paciente de 26 anos.",
-   "Segundo o governo nigeriano, a decisão segue os critérios estabelecidos pela Organização Mundial da Saúde (OMS).",
-   "O único caso de ebola no país foi confirmado em 20 de outubro e classificado como importado, já que o paciente tinha histórico de viagens internacionais.",
-   "De acordo com o ministério, os 62 contatos próximos ao caso confirmado foram monitorados por 21 dias, período encerrado em 14 de novembro. Não houve transmissão secundária do vírus, nem mesmo entre os profissionais de saúde que atenderam o paciente."
-  ],
-  "tags": [
-   "ebola",
-   "Nigéria",
-   "Ministério da Saúde",
-   "OMS"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Após 42 dias sem novos casos, Nigéria se declara livre do ebola",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/apos-42-dias-sem-novos-casos-nigeria-se-declara-livre-do-ebola"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/wX-mT2khHxPLcZLdY1YIGyHVDAM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/retrospectiva_destaque.jpg?itok=Hn2QfMsL",
-   "credito": "© ArteDJOR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-08T19:55:44+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "e47b03b341",
-  "slug": "mulher-de-25-anos-e-presa-suspeita-de-golpes-bancarios-contra-idosos-n-e47b03",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Mulher de 25 anos é presa suspeita de golpes bancários contra idosos no RN",
-  "linha_fina": "Polícia Civil estima prejuízo superior a R$ 40 mil em Patu, no Oeste potiguar, após denúncia de familiares de uma idosa de 71 anos.",
-  "corpo": [
-   "Uma mulher de 25 anos foi presa preventivamente na terça-feira (8), suspeita de aplicar golpes bancários contra idosos e pessoas em situação de vulnerabilidade em Patu, no Oeste potiguar. Segundo a Polícia Civil, o prejuízo identificado nas investigações ultrapassa R$ 40 mil. Após a prisão, ela foi levada ao sistema prisional e permanece à disposição da Justiça.",
-   "O caso começou a ser apurado depois que familiares de uma idosa de 71 anos registraram a emissão de cartões de crédito em nome dela sem autorização, além de compras que a vítima não reconheceu. Durante as diligências, os investigadores identificaram outras pessoas que relataram situações semelhantes.",
-   "De acordo com a investigação, a suspeita oferecia ajuda para contratar empréstimos, solicitar cartões de crédito e usar aplicativos bancários. Ao conquistar a confiança das vítimas, segundo a polícia, ela desviava valores. A corporação afirma que a suspeita se aproveitou da relação de confiança com a família de uma das vítimas para cometer as fraudes.",
-   "A Polícia Civil orienta que possíveis vítimas procurem uma unidade policial para registrar boletim de ocorrência. Denúncias anônimas também podem ser feitas pelo Disque Denúncia 181."
-  ],
-  "tags": [
-   "golpe bancário",
-   "idosos",
-   "Patu",
-   "Polícia Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Mulher é presa suspeita de aplicar golpes bancários contra idosos no interior do RN",
-    "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/08/mulher-e-presa-suspeita-de-aplicar-golpes-bancarios-contra-idosos-no-interior-do-rn.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T19:56:39+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "e5394808d9",
-  "slug": "boulos-afirma-que-pisos-constitucionais-nao-serao-mexidos-e-critica-ne-e53948",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Boulos afirma que pisos constitucionais não serão mexidos e critica nervosismo do mercado",
-  "linha_fina": "Ministro da Secretaria-Geral diz que Lula cumprirá a agenda eleita e aponta especulação; Orçamento Popular deve valer a partir de 2027.",
-  "corpo": [
-   "O ministro da Secretaria-Geral, Guilherme Boulos, afirmou nesta terça-feira (8) que o presidente Lula tem condições de cumprir a agenda com que foi eleito, e que os pisos constitucionais não serão alterados. Ele fez a declaração ao ser questionado sobre oscilações do mercado financeiro e sobre possíveis cortes no Orçamento que poderiam decorrer da proposta de ajuste fiscal do governo.",
-   "Segundo Boulos, houve muita especulação sobre o tema. Ao criticar a reação dos investidores, ele disse que o mercado “fica nervosinho toda hora” e sugeriu, em tom irônico, que precisaria de um calmante. Ele afirmou que a mudança nos pisos constitucionais é inegociável para Lula e que essa foi a proposta apresentada na eleição.",
-   "As falas foram dadas após o seminário de Participação Social, realizado em Brasília e reunindo ex-ministros da Secretaria-Geral e integrantes de movimentos sociais. Durante o evento, representantes do movimento negro levaram placas pedindo que Lula indique uma mulher negra para o Supremo Tribunal Federal (STF). Boulos evitou reforçar essa cobrança ao presidente, mas disse considerar legítima a demanda dos grupos.",
-   "O ministro também não confirmou se permanecerá na equipe do presidente no próximo mandato. O seminário apresentou um balanço das ações da pasta e planos de atividades futuras, entre eles o Orçamento Popular, iniciativa em que a população poderá sugerir prioridades para o uso do orçamento da União. Segundo Boulos, a intenção é que o modelo passe a valer a partir de 2027.",
-   "Boulos disse já ter apresentado uma primeira proposta ao presidente, que pediu ajustes. De acordo com ele, a equipe já trabalha em uma nova versão, que deve ser levada a Lula nos próximos dias."
-  ],
-  "tags": [
-   "Guilherme Boulos",
-   "ajuste fiscal",
-   "Orçamento Popular",
-   "Secretaria-Geral"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Mercado precisa tomar Rivotril porque fica 'nervosinho' toda hora, diz Boulos sobre ajuste fiscal",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/mercado-precisa-tomar-rivotril-porque-fica-nervosinho-toda-hora-diz-boulos-sobre-ajuste-fiscal.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T19:56:58+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "0a9b420131",
-  "slug": "carrefour-diz-ter-adotado-escala-5x2-em-toda-a-operacao-sem-novas-cont-0a9b42",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Carrefour diz ter adotado escala 5x2 em toda a operação sem novas contratações",
-  "linha_fina": "Grupo afirma ter reorganizado jornadas com tecnologia, manteve horários e preços, enquanto outras redes aguardam portarias do Ministério do Trabalho",
-  "corpo": [
-   "O Grupo Carrefour Brasil informou que implementou nesta segunda-feira (7) a nova escala de trabalho 5x2 em toda a sua operação. Segundo a empresa, a medida abrange cerca de 1.000 lojas das redes Carrefour, Atacadão e Sam's Club, espalhadas pelo país, além dos centros de distribuição.",
-   "De acordo com o grupo, a mudança foi feita com o uso de tecnologia aplicada ao planejamento e à gestão das jornadas, que permitiu redistribuir as equipes sem necessidade de contratações adicionais. A empresa não detalhou como funciona a ferramenta utilizada.",
-   "O Carrefour afirma ainda que conseguiu manter os horários de funcionamento das unidades e que não houve reajuste de preços nos produtos. Para a companhia, a reorganização preservou a eficiência operacional e a qualidade do atendimento nas lojas.",
-   "Segundo o relato do setor, muitas redes ainda não adotaram a escala 5x2 porque aguardam portarias do Ministério do Trabalho e Emprego que autorizem a contratação por hora. Representantes do varejo alegam falta de mão de obra e dizem que, com a nova jornada, não teriam de onde contratar para adequar suas equipes."
-  ],
-  "tags": [
-   "escala 5x2",
-   "Carrefour",
-   "jornada de trabalho",
-   "varejo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Carrefour diz já ter trocado escala 6x1 pela 5x2 sem precisar contratar",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/carrefour-diz-ja-ter-trocado-escala-6x1-pela-5x2-sem-precisar-contratar.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T19:57:15+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "b814a04d1d",
-  "slug": "atualizacao-de-gta-6-corrige-glitch-que-gerava-dinheiro-infinito-b814a0",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Atualização de GTA 6 corrige glitch que gerava dinheiro infinito",
-  "linha_fina": "Versão 930.087.001, lançada nesta terça-feira (8), também trata de falhas em missões e no salvamento automático, que segue em análise pela Rockstar.",
-  "corpo": [
-   "A Rockstar Games lançou nesta terça-feira (8) a versão 930.087.001 de GTA 6, uma atualização que já está disponível para PS5 e Xbox Series X|S. O download ocupa cerca de 600 MB no console da Sony e 1,7 GB nos videogames da Microsoft.",
-   "Segundo as notas oficiais da desenvolvedora, o patch corrige problemas que impediam a conclusão de determinadas missões, como falhas na missão Serviço Completo, que aparecia duplicada na lista e travava ao ser finalizada. Também foram resolvidas dificuldades na missão Power Play, em que o jogador não conseguia fotografar os itens do objetivo, e um erro em O Golpe do Cartel, em que os sacos explosivos sumiam da van após a morte do personagem.",
-   "Entre as correções gerais, a empresa informou ajustes no salvamento automático, na névoa de calor, nos modelos de personagens que apareciam mesclados ou invisíveis e nos níveis de procurado. Houve ainda mudanças na Oficina de Modificações do Joey, onde um problema deixava o jogador preso, e no uso do celular, que em uma falha fazia o personagem atravessar o mapa. Também foram revisados textos em todos os idiomas suportados.",
-   "Além das mudanças divulgadas oficialmente, a atualização aparentemente eliminou um exploit muito usado por jogadores para acumular dinheiro. Segundo a reportagem de referência no material, a falha permitia duplicar bolsas de suprimentos e gerar milhões de dólares no jogo. A mudança não consta nas notas do patch.",
-   "Testes realizados pelos sites IGN e Insider Gaming após a instalação da atualização no PS5 e no Xbox Series indicaram que o glitch deixou de funcionar nos dois consoles. Antes da correção, o método era explorado por jogadores que buscavam dinheiro sem realizar as atividades convencionais do game. A exploração, no entanto, tinha limites, como um teto para o valor acumulado e poucas opções de gasto.",
-   "A Rockstar afirmou que continua trabalhando nos problemas do salvamento automático, que já geraram relatos de perda de progresso entre alguns jogadores."
-  ],
-  "tags": [
-   "GTA 6",
-   "Rockstar Games",
-   "atualização",
-   "videogames"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "GTA 6 recebe atualização que corrige glitch de dinheiro infinito",
-    "url": "https://www.estadao.com.br/tecmundo/voxel/gta-6-recebe-atualizacao-que-pode-ter-corrigido-glitch-de-dinheiro-infinito-no-xbox/"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-08T19:57:23+00:00",
-  "sem_foto_ok": true
  }
 ]
