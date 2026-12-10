@@ -191,6 +191,17 @@
    "sem_foto_ok": true,
    "editado_em": "2026-12-10T15:01:03+00:00",
    "em": "2026-12-10T15:01:05+00:00"
+  },
+  "0af5c6b4f6": {
+   "imagem": {
+    "url": "https://esexpresso.com.br/midia/foto-105-mxhoecc5.jpg",
+    "credito": "Reprodução Internet",
+    "ilustrativa": false,
+    "manual": true
+   },
+   "publicado_em": "2026-12-10T15:02:12+00:00",
+   "_aviso_fechado": true,
+   "em": "2026-12-10T15:02:17+00:00"
   }
  },
  "novas": []
