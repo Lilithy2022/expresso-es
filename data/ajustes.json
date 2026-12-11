@@ -210,6 +210,18 @@
   "4a4b6a2d7d": {
    "remover": true,
    "em": "2026-12-10T18:38:59+00:00"
+  },
+  "12d5f6ce7c": {
+   "publicado_em": "2026-12-11T19:50:42+00:00",
+   "sem_foto_ok": true,
+   "_aviso_fechado": true,
+   "em": "2026-12-11T19:50:51+00:00"
+  },
+  "fc5a1901bf": {
+   "publicado_em": "2026-12-11T19:50:44+00:00",
+   "sem_foto_ok": true,
+   "_aviso_fechado": true,
+   "em": "2026-12-11T19:50:51+00:00"
   }
  },
  "novas": []
