@@ -1,5 +1,417 @@
 [
  {
+  "id": "d5b5ee541f",
+  "slug": "explosoes-sao-ouvidas-perto-de-fabrica-de-explosivos-na-servia-d5b5ee",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Explosões são ouvidas perto de fábrica de explosivos na Sérvia",
+  "linha_fina": "Moradores relatam pelo menos quatro estrondos em Baric, próximo a Belgrado, e autoridades pedem evacuação por risco de novas explosões.",
+  "corpo": [
+   "Várias explosões foram ouvidas neste sábado (12) nas proximidades de uma instalação de explosivos localizada a cerca de 30 quilômetros a sudoeste de Belgrado, capital da Sérvia. Segundo a imprensa local, moradores de Baric, no município de Obrenovac, relataram pelo menos quatro estrondos na região onde funciona a fábrica Prva Iskra.",
+   "Até o momento, não há relatos imediatos de vítimas. As autoridades municipais orientaram os moradores de Baric a deixar o local por temor de explosões secundárias, enquanto os demais habitantes da área foram instruídos a permanecer em suas casas. A informação foi divulgada pela emissora N1 TV.",
+   "Bombeiros, equipes de resgate e policiais foram vistos se dirigindo ao local, que aparentemente sofreu danos significativos. O Ministério do Interior da Sérvia, responsável pelo corpo de bombeiros, não pôde ser contatado de imediato para comentar o caso.",
+   "A reportagem está em atualização e novas informações sobre a causa das explosões e a extensão dos danos ainda não foram divulgadas."
+  ],
+  "tags": [
+   "Sérvia",
+   "Belgrado",
+   "explosão",
+   "fábrica de explosivos"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Explosões são ouvidas em fábrica de explosivos em Belgrado, na Sérvia",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-12T05:43:04+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "017966ff8d",
+  "slug": "brandon-alfano-nocauteia-alex-davis-em-44-segundos-no-bkfc-97-017966",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Brandon Alfano nocauteia Alex Davis em 44 segundos no BKFC 97",
+  "linha_fina": "Vestido de Papai Noel, o americano venceu no primeiro round e foi o autor do nocaute mais rápido da noite em Hollywood, na Flórida.",
+  "corpo": [
+   "O americano Brandon Alfano chamou atenção na noite desta sexta-feira (11), no Bare Knuckle Fighting Championship 97, realizado em Hollywood, na Flórida. O peso-ferro venceu Alex Davis por nocaute aos 44 segundos do primeiro round, o mais rápido do evento.",
+   "Alfano também se destacou antes do combate. Ele entrou no ringue vestido de Papai Noel, com gorro vermelho, barba branca postiça e um saco vermelho de presentes, apelidado de \"Rinoceronte\". Depois do anúncio do resultado, voltou a usar o gorro e distribuiu presentes à plateia.",
+   "No ringue, o americano partiu para cima logo após o início da luta, com golpes rápidos. Ele derrubou Davis com um direto de direita. O adversário chegou a se levantar, mas foi à lona de novo com outro direto, já aos 44 segundos.",
+   "O evento teve seis nocautes em nove lutas. A luta principal, entre os americanos Bryce Henry e Clay Collard, foi movimentada, com ambos buscando o combate corpo a corpo. Collard parecia pontuar em um duelo equilibrado, mas quebrou o nariz no terceiro round e não teve condições de continuar. Henry venceu por nocaute técnico aos 3min00s do terceiro assalto.",
+   "Outros resultados incluíram Gorjan Slaveski, que venceu Joe Elmore por nocaute técnico aos 59 segundos do segundo round, e Francesco Ricchi, que nocauteou Zeb Vincent aos 1min38s do terceiro. Jessica Eye venceu Sofia Landi por decisão dividida, e Howard Davis e Elvin Brito empataram por decisão majoritária."
+  ],
+  "tags": [
+   "BKFC",
+   "Brandon Alfano",
+   "boxe",
+   "Bare Knuckle"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "BKFC 97: \"Papai Noel\" nocauteia adversário em 44 segundos",
+    "url": "https://ge.globo.com/combate/noticia/2026/12/12/bkfc-97-papai-noel-nocauteia-adversario-em-44-segundos.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/o_leSzeYKfgZ3JwlFrLY_7-Yogg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/patrick_teixeira_boxe.jpg?itok=r_tD6Ilt",
+   "credito": "© Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T05:43:09+00:00"
+ },
+ {
+  "id": "bf07ec91e3",
+  "slug": "mais-da-metade-dos-conteudos-eleitorais-com-ia-nao-trazia-sinalizacao-bf07ec",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Mais da metade dos conteúdos eleitorais com IA não trazia sinalização, aponta estudo",
+  "linha_fina": "Levantamento da Data Privacy Brasil e da Aláfia Lab analisou 233 casos de uso de inteligência artificial na campanha de 2026 e identificou desinformação em 42% deles.",
+  "corpo": [
+   "Mais da metade (56%) dos conteúdos com inteligência artificial usados na campanha eleitoral de 2026 não trazia qualquer aviso sobre o uso da tecnologia, segundo o relatório \"IA nas eleições de 2026\", elaborado pela Data Privacy Brasil e pela Aláfia Lab. O estudo analisou 233 casos entre 16 de agosto e 31 de outubro, período que abrange a campanha e uma semana após o segundo turno.",
+   "Ao todo, 132 dos 233 registros não indicavam a aplicação de IA. A identificação foi feita a partir de sinais nas próprias peças, como diferenças de proporção e resolução nas imagens e características de voz robotizada nos áudios. Nos casos em que houve sinalização, ela apareceu em avisos das próprias plataformas, em textos incluídos nas imagens, em marcas d'água de ferramentas e em legendas.",
+   "A resolução de propaganda do Tribunal Superior Eleitoral (TSE) deste ano exige que o responsável pelo conteúdo informe ao público quando imagem ou som tiver sido produzido ou manipulado com IA. O levantamento, porém, aponta que 80% dos casos partiram de usuários anônimos, pessoas comuns ou perfis com pseudônimo, que não estão sujeitos à obrigação do rótulo, aplicável à propaganda eleitoral de candidatos e partidos.",
+   "Segundo Matheus Soares, coordenador do projeto, a análise incluiu publicações de candidatos e partidos e também de usuários comuns, para verificar se a prática de sinalização se mantinha de forma geral. Apesar disso, o estudo mostra que a desinformação esteve presente em grande parte dos casos: 97 dos 233 (42%) continham alegações ou cenas falsas, independentemente de haver aviso. Outros 130 (56%) tinham caráter de sátira ou humor.",
+   "Para Ethel Rudnitzki, jornalista do Observatório de IA, os casos que criam cenas falsas com potencial de enganar eleitores esbarram em normas do TSE que vedam a disseminação de desinformação sobre o pleito, para candidaturas e eleitores, ainda que essas regras não tratem diretamente do uso de IA. A maioria das publicações (131) foi usada para críticas ou ataques políticos, e 102 para elogiar ou endossar políticos e causas.",
+   "A manipulação de imagens de políticos respondeu por 58,6% dos casos. Os alvos mais frequentes foram o presidente Luiz Inácio Lula da Silva (PT), com 44 publicações, o senador Flávio Bolsonaro (PL-RJ), com 27, e a primeira-dama Rosângela Janja da Silva, com 10. Desses casos, 111 dos 136 foram publicados por perfis que não pertenciam a políticos ou partidos. O levantamento também identificou deepfakes com a imagem do jornalista César Tralli e capas falsas de jornais e revistas, geradas por IA, com desinformação sobre presidenciáveis. A maior parte dos casos circulou no Instagram (101), seguido por X (75) e TikTok (41)."
+  ],
+  "tags": [
+   "inteligência artificial",
+   "eleições 2026",
+   "desinformação",
+   "TSE"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Mais de metade dos conteúdos eleitorais com IA não foram sinalizados, aponta estudo",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mais-de-metade-dos-conteudos-eleitorais-com-ia-nao-foram-sinalizados-aponta-estudo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/zM8Y5x_3S1Z_yMBe62IxFnR0P1g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/04/img_1704.jpg.jpg?itok=t25Hkj6N",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T05:43:16+00:00"
+ },
+ {
+  "id": "4c89c7ea07",
+  "slug": "cinco-feiras-artesanais-em-sao-paulo-reunem-presentes-de-natal-em-deze-4c89c7",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Cinco feiras artesanais em São Paulo reúnem presentes de Natal em dezembro",
+  "linha_fina": "Eventos no centro, zona oeste e zona sul da capital reúnem produtos de pequenos empreendedores, de broches a discos de vinil, com entrada gratuita na maioria dos casos.",
+  "corpo": [
+   "Com as festas de fim de ano se aproximando, cresce a procura por presentes, e as feiras independentes de São Paulo aparecem como alternativa para fugir dos prazos de entrega das lojas virtuais, que costumam ficar sobrecarregadas nesta época. Nesses espaços, pequenos empreendedores vendem peças feitas de forma artesanal, como broches, roupas, velas, discos de vinil, móveis e biscoitos decorados.",
+   "Entre as opções listadas está a Feira do Bem, na Praça da Cidade de Milão, na Vila Nova Conceição, zona sul, nos dias 13 e 20 de dezembro, das 10h às 19h, com entrada gratuita. O evento combina venda de roupas e acessórios com gastronomia árabe e alemã, oficinas gratuitas e espaço para adoção de cachorros. Segundo a organização, a cada R$ 350 em compras o visitante recebe uma bolinha de Natal personalizada.",
+   "A Feira C.U.B.A., na Galeria Metrópole, na República, região central, funciona no sábado (12), das 11h às 20h, e no domingo (13), das 10h às 18h, também sem cobrança de entrada. Com mais de 50 expositores, a feira tem foco em itens vintage, brechó, antiquário e consumo sustentável. Uma área dedicada a discos de vinil, em parceria com a Music Lovers Store, estreia nesta edição.",
+   "Já a Feira na Rosenbaum, que segue um circuito itinerante pelo país, ocupa o térreo do edifício Fidalga J Safra Corporate, na Vila Madalena, zona oeste, até domingo (13), das 11h às 20h, com entrada gratuita. O evento reúne mais de cem expositores de diferentes regiões do Brasil, com cerâmica, mobiliário, moda, joias e ilustrações feitos à mão, e tem como tema desta edição as janelas.",
+   "Para o público com restrições alimentares, a Feira Sem Glúten acontece no domingo (13), das 10h às 18h, no Centro de Eventos São Luís, na Consolação, região central. Os ingressos custam R$ 18 antecipados no Megapass ou R$ 24 na entrada, e crianças até 5 anos não pagam. Entre os produtos estão panetones, biscoitos, bolos temáticos, tortas, cervejas artesanais e salgados congelados.",
+   "Por fim, a Feira de Artesanato Mãos e Mentes Paulistanas, organizada em parceria com a prefeitura, ocupa o boulevard do shopping West Plaza, na Água Branca, zona oeste, em datas de 12 a 23 de dezembro, das 12h às 20h, com entrada gratuita. Há itens de decoração, enfeites natalinos, brinquedos, papelaria, acessórios para pets e utensílios de cozinha."
+  ],
+  "tags": [
+   "feiras artesanais",
+   "presentes de Natal",
+   "São Paulo",
+   "pequenos empreendedores"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Conheça cinco feiras artesanais para garimpar presentes de Natal em São Paulo",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://guia.folha.uol.com.br/passeios/2026/12/conheca-cinco-feiras-artesanais-para-garimpar-presentes-de-natal-em-sao-paulo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/eZ63P22_n3kvAwpMnVJgrKz43eA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/decoracao_natal_sp02-2.jpg?itok=Ck0ShMUP",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T05:43:22+00:00"
+ },
+ {
+  "id": "07907085ec",
+  "slug": "paulo-pimenta-deve-assumir-o-ministerio-da-previdencia-no-governo-lula-079070",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Paulo Pimenta deve assumir o Ministério da Previdência no governo Lula",
+  "linha_fina": "Líder do governo na Câmara herdará o passivo das devoluções a aposentados após o escândalo dos descontos em benefícios do INSS.",
+  "corpo": [
+   "Segundo aliados do presidente Lula (PT), o deputado Paulo Pimenta deve assumir o Ministério da Previdência Social. A escolha deve ser anunciada pelo próprio presidente neste sábado (12), durante transmissão ao vivo.",
+   "Atual líder do governo na Câmara dos Deputados, Pimenta é um dos homens de confiança de Lula. Ele comandou a Secretaria de Comunicação da Presidência por dois anos e, depois, o Ministério Extraordinário de Apoio à Reconstrução do Rio Grande do Sul, criado em resposta às enchentes no estado. Nas eleições, concorreu ao Senado pelo Rio Grande do Sul, candidatura vista como uma tentativa de oferecer apoio a Lula em um estado onde a oposição ao presidente é forte. Derrotado, assumiu a liderança do governo na Câmara.",
+   "Na nova função, Pimenta deverá lidar com um dos principais problemas enfrentados pelo governo. Segundo balanço divulgado em outubro, o INSS já devolveu R$ 3,6 bilhões a 5,1 milhões de aposentados e pensionistas que contestaram descontos indevidos em seus benefícios. Os descontos foram associados a mensalidades associativas e são investigados na Operação Sem Desconto, deflagrada em 2025 pela Controladoria-Geral da União (CGU) e pela Polícia Federal.",
+   "Ainda há 1,6 milhão de segurados aguardando o ressarcimento, já que as associações contestaram os pedidos. Nesses casos, a devolução depende de o Judiciário analisar as provas, para que o instituto e o Ministério da Previdência possam efetuar o pagamento. Há uma semana, a Procuradoria-Geral da República (PGR) denunciou o ex-presidente do INSS Alessandro Stefanutto e outras 19 pessoas por suspeitas relacionadas ao esquema.",
+   "Ainda de acordo com aliados, o deputado Alencar Santana (PT-SP) é cotado para substituir Pimenta na liderança do governo na Câmara. No mesmo sábado, Lula deve anunciar outros integrantes de seu governo, entre eles a deputada Gleisi Hoffmann, que deve chefiar o Ministério do Desenvolvimento Social, e o deputado Reginaldo Lopes, cotado para a Secretaria de Comunicação. As escolhas são dadas como certas por integrantes do PT, mas ainda não foram oficializadas pelo Palácio do Planalto."
+  ],
+  "tags": [
+   "Paulo Pimenta",
+   "Ministério da Previdência",
+   "INSS",
+   "governo Lula"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Paulo Pimenta assumirá Ministério da Previdência do Lula 4, segundo aliados",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/42OWDLKLPlOizsqtPEQaNNbhB1I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb2076-2.jpg?itok=0ZgfodQq",
+   "credito": "© Fabio Rodrigues Pozzebom/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T05:43:28+00:00"
+ },
+ {
+  "id": "e3ba46dd1d",
+  "slug": "maioria-dos-lideres-do-g20-deve-se-hospedar-em-resort-de-trump-lula-fi-e3ba46",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Maioria dos líderes do G20 deve se hospedar em resort de Trump; Lula fica em outro hotel",
+  "linha_fina": "Cúpula ocorre em propriedade do presidente dos EUA em Doral, na Flórida; Brasil, França e México optaram por outras hospedagens.",
+  "corpo": [
+   "A maior parte dos líderes que participarão da cúpula do G20 deve se hospedar no Trump National Doral, resort do presidente dos Estados Unidos, Donald Trump, na região metropolitana de Miami. O encontro está previsto para segunda-feira (14) e terça-feira (15) no próprio complexo, segundo a prefeita de Doral, Christi Fraga, que afirmou que a cidade espera receber cerca de 36 líderes e suas delegações.",
+   "O presidente Luiz Inácio Lula da Silva está entre as exceções. Segundo apuração da Folha, ele ficará com sua comitiva no Ritz-Carlton, no bairro de Coconut Grove, em Miami. Um integrante do governo brasileiro ouvido reservadamente atribuiu a escolha a questões logísticas, como a dificuldade de dividir a equipe e de manter o acesso de assessores ao presidente em meio ao rígido esquema de segurança do resort. Os presidentes da França, Emmanuel Macron, e do México, Claudia Sheinbaum, também ficarão fora da propriedade. Já o presidente argentino, Javier Milei, deve se hospedar no complexo, assim como a primeira-ministra italiana, Giorgia Meloni, e o chanceler alemão, Friedrich Merz.",
+   "Os valores cobrados pelas acomodações também chamaram atenção. De acordo com a agência Bloomberg, uma suíte com café da manhã incluído foi oferecida a um chefe de Estado por US$ 835 a diária, enquanto os quartos da comitiva custariam US$ 465 por noite, informação atribuída a um diplomata de uma delegação que optou por outro local. Segundo a Casa Branca, por meio de um assessor sob condição de anonimato, o resort sediará a cúpula a preço de custo, e nem Trump nem sua empresa lucrarão com os pagamentos feitos pelo Departamento de Estado ou por governos estrangeiros. A avaliação da Casa Branca é que isso não violaria a Constituição americana, que restringe o recebimento de benefícios de governos estrangeiros sem autorização do Congresso.",
+   "A escolha do local foi anunciada por Trump em setembro do ano passado, quando afirmou que cada país teria um edifício próprio no complexo. Trump também planeja oferecer uma recepção aos líderes em Mar-a-Lago, seu clube privado em Palm Beach. A realização da cúpula em uma propriedade do presidente americano levantou questionamentos nos Estados Unidos sobre possíveis conflitos de interesse entre o exercício da Presidência e os negócios da família. Em 2019, durante o primeiro mandato, Trump anunciou que sediaria uma cúpula do G7 no mesmo resort, mas desistiu após críticas.",
+   "A hospedagem ocorre em meio a divergências entre o governo brasileiro e a administração Trump sobre a condução do G20. Segundo a Folha, o governo brasileiro está disposto a não endossar a declaração final da cúpula caso o texto contrarie suas posições. Nesta sexta-feira (11), a agência Reuters informou que o Brasil lidera a resistência às propostas americanas nas áreas de energia e comércio, em meio a divergências sobre a transição energética e as tarifas impostas pelo governo americano."
+  ],
+  "tags": [
+   "G20",
+   "Donald Trump",
+   "Lula",
+   "Miami"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Maioria dos líderes do G20 deve se hospedar em resort de Trump; Lula ficará em outro hotel",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/maioria-dos-lideres-do-g20-deve-se-hospedar-em-resort-de-trump-lula-ficara-em-outro-hotel.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jQ8RZv48uuqR80MuKtkwFpygsdg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/18/4.jpg?itok=5KYSzszn",
+   "credito": "© Tânia Rêgo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T05:43:34+00:00"
+ },
+ {
+  "id": "ac919946e2",
+  "slug": "desenvolvedor-faz-ios-27-rodar-dentro-do-smartphone-de-lucia-e-jason-e-ac9199",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Desenvolvedor faz iOS 27 rodar dentro do smartphone de Lucia e Jason em GTA VI",
+  "linha_fina": "Projeto chamado Pocket-iOS transforma os celulares dos personagens em um iPhone funcional e viralizou na rede social X.",
+  "corpo": [
+   "Um desenvolvedor identificado pelo perfil BunnyRabbit conseguiu executar o iOS 27 no smartphone usado pelos personagens Lucia e Jason no jogo Grand Theft Auto VI. Segundo a publicação, o sistema permite abrir aplicativos, navegar na internet e até rodar jogos desenvolvidos para iPhone. A iniciativa ganhou repercussão na rede social X na última quinta-feira (10).",
+   "O projeto, batizado de Pocket-iOS, emula o sistema operacional da Apple dentro do jogo e faz com que o aparelho da dupla funcione como um iPhone. Para isso, o criador utiliza uma versão modificada do QEMU, ferramenta de código aberto que simula diferentes arquiteturas e permite executar sistemas operacionais em ambientes virtuais. Já o renderizador gráfico Vulkan envia a tela do iPhone virtual para o celular dentro do game por meio de memória compartilhada.",
+   "A configuração exige uma versão não oficial do jogo para Windows, executada em uma camada de compatibilidade chamada LarpCity, além de uma máquina virtual com iOS 27 preparada separadamente. Segundo BunnyRabbit, cliques e movimentos do mouse são convertidos em gestos na tela do aparelho virtual, o teclado permite digitar normalmente e as teclas de setas podem simular comandos em jogos compatíveis.",
+   "Na demonstração divulgada no X, o Pocket-iOS roda os jogos Subway Surfers, Crossy Road e Temple Run 2, além dos aplicativos Safari e YouTube. Em alguns momentos, o telefone virtual gira na mão do personagem quando um app alterna entre os modos paisagem e retrato. Apps instalados, jogos salvos e configurações permanecem armazenados mesmo após o encerramento do game, podendo ser recuperados em uma nova sessão.",
+   "Como em outros projetos de emulação do iOS, há limitações. Não é possível acessar a App Store no ambiente virtual, de modo que os aplicativos precisam ser instalados manualmente por sideloading. Também não há autenticação em uma conta Apple nem acesso ao iMessage. O desenvolvedor disponibilizou o código-fonte e as instruções no GitHub, sem incluir cópias do GTA VI, do firmware da Apple ou de aplicativos para iPhone."
+  ],
+  "tags": [
+   "GTA VI",
+   "iOS 27",
+   "Pocket-iOS",
+   "emulação"
+  ],
+  "fontes": [
+   {
+    "nome": "Tecmundo",
+    "titulo": "Desenvolvedor roda iOS 27 no smartphone de Lucia e Jason de GTA VI",
+    "url": "https://www.estadao.com.br/tecmundo/voxel/desenvolvedor-roda-ios-27-no-smartphone-de-lucia-e-jason-de-gta-vi/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/5xRF2lJsO0RumIpPVYreoafCeEc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ps4_pro_e_psvr_estao_chegando_ao_brasil_esse_ano002.jpg?itok=YQxW5Sit",
+   "credito": "© Divulgação/Twitter Oficial de PlayStation no Brasil / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T05:43:39+00:00"
+ },
+ {
+  "id": "f6a7a75939",
+  "slug": "toalha-que-espalha-agua-em-vez-de-secar-pode-ter-relacao-com-o-amacian-f6a7a7",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Toalha que espalha água em vez de secar pode ter relação com o amaciante, segundo orientações de lavagem",
+  "linha_fina": "Resíduos deixados pelo uso excessivo de amaciante nas fibras podem reduzir a capacidade de absorção; especialistas indicam pré-lavagem e uso de vinagre branco.",
+  "corpo": [
+   "Toalhas que, em vez de absorver, apenas espalham água sobre o corpo após o banho podem estar acumulando resíduos de amaciante. Segundo as orientações apresentadas na reportagem, o produto deixa as roupas perfumadas, mas forma uma película nas fibras do tecido que prejudica a secagem.",
+   "Para remover o excesso, a recomendação é fazer uma pré-lavagem apenas com sabão líquido e vinagre de álcool branco, repetida mais de uma vez se as toalhas estiverem muito impregnadas. Outra opção indicada é deixar as peças de molho em um balde com bicarbonato de sódio por cerca de duas horas antes de lavá-las normalmente.",
+   "Na lavagem, o texto orienta separar as toalhas por cor, lavá-las apenas entre si e seguir as instruções da etiqueta. Recomenda-se usar sabão, de preferência líquido, na medida do fabricante da máquina, e vinagre de álcool branco no lugar do amaciante, que ajuda a remover resíduos e a amaciar o tecido. Em peças claras, pode-se usar alvejante sem cloro; o alvejante com cloro não é indicado por risco de manchas.",
+   "Quanto à secagem, a orientação é deixar as toalhas à sombra, sem exposição direta ao sol, e, se houver secadora, usar um ciclo rápido seguido de secagem à sombra. A reportagem também desaconselha passar a ferro, pois o calor pode amassar as fibras de algodão e reduzir a absorção.",
+   "Por fim, o texto ressalta que, mesmo com esses cuidados, dificilmente as toalhas caseiras ficarão iguais às de hotel, já que estabelecimentos usam equipamentos industriais e produtos químicos que não são acessíveis ao consumidor."
+  ],
+  "tags": [
+   "toalhas",
+   "amaciante",
+   "lavagem de roupas",
+   "vinagre"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Sua toalha espalha água em vez de secar? O problema pode estar na lavagem",
+    "url": "https://g1.globo.com/guia/guia-de-compras/casa/limpeza/sua-toalha-espalha-agua-em-vez-de-secar-o-problema-pode-estar-na-lavagem.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1558505780-1e584fab3ede?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NXx8Zm9sZGVkJTIwYmF0aCUyMHRvd2Vsc3xlbnwxfDB8fHwxNzk3MDU0Mzc4fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1558505780-1e584fab3ede?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NXx8Zm9sZGVkJTIwYmF0aCUyMHRvd2Vsc3xlbnwxfDB8fHwxNzk3MDU0Mzc4fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "LumenSoft Technologies / Unsplash",
+   "autor": "LumenSoft Technologies",
+   "autor_url": "https://unsplash.com/@candelarms?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "assorted-color towels",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-12T05:43:43+00:00"
+ },
+ {
+  "id": "eae2e3e145",
+  "slug": "enner-valencia-rebate-criticas-apos-copa-do-mundo-sem-gols-e-cita-mess-eae2e3",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Enner Valencia rebate críticas após Copa do Mundo sem gols e cita Messi e Cristiano Ronaldo",
+  "linha_fina": "Atacante de 37 anos, que passou em branco nos quatro jogos da seleção equatoriana, diz que o desempenho é comum a grandes nomes e fala de sua fase no Boca Juniors.",
+  "corpo": [
+   "O atacante Enner Valencia reagiu às críticas recebidas pelo desempenho da seleção do Equador na Copa do Mundo de 2026. Aos 37 anos, o jogador, maior artilheiro da história da seleção, com 49 gols, não marcou em nenhuma das quatro partidas disputadas pelo time no torneio.",
+   "Ao ser questionado sobre as cobranças, Valencia afirmou que momentos de baixa atingem até os maiores jogadores do futebol. Ele citou os nomes de Cristiano Ronaldo e Lionel Messi e disse que a equipe precisa trabalhar com empenho para que os resultados apareçam. Segundo o atacante, a expectativa era que o desempenho do time no ano fosse outro, e a sensação ao fim da campanha na Copa foi a de que a equipe poderia ter feito mais.",
+   "Em sua passagem pelo Boca Juniors, clube para o qual foi anunciado em agosto, Valencia conquistou o título da Liga Argentina, concedido ao time com maior pontuação anual nas fases regulares dos Torneios Apertura e Clausura, além da Copa Argentina e da Copa Sul-Americana. No total, ele disputou 21 partidas pelo clube, quatro delas como titular, e marcou sete gols.",
+   "O atacante destacou que o início no time foi difícil, já que chegou após o começo da competição, mas que o trabalho foi recompensado. Ao comentar seus gols mais marcantes, afirmou ter preferência pelo tento marcado no último minuto contra o Defensa y Justicia, que garantiu o título da Liga Argentina ao Boca."
+  ],
+  "tags": [
+   "Enner Valencia",
+   "Boca Juniors",
+   "Copa do Mundo 2026",
+   "Equador"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Após títulos com Boca, ex-Inter reage a críticas por Copa do Mundo ruim: \"Acontece com Messi, CR7\"",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/12/apos-titulos-com-boca-ex-inter-reage-a-criticas-por-copa-do-mundo-ruim-acontece-com-messi-cr7.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-12T05:43:48+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "892bce09aa",
+  "slug": "motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-co-892bce",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Motta reivindica indicar presidente da Caixa e repetir acordo feito com Lira",
+  "linha_fina": "Presidente da Câmara quer emplacar nome da vice-presidência de governo do banco, mas Lula avalia perfil técnico para comandar a estatal.",
+  "corpo": [
+   "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), tem pleiteado a indicação do presidente da Caixa Econômica Federal, em movimento que repete o acordo firmado pelo governo no fim de 2023 com seu antecessor, Arthur Lira (PP-AL), hoje senador eleito. Segundo parlamentares e integrantes do banco, Motta tem citado o nome de José Marcos de Carvalho, vice-presidente de governo da instituição, como opção para o cargo. Carvalho é conterrâneo de Motta e atuou em Campina Grande (PB) como superintendente executivo e regional. Ele assumiu a vice-presidência em agosto do ano passado, após cerca de um ano e meio de disputa política pelo posto, encerrada por um acordo mediado pelo Palácio do Planalto entre ele e Lira.",
+   "De acordo com relatos, o presidente Lula (PT) avalia optar por um perfil técnico, com experiência no setor, para comandar a Caixa, o que ajudaria a encerrar disputas e a reduzir críticas sobre influência política em instituições financeiras. A escolha de Rossano Maranhão para o Banco do Brasil é citada como sinal de profissionalização. Embora o governo goste de Carlos Vieira, indicado por Lira para a presidência do banco, há a possibilidade de repetir o modelo adotado no Banco do Brasil. A ministra da Casa Civil, Miriam Belchior, também foi cogitada, mas sua eventual saída do cargo depende da nomeação do senador Camilo Santana (PT-CE) para a Casa Civil.",
+   "Parlamentares ouvidos sob reserva afirmam que a estratégia de Motta é reproduzir o que ocorreu na gestão de Vieira, com a distribuição de vice-presidências e diretorias de segundo e terceiro escalão a aliados na Câmara. Desde 2023, partidos como PP, Republicanos e Podemos fizeram indicações, e até o PL emplacou nomes no banco. Pessoas próximas a Lira dizem que ele já se considera fora do controle da Caixa e gostaria de preservar alguns indicados, como Motta fez durante a gestão de Vieira. Lira foi procurado, mas não respondeu. Motta, procurado pela assessoria de imprensa, também não se manifestou até a publicação.",
+   "O debate ocorre em meio à análise, pela Caixa, de uma possível compra do BRB (Banco de Brasília), que enfrenta um rombo após operações fraudulentas envolvendo o Banco Master, de Daniel Vorcaro. Na quarta-feira (9), a Câmara Legislativa do Distrito Federal aprovou projeto que autoriza a venda do BRB, preferencialmente a uma instituição pública federal. Caixa e BRB assinaram acordo de confidencialidade para avaliar modelos de operação, mas a estatal ainda não tomou decisão. O PP defende a federalização do BRB pela Caixa como parte de um pacote de apoio a Lula no Congresso, argumentando que a quebra do banco pode afetar o sistema financeiro, correntistas e credores.",
+   "Nas negociações com o centrão, o governo ofereceu dois ministérios a cada partido: ao PP, os Ministérios dos Esportes e do Desenvolvimento, Indústria, Comércio e Serviços; ao Republicanos, os Ministérios de Portos e Aeroportos e da Pesca. Dirigentes dos dois partidos, contudo, consideram que essas pastas não são equivalentes ao peso de suas bancadas, e o Republicanos afirma que ficar sem o comando da Caixa seria inaceitável. Os dois partidos apoiaram o senador Flávio Bolsonaro (PL-RJ) na disputa presidencial, mas Motta contrariou o Republicanos e declarou apoio a Lula. Lira, por sua vez, foi anunciado por Flávio como candidato ao Senado por Alagoas."
+  ],
+  "tags": [
+   "Caixa Econômica Federal",
+   "Hugo Motta",
+   "Arthur Lira",
+   "BRB"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Motta reivindica indicar presidente da Caixa e repetir acordo feito por governo Lula com Lira",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/I0SLsI7LsBNzv1AmCAgnvxhP7tc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/lulaelira.jpg?itok=vV-AjPdp",
+   "credito": "© Joédson Alves/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T05:43:55+00:00"
+ },
+ {
+  "id": "646945c825",
+  "slug": "manual-do-mundo-organiza-caca-ao-tesouro-gratuita-pela-avenida-paulist-646945",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Manual do Mundo organiza caça ao tesouro gratuita pela avenida Paulista neste sábado",
+  "linha_fina": "Atividade percorre seis livrarias da Paulista, com enigmas, carimbos e prêmios, e está ligada ao lançamento de edição de Vinte Mil Léguas Submarinas.",
+  "corpo": [
+   "O canal Manual do Mundo realiza neste sábado (12) uma caça ao tesouro gratuita na avenida Paulista, em São Paulo, que passa por seis livrarias do trajeto. A ação é uma parceria com a editora Sextante e está ligada ao lançamento, no início deste mês, de uma nova edição de \"Vinte Mil Léguas Submarinas\", de Júlio Verne.",
+   "A atividade começa às 9h na Estante Virtual, instalada na Galeria Magalu, no Conjunto Nacional, onde serão entregues 500 passaportes do Nautilus, o submarino da obra, sem necessidade de inscrição. O documento funciona como diário de expedição: a cada livraria visitada, o participante recebe um carimbo e brindes, decifra enigmas e obtém pistas para a próxima parada. Além da Estante Virtual, o roteiro inclui a Drummond Livraria Play e a Livraria da Vila.",
+   "Parte das pistas está em vídeos do canal, com coordenadas nos comentários fixados que devem ser usadas para preencher um QR code no passaporte. Depois da quinta livraria, o código revela o ponto de chegada e uma palavra secreta. Os 20 primeiros participantes que chegarem ao destino e disserem a senha ao livreiro ganham um baú do tesouro com prêmios. Quem concluir a missão leva um pôster autografado por Iberê Thenório.",
+   "Crianças devem acompanhar um responsável, e a organização recomenda levar celular, lápis e borracha. Para quem quiser continuar o passeio pelo universo de Verne, a mostra \"20 Mil Léguas Submarinas e Outras Viagens Extraordinárias\" está em cartaz na Casa das Rosas, também na Paulista, até domingo (13), com ingressos a R$ 30."
+  ],
+  "tags": [
+   "Manual do Mundo",
+   "avenida Paulista",
+   "caça ao tesouro",
+   "Júlio Verne"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Manual do Mundo promove caça ao tesouro com prêmios pela avenida Paulista",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://guia.folha.uol.com.br/passeios/2026/12/manual-do-mundo-promove-caca-ao-tesouro-com-premios-pela-avenida-paulista.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/wmC1QLC_T7UTatsxJSwSzy1Yijc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/14/pint0470.jpg.jpg?itok=Y0WyM5At",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T05:44:00+00:00"
+ },
+ {
+  "id": "957b346620",
+  "slug": "china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportar-ca-957b34",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "China habilita mais sete estabelecimentos brasileiros para exportar carnes",
+  "linha_fina": "Autorizações da Administração-Geral de Aduanas chinesa somam 11 unidades aprovadas desde auditorias remotas realizadas em setembro.",
+  "corpo": [
+   "A Administração-Geral de Aduanas da China (GACC) habilitou mais sete estabelecimentos brasileiros para exportar carnes ao país asiático, informou o Ministério da Agricultura e Pecuária em comunicado à imprensa nesta sexta-feira (11). As autorizações abrangem três fábricas de processamento de carne bovina, três de carne de aves e uma de carne suína, localizadas em cinco estados brasileiros.",
+   "Segundo a pasta, a liberação ocorreu após auditorias remotas feitas pelas autoridades chinesas entre 17 e 23 de setembro, período em que foram avaliados 17 estabelecimentos brasileiros. Antes disso, quatro outras unidades, sendo duas de carne bovina e duas de carne de aves, já haviam recebido autorização. Com a nova leva, o total chega a 11 estabelecimentos aprovados desde a auditoria.",
+   "De acordo com o ministério, as unidades atenderam a solicitações complementares da autoridade sanitária chinesa, por meio de planos de ação elaborados pelas empresas em conjunto com a própria pasta.",
+   "A China é o principal destino das exportações do agronegócio brasileiro. Entre janeiro e novembro de 2026, o país respondeu por 31,2% das vendas externas do setor, e as compras de produtos agropecuários brasileiros pelo país asiático somaram US$ 51,4 bilhões no período, segundo o ministério."
+  ],
+  "tags": [
+   "China",
+   "exportação de carnes",
+   "Ministério da Agricultura",
+   "agronegócio"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
+    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-12T05:44:03+00:00",
+  "sem_foto_ok": true
+ },
+ {
   "id": "4672176b8f",
   "slug": "pgr-pede-adiamento-do-inicio-da-escala-5x2-ao-stf-467217",
   "editoria": "politica",
@@ -20965,446 +21377,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-10T11:44:41+00:00"
- },
- {
-  "id": "f52ecd302f",
-  "slug": "industria-do-es-cresce-14-3-ate-outubro-e-lidera-alta-entre-18-locais-f52ecd",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Indústria do ES cresce 14,3% até outubro e lidera alta entre 18 locais do país",
-  "linha_fina": "Avanço da extrativa, puxado por petróleo, gás e pelotas de minério, colocou o estado no topo do ranking nacional do IBGE.",
-  "corpo": [
-   "A produção industrial do Espírito Santo cresceu 14,3% entre janeiro e outubro de 2026, em comparação com o mesmo período de 2025, segundo dados do Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado foi o maior entre os 18 locais pesquisados pelo instituto e teve como principal motor a indústria extrativa.",
-   "Os números constam da Pesquisa Industrial Mensal – Produção Física (PIM-PF), divulgada pelo IBGE nesta quarta-feira (9). Compilados pelo Observatório da Federação das Indústrias do Espírito Santo (Findes), os dados mostram que a indústria brasileira, no mesmo intervalo, avançou apenas 0,1%. A extrativa capixaba subiu 20,8% no acumulado do ano, enquanto a indústria de transformação, que inclui celulose, metalurgia, alimentos e materiais de construção, voltou ao terreno positivo com alta de 0,4%.",
-   "Em outubro, a produção industrial do estado cresceu 6,8% frente ao mesmo mês de 2025, com alta de 7,7% na extrativa e de 4,7% na transformação. Segundo a economista-chefe da Findes, Marília Silva, a retomada da fábrica da Suzano em Aracruz, após paradas programadas para manutenção, e uma base de comparação mais baixa explicam o avanço da produção de celulose, que chegou a 17,5% no mês. Na metalurgia, de acordo com a economista, o bom desempenho das exportações ajudou a sustentar a produção, apesar das barreiras tarifárias dos Estados Unidos ao aço brasileiro.",
-   "Os dados do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) indicam que as exportações capixabas de metais básicos somaram US$ 1,4 bilhão entre janeiro e outubro, alta de 20,8%. Os embarques para França, Alemanha e Polônia cresceram fortemente, enquanto as vendas aos Estados Unidos recuaram 6,8%.",
-   "A expansão da extrativa foi sustentada pelo petróleo, pelo gás natural e pelas pelotas de minério de ferro. Segundo a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), a produção média de petróleo no estado subiu 33,4% nos dez primeiros meses do ano, chegando a 254,7 mil barris por dia, e a de gás natural avançou 47,7%. Para Marília Silva, além da expansão do petróleo e do gás, a maior disponibilidade de matéria-prima e o redirecionamento da produção de Omã para unidades capixabas, em razão das tensões geopolíticas no Oriente Médio, contribuíram para o crescimento da pelotização. Relatórios das empresas apontam que a Vale elevou a produção de pelotas em 24% entre janeiro e setembro, e a Samarco produziu 7% a mais de minério de ferro no período.",
-   "Para o presidente da Findes, Paulo Baraona, a recuperação da indústria de transformação amplia o valor agregado da produção e movimenta fornecedores. Ele afirmou que é preciso avançar em competitividade, ampliar o acesso ao crédito e estimular novos investimentos para sustentar o crescimento."
-  ],
-  "tags": [
-   "indústria capixaba",
-   "IBGE",
-   "petróleo e gás",
-   "pelotas de minério"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Indústria do ES cresce 14,3% até outubro e lidera alta no país",
-    "url": "https://www.folhavitoria.com.br/economia/industria-do-es-cresce-143-ate-outubro-e-lidera-alta-no-pais/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/mec%20show%202023.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T10:52:59+00:00"
- },
- {
-  "id": "2549ba7c7f",
-  "slug": "camara-dos-eua-aprova-projeto-que-pode-barrar-carros-chineses-ate-2042-2549ba",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Câmara dos EUA aprova projeto que pode barrar carros chineses até 2042",
-  "linha_fina": "Texto segue para o Senado, onde ainda enfrenta resistência; enquanto isso, a China bateu recorde de exportações de veículos em 11 meses.",
-  "corpo": [
-   "A Câmara dos Representantes dos Estados Unidos aprovou por unanimidade, em votação simbólica realizada nesta quarta-feira (9), um projeto de lei que proíbe a entrada de carros fabricados na China no país até pelo menos 2042. Segundo a reportagem, trata-se da legislação mais significativa para o setor automotivo norte-americano em décadas, mas o texto ainda depende de aprovação no Senado, onde seu futuro é incerto.",
-   "De acordo com os parlamentares favoráveis à medida, a presença de montadoras chinesas poderia conquistar uma fatia relevante do mercado dos EUA, levando ao fechamento de fábricas nacionais e colocando em risco a segurança nacional, uma vez que esses veículos coletam dados de seus motoristas. O projeto prevê que o Departamento de Comércio possa estender a proibição por prazo indeterminado por razões de segurança nacional. O governo chinês criticou a iniciativa e a classificou como protecionista.",
-   "O contexto inclui uma regulamentação do governo de Joe Biden, adotada no início de 2025, que já impedia, na prática, a maior parte das montadoras chinesas de vender ou fabricar carros de passageiros no país pelo mesmo motivo de proteção de dados. Os defensores do projeto citam a perda de empregos na Europa, onde marcas chinesas ampliaram sua participação, e o anúncio da Ford de que fechará uma fábrica centenária na Alemanha. Entidades que representam grandes montadoras americanas apoiaram a medida. Já críticos afirmam que a proposta barraria veículos elétricos baratos e de alta qualidade justamente quando empresas dos EUA reduzem a oferta de modelos elétricos.",
-   "No Senado, os senadores Bernie Moreno, republicano por Ohio, e Elissa Slotkin, democrata por Michigan, buscam aprovação acelerada, com amplo apoio à medida. Já o republicano Rand Paul, de Kentucky, mantém-se contrário, e a votação pode não ocorrer antes do fim dos trabalhos do Congresso atual, neste mês. Na mesma data da votação na Câmara, a Associação de Fabricantes de Automóveis da China informou que o país exportou mais de 10 milhões de veículos entre janeiro e novembro, recorde para um período de 11 meses, com veículos de novas energias representando mais da metade do total. No mercado interno, as vendas caíram por oito meses consecutivos."
-  ],
-  "tags": [
-   "carros chineses",
-   "Estados Unidos",
-   "importação",
-   "indústria automotiva"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Câmara dos EUA aprova projeto para proibir importação de carros chineses até 2042",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-dos-eua-aprova-projeto-para-proibir-importacao-de-carros-chineses-ate-2042.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/ebPnFM60v7sYZunPoqV0fXkKemo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/izobrazhenie-whatsapp-2024_09_26-v-15.46.29_315803c8.jpg?itok=4yTm1Zcm",
-   "credito": "© Brics/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T10:53:05+00:00"
- },
- {
-  "id": "9db5275147",
-  "slug": "deputado-reginaldo-lopes-e-o-favorito-para-comandar-a-secom-no-governo-9db527",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Deputado Reginaldo Lopes é o favorito para comandar a Secom no governo Lula",
-  "linha_fina": "Parlamentar do PT de Minas Gerais foi informado pelo presidente de que deve assumir a pasta, hoje sob comando do publicitário Sidônio Palmeira.",
-  "corpo": [
-   "O deputado federal Reginaldo Lopes (PT-MG) tornou-se o nome mais cotado para assumir a Secretaria de Comunicação Social da Presidência da República no quarto mandato de Luiz Inácio Lula da Silva. Segundo o material apurado, Lopes comunicou a aliados, na noite de quarta-feira (9), que havia sido chamado pelo presidente para ocupar o posto, atualmente sob responsabilidade do publicitário Sidônio Palmeira.",
-   "Caso a indicação se confirme, a Secom voltará a ser comandada por um político, perfil que a pasta já teve no início do atual governo, quando esteve sob o deputado federal Paulo Pimenta (PT-RS).",
-   "A ex-ministra das Relações Institucionais Gleisi Hoffmann chegou a ser citada como possível titular da Secom, mas, de acordo com as informações disponíveis, Lula deve destiná-la a outro cargo. Entre as alternativas mais mencionadas estão o Ministério do Desenvolvimento Social e a presidência de Itaipu Binacional."
-  ],
-  "tags": [
-   "Secom",
-   "Reginaldo Lopes",
-   "governo Lula",
-   "Sidônio Palmeira"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Deputado do PT de MG deve comandar Secom no governo Lula 4",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputado-do-pt-de-mg-deve-comandar-secom-no-governo-lula-4.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/5gBb4kDlUA4FFix-Su-mT1QLgF0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/55675209238_df9e06fa56_o.jpg?itok=VV1gFARu",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T10:53:10+00:00"
- },
- {
-  "id": "8c7645f784",
-  "slug": "emerson-ferretti-avalia-gestao-e-aposta-em-esportes-olimpicos-na-eleic-8c7645",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Emerson Ferretti avalia gestão e aposta em esportes olímpicos na eleição do Bahia",
-  "linha_fina": "Atual presidente do Bahia Associação tenta a reeleição neste sábado com a chapa 'Bahia, Nosso Futuro, Nossa Raiz' para o triênio 2027-2029.",
-  "corpo": [
-   "O atual presidente do Bahia, Emerson Ferretti, disputa neste sábado a reeleição para o cargo mais alto da Diretoria Executiva da Associação Civil do clube. Ele lidera a chapa \"Bahia, Nosso Futuro, Nossa Raiz\", identificada pelo número 12, para o triênio 2027-2029. Em entrevista concedida na sexta-feira, véspera da votação, Ferretti avaliou positivamente o primeiro mandato, falou sobre a relação com o Bahia SAF e projetou transformar o clube em uma força olímpica nos próximos anos.",
-   "Segundo o dirigente, a gestão começou em um cenário sem direcionamento, após a venda da SAF e a chegada do Grupo City. Ele afirmou que a Associação encontrou o caixa zerado, um quadro reduzido de funcionários e nenhum equipamento próprio para outras modalidades, já que o clube atuava somente no futebol. Ferretti disse que a relação com o grupo controlador foi construída ao longo do período e hoje é descrita por ele como harmônica, com diálogo e acompanhamento das obrigações contratuais.",
-   "Ainda de acordo com Ferretti, a Associação passou a desenvolver projetos em vôlei, basquete, vôlei de praia, futevôlei, rali e corrida de rua, esta última apontada por ele como a maior do Norte-Nordeste. Ele citou ainda o projeto \"Empreendedoras de Aço\", que, segundo o presidente, qualificou mais de 500 mulheres para o mercado de trabalho, e o crescimento de seguidores nas redes sociais da entidade, que passou de cerca de quatro mil para aproximadamente 90 mil. As receitas, segundo ele, vêm do repasse anual da SAF, das mensalidades de sócios, dos projetos e de patrocínios, que somaram R$ 2 milhões em três anos, com 18 patrocinadores nas modalidades.",
-   "Sobre a chapa, Ferretti informou que seu vice será Marcus Verhine, após divergências com Paulo Tavares, que ocupava o cargo. Ferretti afirmou que Tavares foi contrário aos projetos esportivos, sociais e culturais, mas o próprio Tavares não aparece nesta parte do material com manifestação própria sobre o assunto. Entre os planos citados, o presidente mencionou a busca por vaga olímpica para a dupla de vôlei de praia George e Pedro rumo a Los Angeles, cujo processo começa em 2027, além de projetos de corridas de rua em cidades do interior. Ferretti também reconheceu que iniciativas de basquete 3x3 e MMA foram suspensas após a perda de patrocínio."
-  ],
-  "tags": [
-   "Bahia",
-   "Emerson Ferretti",
-   "eleição",
-   "esportes olímpicos"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Eleições do Bahia: Emerson Ferretti avalia gestão e coloca foco em esportes olímpicos; veja propostas",
-    "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/10/eleicoes-do-bahia-emerson-ferretti-avalia-gestao-e-coloca-foco-em-esportes-olimpicos-veja-propostas.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-10T10:53:16+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "d9f21804d9",
-  "slug": "startup-desenvolve-microscopio-quantico-de-diamante-para-monitorar-ati-d9f218",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Startup desenvolve microscópio quântico de diamante para monitorar atividade cerebral",
-  "linha_fina": "Tecnologia da Lucid Matter, financiada pela NSF dos EUA, promete observar neurônios em tempo real sem equipamentos volumosos.",
-  "corpo": [
-   "A startup Lucid Matter desenvolve um dispositivo de imagem cerebral baseado em sensores quânticos e nas propriedades de diamantes tratados especialmente. A iniciativa recebeu financiamento de US$ 1,5 milhão, equivalente a cerca de R$ 8,5 milhões, da Fundação Nacional de Ciência dos Estados Unidos (NSF), anunciado na segunda-feira (7).",
-   "Batizado de Quantum Diamond Microscope (QDM), o equipamento foi projetado para acompanhar a atividade dos neurônios em tempo real, de forma mais rápida que métodos convencionais e sem depender de outros aparelhos. Segundo a empresa, a ferramenta também se destaca por sua alta sensibilidade aos pulsos elétricos emitidos pelo cérebro.",
-   "O funcionamento se apoia em diamantes modificados com nitrogênio, que criam falhas em sua estrutura cristalina. Esses defeitos fazem o material emitir fluorescência sob luz e micro-ondas, perdendo brilho quando um campo magnético próximo sofre alteração. Sensores acompanham essa luz, e algoritmos de processamento separam ruídos de fundo dos dados relevantes. A tecnologia tem origem em descobertas científicas do fim dos anos 2000 e, originalmente, era usada na análise de chips de computador.",
-   "De acordo com a cofundadora e CEO Edlyn Levine, em entrevista ao TechCrunch, a equipe decidiu aplicar a mesma abordagem ao cérebro humano. Os primeiros protótipos devem ter menos de 1 cm², o que permitiria integrá-los a um boné ou outro acessório vestível. O desafio é grande, já que os campos magnéticos dos neurônios são extremamente fracos e precisam atravessar o crânio, enquanto os ruídos do ambiente podem ser intensos. Levine afirmou que o problema é de engenharia e ciência dos materiais, e os recursos da NSF serão usados para desenvolver a estratégia e contratar profissionais.",
-   "Caso se torne funcional, o QDM poderia servir como alternativa não invasiva a técnicas como a ressonância magnética funcional, o ultrassom funcional e a magnetoencefalografia. Segundo a empresa, as aplicações incluem pesquisas neurocientíficas, monitoramento da saúde dos neurônios, estudo de doenças neurológicas e acompanhamento da resposta a tratamentos. Levine comparou a futura versão a um \"Fitbit para o cérebro\", em referência aos monitores de atividade física, com medições possíveis fora do laboratório."
-  ],
-  "tags": [
-   "neurociência",
-   "tecnologia quântica",
-   "Lucid Matter",
-   "imagem cerebral"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "‘Fitbit para o cérebro’: tecnologia quântica promete revolucionar pesquisas neurocientíficas",
-    "url": "https://www.estadao.com.br/tecmundo/stem/fitbit-para-o-cerebro-tecnologia-quantica-promete-revolucionar-pesquisas-neurocientificas/"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1711409664431-4e7914ac2370?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8YnJhaW4lMjBzY2FuJTIwdGVjaG5vbG9neXxlbnwxfDB8fHwxNzk2OTAwMTkzfDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1711409664431-4e7914ac2370?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8YnJhaW4lMjBzY2FuJTIwdGVjaG5vbG9neXxlbnwxfDB8fHwxNzk2OTAwMTkzfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Shawn Day / Unsplash",
-   "autor": "Shawn Day",
-   "autor_url": "https://unsplash.com/@whisperingshiba?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "a computer generated image of a human brain",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-10T10:53:21+00:00"
- },
- {
-  "id": "bf8cf2a70b",
-  "slug": "putin-anuncia-reforco-militar-em-kaliningrado-e-exalta-arsenal-nuclear-bf8cf2",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Putin anuncia reforço militar em Kaliningrado e exalta arsenal nuclear russo",
-  "linha_fina": "Presidente russo diz que medida responde a ameaças à segurança do país e afirma que Rússia controla quase todo Donetsk, na Ucrânia.",
-  "corpo": [
-   "O presidente da Rússia, Vladimir Putin, anunciou nesta quinta-feira (10) que vai ampliar a presença militar em Kaliningrado, enclave russo que faz fronteira com a Polônia e a Lituânia, ambos países membros da Otan. A declaração foi feita durante a coletiva de imprensa anual do líder, realizada em Moscou.",
-   "Segundo Putin, a decisão é uma resposta a \"ameaças à sua segurança\". Ele também especulou sobre supostos planos de tirar o território do controle russo e afirmou que os recursos a serem enviados à região devem impedir que alguém considere essa possibilidade. Em declarações anteriores, o presidente já havia negado planos de conflito com os vizinhos europeus.",
-   "Durante o encontro com jornalistas, Putin destacou o poder militar do país. Ele classificou o arsenal nuclear estratégico russo como altamente moderno e disse que ele é muito maior que o potencial combinado de todos os membros da Otan. Ao comentar a capacidade nuclear da França, afirmou que as forças francesas e americanas são incomparáveis e ironizou a ideia de que a proteção europeia possa substituir a dos Estados Unidos.",
-   "Sobre a Ucrânia, Putin disse esperar que a Rússia obtenha o controle total da região de Donetsk, no leste do país, e afirmou que cerca de 8% do território ainda é ocupado por forças ucranianas. Questionado sobre quando a guerra terminaria, ele falou longamente sobre as negociações de paz que não avançaram e não estabeleceu prazo, afirmando que a decisão sobre os próximos passos dependerá de uma série de fatores. O conflito já dura quase cinco anos."
-  ],
-  "tags": [
-   "Vladimir Putin",
-   "Kaliningrado",
-   "Otan",
-   "Ucrânia"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/10/putin-anuncia-reforco-militar-em-territorio-vizinho-a-paises-da-otan.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1664019597420-da9184af1e9e?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8S3JlbWxpbiUyME1vc2NvdyUyMHByZXNzJTIwY29uZmVyZW5jZXxlbnwxfDB8fHwxNzk2OTAwMTk0fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1664019597420-da9184af1e9e?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8S3JlbWxpbiUyME1vc2NvdyUyMHByZXNzJTIwY29uZmVyZW5jZXxlbnwxfDB8fHwxNzk2OTAwMTk0fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Dmitry Ant / Unsplash",
-   "autor": "Dmitry Ant",
-   "autor_url": "https://unsplash.com/@ant746?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "a large building with a clock tower",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-10T10:53:26+00:00"
- },
- {
-  "id": "8f587019ce",
-  "slug": "sbt-comunica-sindicato-sobre-demissao-de-164-profissionais-apos-prejui-8f5870",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "SBT comunica sindicato sobre demissão de 164 profissionais após prejuízo em 2026",
-  "linha_fina": "Emissora informou o Sindicato dos Radialistas de São Paulo sobre o corte, que ocorreria na próxima semana; setores internos tentam adiar a medida para janeiro.",
-  "corpo": [
-   "O SBT comunicou ao Sindicato dos Radialistas de São Paulo que pretende desligar 164 profissionais na próxima semana. A informação foi repassada à entidade na última terça-feira (8).",
-   "Segundo o material disponível, a decisão está ligada a um prejuízo operacional acumulado pela emissora desde o início do ano. A família Abravanel, controladora da empresa, não aparece detalhada no material como fonte de declarações sobre o corte.",
-   "Ainda de acordo com as informações apuradas, setores internos da emissora buscam adiar as demissões para janeiro, após o período de festas de fim de ano."
-  ],
-  "tags": [
-   "SBT",
-   "demissões",
-   "sindicato dos radialistas",
-   "prejuízo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "SBT avisa sindicato que demitirá 164 profissionais após prejuízo financeiro em 2026",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-avisa-sindicato-que-demitira-164-profissionais-apos-prejuizo-financeiro-em-2026.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/SMzdLlqPCqTeLxVsFV1lgmOVoIs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamgo_abr_28042019-_7135.jpg?itok=LHi3okCx",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T10:53:31+00:00"
- },
- {
-  "id": "75236c33b8",
-  "slug": "pet-preve-chegar-a-75-mil-pets-com-planos-de-saude-em-2027-e-mira-clas-75236c",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "+Pet prevê chegar a 75 mil pets com planos de saúde em 2027 e mira classe média",
-  "linha_fina": "Empresa goiana de planos veterinários já atende 50 mil animais e planeja ampliar rede de unidades próprias para 55 em 2027.",
-  "corpo": [
-   "A operadora de planos de saúde para animais +Pet, fundada em 2021 em Goiás, afirma que já atende 50 mil cães e gatos e pretende chegar a 75 mil vidas em 2027. Os dados foram apresentados pelo CEO Pablo Teixeira em entrevista ao programa C-Level. Segundo ele, a empresa busca atrair principalmente a classe média e projeta mais de 350 mil animais atendidos até 2030.",
-   "De acordo com o executivo, cerca de 166 milhões de cães e gatos vivem no país, mas apenas 1,5% deles têm plano de saúde, percentual que, segundo ele, é pequeno quando comparado ao mercado dos Estados Unidos, onde algo em torno de 17% dos pets é coberto. Teixeira relata que a demanda por atendimento é alta, citando o volume de contatos recebidos pela empresa, e que a rede pretende crescer com hospitais próprios, modelo chamado de operadora verticalizada.",
-   "Os planos vão de consultas simples a exames de imagem, internações e atendimento em UTI, além de telemedicina, que registra cerca de 2.000 consultas por mês, conforme o CEO. Os contratos também incluem coparticipação, em que o tutor divide custos dos procedimentos. Teixeira afirma que a tabela de preços é entregue ao cliente no momento da contratação, para que ele possa se planejar. Ele citou diabetes e câncer como exemplos de condições que, segundo ele, costumam ser negadas em cobertura.",
-   "Quanto à expansão, a empresa prevê fechar 2026 com 22 unidades, entre elas unidades em Belém (PA), Piracicaba (SP), Cascavel (PR), Balneário Camboriú (SC) e no bairro Portal do Morumbi, em São Paulo. Para 2027, a meta é chegar a 55 unidades. A previsão de faturamento para o fim de 2026 é de R$ 156 milhões. A companhia recebeu aporte inicial de R$ 50 milhões dos sócios e começou a captar recursos no mercado há cerca de um ano. Teixeira afirmou que os juros elevados devem dificultar a emissão de dívida.",
-   "O executivo também mencionou que o mercado pet brasileiro movimenta cerca de R$ 80 bilhões por ano, dos quais aproximadamente R$ 14 bilhões correspondem à saúde animal e R$ 2 bilhões a planos, segundo estimativa do setor. Em abril deste ano, a empresa se fundiu com o hospital veterinário VFP, em negócio que envolveu cerca de R$ 150 milhões, e agora busca clínicas dispostas a se associar. Teixeira disse ainda que o setor não tem agência reguladora específica para planos de saúde animal, mas que a empresa se considera preparada para uma eventual regulação."
-  ],
-  "tags": [
-   "planos de saúde pet",
-   "+Pet",
-   "saúde animal",
-   "mercado pet"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "+Pet amplia planos de saúde para cães e gatos e mira 75 mil vidas até 2027 com foco na classe média",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/c-level-entrevista/2026/12/pet-amplia-planos-de-saude-para-caes-e-gatos-e-mira-75-mil-vidas-ate-2027-com-foco-na-classe-media.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1630438994394-3deff7a591bf?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8dmV0ZXJpbmFyeSUyMGNsaW5pYyUyMGRvZ3xlbnwxfDB8fHwxNzk2OTAwMTk2fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1630438994394-3deff7a591bf?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8dmV0ZXJpbmFyeSUyMGNsaW5pYyUyMGRvZ3xlbnwxfDB8fHwxNzk2OTAwMTk2fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Karsten Winegeart / Unsplash",
-   "autor": "Karsten Winegeart",
-   "autor_url": "https://unsplash.com/@_karsten?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "white and black short coated dog wearing white and black polka dot shirt",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-10T10:53:38+00:00"
- },
- {
-  "id": "ae6bf66f27",
-  "slug": "duas-pessoas-morrem-e-uma-fica-ferida-em-batida-entre-caminhoes-e-cami-ae6bf6",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Duas pessoas morrem e uma fica ferida em batida entre caminhões e caminhonete na BR-163",
-  "linha_fina": "Acidente em Santa Tereza do Oeste deixou a rodovia interditada por cerca de duas horas, com derramamento de carga",
-  "corpo": [
-   "Duas pessoas morreram e uma ficou gravemente ferida após um acidente envolvendo dois caminhões e uma caminhonete na BR-163, no oeste do Paraná. A colisão ocorreu na quarta-feira (9), no quilômetro 189 da rodovia, no município de Santa Tereza do Oeste.",
-   "Segundo as informações divulgadas, um dos caminhões transportava milho, enquanto o outro estava sem a carreta, apenas com o cavalo mecânico. A ocorrência também provocou derramamento de carga na pista.",
-   "A pessoa ferida foi encaminhada para atendimento médico pelas equipes de socorro. Não há informações atualizadas sobre o seu estado de saúde. A identidade das vítimas e as circunstâncias que levaram à batida ainda não foram divulgadas.",
-   "Equipes da EPR Iguaçu, concessionária responsável pelo trecho, atuaram no atendimento à ocorrência e na limpeza da via. A rodovia, que é duplicada, ficou totalmente interditada no sentido Lindoeste por cerca de duas horas, até a liberação das faixas."
-  ],
-  "tags": [
-   "BR-163",
-   "acidente",
-   "Santa Tereza do Oeste",
-   "Paraná"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Duas pessoas morrem e uma fica ferida em acidente entre dois caminhões e caminhonete na BR-163, no Paraná",
-    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/acidente-caminhoes-caminhonete-parana.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://esexpresso.com.br/midia/foto-99-mxgsp09r.jpg",
-   "credito": "Mathues Passos",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T10:53:41+00:00"
- },
- {
-  "id": "4f546e42b3",
-  "slug": "festival-da-posse-de-lula-preve-104-artistas-e-patrocinio-de-ate-r-45-4f546e",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Festival da posse de Lula prevê 104 artistas e patrocínio de até R$ 45 milhões",
-  "linha_fina": "Edital da Embratur busca empresas privadas para bancar o evento, com estrutura paga com dinheiro público e artistas sem cachê.",
-  "corpo": [
-   "O governo federal organiza um festival para a posse de Luiz Inácio Lula da Silva que deve reunir 104 artistas, nacionais e internacionais. Segundo o edital lançado pela Embratur, a iniciativa busca arrecadar até R$ 45 milhões em patrocínios de empresas privadas para custear o evento.",
-   "De acordo com a reportagem da Folha, a estrutura dos shows será bancada com recursos públicos, e os artistas não cobrarão cachê. O projeto prevê um palco de grande porte, painel de LED e uma área de relacionamento para até 2.000 convidados.",
-   "O edital ressalva que os números de público, artistas, apresentações e demais informações da programação têm caráter estimativo e podem mudar por razões artísticas, técnicas, contratuais, operacionais, de segurança ou de disponibilidade dos participantes.",
-   "As empresas interessadas devem se inscrever até 18 de dezembro, e o resultado da seleção será divulgado no dia 23 do mesmo mês. As patrocinadoras selecionadas poderão realizar ações promocionais, demonstrar produtos, promover degustações, distribuir brindes e desenvolver ações de relacionamento com o público.",
-   "O edital veda às empresas patrocinadoras qualquer associação a partido político ou campanha eleitoral, a sugestão de apoio do presidente da República ou de outra autoridade e a veiculação de conteúdo político-partidário."
-  ],
-  "tags": [
-   "posse de Lula",
-   "Embratur",
-   "patrocínio",
-   "festival"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Show da posse de Lula terá 104 artistas e prevê arrecadar até R$ 45 milhões em patrocínio",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/show-da-posse-de-lula-tera-104-artistas-e-preve-arrecadar-ate-r-45-milhoes-em-patrocinio.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/aNYQCvA38x9Cf00PyyFm0m7JzuY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/lula-ccbb_mcamgo_abr_101120221818-7.jpg?itok=M_Sn3Tiu",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T10:53:45+00:00"
- },
- {
-  "id": "69da4acf0f",
-  "slug": "cbs-de-10-5-em-2027-o-que-muda-para-consumidores-e-empresas-69da4a",
-  "editoria": "economia",
-  "modo": "original",
-  "titulo": "CBS de 10,5% em 2027: o que muda para consumidores e empresas",
-  "linha_fina": "Senado aprovou a alíquota de referência do novo tributo sobre consumo; a cobrança real varia conforme o produto, e a reforma começa em janeiro.",
-  "corpo": [
-   "O Senado aprovou na quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), tributo federal sobre o consumo que passa a valer em janeiro de 2027. O texto, relatado pelo senador Eduardo Braga (MDB-AM), foi votado de forma simbólica, depois de passar pela Comissão de Assuntos Econômicos, e ainda será promulgado pelo Congresso. A CBS vai substituir o PIS e a Cofins, extintos ao fim de 2026, e parte do IPI, que continuará existindo apenas para itens produzidos na Zona Franca de Manaus.",
-   "Para o consumidor, o número de 10,5% não significa que tudo será taxado nesse patamar. Trata-se de uma alíquota de referência, e a cobrança efetiva depende de reduções e regimes diferenciados. Braga afirmou que 10,5% é o teto e que a alíquota média, na prática, fica em torno de 7,1%. O material consultado não traz estimativa de como os preços finais serão afetados, e a reforma parte da premissa de manter a carga tributária atual sobre o consumo, não de aumentá-la ou reduzi-la.",
-   "Há ainda um ajuste: em 2027 e 2028, a CBS será reduzida em 0,1 ponto percentual por causa da cobrança de 0,1% do IBS, imposto que ficará a cargo de estados e municípios. Nesses dois anos, portanto, a alíquota de referência da CBS será de 10,4%.",
-   "Os descontos aparecem em três faixas, de 30%, 60% e 100%, além de regras específicas para operações imobiliárias e compras governamentais. Com 30% de redução, a alíquota cai para 7,28% e atinge profissionais de atividades intelectuais, como advogados, arquitetos, contabilistas, engenheiros, economistas e administradores. O benefício não é automático: a lei exige habilitação profissional e, no caso de empresas, impõe condições como sócios habilitados e ausência de pessoa jurídica no quadro societário.",
-   "Com 60% de desconto, a alíquota é de 4,16%. Essa faixa inclui serviços de educação e saúde, dispositivos médicos e de acessibilidade, medicamentos registrados na Anvisa que não tenham alíquota zero, alimentos como mel, leite fermentado e certas farinhas e grãos, e itens de higiene e limpeza consumidos sobretudo por famílias de baixa renda, como sabonete, creme dental, papel higiênico e fraldas. Também entram produtos agropecuários in natura, insumos agrícolas, produções culturais e audiovisuais, atividades desportivas e bens ligados à segurança nacional. Em vários casos, o enquadramento depende da classificação fiscal do produto. O material não detalha os itens que terão desconto de 100%.",
-   "A queda em relação aos 11,3% calculados pelo Tribunal de Contas da União (TCU) no fim de outubro resulta de duas mudanças feitas pelo relator. Ele reduziu de 15,9% para 12,5% a estimativa do que deixa de ser arrecadado por sonegação, inadimplência e uso indevido de créditos (o chamado hiato de conformidade) e passou a usar apenas 2024 como ano-base, sem 2023. O Ministério da Fazenda confirmou o entendimento com o relator e disse que as mudanças preservam a neutralidade arrecadatória. O governo prevê arrecadar R$ 636 bilhões com a CBS em 2027, segundo a proposta de orçamento.",
-   "Para as empresas, a aposta é que ferramentas como o split payment, que separa o valor do tributo no momento do pagamento, e a nota fiscal eletrônica nacional, inclusive para serviços, reduzam as perdas. O split payment será opcional e gradual em 2027 e obrigatório a partir de 2028. Segundo a Receita Federal, a alíquota de 10,5% vale só para 2027 e será recalculada para 2028 com base na arrecadação do primeiro ano, de modo a manter a carga tributária. Falta a promulgação pelo Congresso, e a Receita mapeou setores com atraso nos sistemas para ajudá-los na migração sem prejudicar quem já está preparado. Se a estimativa de redução da sonegação não se confirmar, o recálculo do ano seguinte é o ponto a observar."
-  ],
-  "tags": [
-   "reforma tributária",
-   "CBS",
-   "Senado",
-   "tributos"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Barreirinhas deve permanecer na Receita para virada de chave da reforma tributária em 2027",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/barreirinhas-deve-permanecer-na-receita-para-virada-de-chave-da-reforma-tributaria-em-2027.shtml"
-   },
-   {
-    "nome": "Folha",
-    "titulo": "Veja quais profissionais, serviços e produtos terão desconto na alíquota de 10,5% da reforma tributária",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/veja-quais-profissionais-servicos-e-produtos-terao-desconto-na-aliquota-de-105-da-reforma-tributaria.shtml"
-   },
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
-   },
-   {
-    "nome": "g1",
-    "titulo": "Senado aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027",
-    "url": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/AXM9w1Crwik52TdQIRIVAF-THNA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb0207.jpg?itok=A9Xjnt4d",
-   "credito": "© Antônio Cruz/ Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-10T10:54:08+00:00"
- },
- {
-  "id": "c7879b4736",
-  "slug": "mega-sena-sorteia-premio-estimado-em-r-7-milhoes-nesta-quinta-feira-c7879b",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Mega-Sena sorteia prêmio estimado em R$ 7 milhões nesta quinta-feira",
-  "linha_fina": "Apostas podem ser feitas até as 20h em lotéricas credenciadas ou pela internet; sorteio acontece às 21h em São Paulo.",
-  "corpo": [
-   "A Mega-Sena realiza nesta quinta-feira (10) o sorteio do concurso 3.097, com prêmio estimado em R$ 7 milhões. As seis dezenas serão definidas a partir das 21h, horário de Brasília, no Espaço da Sorte, em São Paulo.",
-   "Quem quiser participar tem até as 20h para registrar a aposta, que pode ser feita em casas lotéricas credenciadas pela Caixa em todo o país ou pela internet, por meio do site ou do aplicativo da instituição.",
-   "Uma aposta simples, com seis dezenas, custa R$ 6.",
-   "No concurso anterior, os números sorteados foram 28, 30, 36, 44, 53 e 59. Nenhum apostador acertou as seis dezenas, o que fez o prêmio acumular para o sorteio desta quinta-feira."
-  ],
-  "tags": [
-   "Mega-Sena",
-   "loteria",
-   "Caixa",
-   "concurso 3.097"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Mega-Sena sorteia prêmio de R$ 7 milhões nesta quinta-feira",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-7-milhoes-nesta-quinta-feira"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Vwef84r2o17Blmm6mp9CwTWB_Lo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/31/pzzb6641.jpg?itok=zyW2qQ3h",
-   "credito": "© Fabio Rodrigues-Pozzebom/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-10T10:43:02+00:00"
  }
 ]
