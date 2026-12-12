@@ -1,5 +1,344 @@
 [
  {
+  "id": "4b2b746852",
+  "slug": "nana-silva-vence-a-lenda-venus-williams-por-2-sets-a-0-em-jogo-de-exib-4b2b74",
+  "editoria": "esportes",
+  "modo": "oficial",
+  "titulo": "Naná Silva vence a lenda Venus Williams por 2 sets a 0 em jogo de exibição em SP",
+  "linha_fina": "A jovem brasileira de 16 anos superou a ex-número um do mundo no Nubank Parque, em partida do Super Match 2026.",
+  "corpo": [
+   "A tenista brasileira Naná Silva, de 16 anos, venceu a norte-americana Venus Williams, de 46 anos, por 2 sets a 0, com parciais de 6/3 e 6/4, em duelo de exibição realizado no final da tarde deste sábado (12). A partida foi disputada no Nubank Parque, em São Paulo, pelo Super Match 2026.",
+   "Venus, dona de sete títulos de Grand Slam, não conseguiu reagir ao ritmo imposto pela jovem brasileira, considerada uma das principais promessas do tênis nacional. Mesmo derrotada, a norte-americana fez a alegria da plateia ao sorrir e dançar na quadra durante a partida, recebendo aplausos e gritos da torcida.",
+   "Ao final do jogo, Venus agradeceu o carinho recebido e afirmou que aquela era sua primeira visita a São Paulo. Segundo ela, a experiência foi especial e há vontade de voltar à cidade.",
+   "Naná Silva comentou que a torcida estava dividida, mas disse ter se sentido motivada pela energia do público. Ela afirmou que entrou em quadra para vencer e que sua intenção era dar o melhor de si diante de uma grande referência do esporte.",
+   "Ainda no sábado, o tenista Guto Miguel enfrenta o espanhol Carlos Alcaraz, atual terceiro colocado no ranking da ATP, às 20h. Alcaraz havia sido escalado para jogar contra João Fonseca, melhor brasileiro ranqueado, mas sofreu uma lesão e foi substituído por Guto Miguel. Fonseca não entrará em quadra, mas esteve presente no evento e confirmou que participará da próxima edição."
+  ],
+  "tags": [
+   "Naná Silva",
+   "Venus Williams",
+   "tênis",
+   "Super Match"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ZNG0ZkoXKzS2mSutCn79cHsDiiE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/_int8808.jpg?itok=YZ3gtRIx",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-12T23:43:25+00:00"
+ },
+ {
+  "id": "4c194f0586",
+  "slug": "homem-resgatado-apos-naufragio-no-rs-morre-com-rabdomiolise-4c194f",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Homem resgatado após naufrágio no RS morre com rabdomiólise",
+  "linha_fina": "Edmilson Paulo da Silva, de 53 anos, ficou 36 horas no mar após o naufrágio de uma embarcação entre o Rio Grande do Sul e Santa Catarina.",
+  "corpo": [
+   "Um dos passageiros resgatados após o naufrágio da embarcação Alalunga V morreu neste sábado (12). Edmilson Paulo da Silva, de 53 anos, havia sido retirado do mar na quinta-feira (10), quando a embarcação naufragou na costa do Rio Grande do Sul, em trecho entre o estado e Santa Catarina. Segundo informações divulgadas, ele apresentava quadro de rabdomiólise de extrema gravidade, com insuficiência renal aguda, infarto agudo do miocárdio, trombose nos membros inferiores e síndrome compartimental bilateral.",
+   "De acordo com o relato disponível, Edmilson permaneceu cerca de 36 horas no mar, apoiado em destroços, assim como os demais sobreviventes. A rabdomiólise foi diagnosticada em cinco dos dez passageiros resgatados. Cinco deles receberam alta hospitalar, e outros quatro seguem internados com a síndrome.",
+   "A rabdomiólise é uma condição rara em que as fibras musculares sofrem lesões graves, em geral após esforço físico intenso e prolongado. Com a ruptura das células, substâncias como a mioglobina passam para a corrente sanguínea e podem comprometer os rins, além de elevar o potássio no sangue, o que pode afetar o ritmo do coração. Traumatismos, desidratação grave, exposição a temperaturas extremas e infecções também podem desencadear a síndrome. Os sintomas incluem dor muscular intensa, fraqueza, inchaço e urina escurecida, e o diagnóstico é feito por exame de sangue que mede a creatinoquinase (CK). O tratamento envolve hidratação intravenosa e monitoramento da função renal, podendo exigir diálise em casos graves.",
+   "A embarcação levava 25 pessoas. Segundo a Marinha do Brasil, as buscas pelos demais ocupantes continuavam neste sábado."
+  ],
+  "tags": [
+   "naufrágio",
+   "rabdomiólise",
+   "Rio Grande do Sul",
+   "Marinha do Brasil"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Homem resgatado após naufrágio no RS morre com rabdomiólise; entenda a síndrome",
+    "url": "https://www.agazeta.com.br/brasil/homem-resgatado-apos-naufragio-no-rs-morre-com-rabdomiolise-entenda-a-sindrome-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-12T23:43:28+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "a6c3598a3d",
+  "slug": "microsoft-diz-ter-resolvido-falha-de-login-em-outlook-word-e-excel-a6c359",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Microsoft diz ter resolvido falha de login em Outlook, Word e Excel",
+  "linha_fina": "Empresa afirma ter normalizado o serviço após medidas corretivas e monitoramento; usuários relataram erros e pedidos repetidos de autenticação.",
+  "corpo": [
+   "A Microsoft informou neste sábado, 12, que resolveu o problema que provocava erros de login nos aplicativos de desktop do Microsoft 365, como Outlook, Word e Excel.",
+   "Segundo a companhia, a informação foi divulgada em publicação na rede social X. A empresa disse ter confirmado a normalização do serviço após implementar medidas corretivas, realizar monitoramento adicional e receber relatos de usuários que haviam sido afetados.",
+   "Ao longo do dia, internautas relataram dificuldades para entrar nos aplicativos, além de solicitações repetidas de autenticação e problemas no carregamento das telas de login."
+  ],
+  "tags": [
+   "Microsoft",
+   "Microsoft 365",
+   "falha de login",
+   "Outlook"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Outlook, Word e Excel: Microsoft afirma que resolveu falha de login",
+    "url": "https://www.folhavitoria.com.br/tecnologia/outlook-word-e-excel-microsoft-afirma-que-resolveu-falha-de-login/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/SA5Ax6_pHg_r9UV9Y9MXrualBi4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/microsoft_reuters.jpg?itok=faB30GBv",
+   "credito": "© GONZALO FUENTES / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T23:43:31+00:00"
+ },
+ {
+  "id": "b461e6dc59",
+  "slug": "chuva-de-granizo-atinge-marechal-floriano-e-cidade-fica-sob-alerta-ext-b461e6",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Chuva de granizo atinge Marechal Floriano e cidade fica sob alerta extremo",
+  "linha_fina": "Município da Região Serrana capixaba está entre as 55 cidades do estado com alerta de tempestade e queda de granizo emitido pelo Inmet.",
+  "corpo": [
+   "Uma chuva de granizo atingiu Marechal Floriano, na Região Serrana do Espírito Santo, neste sábado (12). Imagens que circulam nas redes sociais registram o momento da precipitação no município.",
+   "O município está entre as 55 cidades capixabas incluídas em alerta de tempestade e queda de granizo emitido pelo Instituto Nacional de Meteorologia (Inmet). O aviso tem validade até as 23h59 deste sábado.",
+   "No início da tarde, a Defesa Civil estadual divulgou dois avisos para a região. O primeiro, às 13h07, apontava possibilidade de chuva, ventos, raios e queda pontual de granizo em Marechal Floriano, Alfredo Chaves e Guarapari. Pouco mais de 20 minutos depois, às 13h28, um novo alerta, classificado como extremo, foi direcionado apenas a Marechal Floriano, com validade até as 14h25.",
+   "Segundo o Inmet, a previsão para os municípios sob alerta é de chuva entre 20 e 30 milímetros por hora, podendo chegar a 50 milímetros ao longo do dia, com ventos de até 60 km/h.",
+   "Para o domingo (13), a previsão do Climatempo indica aumento da possibilidade de chuva em diferentes regiões do Espírito Santo. Em Domingos Martins, também na Região Serrana, são esperados sol entre nuvens pela manhã, chuva forte à tarde e pancadas durante a noite. Em Vitória, as temperaturas devem variar entre 24 °C e 33 °C, com pancadas de chuva à tarde e à noite. A mudança ocorre após um sábado de calor intenso nas praias da Grande Vitória."
+  ],
+  "tags": [
+   "Marechal Floriano",
+   "granizo",
+   "alerta extremo",
+   "Defesa Civil ES"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Chuva de granizo atinge Marechal Floriano; cidade está em alerta extremo",
+    "url": "https://www.folhavitoria.com.br/tempo/video-chuva-de-granizo-atinge-marechal-floriano-cidade-esta-em-alerta-extremo/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/wysgtf3OPQgUR4ADOTBDz2aAgxY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/49351621203_91d6989e93_c.jpg?itok=7gsWcSbv",
+   "credito": "© Julio Cavalheiro/Arquivo Secom / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T23:43:34+00:00"
+ },
+ {
+  "id": "8d850439a6",
+  "slug": "idosas-da-paraiba-relatam-ganho-de-autonomia-apos-curso-de-tecnologia-8d8504",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Idosas da Paraíba relatam ganho de autonomia após curso de tecnologia em João Pessoa",
+  "linha_fina": "Participantes do programa Digital para Todos, oferecido pelo Cras de Gramame, dizem que aprenderam a usar aplicativos e serviços do dia a dia.",
+  "corpo": [
+   "Idosas atendidas pelo Centro de Referência de Assistência Social (Cras) de Gramame, em João Pessoa, passaram a usar com mais segurança aplicativos e serviços digitais do cotidiano após participarem de um curso de capacitação. Neste ano, 35 pessoas concluíram o programa Digital para Todos, que tem carga horária de 40 horas e foi desenvolvido pelo Acessuas Trabalho, da Secretaria de Direitos Humanos e Cidadania (Sedhuc), em parceria com o Instituto de Inovação e Economia Circular (IEC Brasil).",
+   "Entre as participantes ouvidas pelo g1 PB está Izabel Bezerra, de 69 anos, aposentada, que afirmou que a rotina ficou mais tranquila. Segundo ela, o curso ajudou em tarefas simples, como enviar e receber mensagens, usar aplicativos de transporte e de ônibus e entender o funcionamento da conexão com a internet. Ela disse que antes dependia de familiares para tirar dúvidas e que hoje se sente mais confiante para resolver as questões sozinha. \"Nunca é tarde para aprender\", declarou.",
+   "Maria Lima, de 70 anos, também aposentada, relatou que costumava pedir ajuda a filhos e netos, que muitas vezes faziam as tarefas no próprio celular em vez de ensiná-la. Ela afirmou que agora consegue solicitar uma corrida por aplicativo sem auxílio e até pede viagens para parentes. Ela destacou a paciência e a gentileza do professor como fatores decisivos para o aprendizado, e disse que pretende fazer novos cursos e incentivar outras pessoas da mesma faixa etária a participar.",
+   "As duas alunas destacaram o apoio recebido durante as aulas e o clima de colaboração entre a turma. Segundo os relatos, o aprendizado foi além da ajuda familiar e permitiu maior independência no uso de ferramentas digitais presentes no dia a dia."
+  ],
+  "tags": [
+   "idosos",
+   "tecnologia",
+   "inclusão digital",
+   "João Pessoa"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Idosas na Paraíba contam como tecnologia facilita tarefas do dia a dia e amplia autonomia: 'Vida ficou mais tranquila', diz participante de projeto",
+    "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/idosas-na-paraiba-contam-como-tecnologia-facilita-tarefas-do-dia-a-dia-e-amplia-autonomia.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://sedu.es.gov.br/media/Imagens/informatica.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=eKTsKAanKY6L8ED2UwP5OUy8qqdP17TJd5mObYm82EQ%3D",
+   "credito": "Sedu-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T23:43:39+00:00"
+ },
+ {
+  "id": "83a40fabaf",
+  "slug": "leci-brandao-cancela-show-no-rio-por-problema-de-saude-83a40f",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Leci Brandão cancela show no Rio por problema de saúde",
+  "linha_fina": "Cantora, de 82 anos, sentiu tontura e falta de ar antes de sair de casa; Arlindinho foi chamado para substituí-la.",
+  "corpo": [
+   "A cantora Leci Brandão cancelou a apresentação que faria neste sábado (12) na tradicional Feijoada da Mangueira, no Palácio do Samba, no Rio de Janeiro, por causa de um problema de saúde.",
+   "Segundo publicação feita nas redes sociais pela equipe da artista, ela sentiu tontura e falta de ar poucos minutos antes de deixar casa para se apresentar. No texto, a equipe afirma que Leci pede desculpas pelo não comparecimento ao compromisso assumido.",
+   "A publicação não informou se a cantora, de 82 anos, recebeu atendimento médico, nem trouxe detalhes sobre seu estado de saúde atual.",
+   "Para substituí-la no evento, foi chamado Arlindo Neto, conhecido como Arlindinho."
+  ],
+  "tags": [
+   "Leci Brandão",
+   "Feijoada da Mangueira",
+   "Palácio do Samba",
+   "Arlindinho"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Leci Brandão cancela show no Rio de Janeiro por problema de saúde",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/leci-brandao-cancela-show-no-rio-de-janeiro-por-problema-de-saude.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/RgnoHofZXe3r3xj8GOpc1vzn3TY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/09/11/leci_bradao.jpg?itok=s1hBc_4t",
+   "credito": "© Leandro Almeida/Facebook Leci Brandão / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T23:43:42+00:00"
+ },
+ {
+  "id": "bd93ce71d8",
+  "slug": "corte-de-20-em-beneficios-tributarios-pode-ser-a-medida-mais-potente-d-bd93ce",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Corte de 20% em benefícios tributários pode ser a medida mais potente da PEC do ajuste fiscal",
+  "linha_fina": "Pela estimativa da XP, mudança poderia render cerca de R$ 48 bilhões, com ativação por ato do Executivo, sem passar pelo Congresso.",
+  "corpo": [
+   "O corte de 20% nos benefícios tributários, chamados tecnicamente de gastos tributários, pode se tornar a iniciativa de maior potência fiscal do pacote de ajuste das contas públicas do governo federal. O efeito dependerá da velocidade com que a equipe econômica do presidente Lula (PT) aplicar a medida. O dispositivo foi incluído na PEC do ajuste fiscal promulgada pelo Congresso na sexta-feira (11).",
+   "Pelo texto aprovado, a redução poderá ser feita por ato do Poder Executivo, sem necessidade de nova votação no Congresso Nacional. A medida recebeu pouco destaque durante a tramitação, já que o governo não divulgou uma estimativa de arrecadação futura ao anunciar o pacote. Durante a discussão no Legislativo, os parlamentares reduziram o alcance da proposta original. Ficaram de fora os benefícios previstos na própria Constituição, como os da Zona Franca de Manaus, do Simples Nacional, dos fundos constitucionais e a desoneração de produtos da cesta básica.",
+   "Segundo cálculos da área fiscal da XP Investimentos, a medida pode gerar R$ 48 bilhões a mais em receitas, já descontadas as exceções incluídas pelos parlamentares. A redução incide sobre o total do Demonstrativo de Gastos Tributários (DGT), documento que a Receita Federal apresenta junto ao projeto de lei orçamentária e que lista os benefícios fiscais previstos para o ano seguinte. Para 2027, o governo projeta gastos tributários de R$ 440 bilhões. Na proposta original, o corte acionado pelo gatilho representaria R$ 88 bilhões, valor que caiu após a exclusão dos benefícios constitucionais, estimados em R$ 200 bilhões.",
+   "O mecanismo é um dos novos gatilhos de ajuste inseridos nas regras fiscais e poderá ser acionado quando a dívida bruta do governo crescer em relação ao PIB no ano anterior à elaboração do Orçamento. Ele passa a valer a partir do Orçamento de 2027. Para o analista fiscal da XP Tiago Sbardelotto, mesmo com o alcance reduzido, essa seria a medida de maior impacto sobre o resultado primário. Ele afirma que o dispositivo dá ao Executivo autonomia para realizar o corte por ato próprio. O especialista lembra, porém, que a aplicação imediata encontra obstáculos jurídicos, como os princípios da anterioridade anual e o prazo de noventena.",
+   "Ainda segundo Sbardelotto, o governo tende a concentrar os cortes em incentivos concedidos a empresas, citando como exemplos a isenção de contribuição previdenciária para exportadoras de bens agrícolas e o abatimento de gastos com saúde de empregados. Já o Ministério do Planejamento informou, no anúncio do pacote na segunda-feira (7), que a medida será regulamentada pelo Executivo e poderá atingir todos os benefícios de empresas que não são autofruíveis, isto é, que exigem autorização e procedimentos administrativos para serem usados. Alguns especialistas avaliam que o governo talvez não acione o gatilho de imediato, diante de um cenário de desaceleração econômica que pode levar à recessão.",
+   "A PEC também prevê a proibição da compensação cruzada de contribuições previdenciárias, outro gatilho que é acionado caso a dívida pública aumente. A XP estima ganho de cerca de R$ 10 bilhões em arrecadação com essa mudança. Além disso, o texto permite ampliar as compensações tributárias cruzadas no mesmo montante do corte de despesas usado para melhorar o resultado primário, possibilidade que antes estava limitada ao valor do congelamento de despesas."
+  ],
+  "tags": [
+   "PEC do ajuste fiscal",
+   "gastos tributários",
+   "benefícios fiscais",
+   "Tiago Sbardelotto"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/D0fHeqwx-979Lxx6VFsmET9uq5w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/zecruz.jpg?itok=-xWDeg7J",
+   "credito": "© José Cruz/Agencia Brasil / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T23:43:50+00:00"
+ },
+ {
+  "id": "399fc7d6bb",
+  "slug": "roberto-melo-eleito-presidente-do-inter-busca-acerto-com-jair-ventura-399fc7",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Roberto Melo, eleito presidente do Inter, busca acerto com Jair Ventura para 2027",
+  "linha_fina": "Dirigente eleito com 77,97% dos votos quer fechar com o treinador ainda neste domingo; Abel Braga também está na pauta.",
+  "corpo": [
+   "Eleito neste sábado presidente do Inter com 77,97% dos 24.043 votos dos sócios, Roberto Melo já trabalha para definir o novo treinador da equipe para a temporada de 2027. Segundo apuração do ge, o escolhido é Jair Ventura, de 47 anos, que está sem clube desde sua saída do Vitória, em 2 de novembro. Embora o dirigente tenha optado por não confirmar nomes após a eleição, a negociação pode ser concluída já neste domingo.",
+   "Melo deve viajar ao Rio de Janeiro para tratar diretamente com o treinador, acompanhado de Alexandre Chaves Barcellos, que será vice-presidente de futebol na nova gestão. De acordo com a reportagem, Jair Ventura estaria motivado a comandar o Inter na Série B do próximo ano. O clube busca um profissional com experiência na competição, e o treinador já dirigiu Atlético-GO, em 2023, e Avaí, em 2025, na divisão.",
+   "Também foi citado o nome de Júlio Rondinelli para o cargo de executivo de futebol. Ele, porém, foi anunciado pelo Criciúma há apenas dez dias, e o clube catarinense mantém uma divergência recente com o Inter, relacionada a parcelas em atraso pela contratação do técnico Eduardo Baptista, em setembro deste ano.",
+   "Outro ponto tratado é a situação de Abel Braga, ex-treinador e ídolo do clube, que atuou em 2026 como diretor técnico na gestão de Alessandro Barcellos. Melo deve conversar com ele no Rio sobre uma possível permanência. Segundo a apuração, há interesse mútuo na continuidade, mas Abel terá de se adequar à nova realidade do Inter após o rebaixamento para a Série B, em meio a uma grave crise financeira no clube.",
+   "Ainda nesta semana, Melo tem reunião marcada para segunda-feira com Alessandro Barcellos para tratar da transição da presidência."
+  ],
+  "tags": [
+   "Inter",
+   "Roberto Melo",
+   "Jair Ventura",
+   "Série B"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Presidente eleito do Inter, Melo tem acerto encaminhado com técnico Jair Ventura",
+    "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/12/presidente-eleito-do-inter-melo-tem-acerto-encaminhado-com-tecnico-jair-ventura.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/GOrGGBXYCfiX09VU7N9_TcMVETA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/jorge_jesus_e_zico_dois_personagens_que_marcaram_o_futebol_do_flamengo.jpg?itok=0-IybXTl",
+   "credito": "© fotoscrflamengo / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T23:43:55+00:00"
+ },
+ {
+  "id": "6fecd53269",
+  "slug": "israelenses-fazem-atos-a-favor-e-contra-o-novo-governo-de-gadi-eisenko-6fecd5",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Israelenses fazem atos a favor e contra o novo governo de Gadi Eisenkot em Tel Aviv",
+  "linha_fina": "Manifestantes de apoio e de oposição ocuparam ruas da cidade dois dias após a posse do novo primeiro-ministro, que encerrou a era de Netanyahu.",
+  "corpo": [
+   "Israelenses foram às ruas de Tel Aviv neste sábado (12) em manifestações de apoio e de oposição ao governo do novo primeiro-ministro, Gadi Eisenkot, eleito na quinta-feira (10) pelo Knesset, o Parlamento israelense.",
+   "Na Praça dos Reféns, um dos principais pontos da campanha pela libertação das pessoas ainda mantidas em cativeiro pelo Hamas durante a guerra em Gaza, manifestantes celebraram o fim do governo de Binyamin Netanyahu com bandeiras e cartazes. O ato de apoio a Eisenkot foi organizado por familiares de reféns do 7 de Outubro, segundo a imprensa local.",
+   "Em outro ponto da cidade, apoiadores de Netanyahu, que convocou o protesto após ser retirado do cargo, se concentraram na rua Kaplan e bloquearam a rodovia Ayalon, uma das principais vias expressas de Tel Aviv, em protesto contra o acordo do novo premiê com parlamentares árabes. Segundo a mídia local, ao menos 25 pessoas foram detidas e cinco policiais ficaram feridos após manifestantes lançarem objetos e pedras contra as forças de segurança.",
+   "Durante a dispersão, o ex-ministro da Segurança Nacional Itamar Ben-Gvir foi atingido por um jato de água de um canhão usado pela polícia. Ele afirmou: \"Se precisarmos, vamos parar o país\". O Times of Israel relatou que alguns manifestantes cercaram o carro de um motorista e de um passageiro árabes e proferiram ameaças contra a população árabe.",
+   "Em vídeo, Netanyahu disse estar orgulhoso da participação no ato e afirmou que a votação que o tirou do poder foi fruto de um governo baseado em engano. O novo ministro da Segurança Pública, Yair Golan, escreveu no X que a liberdade de manifestação é um valor fundamental da democracia e que o governo garantirá o direito de protesto, inclusive contra a própria gestão da qual faz parte.",
+   "A mobilização ocorre dois dias após a posse de Eisenkot, que encerrou na quinta-feira a era de Netanyahu à frente do Estado judeu. O ex-premiê governou o país durante 19 dos últimos 30 anos. Eisenkot lidera uma coalizão diversificada, que vai da esquerda à direita e tem como principal ponto de união a retirada de Netanyahu do poder."
+  ],
+  "tags": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Netanyahu",
+   "Tel Aviv"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Israelenses protestam a favor e contra governo do premiê Gadi Eisenkot",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/israelenses-protestam-a-favor-e-contra-governo-do-premie-gadi-eisenkot.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-12T23:44:00+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "bdd817813c",
+  "slug": "lula-diz-que-tera-governo-de-coalizao-com-partidos-que-atuaram-contra-bdd817",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Lula diz que terá governo de coalizão com partidos que atuaram contra sua eleição",
+  "linha_fina": "Em evento de Natal no Palácio da Alvorada, presidente afirmou que pretende dialogar com adversários do segundo turno e que a disputa eleitoral ficou para trás.",
+  "corpo": [
+   "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (12) que pretende governar, em seu quarto mandato, com partidos e políticos que atuaram contra sua candidatura nas eleições. A declaração foi feita durante a programação natalina realizada no Palácio da Alvorada, em Brasília.",
+   "Segundo Lula, a intenção é adotar uma política de coalizão presidencial e buscar o diálogo com diversas legendas. Ele defendeu que os discursos de campanha sejam deixados de lado, por entender que a eleição já terminou.",
+   "No mesmo discurso, o presidente disse que o país deu, durante o segundo turno, sua \"maior lição de civilidade\" àqueles que, em sua avaliação, não acreditavam na democracia. A disputa terminou com a virada de Lula sobre o senador Flávio Bolsonaro (PL-RJ), que havia liderado a primeira etapa da votação.",
+   "Após o pronunciamento, Lula acendeu a árvore de Natal montada no gramado do Palácio da Alvorada e assistiu à apresentação da Orquestra Ouro Preto. Participaram do evento a primeira-dama Janja, a presidente da Petrobras, Magda Chambriard, e os ministros Jorge Messias (Advocacia-Geral da União), Dario Durigan (Fazenda), Mauro Vieira (Relações Exteriores), Margareth Menezes (Cultura) e Miriam Belchior (Casa Civil), além de outros integrantes do governo.",
+   "Também esteve presente o advogado Marco Aurélio de Carvalho, coordenador do grupo Prerrogativas, cotado para assumir o Ministério da Justiça no próximo mandato.",
+   "A programação, organizada pelo Palácio do Planalto, terá apresentações musicais até 5 de janeiro e foi viabilizada pela Lei Rouanet, com patrocínio da Petrobras e da BB Seguros. O evento é aberto ao público, e há transporte gratuito da Rodoviária do Plano Piloto até o Palácio da Alvorada."
+  ],
+  "tags": [
+   "Lula",
+   "Palácio da Alvorada",
+   "coalizão",
+   "Natal"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Lula inaugura exposição de Natal e diz que terá aliança com partidos que trabalharam contra sua eleição",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-inaugura-exposicao-de-natal-e-diz-que-tera-alianca-com-partidos-que-trabalharam-contra-sua-eleicao.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/KkaGV87JeI6sk8j1KF45_lTLIYM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0d7a5137.jpg.jpeg?itok=8qni9wnE",
+   "credito": "© Valter Campanato/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-12T23:44:05+00:00"
+ },
+ {
   "id": "0b890dd208",
   "slug": "trump-eleva-o-tom-com-zelenski-em-telefonema-e-o-acusa-de-travar-a-paz-0b890d",
   "editoria": "mundo",
@@ -21014,349 +21353,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-11T00:43:55+00:00"
- },
- {
-  "id": "a928bf3e3a",
-  "slug": "tres-apostas-simples-de-sc-acertam-cinco-numeros-da-mega-sena-e-levam-a928bf",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Três apostas simples de SC acertam cinco números da Mega-Sena e levam R$ 23 mil cada",
-  "linha_fina": "Concurso 3.097 teve três apostas catarinenses com cinco dezenas certas; acumulado do próximo sorteio está estimado em R$ 12 milhões.",
-  "corpo": [
-   "Três apostas simples feitas em Santa Catarina acertaram cinco dos seis números sorteados no concurso 3.097 da Mega-Sena, realizado na noite desta quinta-feira (10). Cada uma delas receberá R$ 23.349,62. Os números sorteados foram 08, 12, 33, 37, 39 e 60.",
-   "As apostas premiadas foram registradas em Balneário Camboriú, na modalidade digital, e em duas lotéricas: uma em Palhoça e outra em Rio dos Cedros. Além dessas, outras 109 apostas feitas no estado acertaram quatro números, com prêmio de R$ 532,13 para cada uma.",
-   "Como ninguém acertou as seis dezenas, o prêmio principal foi acumulado. Segundo a Caixa Econômica Federal, a estimativa é que o prêmio do próximo concurso seja de R$ 12 milhões. O sorteio está marcado para este domingo (13).",
-   "De acordo com a Caixa, a chance de vencer o prêmio máximo em uma aposta simple de seis dezenas, que custa R$ 6, é de 1 em 50.063.860. Já em uma aposta com o limite de 20 dezenas, que custa R$ 232.560,00, a probabilidade cai para 1 em 1.292."
-  ],
-  "tags": [
-   "Mega-Sena",
-   "Santa Catarina",
-   "loterias",
-   "Caixa Econômica Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Mega-Sena 3097: três apostas simples de SC ficam a um número de prêmio milionário e levam R$ 23 mil",
-    "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/mega-sena-3097-resultado-santa-catarina.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/NI0hmU2ObG3i_RPjHekxclU6KSE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mega_sena-111220202168.jpg?itok=h3fJuH0H",
-   "credito": "© Marcello Casal Jr/Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T00:44:00+00:00"
- },
- {
-  "id": "d44707f98c",
-  "slug": "the-town-anuncia-calvin-harris-como-headliner-do-ultimo-dia-da-edicao-d44707",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "The Town anuncia Calvin Harris como headliner do último dia da edição de 2027",
-  "linha_fina": "DJ escocês se apresentará no Palco Skyline no domingo, 12 de setembro, e venda de ingressos começa na terça-feira, 15",
-  "corpo": [
-   "O festival The Town anunciou o DJ e produtor escocês Calvin Harris como uma das principais atrações de sua edição de 2027. Segundo a organização, ele será o headliner do Palco Skyline no último dia do evento, o domingo, 12 de setembro.",
-   "A edição do próximo ano está marcada para os dias 4, 5, 6, 11 e 12 de setembro de 2027, no Autódromo de Interlagos, na zona sul de São Paulo.",
-   "A venda de ingressos começa na terça-feira, 15, às 12h, pela plataforma Ticketmaster. Nesta primeira etapa, estão disponíveis bilhetes do tipo card, vendidos antes da divulgação da programação completa. Esse formato dá acesso a um dia de festival, sem data definida na compra, e o comprador escolhe depois o dia em que vai usá-lo.",
-   "A última apresentação de Calvin Harris no Brasil foi no Rock in Rio 2026, em setembro deste ano, no Palco Mundo."
-  ],
-  "tags": [
-   "The Town",
-   "Calvin Harris",
-   "Interlagos",
-   "festival de música"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "The Town anuncia Calvin Harris como headliner no último dia do festival",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/the-town-anuncia-calvin-harris-como-headliner-no-ultimo-dia-do-festival.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/rJ0srcK-SYAXfDFodwkjGEb1Hpw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/01/55071177962_fd2d964e8b_o.jpg?itok=E5kEVeMp",
-   "credito": "© Alex Ferro / Riotur / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T00:44:07+00:00"
- },
- {
-  "id": "551f7dbdfe",
-  "slug": "senacon-identifica-diarias-em-brasilia-ate-8-000-acima-do-padrao-para-551f7d",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Senacon identifica diárias em Brasília até 8.000% acima do padrão para a posse presidencial",
-  "linha_fina": "Órgão de defesa do consumidor notificou o dono de estabelecimento com 66 acomodações na capital e apura 594 casos considerados abusivos.",
-  "corpo": [
-   "A Secretaria Nacional do Consumidor (Senacon) identificou diárias em Brasília com valores de até R$ 67,5 mil para o período da posse presidencial, marcada para 5 de janeiro. Segundo o órgão, o preço chega a ser mais de 8.000% superior ao verificado para a mesma acomodação em período semelhante de anos anteriores.",
-   "De acordo com o secretário nacional do Consumidor, Ricardo Morishita, o proprietário do estabelecimento, que possui 66 acomodações na capital, foi notificado a prestar informações. Foi instaurado um processo administrativo para que ele explique e justifique a elevação dos preços. Morishita afirmou que a liberdade de preços não autoriza abusos e que os fornecedores que violaram direitos dos consumidores serão sancionados.",
-   "O monitoramento começou em novembro, após a Senacon receber denúncias de práticas de preços abusivos. Desde então, o órgão requisitou informações a 40 empresas, entre redes de hotéis e plataformas digitais de reserva, e constatou indícios de infrações ao Código de Defesa do Consumidor. Ao todo, foram identificadas 594 acomodações com preços considerados abusivos. A Senacon não divulgou o valor da diária cobrado nesses casos.",
-   "Segundo a secretaria, a análise prossegue, com comparações de preços e novas notificações a outros fornecedores que tenham registrado aumentos considerados atípicos. Também são apuradas denúncias de consumidores que afirmam ter tido reservas canceladas para que o quarto fosse oferecido por um valor de diária mais alto."
-  ],
-  "tags": [
-   "Senacon",
-   "posse presidencial",
-   "Brasília",
-   "diárias de hotel"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Posse presidencial: Senacon diz que encontrou diárias em Brasília até 8.000% acima do valor de mercado",
-    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/posse-presidencial-senacon-diz-que-encontrou-diarias-em-brasilia-ate-8000percent-acima-do-valor-de-mercado.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/J-AgO71tZV_CNCdQGYf5jOkTa1g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/setor_hoteleiro_norte_em_brasilia_antcrz_abr_20220927_0738.jpg?itok=xCeB0HmQ",
-   "credito": "© Antonio Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T00:44:16+00:00"
- },
- {
-  "id": "744e71b0ae",
-  "slug": "borderlands-veja-a-ordem-cronologica-e-de-lancamento-dos-jogos-da-fran-744e71",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Borderlands: veja a ordem cronológica e de lançamento dos jogos da franquia",
-  "linha_fina": "Lista reúne os títulos canônicos, os spin-offs e os jogos não-canônicos da série de tiro e RPG da Gearbox Software.",
-  "corpo": [
-   "A série Borderlands, desenvolvida pela Gearbox Software, reúne jogos que combinam tiro, RPG e um estilo visual em cel shading, com humor irreverente e grande quantidade de armas. Um guia publicado pelo Voxl organizou os títulos da franquia tanto pela cronologia da história quanto pela ordem de lançamento.",
-   "Pela linha do tempo, a sequência começa com Borderlands, de 2009, ambientado no planeta Pandora, seguido por Borderlands: The Pre-Sequel, que se passa entre o primeiro jogo e o segundo. Depois vêm Borderlands 2, Tales From The Borderlands, Tiny Tina's Wonderlands, New Tales From The Borderlands, Borderlands 3 e, por fim, Borderlands 4, lançado em 2025. Segundo o guia, a campanha de Tiny Tina's Wonderlands é uma história fictícia criada pela personagem durante uma partida de RPG de mesa, ainda que a cena da partida faça parte da cronologia oficial.",
-   "Na ordem de lançamento, os títulos canônicos aparecem como Borderlands (2009), Borderlands 2 (2012), The Pre-Sequel (2014), Tales From The Borderlands (2014–2015), Borderlands 3 (2019), Tiny Tina's Wonderlands (2022), New Tales From The Borderlands (2022) e Borderlands 4 (2025). Entre os títulos não-canônicos, o guia cita Borderlands Legends, jogo para celulares de estratégia lançado em 2012 e disponível até 2016, e Borderlands: Vault Hunter Pinball, de 2023, desenvolvido pelo Zen Studios.",
-   "O material indica ainda que a escolha da melhor ordem depende do objetivo do jogador: seguir a ordem de lançamento ajuda a perceber a evolução da jogabilidade, enquanto a ordem cronológica facilita a compreensão da trama."
-  ],
-  "tags": [
-   "Borderlands",
-   "Gearbox Software",
-   "jogos de tiro",
-   "franquia"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "Borderlands: todos os jogos da franquia em ordem",
-    "url": "https://www.estadao.com.br/tecmundo/voxel/borderlands-ordem-cronologica-e-de-lancamento-dos-jogos/"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-11T00:44:20+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "f24cffb79a",
-  "slug": "dolar-sobe-1-71-e-se-aproxima-de-r-5-80-com-aversao-ao-risco-no-mercad-f24cff",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Dólar sobe 1,71% e se aproxima de R$ 5,80 com aversão ao risco no mercado",
-  "linha_fina": "Moeda americana fecha em alta após decisões de juros nos EUA e no Brasil, enquanto o Ibovespa recua e Nova York tem fortes perdas.",
-  "corpo": [
-   "O dólar encerrou a sessão desta quinta-feira (10) em forte alta de cerca de 1,7%, cotado a R$ 5,782, chegando a tocar R$ 5,783 durante os negócios e se aproximando da marca de R$ 5,80. No mesmo dia, o Ibovespa caiu 1,51%, aos 165.566,43 pontos, em um movimento de cautela dos investidores.",
-   "A valorização da moeda americana acompanhou o que ocorreu no mercado internacional. O Federal Reserve, banco central dos Estados Unidos, elevou os juros em 0,25 ponto percentual, para a faixa entre 4,00% e 4,25% ao ano, e sinalizou a possibilidade de novos aumentos em 2027. Os dados de inflação ao consumidor americano referentes a novembro reforçaram a expectativa de que a política monetária permaneça restritiva.",
-   "No Brasil, o Banco Central manteve a taxa Selic em 13,75% ao ano, sem indicar os próximos passos. Para analistas citados pela agência Reuters, a combinação das decisões de juros dos dois países reduziu a atratividade relativa dos investimentos brasileiros.",
-   "Além do cenário externo, o mercado acompanhou a tramitação do pacote fiscal do governo federal no Congresso Nacional. O Senado aprovou a proposta de emenda à Constituição (PEC) com medidas de contenção de despesas, mas o texto sofreu alterações, entre elas a redução do percentual de corte das emendas parlamentares de 30% para 10%. A proposta segue para análise da Câmara dos Deputados. O Senado também aprovou o texto-base de um projeto de lei para ampliar a arrecadação, que prevê tributação de grandes empresas de tecnologia e aumento de impostos sobre bancos.",
-   "Na bolsa brasileira, o volume financeiro negociado somou R$ 26,3 bilhões, e o índice oscilou entre a mínima de 164.871,33 pontos e a máxima de 168.111,43 pontos. Nova York também fechou em forte queda: o Dow Jones recuou 3,13%, o S&P 500 perdeu 2,91% e o Nasdaq caiu 3,03%. As ações de tecnologia estiveram entre as mais pressionadas, em meio a preocupações com os custos de financiamento de projetos de inteligência artificial.",
-   "Já o petróleo fechou sem direção única. O barril do Brent, referência internacional, subiu 0,54%, para US$ 90,18, enquanto o WTI, referência americana, caiu 0,12%, para US$ 81,91. Segundo a Reuters, as cotações foram influenciadas pelas expectativas de ampliação da oferta global em 2027 e pelo aumento dos estoques de petróleo e combustíveis nos Estados Unidos, enquanto a continuidade de ataques a petroleiros no Oriente Médio deu sustentação aos preços."
-  ],
-  "tags": [
-   "dólar",
-   "Ibovespa",
-   "Selic",
-   "petróleo"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/HC6PhNU9RZRnPT1Tu5Kjxdw5jRA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/20190310_162000.jpg?itok=Jyj9cZ7G",
-   "credito": "© Rafa Neddermeyer/ Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-10T23:43:18+00:00"
- },
- {
-  "id": "7d36bae8e3",
-  "slug": "governo-prorroga-ate-o-fim-de-2026-desoneracao-de-tributos-sobre-gasol-7d36ba",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Governo prorroga até o fim de 2026 desoneração de tributos sobre gasolina e etanol",
-  "linha_fina": "Medida, oficializada em decreto, tem impacto estimado de R$ 2,44 bilhões e será compensada com receitas extraordinárias do petróleo.",
-  "corpo": [
-   "O governo federal prorrogou até 31 de dezembro de 2026 a desoneração dos tributos federais incidentes sobre a gasolina e o etanol. A decisão, a mais recente de uma série de adiamentos, foi oficializada por decreto publicado no Diário Oficial da União nesta quinta-feira (10) e mantém zeradas as alíquotas desses impostos, além de preservar a subvenção econômica concedida ao etanol hidratado.",
-   "Segundo o Ministério da Fazenda, a prorrogação terá impacto estimado de R$ 2,44 bilhões nas contas públicas. Desse total, R$ 1,84 bilhão corresponde à desoneração da gasolina e do etanol, e R$ 596,51 milhões à subvenção ao etanol hidratado. A pasta afirma que a despesa será compensada com receitas extraordinárias obtidas pela União com a exploração do petróleo, cuja arrecadação efetiva depende das cotações internacionais do produto.",
-   "Na gasolina, continuam zeradas as alíquotas de PIS/Pasep, Cofins e Cide-Combustíveis. De acordo com a Fazenda, a medida representa redução de R$ 0,89 por litro do combustível comercializado pelas refinarias, sendo R$ 0,79 referentes a PIS/Pasep e Cofins e R$ 0,10 à Cide. Para o etanol hidratado, as alíquotas de PIS/Pasep e Cofins seguem zeradas, o que equivale a uma redução de R$ 0,19 por litro, e permanece a subvenção de R$ 0,428 por litro, um auxílio financeiro ao setor voltado a preservar a competitividade do combustível frente à gasolina.",
-   "O ministério justificou a decisão pela persistência de riscos de oferta e pela exposição do mercado brasileiro às oscilações externas de energia. Na avaliação da pasta, embora o choque internacional tenha perdido intensidade, o encerramento imediato da desoneração poderia pressionar os preços ao consumidor. Ainda assim, o benefício tributário não obriga os postos a reduzir os valores cobrados, já que o preço final também depende de custos de distribuição, margens de revenda e do mercado internacional.",
-   "O anúncio ocorre em meio a outras medidas de apoio ao setor de combustíveis. No fim de novembro, o presidente Luiz Inácio Lula da Silva editou medida provisória que estabelece subvenção de R$ 2,12 por litro de óleo diesel para produtores e importadores, com custo estimado de R$ 15,4 bilhões. O diesel é amplamente usado no transporte rodoviário de cargas, e variações em seu preço tendem a afetar o custo do frete e, em seguida, o de alimentos e outros produtos.",
-   "A manutenção dos incentivos também reacende o debate sobre o equilíbrio fiscal. No fim de novembro, o ministro do Planejamento e Orçamento, Bruno Moretti, informou que as medidas adotadas desde março já representavam impacto aproximado de R$ 75 bilhões nas contas públicas, dos quais cerca de R$ 10 bilhões correspondem a perdas de arrecadação com desonerações tributárias. Por outro lado, a retirada dos subsídios neste momento pode elevar os preços dos combustíveis."
-  ],
-  "tags": [
-   "gasolina",
-   "etanol",
-   "desoneração",
-   "combustíveis"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/noHyapohPqvfmh0_Zn4YX8JGJGs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1084480-img_8737_21.07.17.jpg?itok=aLFL35iE",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-10T23:43:23+00:00"
- },
- {
-  "id": "37bad21eec",
-  "slug": "ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox-para-o-s-37bad2",
-  "editoria": "ciencia-saude",
-  "modo": "oficial",
-  "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para o SUS",
-  "linha_fina": "Imunizantes têm potencial para atender mais de 60 mil pessoas; país já soma 2.604 casos da doença neste ano, mais que em todo 2025.",
-  "corpo": [
-   "O Ministério da Saúde recebeu nesta quinta-feira (10) um lote de 25 mil doses da vacina contra a mpox destinado ao Sistema Único de Saúde (SUS). Como cada frasco permite até cinco aplicações, o carregamento tem potencial para imunizar mais de 60 mil pessoas, considerando o esquema de duas doses com intervalo de 28 dias.",
-   "A Organização Mundial da Saúde (OMS) orienta que a vacinação seja priorizada para grupos de risco, sobretudo pacientes imunossuprimidos e pessoas vivendo com HIV/aids com baixa contagem de linfócitos CD4. Essas pessoas devem procurar os serviços de saúde de referência onde já são atendidas para verificar se são elegíveis à vacina.",
-   "Já quem teve contato com pacientes diagnosticados com mpox deve buscar um serviço de saúde o quanto antes, para avaliar a indicação de vacinação pós-exposição. Segundo a pasta, a prevenção segue sendo a forma mais eficaz de controle da doença, com medidas como higienizar as mãos e evitar contato físico próximo com pessoas que apresentem lesões suspeitas.",
-   "Entre os sintomas que justificam a procura por atendimento médico estão lesões na pele, febre, dor de cabeça, dores no corpo, cansaço e ínguas.",
-   "No cenário epidemiológico, o ministério informou que o país registrou neste ano 2.604 casos de mpox e duas mortes até esta quinta-feira (10). O número de casos já é 40,8% superior ao total computado durante todo o ano de 2025, quando também houve duas mortes. Em 2022, ano de pico da doença no Brasil, foram confirmados 10.633 casos, com 14 óbitos."
-  ],
-  "tags": [
-   "mpox",
-   "vacina",
-   "SUS",
-   "Ministério da Saúde"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/neEJ1_Fzob1QmR00HrsMkEmlVfg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_covid-19_vacina_fcpzzb_abr19062101582.jpg?itok=Lwp8FSGM",
-   "credito": "© Fabio Rodrigues Pozzebom/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T23:43:27+00:00"
- },
- {
-  "id": "16b2d3c9a0",
-  "slug": "lula-anuncia-envio-de-projeto-para-regular-supersalarios-no-servico-pu-16b2d3",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Lula anuncia envio de projeto para regular supersalários no serviço público",
-  "linha_fina": "Presidente afirmou que pretende encaminhar ao Congresso proposta sobre remunerações acima do teto constitucional, durante cerimônia de diplomação no TSE.",
-  "corpo": [
-   "O presidente Luiz Inácio Lula da Silva afirmou nesta quinta-feira (10) que pretende enviar ao Congresso Nacional um projeto de lei destinado a regulamentar os chamados supersalários no serviço público. Segundo ele, a proposta deve ser apresentada ainda nesta semana, aproveitando os trabalhos em andamento no Senado e na Câmara dos Deputados.",
-   "Os supersalários são remunerações que ultrapassam o teto constitucional, hoje fixado em R$ 46.366,19 mensais, valor equivalente ao salário dos ministros do Supremo Tribunal Federal (STF). A questão já aparece no primeiro projeto de ajuste fiscal do governo, aprovado pelo Parlamento no fim de novembro, que estabeleceu um prazo de 60 dias para que o Congresso trate do tema em outra legislação.",
-   "A declaração foi feita em discurso improvisado após a diplomação de Lula e do vice-presidente Geraldo Alckmin para o novo mandato, em cerimônia realizada no Tribunal Superior Eleitoral (TSE), em Brasília. O ato, conduzido pelo presidente da corte, ministro Kassio Nunes Marques, contou com a presença de centenas de convidados e marca o encerramento do processo eleitoral. A chapa reeleita tomará posse perante o Congresso Nacional em 5 de janeiro de 2027.",
-   "No mesmo pronunciamento, o presidente defendeu uma concertação nacional em torno de uma reforma política e criticou o financiamento público de partidos e campanhas eleitorais. Ao comentar o tema, disse que \"não pode ter um presidente de um partido recebendo R$ 1 bilhão\". Lula afirmou ainda ter revisto sua posição anterior sobre o assunto: \"Eu era favorável. Eu briguei com muita gente que era contra\".",
-   "Durante a fala, o presidente também relembrou sua trajetória política, desde a aproximação com o sindicato dos metalúrgicos até a liderança de grandes ciclos de greves no fim da década de 1970. Ele mencionou sua saída de Garanhuns, em Pernambuco, ainda criança, e afirmou que encerra um ciclo político ao término de seu quarto e último mandato presidencial.",
-   "Lula compareceu à cerimônia usando óculos escuros. No fim de semana anterior, ele havia passado por uma blefaroplastia bilateral inferior, cirurgia plástica nas pálpebras inferiores para a retirada do excesso de pele."
-  ],
-  "tags": [
-   "supersalários",
-   "Lula",
-   "teto constitucional",
-   "TSE"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Lula diz que enviará projeto para regular supersalários de servidores",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/RjFWZAcVDuSI3Sythyrz98elS84=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/0d7a5370.jpg.jpeg?itok=OxxxIoYB",
-   "credito": "© Valter Campanato/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-10T23:43:31+00:00"
- },
- {
-  "id": "7c7dde317a",
-  "slug": "lula-deve-nomear-gleisi-para-o-desenvolvimento-social-e-reginaldo-lope-7c7dde",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Lula deve nomear Gleisi para o Desenvolvimento Social e Reginaldo Lopes para a Secom",
-  "linha_fina": "Mudança de planos foi motivada pela recusa de Gleisi Hoffmann em assumir a Secom, segundo aliados do presidente.",
-  "corpo": [
-   "Em Brasília, aliados do presidente Lula (PT) afirmam que ele deve nomear a deputada federal e ex-ministra Gleisi Hoffmann (PT-PR) para comandar o Ministério do Desenvolvimento Social. Segundo essas fontes, a escolha representa uma mudança em relação ao plano inicial, que previa a aliada em um cargo no Palácio do Planalto, como a Secretaria de Comunicação Social (Secom).",
-   "A Secom deverá ser ocupada pelo deputado federal Reginaldo Lopes (PT-MG). Integrantes do PT consideram as duas escolhas como certas. Segundo a reportagem, a alteração ocorreu porque Gleisi não demonstrou interesse na Secom e preferiu uma função de maior entrega e visibilidade.",
-   "Gleisi é apontada como uma das aliadas mais próximas de Lula. Ela aceitou disputar uma vaga ao Senado pelo Paraná, com poucas chances de vitória, para ajudar na campanha de reeleição do presidente, criando um palanque para ele no estado. Mesmo tendo avisado a Lula sobre a provável derrota, ela concordou com a avaliação do presidente. Sua reeleição como deputada federal era considerada certa caso ela tivesse concorrido à Câmara.",
-   "Ao mesmo tempo, o PT de Minas Gerais cobrava espaço no primeiro escalão do novo governo. Reginaldo Lopes, que chegou a ser cotado para a Educação na montagem do governo anterior, conta com o apoio da bancada mineira e teve participação no segundo turno ao lado do deputado André Janones.",
-   "Petistas avaliam que o Ministério do Desenvolvimento Social, responsável pelos programas de transferência de renda como o Bolsa Família, pode dar a Gleisi projeção nacional e posicioná-la para a sucessão de Lula, que não poderá disputar a eleição de 2030. Entre os nomes cotados do PT para essa disputa estão os senadores Camilo Santana e Rui Costa, o ex-ministro Fernando Haddad e o governador Rafael Fonteles. Fora do partido, o vice-presidente Geraldo Alckmin, futuro ministro da Segurança Pública, também é citado.",
-   "Na distribuição da cota petista na Esplanada, petistas dão como certos os nomes de Marcelo Freixo para o Ministério dos Direitos Humanos e de Jack Rocha para a Igualdade Racial. Lula também fez convite expresso à deputada federal Benedita da Silva para o Ministério dos Idosos."
-  ],
-  "tags": [
-   "Gleisi Hoffmann",
-   "Reginaldo Lopes",
-   "Lula",
-   "Ministério"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Lula nomeará Gleisi para ministério do Bolsa Família e Reginaldo Lopes para Secom, dizem aliados",
-    "url": "https://www.agazeta.com.br/brasil/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/X80z_X67IN9Xgh2EOko8orvroB4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/19/55155791882_fa00ff4517_o.jpg?itok=BthmeifR",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T23:43:36+00:00"
- },
- {
-  "id": "73fb053fba",
-  "slug": "padre-encontrado-morto-no-es-sera-velado-e-sepultado-nesta-sexta-feira-73fb05",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Padre encontrado morto no ES será velado e sepultado nesta sexta-feira",
-  "linha_fina": "Padre Paulo Régis Silvestre, de 65 anos, será sepultado em Vila Velha após ser localizado morto em Guarapari; suspeito foi preso e confessou o crime.",
-  "corpo": [
-   "O padre Paulo Régis Silvestre, de 65 anos, será velado e sepultado nesta sexta-feira (11), em Vila Velha, na Grande Vitória. Ele foi encontrado morto na manhã desta quinta-feira (10), no loteamento Setiba Ville, em Guarapari.",
-   "As cerimônias de despedida começam pela manhã, com a chegada do corpo à Paróquia Santa Mãe de Deus, no bairro Ibes, onde o religioso atuava. Uma missa está prevista para as 9h e, às 14h, a missa exequial, conhecida como missa de corpo presente, será presidida pelo arcebispo de Vitória, dom Ângelo Ademir Mezzari. O sepultamento está marcado para as 16h, no Cemitério Parque da Paz, em Ponta da Fruta, em Vila Velha.",
-   "O religioso presidia as celebrações da paróquia havia cerca de dez meses e tinha 34 anos de sacerdócio. Em nota publicada nas redes sociais, a Arquidiocese de Vitória lamentou a morte e disse que a violência também atinge a Igreja ao interromper a missão sacerdotal do padre.",
-   "O caso começou a ser investigado após o padre ser visto pela última vez na segunda-feira (7), dirigindo um veículo da Mitra Arquidiocesana de Vitória. Imagens do cerco eletrônico o registraram acompanhado de Rômulo Teixeira Pinto, de 26 anos. Familiares e a paróquia registraram o desaparecimento na mesma data, segundo a Polícia Civil.",
-   "Na terça-feira (8), o carro utilizado pelo padre foi encontrado completamente carbonizado em Setiba Ville. Durante as buscas, também foram localizados objetos pessoais dele, entre eles os óculos, quebrados e sem uma das lentes.",
-   "Rômulo Teixeira Pinto foi preso na manhã desta quinta-feira (10), apontado como principal suspeito. De acordo com a Polícia Civil, ele confessou o crime e indicou o local onde o corpo estava enterrado, em uma cova rasa. A corporação aguarda o resultado dos exames periciais para confirmar a causa da morte, investiga a motivação e não descarta a participação de outras pessoas."
-  ],
-  "tags": [
-   "padre Paulo Régis",
-   "Guarapari",
-   "Setiba Ville",
-   "Polícia Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Padre encontrado morto no ES será sepultado nesta sexta-feira (11)",
-    "url": "https://www.agazeta.com.br/es/cotidiano/padre-encontrado-morto-no-es-sera-sepultado-nesta-sexta-feira-11-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://secult.es.gov.br/media/2019/HQF_3775.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Sx8Z33pqa83GhpO0HmplCtt4PnKB7WOJhJB9Tatuovc%3D",
-   "credito": "SECULT-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-10T23:43:40+00:00"
  }
 ]
