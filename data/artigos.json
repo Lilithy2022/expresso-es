@@ -1,5 +1,350 @@
 [
  {
+  "id": "2076ad35b1",
+  "slug": "capixaba-cego-desenvolve-aplicativo-que-descreve-ambientes-e-le-textos-2076ad",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Capixaba cego desenvolve aplicativo que descreve ambientes e lê textos com IA",
+  "linha_fina": "Ferramenta Opaí usa câmera do celular ou óculos inteligentes para ampliar a autonomia de pessoas cegas ou com baixa visão.",
+  "corpo": [
+   "O desenvolvedor Gilmar Fagundes, pessoa com deficiência visual, criou o Opaí, aplicativo que usa inteligência artificial para descrever ambientes, identificar objetos e ler textos em voz alta para pessoas cegas ou com baixa visão. Ele também atua em iniciativas de inclusão e em melhorias de acessibilidade digital e leitores de tela.",
+   "A ferramenta funciona pela câmera do smartphone ou por óculos inteligentes compatíveis dos modelos HC, RG e MP, conectados por Bluetooth. O aplicativo oferece cinco modos: Guia, para apoiar a mobilidade e indicar obstáculos; Ambiente, com descrição geral do local; Descritivo, com audiodescrição da imagem; Objeto, que identifica o item no centro da imagem; e Leitura, que lê textos fotografados, de um rótulo a uma página de livro. Os comandos podem ser dados por voz, após a palavra de ativação \"Opaí\".",
+   "O app permite escolher entre plataformas de inteligência artificial como Google Gemini, OpenAI, Anthropic Claude, Mistral, NVIDIA, Groq e Hugging Face, mediante uma chave de acesso de cada serviço. O download é gratuito, mas o uso de alguns desses serviços pode gerar custos, conforme as condições de cada empresa. Segundo o projeto, as imagens são enviadas do celular diretamente à empresa escolhida, após autorização do usuário, sem passar por servidor próprio do Opaí.",
+   "O contexto é um país com grande número de pessoas com deficiência visual. Dados do Censo Demográfico 2022 do IBGE, divulgados em 2025, apontam cerca de 7,9 milhões de pessoas com dificuldade permanente para enxergar, das quais 823 mil não conseguem enxergar de modo algum. O projeto ressalta, porém, que a inteligência artificial pode errar, e que descrições incorretas de obstáculos podem representar riscos."
+  ],
+  "tags": [
+   "Opaí",
+   "acessibilidade",
+   "deficiência visual",
+   "inteligência artificial"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Homem com deficiência visual cria aplicativo para ampliar a autonomia de pessoas cegas",
+    "url": "https://www.folhavitoria.com.br/tecnologia/homem-com-deficiencia-visual-cria-aplicativo-para-ampliar-a-autonomia-de-pessoas-cegas/"
+   }
+  ],
+  "imagem": {
+   "url": "https://universidades.es.gov.br/Media/Universidades/Notícias/20240801083840_HQF_0262-1.jpg",
+   "credito": "UNIVERSIDADES-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T09:43:32+00:00"
+ },
+ {
+  "id": "65fc02625a",
+  "slug": "mega-sena-pode-pagar-r-12-milhoes-neste-domingo-sorteio-e-as-11h-65fc02",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Mega-Sena pode pagar R$ 12 milhões neste domingo; sorteio é às 11h",
+  "linha_fina": "Concurso 3.098 acontece em São Paulo após a faixa principal ter ficado sem ganhadores na última quinta-feira (10).",
+  "corpo": [
+   "O concurso 3.098 da Mega-Sena pode pagar um prêmio de R$ 12 milhões a quem acertar as seis dezenas no sorteio deste domingo (13), marcado para as 11h, em São Paulo.",
+   "No concurso da quinta-feira (10), ninguém levou a faixa principal. Os números sorteados foram 08, 12, 33, 37, 39 e 60. Três apostas do Paraná acertaram cinco dezenas e vão dividir o prêmio de R$ 23.349,62 cada, registradas em Curitiba, Santo Antônio do Sudoeste e Três Barras do Paraná.",
+   "As apostas para os sorteios de domingo podem ser feitas até as 22h do sábado anterior, horário de Brasília, em qualquer lotérica do país ou pelo site e aplicativo Loterias Caixa. Os bolões digitais podem ser comprados até as 10h45 do domingo, exclusivamente pelo portal Loterias Online e pelo aplicativo. O pagamento online pode ser feito via Pix, cartão de crédito ou internet banking para correntistas da Caixa, e é preciso ter 18 anos ou mais.",
+   "A aposta mínima, com seis dezenas, custa R$ 6. Segundo a Caixa, a probabilidade de ganhar o prêmio máximo com esse jogo simples é de 1 em 50.063.860. Já uma aposta com 20 dezenas, o limite máximo, custa R$ 232.560,00 e tem probabilidade de 1 em 1.292 de acertar o prêmio milionário.",
+   "O sorteio poderá ser acompanhado ao vivo pelo site e pelo canal do g1 no YouTube, com transmissão que começa momentos antes do início dos concursos."
+  ],
+  "tags": [
+   "Mega-Sena",
+   "loterias",
+   "sorteio",
+   "Caixa"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Mega-Sena pode pagar R$ 12 milhões neste domingo; g1 transmite ao vivo",
+    "url": "https://g1.globo.com/loterias/noticia/2026/12/13/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Vwef84r2o17Blmm6mp9CwTWB_Lo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/31/pzzb6641.jpg?itok=zyW2qQ3h",
+   "credito": "© Fabio Rodrigues-Pozzebom/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T09:43:36+00:00"
+ },
+ {
+  "id": "3bebb86e47",
+  "slug": "pai-de-atleta-do-osasco-supera-medo-de-aviao-e-viaja-de-natal-a-sao-pa-3bebb8",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Pai de atleta do Osasco supera medo de avião e viaja de Natal a São Paulo para ver a filha no Mundial de Clubes",
+  "linha_fina": "Cosme José Francisco encarou cerca de quatro horas de voo para acompanhar Amanda, capitã da equipe, na disputa do terceiro lugar.",
+  "corpo": [
+   "O pai da ponteira e capitã do Osasco, Amanda, superou o receio que tem de viajar de avião e percorreu cerca de quatro horas de voo entre Natal e São Paulo para acompanhar a filha no Mundial de Clubes de vôlei feminino. Cosme José Francisco embarcou para a capital paulista motivado pela oportunidade de ver a jogadora em uma competição de grande importância para a carreira dela.",
+   "A equipe do Osasco disputa a medalha de bronze neste domingo contra o Sesi-Bauru, às 16h (horário de Brasília), no ginásio Wlamir Marques, em São Paulo. A partida ocorre depois da derrota para o VakifBank, da Turquia, e tem transmissão do sportv2 e do getv.",
+   "Segundo o pai, a viagem foi tranquila e o objetivo foi dar apoio à filha. \"A gente vê a felicidade e a luta da Amanda. Esse campeonato é importantíssimo para ela e a gente tem que estar presente para dar força\", afirmou ao ge.globo. Ele também acompanha a família ao torneio: a esposa, Maria José Campos, e a filha Heloísa Campos, irmã de Amanda, estão no ginásio.",
+   "Amanda soube da possibilidade da presença do pai somente no momento em que o viu sentado em uma cadeira próxima à quadra. Conforme relatou Heloísa, ela foi a responsável por convencê-lo a viajar. \"Eu o peguei na palavra, porque ele disse: 'Ah, eu estou com vontade de ir'\", contou.",
+   "Esta é a quarta edição do Mundial de Clubes feminino realizada na cidade de São Paulo. Além do Osasco, o Brasil também é representado pelo Sesi-Bauru. O torneio reúne ainda equipes do Peru, Turquia, Japão, Cazaquistão e Egito. A grande final está marcada para este domingo, às 20h."
+  ],
+  "tags": [
+   "Osasco",
+   "Mundial de Clubes",
+   "vôlei feminino",
+   "Amanda"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Pai de Amanda supera medo de avião e viaja quatro horas para ver capitã do Osasco no Mundial de Clubes",
+    "url": "https://ge.globo.com/volei/noticia/2026/12/13/pai-de-amanda-supera-medo-de-aviao-e-viaja-quatro-horas-para-ver-capita-do-osasco-no-mundial-de-clubes.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/LEpiq5qdv6KQ1muaoJaE7A81p-U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/13/xcgiifpn9bjf5tw0budm.jpg?itok=D1rEMDkr",
+   "credito": "© FIVB/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T09:43:43+00:00"
+ },
+ {
+  "id": "cfc7cad769",
+  "slug": "restos-de-seis-indigenas-exibidos-em-zoologicos-humanos-na-europa-volt-cfc7ca",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Restos de seis indígenas exibidos em zoológicos humanos na Europa voltam à Guiana Francesa",
+  "linha_fina": "Os restos mortais, mantidos em Paris desde 1892, foram recebidos em cerimônia no território sul-americano 134 anos depois.",
+  "corpo": [
+   "Os restos mortais de seis indígenas sul-americanos que foram exibidos em espetáculos conhecidos como zoológicos humanos, comuns na Europa até meados do século 20, foram devolvidos à sua terra de origem, na Guiana Francesa. Os restos foram enviados de Paris em 3 de dezembro e recebidos no último fim de semana, em uma cerimônia realizada em Iracoubo, localidade a cerca de 70 quilômetros de Caiena, a capital do território.",
+   "Os restos pertenciam a quatro homens e duas mulheres da comunidade arawak, identificados como Couani, Mayaré, Miacapo, Ibipio Ouramana, Pékapé e Emo-Marita. Segundo os registros históricos, eles tinham entre 18 e 24 anos quando foram levados de Caiena a Paris, após serem vítimas de fraude, e todos morreram em 1892. Eles faziam parte de um grupo de quase 50 pessoas dos povos kali'na e arawak, da Guiana Francesa e do Suriname, que foram expostas em um parque de atrações parisiense entre as décadas de 1870 e 1930, submetidas ao frio e obrigadas a representar supostos selvagens seminus.",
+   "Antes da repatriação, o presidente da França, Emmanuel Macron, recebeu no Palácio do Eliseu representantes indígenas da Guiana Francesa. Ao defender o gesto, ele afirmou que se tratava de um ato de justiça, em um momento em que o país revisita seu passado colonial. Já o líder indígena Sylvio van de Pijl, presidente do Grande Conselho Consuetudinário da Guiana Francesa, discursou durante a cerimônia dizendo que os antepassados retornavam para casa e expressando a expectativa de que a devolução marque o início de um verdadeiro respeito, e não apenas um capítulo encerrado.",
+   "Os espetáculos desse tipo, que segundo estimativas exibiram cerca de 35 mil pessoas para aproximadamente 1,4 milhão de espectadores ao longo de quase um século, tiveram início na Europa por volta do século 18, em paralelo à exploração de territórios de outros continentes. Um dos casos mais conhecidos é o da sul-africana Saartjie Baartman, exibida em Londres e Paris por suas características físicas e cujos restos só foram repatriados e enterrados na África do Sul em 2002. A América Latina também foi afetada, com indígenas da Patagônia enviados a esses espaços, muitos dos quais morreram pouco após a chegada.",
+   "Segundo historiadores, essas exibições serviam para sustentar ideias de superioridade racial e cultural. Após a Segunda Guerra Mundial, a prática perdeu popularidade, e o último zoológico humano em funcionamento na Europa permaneceu aberto na Bélgica até 1958. Ainda assim, o Museu da Humanidade, na França, mantém cerca de 24 mil restos humanos de diversas partes do mundo, muitos deles ligados a esse tipo de espetáculo."
+  ],
+  "tags": [
+   "zoológicos humanos",
+   "Guiana Francesa",
+   "povos indígenas",
+   "repatriação"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Os indígenas exibidos em 'zoológicos humanos' na Europa cujos restos foram devolvidos à América do Sul 134 anos depois",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/os-indigenas-exibidos-em-zoologicos-humanos-na-europa-cujos-restos-foram-devolvidos-a-america-do-sul-134-anos-depois.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/zRxeZlmKA1K2UP-7Gv22X5hB_1k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/20/toms0687.jpg?itok=c_slwwL8",
+   "credito": "© Tomaz Silva/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T09:43:49+00:00"
+ },
+ {
+  "id": "3901136863",
+  "slug": "estudo-genetico-liga-caes-medievais-europeus-a-linhagens-de-racas-mode-390113",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Estudo genético liga cães medievais europeus a linhagens de raças modernas",
+  "linha_fina": "Pesquisa publicada na revista Nature indica que o parentesco entre cães medievais e raças atuais como o galgo e o dachshund começou a se formar a partir da Idade Média.",
+  "corpo": [
+   "Um estudo genômico publicado na última quarta-feira (9) na revista científica britânica Nature mostra que linhagens ancestrais de raças caninas hoje populares, como buldogues, galgos, spaniels e dachshunds, já existiam na Europa a partir da Idade Média. A pesquisa, coordenada por Laura Botigué, do Centro de Pesquisa em Genômica Agrícola, na Espanha, reuniu cientistas da União Europeia e dos Estados Unidos.",
+   "Segundo os pesquisadores, as raças como são conhecidas hoje surgiram principalmente no século 19, quando clubes de criadores passaram a selecionar características específicas e a manter grupos isolados reprodutivamente. Antes disso, os cães europeus da época medieval e do início da Idade Moderna não seguiam padrões rígidos de aparência ou de pedigree, mas já apresentavam parentesco genético mais próximo com as variedades atuais do que com o restante da espécie. Genes associados a traços marcantes, como as patas curtas dos dachshunds, também foram identificados no DNA desses animais.",
+   "A análise comparou 64 genomas de cães europeus já mapeados em estudos anteriores com 51 novos genomas provenientes da Espanha, da Alemanha e da Hungria. Entre eles, há uma representação considerável de animais de períodos mais recentes, o que, segundo a equipe, complementa pesquisas anteriores que se concentravam sobretudo em cães pré-históricos do continente.",
+   "Os dados indicam que, por volta de 4.000 anos atrás, na Idade do Bronze, os cães europeus passaram por uma redução de sua diversidade genética e formavam, do ponto de vista genético, uma população relativamente homogênea até o início da Idade Média. A mudança apareceu pela primeira vez na segunda metade do período medieval. Dois cães encontrados na Espanha são os mais antigos a apresentar parentesco significativamente maior com linhagens modernas específicas. Um deles, que viveu entre os séculos 12 e 13 na região de Barcelona, tem afinidade próxima com o galgo espanhol, raça desenvolvida para caçar animais ágeis. No mesmo sítio, outro animal mostrou ligação mais forte com raças de caça e companhia, como os spaniels e os pointers.",
+   "Na Alemanha, amostras datadas entre 1500 e 1600 revelaram parentesco com os atuais buldogues ingleses e com os dachshunds. Esse último foi encontrado em um mosteiro que abrigava monjas e portava uma variante do gene FGF4, associada às patas curtas. Botigué afirmou à Folha que ainda não há explicação definitiva para o início desse processo na Idade Média. Segundo ela, o período foi marcado pela criação de novas rotas de comércio e aumento da riqueza, e registros históricos mostram que cães eram oferecidos em visitas diplomáticas, o que pode ter elevado o valor de cães de caça e intensificado seus cruzamentos e deslocamentos pelo continente. \"A esta altura, só podemos especular\", disse."
+  ],
+  "tags": [
+   "cães medievais",
+   "genética canina",
+   "raças de cães",
+   "Nature"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Linhagens de cachorros medievais estão na raiz de raças modernas",
+    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/linhagens-de-cachorros-medievais-estao-na-raiz-de-racas-modernas.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1678380118147-89937760e758?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8bWVkaWV2YWwlMjBkb2clMjBwYWludGluZ3xlbnwxfDB8fHwxNzk3MTU1MTg3fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1678380118147-89937760e758?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8bWVkaWV2YWwlMjBkb2clMjBwYWludGluZ3xlbnwxfDB8fHwxNzk3MTU1MTg3fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "The Cleveland Museum of Art / Unsplash",
+   "autor": "The Cleveland Museum of Art",
+   "autor_url": "https://unsplash.com/@clevelandart?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "a painting of people and animals in a forest",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-13T09:43:55+00:00"
+ },
+ {
+  "id": "53c42a81f7",
+  "slug": "confeitaria-de-guaruja-lanca-entremets-em-formatos-de-animais-frutas-e-53c42a",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Confeitaria de Guarujá lança entremets em formatos de animais, frutas e até Labubu",
+  "linha_fina": "A Praça do Pão, no litoral paulista, aposta em sobremesas hiper-realistas vendidas a R$ 30 e que ganharam repercussão nas redes sociais.",
+  "corpo": [
+   "A cafeteria e confeitaria Praça do Pão, em Guarujá, no litoral de São Paulo, lançou uma linha de entremets com formatos inusitados, como ratinho, ursinho, vaca, dinossauro, uma Kombi e o boneco Labubu. As novidades chamaram a atenção de internautas nas redes sociais.",
+   "Segundo o proprietário do estabelecimento, Robson Micali, os doces são produzidos por uma confeitaria parceira da capital paulista e vendidos por R$ 30 a unidade. Além do visual, os sabores variam bastante: o ratinho combina ganache de cumaru com recheio de doce de leite, o Lolla mistura leite Ninho com caramelo salgado, e a ursinha traz recheio de bala 7 Belo. Há ainda opções como mirtilo com pistache e limão com hortelã.",
+   "Micali afirmou que parte significativa da clientela é formada por frequentadores antigos, que costumam preferir as sobremesas francesas tradicionais, e que a aceitação das novidades ainda está em crescimento na região. A casa funciona desde 2002 e também oferece cheesecakes, tortas, brigadeiros, pavês, mousses e bolos.",
+   "O formato hiper-realista ganhou projeção com os vídeos do confeiteiro francês Cédric Grolet, conhecido por reproduzir frutas e outros alimentos em sobremesas que parecem reais. Uma de suas publicações no TikTok ultrapassou 118 milhões de visualizações.",
+   "De origem francesa, o entremet é uma sobremesa em camadas que combina texturas e sabores diferentes, geralmente com base de mousse ou bolo, recheios variados e uma glaçagem característica. Costuma ser servido em porções individuais."
+  ],
+  "tags": [
+   "entremet",
+   "confeitaria",
+   "Guarujá",
+   "sobremesas"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Entremets ganham versões realistas de animais, frutas, carros e até Labubu no litoral de SP",
+    "url": "https://g1.globo.com/sp/santos-regiao/culinaria-013/noticia/2026/12/13/entremets-ganham-versoes-realistas-de-animais-frutas-carros-e-ate-labubu-no-litoral-de-sp.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-13T09:43:59+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "d19b24a026",
+  "slug": "comercial-reforma-gramado-do-palma-travassos-para-copinha-e-serie-a4-d19b24",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Comercial reforma gramado do Palma Travassos para Copinha e Série A4",
+  "linha_fina": "Obra inclui descompactação e areação do campo e reforma dos bancos de reservas para receber jogos da Copa São Paulo e da Série A4.",
+  "corpo": [
+   "O gramado do Estádio Palma Travassos, do Comercial, passa por uma reforma. De acordo com o clube, as etapas do trabalho incluem descompactação com corte vertical e areação do terreno. Além do campo, os bancos de reservas também estão sendo reformados.",
+   "As obras fazem parte do planejamento do Comercial para receber os jogos do Grupo 13 da Copa São Paulo de Futebol Júnior, a Copinha, além de possíveis partidas da segunda fase do torneio e da Série A4 do Campeonato Paulista.",
+   "Na primeira fase da Copinha, que será disputada entre 2 e 25 de janeiro, o Palma Travassos receberá, além do próprio Comercial, as equipes do Botafogo-RJ, do Capivariano e do QFC-RN.",
+   "Já a Série A4 só começa na segunda semana de fevereiro. A pré-temporada do elenco principal do clube está marcada para 4 de janeiro."
+  ],
+  "tags": [
+   "Comercial",
+   "Palma Travassos",
+   "Copinha",
+   "Série A4"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Comercial reforma gramado do Palma Travassos para Copinha e Série A4",
+    "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/13/comercial-reforma-gramado-do-palma-travassos-para-copinha-e-serie-a4.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://sesport.es.gov.br/media/Galeria%20de%20Fotos/1000447840-jpg.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=jVYapQkgvzvZngc96X3sFu9CsgWoWQHmQZ6AZvHy9aA%3D",
+   "credito": "Jonathas Bourguignon/Sesport / SESPORT-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T09:44:02+00:00"
+ },
+ {
+  "id": "55afb25b19",
+  "slug": "prefeitura-de-guaruja-abre-sindicancia-apos-corpo-de-bebe-nao-ser-enco-55afb2",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Prefeitura de Guarujá abre sindicância após corpo de bebê não ser encontrado em exumação",
+  "linha_fina": "Mãe encontrou apenas um osso de adulto no local onde deveria estar a filha, de um mês, sepultada em caixão lacrado em 2023.",
+  "corpo": [
+   "A Prefeitura de Guarujá, no litoral de São Paulo, instaurou uma sindicância para apurar o desaparecimento do corpo de uma bebê durante uma exumação realizada no Cemitério da Consolação. A medida foi adotada pela Secretaria de Serviços e Operações Urbanas (Seurb), por meio da Diretoria de Cemitérios e do Serviço Funerário.",
+   "O caso envolve Olivia Agatha, que morreu em dezembro de 2023, aos um mês de vida, e foi enterrada em um caixão lacrado. Na terça-feira (8), durante a exumação, a mãe da criança, Josefa Amaral dos Santos, de 26 anos, encontrou no local apenas um osso da perna de um adulto, onde deveria estar o corpo da filha.",
+   "Segundo a administração municipal, a sindicância foi aberta para apurar os fatos, e a prefeitura afirma que está mobilizando outras autoridades para que as providências legais sejam tomadas, além de prestar assistência à família. Em nota, o município lamentou o ocorrido e ressaltou que o caso aconteceu em 2023, durante a gestão municipal anterior.",
+   "De acordo com a Secretaria de Segurança Pública de São Paulo (SSP-SP), a Polícia Civil investiga o caso como destruição, subtração ou ocultação de cadáver. O inquérito foi instaurado no 2º Distrito Policial de Guarujá e apura como foram feitos a liberação, o transporte e o sepultamento do corpo, além de buscar identificar a funerária responsável e os profissionais envolvidos.",
+   "A bebê nasceu saudável em 31 de outubro de 2023. Segundo a certidão de óbito, à qual a reportagem teve acesso, as causas da morte foram hemorragia pulmonar, insuficiência respiratória aguda e Covid-19. A mãe contou que pegou a filha morta no colo no Hospital Santo Amaro, mas não foi autorizada a ver o corpo no Instituto Médico Legal da cidade, e o velório ocorreu com o caixão lacrado por causa do diagnóstico.",
+   "Após encontrar o osso, Josefa acionou a Polícia Militar e registrou boletim de ocorrência. Ao g1, ela afirmou que, no lugar onde deveria estar a filha, não havia roupa, resto do corpo ou sequer material para exame de DNA, apenas a perna de um adulto, e disse que, até o momento, não recebeu respostas sobre o que aconteceu com o corpo."
+  ],
+  "tags": [
+   "Guarujá",
+   "exumação",
+   "sindicância",
+   "Cemitério da Consolação"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Prefeitura abre sindicância para tentar encontrar corpo de bebê que sumiu em cemitério do litoral de SP",
+    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/prefeitura-abre-sindicancia-para-tentar-encontrar-corpo-de-bebe-que-sumiu-em-cemiterio-do-litoral-de-sp.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-13T09:44:07+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "4bbafff66e",
+  "slug": "rayssa-leal-e-chloe-covell-disputam-titulo-do-super-crown-em-clima-de-4bbaff",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Rayssa Leal e Chloe Covell disputam título do Super Crown em clima de amizade",
+  "linha_fina": "Brasileira e australiana lideraram a temporada da SLS e chegam como as principais candidatas ao título na final deste domingo, no Ibirapuera.",
+  "corpo": [
+   "Rayssa Leal e Chloe Covell se enfrentam neste domingo (13), no Ginásio do Ibirapuera, em São Paulo, na final feminina do Super Crown, etapa que encerra o calendário da Liga Internacional de Skate Street (SLS). A brasileira e a australiana dominaram a temporada e são apontadas como as principais candidatas ao título. A decisão está marcada para as 11h15 (de Brasília), com transmissão ao vivo da TV Globo, do sportv e da ge tv.",
+   "Líder do ranking olímpico e da SLS, Chloe Covell venceu três das seis etapas regulares do circuito, enquanto Rayssa conquistou duas. A única vitória fora da dupla foi da japonesa Yumeka Oda, em Tempe, em uma etapa disputada sem as duas. Rayssa soma 17 títulos na história da liga, o que a torna a maior vencedora entre as mulheres, e busca o quinto Super Crown consecutivo. Chloe, de 16 anos, terminou em quarto lugar nas edições de 2024 e 2025 e tenta, pela primeira vez, erguer o troféu.",
+   "Nas duas últimas competições em que se enfrentaram, os resultados se alternaram: Rayssa venceu a Copa do Mundo de Utsunomiya, no Japão, em novembro, e Chloe triunfou no STU Rio, na semana anterior à final, interrompendo uma sequência de invencibilidade da brasileira. Por liderar o ranking, Chloe garantiu vaga direta na decisão. Rayssa precisou disputar a classificatória neste sábado, competindo com uma tala na mão esquerda por causa de uma fissura óssea, e liderou a etapa para avançar.",
+   "Apesar da disputa cada vez mais acirrada, as duas afirmam que a relação entre elas segue sólida. Rayssa disse ter uma amizade grande com Chloe e com boa parte das competidoras, e definiu a australiana como uma inspiração. Chloe afirmou que as duas sempre torcem uma pela outra e se apoiam para evoluir no skate. Sobre a final, a australiana declarou que o objetivo é o primeiro lugar, mas avaliou que todas as atletas devem andar muito bem e que a disputa será difícil."
+  ],
+  "tags": [
+   "Rayssa Leal",
+   "Chloe Covell",
+   "Super Crown",
+   "skate street"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Protagonistas na temporada, Rayssa e Chloe põem amizade à prova em briga pelo título da SLS",
+    "url": "https://ge.globo.com/skate/noticia/2026/12/13/protagonistas-na-temporada-rayssa-e-chloe-poem-amizade-a-prova-em-briga-pelo-titulo-da-sls.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/yecbX5OC7bFw_COIjf-rYoOELrk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/04/gqdykh6xwaamhnh.jpeg?itok=JuEDKEEl",
+   "credito": "© SLS/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T09:44:12+00:00"
+ },
+ {
+  "id": "19a66f2a63",
+  "slug": "ventania-arrasta-guarda-sois-e-carrinho-de-praia-em-praia-grande-tempo-19a66f",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Ventania arrasta guarda-sóis e carrinho de praia em Praia Grande; temporal deixa um morto",
+  "linha_fina": "Imagens de câmera de segurança mostram rajada de vento na faixa de areia do litoral paulista; vítima fatal foi atingida por raio no Boqueirão.",
+  "corpo": [
+   "Uma rajada de vento forte atingiu a faixa de areia de Praia Grande, no litoral de São Paulo, na sexta-feira (11), e foi registrada por uma câmera de segurança. As imagens mostram trabalhadores recolhendo guarda-sóis e se abrigando dentro de um carrinho de praia no bairro Guilhermina quando a ventania começou e arrastou os objetos pela areia, inclusive o próprio carrinho.",
+   "Segundo o relato divulgado nas redes sociais do comerciante, a equipe já havia fechado todos os guarda-sóis e aguardava a passagem da chuva, que naquele momento era fraca. Em poucos segundos, mesas, guarda-sóis e outros materiais de trabalho foram espalhados. Os responsáveis afirmaram ter mais de 40 anos de experiência no local.",
+   "O temporal que atingiu a região deixou um homem morto e três feridos. A vítima fatal, Ocleciano Santos Aquino, de 32 anos, foi atingida por um raio enquanto estava na faixa de areia da praia do bairro Boqueirão. Outros dois homens foram atingidos por guarda-sóis, e uma mulher sofreu queimaduras após um carrinho de praia virar e derramar óleo quente.",
+   "A Defesa Civil emitiu alerta de chuva forte para a região e orientou os moradores a procurarem abrigo. Uma câmera de monitoramento registrou a queda de dois raios durante a tempestade."
+  ],
+  "tags": [
+   "Praia Grande",
+   "temporal",
+   "ventania",
+   "raio"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "VÍDEO: Ventania arrasta guarda-sóis e carrinho de praia durante temporal que matou trabalhador no litoral de SP",
+    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/video-ventania-arrasta-guarda-sois-e-carrinho-de-praia-durante-temporal-que-matou-trabalhador-no-litoral-de-sp.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/WOt69Uakqs9aovato1Y7ER3t6Ls=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/22/pint2885.jpg?itok=YT_pD8TE",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T09:44:16+00:00"
+ },
+ {
   "id": "425301fdbf",
   "slug": "como-da-italia-entra-na-disputa-por-vitao-atletico-mg-aceita-parcelame-425301",
   "editoria": "esportes",
@@ -20863,356 +21208,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-11T09:43:27+00:00"
- },
- {
-  "id": "d9364b38d2",
-  "slug": "anvisa-suspende-suplementos-tomix-e-proibe-lote-de-coxinha-da-tutti-qu-d9364b",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Anvisa suspende suplementos Tomix e proíbe lote de coxinha da Tutti Quitute",
-  "linha_fina": "Órgão determinou recolhimento e suspensão da marca Tomix por falta de notificação; coxinha teve bactérias acima do limite tolerado.",
-  "corpo": [
-   "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o recolhimento de todos os suplementos alimentares da marca Tomix e suspendeu fabricação, comercialização, distribuição, propaganda e uso dos produtos. Segundo o órgão, os itens, fabricados pela Tomix Suplementos Ltda., eram produzidos e vendidos sem a notificação prévia exigida à autoridade sanitária competente, no âmbito do Sistema Nacional de Vigilância Sanitária (SNVS).",
-   "A mesma resolução proibiu a venda, a distribuição e o uso de um lote específico da coxinha de carne sabor costela da marca Tutti Quitute, identificado como L02102026. A medida seguiu o recolhimento voluntário do produto congelado, comunicado pela empresa Tutti Quitute Produtos Alimentícios Ltda. Conforme a Anvisa, foram encontradas Salmonella sp. e Escherichia coli em concentrações acima dos limites tolerados.",
-   "As determinações foram publicadas no Diário Oficial da União (DOU) desta sexta-feira (11)."
-  ],
-  "tags": [
-   "Anvisa",
-   "Tomix",
-   "Tutti Quitute",
-   "recolhimento"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Anvisa proíbe lote de coxinha contaminado por bactérias e suspende suplementos",
-    "url": "https://g1.globo.com/saude/noticia/2026/12/11/anvisa-proibe-lote-de-coxinha-contaminado-por-bacterias-e-suspende-suplementos.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/kL4sBdVHau6U467C9Nn7O68ygWw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11-11-2020_sede_anvisa-4_0.jpg?itok=-3OpV90w",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T09:43:31+00:00"
- },
- {
-  "id": "2282a7390a",
-  "slug": "oliver-kahn-critica-acomodacao-do-elenco-do-bayern-apos-derrota-para-o-2282a7",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Oliver Kahn critica acomodação do elenco do Bayern após derrota para o Slavia Praga",
-  "linha_fina": "Ex-goleiro e ex-dirigente cobra reação emocional da equipe em meio à instabilidade do clube alemão na temporada.",
-  "corpo": [
-   "O ex-goleiro e ex-dirigente do Bayern de Munique Oliver Kahn fez duras cobranças ao elenco do clube alemão e atribuiu parte da queda de rendimento da equipe a uma sensação de acomodação dos jogadores. As declarações foram dadas à Sky Sports, da Alemanha, na quinta-feira, e repercutidas nesta sexta-feira pelo jornal Sport Bild.",
-   "Segundo Kahn, o bom desempenho individual de atletas como Harry Kane, Luis Díaz e Michael Olise teria contribuído para criar um ambiente de excessiva tranquilidade no grupo. Ele questionou a capacidade de reação da equipe diante das adversidades. \"É uma espécie de acomodação\", afirmou o ex-goleiro.",
-   "Kahn também cobrou que outros jogadores assumam o protagonismo na ausência de algumas das principais lideranças. Ele citou as tentativas de Joshua Kimmich de exercer esse papel, mas criticou a postura coletiva na derrota para o Slavia Praga. Para o ex-goleiro, a equipe não conseguiu reagir emocionalmente na partida.",
-   "A crítica vem após a derrota por 5 a 3 para o Slavia Praga, na última terça-feira, na Allianz Arena, pela sexta rodada da fase de liga da Liga dos Campeões. Foi a primeira vez na história que o clube alemão sofreu cinco gols em uma partida em casa por competições europeias.",
-   "Na Liga dos Campeões, o Bayern soma oito pontos em seis jogos, com duas vitórias, dois empates e duas derrotas, ocupando a 18ª colocação. A equipe enfrentará Manchester United e Betis nas duas últimas rodadas, em janeiro. No Campeonato Alemão, o atual campeão segue invicto, com sete vitórias e cinco empates em 12 partidas, e ocupa a segunda posição, com 26 pontos, um a menos que o líder Borussia Dortmund.",
-   "O próximo compromisso do clube no torneio nacional será neste domingo, às 13h30 (de Brasília), contra o Hoffenheim, fora de casa. O último jogo da equipe em 2026 está marcado para 18 de dezembro, contra o Werder Bremen, na Allianz Arena."
-  ],
-  "tags": [
-   "Bayern de Munique",
-   "Oliver Kahn",
-   "Liga dos Campeões",
-   "Slavia Praga"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Ídolo do Bayern, Oliver Kahn critica postura do elenco em meio à crise do clube",
-    "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/11/idolo-do-bayern-oliver-kahn-critica-postura-do-elenco-em-meio-a-crise-do-clube.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-11T09:43:36+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "ba9ad0a9e9",
-  "slug": "tarcisio-recebe-sugestao-de-reconduzir-ex-secretario-de-doria-a-saude-ba9ad0",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Tarcísio recebe sugestão de reconduzir ex-secretário de Doria à Saúde, mas aliados desaconselham",
-  "linha_fina": "Governador paulista busca titular para a pasta da Saúde em seu segundo mandato; sugestão de Jean Gorinchteyn enfrenta resistência de aliados.",
-  "corpo": [
-   "O governador de São Paulo, Tarcísio de Freitas (Republicanos), recebeu a sugestão de reconduzir Jean Gorinchteyn ao cargo de secretário estadual de Saúde. A pasta é a única ainda sem definição para o segundo mandato do governador, segundo reportagem publicada pela Folha de S.Paulo em 11 de dezembro de 2026.",
-   "Gorinchteyn já ocupou a função nas gestões de João Doria e Rodrigo Garcia, entre 2020 e 2022. Atualmente, ele é secretário municipal de Saúde de São Bernardo do Campo, na Grande São Paulo.",
-   "Nos últimos dias, porém, um grupo de aliados de Tarcísio desaconselhou a nomeação. O argumento é de que a escolha seria interpretada como uma provocação pela direita, sobretudo pela ala mais alinhada ao bolsonarismo.",
-   "O nome de Gorinchteyn está associado à política de isolamento social adotada durante a pandemia de Covid-19 no governo Doria, da qual ele foi um dos formuladores. A medida enfrentou forte oposição do então presidente Jair Bolsonaro, que criticava a orientação de que as pessoas permanecessem em casa para evitar a contaminação.",
-   "Segundo a reportagem, Tarcísio pretende priorizar um nome do setor privado para a pasta, mas tem encontrado uma série de recusas a convites feitos para o cargo."
-  ],
-  "tags": [
-   "Tarcísio de Freitas",
-   "Secretaria de Saúde",
-   "Jean Gorinchteyn",
-   "São Paulo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Tarcísio foi desaconselhado a nomear ex-secretário de Doria para Saúde por histórico na pandemia",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tarcisio-foi-desaconselhado-a-nomear-ex-secretario-de-doria-para-saude-por-historico-na-pandemia.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Wf1bH2rga-iKm62XPRhIMKvYc1g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/21_07_2020_jose_germann.jpg?itok=jpcfgzlt",
-   "credito": "© Divulgação/Diogo Moreira/Governo de SP / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T09:43:42+00:00"
- },
- {
-  "id": "534476fc64",
-  "slug": "btg-pactual-e-vale-terao-casa-em-davos-para-divulgar-o-brasil-no-forum-534476",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "BTG Pactual e Vale terão casa em Davos para divulgar o Brasil no Fórum Econômico Mundial",
-  "linha_fina": "Espaço batizado de Brazil House receberá cerca de 650 convidados durante a reunião anual do fórum, em janeiro.",
-  "corpo": [
-   "O banco BTG Pactual, a mineradora Vale e outras empresas vão manter uma casa em Davos, na Suíça, para apresentar o Brasil durante a reunião anual do Fórum Econômico Mundial, em janeiro. O espaço, batizado de Brazil House, ficará na Promenade, a principal rua da cidade.",
-   "Segundo os organizadores, a casa deve receber 650 convidados ao longo da semana do evento, marcada para o período de 19 a 23 de janeiro. A proposta é favorecer negócios, investimentos e cooperação internacional. A programação também prevê palestras sobre sustentabilidade, educação, cibersegurança e inteligência artificial.",
-   "A Brazil House foi inaugurada pelo BTG no ano passado e, nesta terceira edição, conta com o patrocínio da Vale, da empresa de energias renováveis Be8, da companhia de soluções para mobilidade Randoncorp e da vinícola Cave Geisse.",
-   "Em nota, Roberto Sallouti, CEO do BTG Pactual, afirmou que, em 2027, o espaço receberá ainda mais convidados para discutir os temas que mais influenciam decisões de investimento e apresentar oportunidades oferecidas pelo país."
-  ],
-  "tags": [
-   "Davos",
-   "BTG Pactual",
-   "Vale",
-   "Fórum Econômico Mundial"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "BTG Pactual e Vale terão casa em Davos para divulgar Brasil no Fórum Econômico Mundial",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/btg-pactual-e-vale-terao-casa-em-davos-para-divulgar-brasil-no-forum-economico-mundial.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/DGKf9BF9SdeDHa6ACO2P5ic3i6s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/27/52306775613_6871610292_o.jpg?itok=L4AkaOmJ",
-   "credito": "© Renato Araújo/ Agência Brasília / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T09:43:47+00:00"
- },
- {
-  "id": "78abd4bc27",
-  "slug": "google-melhora-skills-do-gemini-no-chrome-para-automatizar-tarefas-na-78abd4",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Google melhora skills do Gemini no Chrome para automatizar tarefas na web",
-  "linha_fina": "Atualizações permitem criar habilidades por conversa, aplicá-las automaticamente e incluir arquivos de referência para orientar a IA.",
-  "corpo": [
-   "O Google anunciou na quinta-feira (10) uma série de melhorias no recurso skills do Gemini, o assistente de inteligência artificial integrado ao navegador Chrome. As mudanças facilitam a criação de habilidades, permitem que elas sejam aplicadas automaticamente e possibilitam a inclusão de arquivos de referência para orientar as instruções dadas à IA.",
-   "Lançadas em abril, as skills são conjuntos de instruções que orientam a IA a executar tarefas repetitivas na web, como comparar produtos, resumir artigos e analisar receitas. Essas habilidades podem ser salvas e reutilizadas. Segundo a empresa, milhões de pessoas em todo o mundo já utilizam o recurso.",
-   "Entre as novidades, o usuário pode anexar arquivos de referência para fornecer contexto ao chatbot. Segundo a companhia, os primeiros testadores usaram a função para analisar rascunhos e especificações de projetos, comparando-os com listas de verificação ou guias de estilo. Também foi possível criar habilidades que transformam abas abertas no Chrome em um relatório estruturado e que comparam produtos em diferentes abas de acordo com o orçamento.",
-   "A criação de novas habilidades passou a ocorrer por meio de conversa direta com a IA no próprio navegador. Durante o processo, o Gemini faz perguntas de esclarecimento para garantir que a habilidade atenda ao pedido. Antes de salvar, o sistema faz uma varredura com o VirusTotal para identificar injeção de prompts, links para malware e sites de phishing, entre outros comportamentos maliciosos.",
-   "Outra mudança é a possibilidade de configurar a aplicação automática das habilidades salvas, quando elas forem relevantes para a página visitada e a tarefa em andamento. Como exemplo, o Google citou um usuário com restrições alimentares, que pode ter receitas inadequadas sinalizadas pela IA durante uma pesquisa para o jantar. O uso automático pode ser ativado ou desativado para cada habilidade, que também pode ser executada manualmente pelo sinal \"+\" ou por comandos digitados. Segundo a empresa, a ferramenta pede confirmação antes de ações como enviar e-mails ou adicionar eventos ao calendário.",
-   "As atualizações começarão a ser implementadas gradualmente na versão para desktop do Chrome e estarão disponíveis em todas as regiões e idiomas compatíveis com a ferramenta."
-  ],
-  "tags": [
-   "Google",
-   "Gemini",
-   "Chrome",
-   "inteligência artificial"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "Google aprimora skills do Gemini no Chrome para automatizar tarefas",
-    "url": "https://www.estadao.com.br/tecmundo/produto-e-review/google-aprimora-skills-do-gemini-no-chrome-para-automatizar-tarefas/"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1709120395858-92f1c7c577f5?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8d2ViJTIwYnJvd3NlciUyMGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2V8ZW58MXwwfHx8MTc5Njk4MjU1OHww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1709120395858-92f1c7c577f5?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8d2ViJTIwYnJvd3NlciUyMGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2V8ZW58MXwwfHx8MTc5Njk4MjU1OHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Numan Ali / Unsplash",
-   "autor": "Numan Ali",
-   "autor_url": "https://unsplash.com/@king_designer99?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "The letters AI in white 3D block font on a dark teal circuit board",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-11T09:43:51+00:00"
- },
- {
-  "id": "3a194a36b3",
-  "slug": "bridgewater-alerta-para-risco-de-ataque-desestabilizador-a-economia-im-3a194a",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Bridgewater alerta para risco de ataque desestabilizador à economia impulsionado por IA",
-  "linha_fina": "Gestora de investimentos estima probabilidade de 1 em 3 de um ataque dessa natureza no próximo ano; NSA pediu migração acelerada de criptografias.",
-  "corpo": [
-   "A gestora de investimentos Bridgewater divulgou a clientes um relatório em que afirma que a inteligência artificial já produz resultados contra sistemas de criptografia em questão de meses, enquanto a substituição desses sistemas em pagamentos, comunicações e softwares levaria anos. Segundo a empresa, a gestão de seus recursos considera uma probabilidade de 1 em 3 de ocorrer, no ano seguinte, um ataque capaz de desestabilizar a economia, com efeito comparável a um fechamento bancário de escala nacional.",
-   "A preocupação ganhou força após a Agência de Segurança Nacional dos Estados Unidos (NSA) afirmar que grandes empresas de IA divulgaram descobertas recentes que afetam a segurança de alguns sistemas criptográficos em uso. O órgão orientou operadores de sistemas de segurança nacional a acelerar a migração para novos padrões de criptografia. Em seguida, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI e Oracle publicaram declaração conjunta pedindo que os demais façam o mesmo o mais rápido possível.",
-   "O texto também cita interrupções recentes em empresas como Microsoft, Charles Schwab, Delta, Administração Federal de Aviação e JPMorgan Chase, que não estavam ligadas a correções de software identificadas por IA, e um possível ataque cibernético que deixou fora do ar o site de compras on-line da rede australiana Woolworths, além de um incidente no serviço postal estatal da Austrália que expôs dados de 5 milhões de clientes.",
-   "Na mesma linha, Blaise Metreweli, chefe do serviço de inteligência britânico MI6, alertou em um fórum público em Doha, no Qatar, para riscos potencialmente catastróficos decorrentes do uso indevido da IA, e defendeu que Ocidente e China cooperem para que humanos mantenham o controle dessa tecnologia. O colunista que escreveu o material, por sua vez, defende que a cooperação entre Estados Unidos e China é necessária, mas considera a possibilidade remota diante de recentes atritos envolvendo o setor de chips."
-  ],
-  "tags": [
-   "inteligência artificial",
-   "criptografia",
-   "segurança cibernética",
-   "NSA"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "EUA e China precisam agir juntos para proteger mundo da IA",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/thomas-l-friedman/2026/12/eua-e-china-precisam-agir-juntos-para-proteger-mundo-da-ia.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://procon.es.gov.br/media/Materias/Mat%C3%A9rias%20-%20mais%20usadas/closeup-woman-using-computer-credit-card-online-banking-evening-home.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=OkZhar%2BFcjIVAypbYaoxBR4WVv8x9wn2T47EkqgAmLw%3D",
-   "credito": "procon.es.gov.br",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T09:43:57+00:00"
- },
- {
-  "id": "49db028804",
-  "slug": "humanos-arcaicos-improvisaram-acougue-para-consumir-elefante-ha-2-6-mi-49db02",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Humanos arcaicos improvisaram açougue para consumir elefante há 2,6 milhões de anos",
-  "linha_fina": "Sítio na Etiópia revela que grupos de hominínios cortaram a carcaça de um elefante com ferramentas de pedra, em meio a predadores.",
-  "corpo": [
-   "Há cerca de 2,6 milhões de anos, nas margens de um lago no nordeste da atual Etiópia, um elefante de 11,5 toneladas morreu. Poucos dias depois, um grupo de humanos arcaicos chegou com seixos e montou um açougue improvisado no local, disputado por hienas e crocodilos. A reconstituição da refeição foi descrita em estudo publicado nesta quarta-feira (9) na revista Nature, de uma equipe internacional liderada por David Braun, da Universidade George Washington, e Kaye Reed, da Universidade Estadual do Arizona.",
-   "O sítio, chamado Ali Toyta 2, no vale do Baixo Awash, foi preservado quase intacto: pouco depois do banquete, a subida do nível do lago cobriu a área com uma camada de silte. Foram recuperados 788 fragmentos de ossos e dentes, incluindo partes de presas, costelas, crânio e pernas, além de 513 ferramentas de pedra lascada e duas peças usadas para moldar outras pedras. Os hominínios selecionaram rochas vulcânicas em depósitos de cascalho a cerca de 450 metros da carcaça e transportaram cerca de 20 quilos de pedra, o que, segundo Braun, indica conhecimento da geologia local.",
-   "Segundo os pesquisadores, parte dos indivíduos lascava novas lâminas dentro ou ao lado da caixa torácica aberta, enquanto outros quebravam o crânio para alcançar a gordura interna, que as hienas-gigantes não conseguiam acessar. Como a pele do animal é grossa, o grupo provavelmente esperou dias até que o inchaço e outros carnívoros abrissem a carcaça. Marcas de corte foram identificadas em uma costela somente após os fósseis serem tratados com vinagre diluído, que removeu a crosta mineral que as encobria.",
-   "A disputa pelo alimento era intensa. Quase um quinto dos ossos apresenta marcas de dentes de carnívoros, incluindo três mordidas de crocodilo, e 26 fezes fossilizadas de hienas foram encontradas ao redor da caixa torácica. Braun afirmou que a margem exposta e sem árvores era arriscada, por isso os hominínios chegavam em grupos numerosos, possivelmente com membros de vigia. Os indícios sugerem ainda que diferentes indivíduos ou grupos voltaram ao local repetidas vezes durante semanas.",
-   "Quem exatamente consumiu a carcaça ainda não foi definido. O registro fóssil da região inclui Australopithecus, Paranthropus e o gênero Homo; Braun considera o Homo o principal suspeito, por ser a única linhagem local com dentes menores. Para o arqueólogo Ignacio de la Torre, do Conselho Nacional de Pesquisa da Espanha, dadas as limitações das primeiras ferramentas e o porte do animal, é muito improvável que os hominínios tenham obtido a carcaça por meio da caça. O achado é considerado relevante por registrar, de forma direta, o abate de animais de grande porte na África com ferramentas de pedra."
-  ],
-  "tags": [
-   "Etiópia",
-   "hominínios",
-   "paleoantropologia",
-   "elefante"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Humanos arcaicos improvisaram açougue para consumir elefante há 2,6 milhões de anos",
-    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/humanos-arcaicos-improvisaram-acougue-para-consumir-elefante-ha-26-milhoes-de-anos.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1785935350063-10efe2b5b367?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8cHJlaGlzdG9yaWMlMjBzdG9uZSUyMHRvb2xzfGVufDF8MHx8fDE3OTY5ODI1NjB8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1785935350063-10efe2b5b367?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8cHJlaGlzdG9yaWMlMjBzdG9uZSUyMHRvb2xzfGVufDF8MHx8fDE3OTY5ODI1NjB8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "David Billington / Unsplash",
-   "autor": "David Billington",
-   "autor_url": "https://unsplash.com/@davelo?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "Ancient stone tools and bone fragments displayed on an orange surface in a museum",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-11T09:44:04+00:00"
- },
- {
-  "id": "18c51c2965",
-  "slug": "novo-documentario-de-lucia-murat-percorre-o-sertao-baiano-para-lembrar-18c51c",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Novo documentário de Lucia Murat percorre o sertão baiano para lembrar a ditadura",
-  "linha_fina": "Filme 'O Sertão das Memórias' reúne a cineasta e antigos companheiros de luta armada em viagem de mais de 2.000 km até a Chapada Diamantina.",
-  "corpo": [
-   "A cineasta carioca Lucia Murat, de 78 anos, lança nesta quinta-feira, 10, nos cinemas o documentário \"O Sertão das Memórias\", que retoma o tema da repressão da ditadura militar, presente em boa parte de sua filmografia. Na obra, ela reúne os antigos companheiros de militância João Lopes Salgado e Paulo Jabur em um road movie que, em 2023, percorreu mais de 2.000 quilômetros, do Rio de Janeiro até Brotas de Macaúbas, cidade da Chapada Diamantina, na Bahia.",
-   "Militante do movimento estudantil, Murat aderiu ao MR-8, grupo da resistência armada, no fim dos anos 1960. Presa em 1971, aos 22 anos, foi levada ao DOI-Codi do Rio de Janeiro, onde afirma ter sido submetida a eletrochoques, pau de arara e outras torturas, e ficou encarcerada por três anos. Desde que passou a fazer cinema, as marcas do autoritarismo instalado com o golpe de 1964 orientam filmes como \"Que Bom te Ver Viva\", de 1989, \"Uma Longa Viagem\", de 2011, e \"Ana. Sem Título\", de 2020.",
-   "O projeto nasceu de uma sugestão de Salgado e Jabur, que propuseram um filme sobre os assassinatos de Carlos Lamarca e José Campos Barreto, o Zequinha, mortos em 1971 no sertão baiano por uma operação que mobilizou mais de 200 homens das Forças Armadas, da Polícia Militar e da Polícia Federal. Com o desenvolvimento das conversas, o formato mudou para um road movie, em que os três conversam dentro do carro, em diálogos quase coloquiais, com a presença de uma pequena equipe, incluindo o diretor de fotografia Dudu Miranda. A produção também contou com a participação da filha da diretora, a cineasta Julia Murat.",
-   "Segundo a diretora, o filme busca apresentar Zequinha ao público, já que ele é menos lembrado que Lamarca, tema do longa dirigido por Sérgio Rezende em 1994. Zequinha foi um dos líderes da greve de metalúrgicos de Osasco, na Grande São Paulo, em 1968, foi preso e passou quase cem dias no Dops, onde foi torturado. Ao chegar ao sertão, Murat afirma ter descoberto um lado do militante que desconhecia. Para ela, a obra é uma forma de denunciar a ditadura diante de discursos da extrema direita que negam sua existência, e de mostrar que, no interior, a repressão foi muitas vezes mais dura, algo que, segundo ela, se assemelha ao que ocorre hoje nas comunidades."
-  ],
-  "tags": [
-   "Lucia Murat",
-   "ditadura militar",
-   "O Sertão das Memórias",
-   "Carlos Lamarca"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Novo filme de Lucia Murat faz longa viagem para lembrar as ações da ditadura",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/novo-filme-de-lucia-murat-faz-longa-viagem-para-lembrar-as-acoes-da-ditadura.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-11T09:44:12+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "358bba43a0",
-  "slug": "pacientes-com-doencas-autoimunes-relatam-diagnosticos-errados-de-probl-358bba",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Pacientes com doenças autoimunes relatam diagnósticos errados de problemas psiquiátricos, sobretudo mulheres",
-  "linha_fina": "Estudo da Universidade de Cambridge aponta que mulheres têm mais chances de ter sintomas físicos atribuídos a causas psiquiátricas ou psicossomáticas.",
-  "corpo": [
-   "A britânica Beth Smith, de 31 anos, moradora de Yorkshire, na Inglaterra, relatou que passou anos com fadiga, dores nas articulações e vermelhidão no rosto até receber o diagnóstico de lúpus, doença crônica em que o sistema imunológico ataca tecidos saudáveis do próprio corpo. Segundo ela, em uma das consultas, o clínico geral chegou a perguntar se os sintomas não estariam apenas em sua cabeça.",
-   "Os sintomas começaram quando ela tinha 10 anos, com problemas intestinais e dores nas articulações, e se agravaram aos 17. Após diversas consultas e exames, incluindo tratamentos para acne e psoríase sem alívio das dores, Beth diz que foi orientada a considerar uma possível questão de saúde mental. Ao pesquisar seus sintomas na internet, identificou-se com a lista apresentada pela instituição de caridade Lupus UK e voltou ao médico, que a encaminhou a um reumatologista. O especialista classificou seu caso como típico de lúpus.",
-   "Um estudo conduzido por Melanie Sloan, pesquisadora das universidades de Cambridge e East Anglia, analisou respostas de 6,6 mil pacientes com doenças autoimunes a uma pesquisa online, em que cerca de nove em cada dez participantes eram mulheres. Entre elas, 43% disseram que seus sintomas haviam sido atribuídos a causa psiquiátrica, contra 33% dos homens. Já 34% das mulheres relataram atribuição a causas psicossomáticas, ante 22% dos homens.",
-   "Segundo Sloan, o principal problema é que médicos chegam cedo a um diagnóstico psicológico ou de saúde mental e deixam de considerar a possibilidade de uma doença autoimune. A Lupus UK estima que o tempo médio de espera por um diagnóstico seja de seis a sete anos, e que 90% dos diagnosticados sejam mulheres. A diretora executiva da entidade, Caroline Olshewsky, defende maior conscientização sobre os sinais da doença e que as queixas sejam levadas a sério desde o início.",
-   "Para lidar com o quadro, Sloan recomenda que pacientes mantenham um diário ou usem aplicativos para registrar sintomas e identificar padrões, levando à consulta uma lista clara das prioridades. Beth, que está em remissão há 12 meses, realiza transmissões beneficentes na plataforma Twitch para arrecadar fundos e conscientizar sobre a doença em favor da Lupus UK. O lúpus não tem cura."
-  ],
-  "tags": [
-   "lúpus",
-   "doenças autoimunes",
-   "diagnóstico",
-   "saúde da mulher"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "'Eu sentia dores insuportáveis por anos, mas os médicos perguntavam se aquilo era só coisa da minha cabeça'",
-    "url": "https://www.agazeta.com.br/mundo/eu-sentia-dores-insuportaveis-por-anos-mas-os-medicos-perguntavam-se-aquilo-era-so-coisa-da-minha-cabeca-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/jA9dxSWVzM94iS9Jk9qW8uHVph8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/25/adobestock_765549605.jpeg?itok=4ikNT2Al",
-   "credito": "© NeuroGraphix Studio/ AdobeStock / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T08:43:05+00:00"
- },
- {
-  "id": "c0bb94a4fd",
-  "slug": "greve-dos-rodoviarios-da-grande-vitoria-chega-ao-5o-dia-a-espera-de-de-c0bb94",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Greve dos rodoviários da Grande Vitória chega ao 5º dia à espera de decisão do TRT-ES",
-  "linha_fina": "Categoria aguarda julgamento do dissídio coletivo marcado para esta sexta-feira; jornada diária de sete horas é o principal ponto de impasse.",
-  "corpo": [
-   "A greve dos rodoviários da Grande Vitória chegou ao quinto dia nesta sexta-feira (11), com circulação parcial dos ônibus do Sistema Transcol. A categoria aguarda o julgamento do dissídio coletivo pelo Tribunal Regional do Trabalho da 17ª Região (TRT-ES), marcado para as 17h, em sessão extraordinária.",
-   "O principal impasse é a manutenção da jornada diária de sete horas. O presidente do Sindirodoviários-ES, Marquinhos Jiló, afirmou que a categoria segue mobilizada e espera que a Justiça reconheça a importância da jornada e dos demais direitos. As empresas, representadas pelo Sindicato das Empresas de Transporte Metropolitano da Grande Vitória (GVBus), defendem a manutenção das 42 horas semanais, distribuídas em jornadas de oito horas e 24 minutos, com a adoção da escala 5x2.",
-   "A greve começou à 0h de segunda-feira (7). Por determinação judicial, 70% da frota deveria circular nos horários de pico, mas a ordem só foi cumprida na quarta-feira (9). Na quinta-feira (10), o sindicato dos trabalhadores disse que a liminar foi cumprida sem intercorrências, enquanto o GVBus relatou dificuldades para a saída dos ônibus das garagens no início dos horários de pico. A liminar fixou percentuais mínimos de circulação: 70% das 6h às 9h e das 17h às 20h, e 60% nos demais horários.",
-   "Além da jornada, estão em discussão benefícios como plano de saúde, tíquete-alimentação, passe livre, horas extras e adicional noturno, além do reajuste salarial. O sindicato informou que aguarda a formalização das garantias prometidas pelo governo do Estado e pelo GVBus.",
-   "No julgamento, a desembargadora relatora Daniele Corrêa Santa Catarina apresentará o relatório, seguido das manifestações das partes e do Ministério Público do Trabalho. A decisão será tomada pela maioria do Tribunal Pleno e definirá as condições de trabalho até a renovação da convenção coletiva; caso haja discordância, a parte insatisfeita poderá recorrer. O GVBus também pediu a elevação da multa diária e medidas para garantir a saída dos ônibus das garagens."
-  ],
-  "tags": [
-   "greve rodoviários",
-   "Transcol",
-   "TRT-ES",
-   "Grande Vitória"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Greve dos rodoviários chega ao 5º dia à espera de decisão do TRT-ES",
-    "url": "https://www.agazeta.com.br/es/cotidiano/greve-dos-rodoviarios-chega-ao-5-dia-a-espera-de-decisao-do-trt-es-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/C4M5O6XRAHWnNt_DHBLJsE8qo4U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1064830-1%20-%20080217tng0547.jpg?itok=zgHOZBJd",
-   "credito": "© Tânia Rêgo; Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T08:43:09+00:00"
  }
 ]
