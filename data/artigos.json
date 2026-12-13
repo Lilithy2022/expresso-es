@@ -1,5 +1,282 @@
 [
  {
+  "id": "b9b3f423ea",
+  "slug": "governo-regulamenta-cep-digital-para-localizar-enderecos-com-mais-prec-b9b3f4",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Governo regulamenta CEP Digital para localizar endereços com mais precisão",
+  "linha_fina": "Sistema cruzará o CEP com dados geográficos e socioeconômicos; Correios ficarão responsáveis pela implementação.",
+  "corpo": [
+   "O Ministério das Comunicações regulamentou a criação do CEP Digital, um novo sistema de identificação de endereços no país. A medida foi formalizada por meio de portaria publicada na quinta-feira (10), com o objetivo de tornar a localização de residências e estabelecimentos mais precisa e modernizar os serviços postais, logísticos e públicos.",
+   "A ferramenta pretende integrar o Código de Endereçamento Postal às tecnologias de geolocalização e geoprocessamento, conhecidas como Sistemas de Informações Geográficas (GIS). Com isso, um endereço poderá ser associado a dados geográficos, demográficos, socioeconômicos e comerciais da região em que está situado, permitindo uma leitura mais detalhada do território.",
+   "Atualmente, o CEP serve para indicar ruas, avenidas, bairros e localidades, auxiliando na entrega de cartas e encomendas. A proposta é ir além dessa função, oferecendo informações sobre as características de cada área, o que pode apoiar o planejamento de rotas, a organização de entregas e a identificação de demandas locais.",
+   "Entre os objetivos citados está facilitar o acesso a serviços em regiões onde a identificação de endereços ainda é um entrave, como periferias urbanas, comunidades afastadas e áreas rurais. Segundo a portaria, a localização mais precisa pode melhorar a entrega de correspondências e mercadorias e ajudar no atendimento de serviços essenciais, como saúde, educação e comunicação. O sistema também poderá subsidiar governos no planejamento e no monitoramento de políticas públicas.",
+   "O setor privado também poderá usar as informações. Empresas poderão recorrer ao geomarketing, que cruza dados geográficos e comerciais para traçar o perfil de consumidores e de regiões, auxiliando no planejamento logístico, na distribuição de mercadorias e na avaliação de locais para expansão de negócios.",
+   "A implementação ficará sob responsabilidade da Empresa Brasileira de Correios e Telégrafos (ECT), que também será proprietária da base de dados. A portaria define regras para a gestão, manutenção e utilização das informações. O desenvolvimento tecnológico poderá ocorrer por meio de parcerias público-privadas ou cooperação com organismos postais internacionais, conforme a legislação. Ao Ministério das Comunicações caberá a definição das diretrizes ligadas à universalização dos serviços postais.",
+   "A publicação da portaria estabelece as bases para a criação do CEP Digital, mas a ferramenta ainda não está disponível para a população. Sua entrada em funcionamento depende das etapas de desenvolvimento tecnológico conduzidas pelos Correios. A expectativa do governo é transformar o CEP em uma infraestrutura de dados mais ampla, voltada também ao planejamento territorial e à prestação de serviços públicos."
+  ],
+  "tags": [
+   "CEP Digital",
+   "Correios",
+   "endereçamento",
+   "geolocalização"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/nzX9hPRdL3GMDv5Op_HnnOqhIBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/22/_mg_4758.jpg?itok=x-zzdliP",
+   "credito": "© Bruno Peres/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-13T20:25:03+00:00"
+ },
+ {
+  "id": "6203a856da",
+  "slug": "estado-zero-como-a-ausencia-de-regras-pode-corroer-o-proprio-mercado-l-6203a8",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Estado zero: como a ausência de regras pode corroer o próprio mercado livre",
+  "linha_fina": "Análise discute por que mercados eficientes dependem de uma arquitetura institucional e não da eliminação do Estado.",
+  "corpo": [
+   "A ideia de um \"estado zero\" ganhou espaço no debate sobre liberdade econômica, sobretudo no ambiente digital, como suposta forma plena de liberdade de mercado. A tese, porém, não se sustenta quando confrontada com os fundamentos da própria tradição liberal, segundo a análise publicada pelo Folha Vitória.",
+   "Segundo o texto, o liberalismo clássico, a partir de John Locke, nunca defendeu a inexistência do Estado, mas a limitação de seu poder e a clareza de suas funções. Proteger direitos como vida, propriedade e liberdade, além de garantir contratos e manter a ordem, são condições para que os mercados funcionem de forma estável.",
+   "Na avaliação apresentada, sem regras mínimas a concorrência tende a se radicalizar: as empresas passariam a disputar apenas por preço, comprimindo margens e pressionando custos, sobretudo os relacionados ao trabalho. O resultado seria a deterioração progressiva das condições laborais, em vez de ganhos de eficiência. Nesse cenário, o empresário teria pouca autonomia real, pois seria induzido a reduzir custos para continuar competitivo.",
+   "O texto também cita Friedrich Hayek para argumentar que a ordem de mercado depende de regras abstratas que coordenem os agentes econômicos. Além disso, margens sistematicamente pressionadas tenderiam a reduzir o incentivo a investimentos em capital humano, inovação e produtividade. A conclusão do autor é que mercados eficientes exigem uma arquitetura institucional, e não uma escolha entre Estado e mercado."
+  ],
+  "tags": [
+   "liberalismo",
+   "estado zero",
+   "concorrência",
+   "regulação econômica"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "A Liberdade que se Autodestrói: O Paradoxo do Estado Zero",
+    "url": "https://www.folhavitoria.com.br/economia/a-liberdade-que-se-autodestroi-o-paradoxo-do-estado-zero/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/7GtgPDI3zVSvR9fsFMnbOJEOGiY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade-4_1.jpg?itok=MBGlSBs3",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T20:25:06+00:00"
+ },
+ {
+  "id": "2b8aadafd6",
+  "slug": "carro-roubado-durante-pescaria-e-usado-em-assaltos-e-recuperado-em-lin-2b8aad",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Carro roubado durante pescaria e usado em assaltos é recuperado em Linhares",
+  "linha_fina": "Fiat Siena vermelho, apontado como veículo de uma série de roubos no Norte capixaba, foi abandonado e apreendido pela GCM neste domingo.",
+  "corpo": [
+   "Um Fiat Siena vermelho, apontado como o veículo usado em uma série de assaltos em Linhares, no Norte do Espírito Santo, foi apreendido pela Guarda Civil Municipal (GCM) na manhã deste domingo (13). O carro estava abandonado na Rua Vitória da Conceição, no Residencial Mata do Cacau, no bairro Aviso.",
+   "Segundo a GCM, o automóvel havia sido levado por criminosos no domingo anterior (6), por volta das 15h30, durante uma pescaria nos tanques da empresa Lasa, na região de Córrego Farias. De acordo com as vítimas, homens armados chegaram em uma motocicleta, anunciaram o assalto e ordenaram que saíssem da água e seguissem em direção aos carros. Além do veículo, foram levados celulares, documentos pessoais e cartões bancários de uma família. Pertences de outra família que pescava no local, incluindo cerca de R$ 1 mil em dinheiro e cartões de crédito, também foram roubados.",
+   "A suspeita é de que o mesmo carro tenha sido utilizado em dois assaltos registrados na tarde da quinta-feira (10). No primeiro, em um bar próximo à entrada do bairro Gravatá, dois homens renderam um funcionário e levaram R$ 600 em dinheiro e carteiras de cigarro, fugindo em direção ao Centro, segundo a Polícia Militar (PM). Cerca de 30 minutos depois, outra ocorrência foi registrada nas proximidades do Instituto Federal do Espírito Santo (Ifes), no bairro Aviso, onde uma vítima relatou ter sido assaltada por ocupantes de um Siena vermelho. Os suspeitos fugiram em direção ao Residencial Rio Doce e não foram localizados nas buscas daquele dia.",
+   "Após a apreensão, o veículo foi removido para um pátio credenciado pelo Detran. Até o momento, nenhum suspeito foi detido. A Polícia Civil foi procurada para informar detalhes sobre o andamento das investigações, mas ainda não houve retorno."
+  ],
+  "tags": [
+   "Linhares",
+   "assalto",
+   "Fiat Siena",
+   "GCM"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Carro roubado durante pescaria e usado em assaltos é recuperado em Linhares",
+    "url": "https://www.agazeta.com.br/agora/carro-roubado-durante-pescaria-e-usado-em-assaltos-e-recuperado-em-linhares-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/11/150913/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T20:25:09+00:00"
+ },
+ {
+  "id": "eb58c03226",
+  "slug": "canada-e-india-concluem-negociacoes-de-acordo-comercial-com-cortes-de-eb58c0",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Canadá e Índia concluem negociações de acordo comercial com cortes de tarifas",
+  "linha_fina": "Pacto prevê redução ou eliminação de tarifas sobre 95% do comércio bilateral e isenção para lentilhas e ervilhas canadenses, com assinatura prevista para 2027.",
+  "corpo": [
+   "O Canadá e a Índia concluíram, no sábado (12), as negociações de um amplo acordo comercial, chamado Acordo de Parceria Econômica Abrangente. O anúncio foi feito em Ottawa, capital canadense, durante a visita do premiê indiano, Narendra Modi, ao primeiro-ministro Mark Carney.",
+   "Segundo Carney, o acordo reduzirá ou eliminará tarifas sobre 95% do comércio entre os dois países. Ele afirmou que o pacto está entre os mais importantes da estratégia canadense de diversificar seus parceiros comerciais. O Ministério do Comércio indiano, por sua vez, classificou o texto como um instrumento de integração econômica mais profunda e de comércio aberto e baseado em regras.",
+   "O contexto é a busca dos dois países por alternativas aos Estados Unidos. O Canadá, cujo maior parceiro comercial são os EUA, sentiu efeitos das tarifas impostas pelo presidente Donald Trump sobre seus produtos, com reflexos nas exportações e na economia. A Índia, após o aumento das tarifas americanas sobre seus produtos para até 50%, também procura novos mercados.",
+   "No setor agrícola, o ministro do Comércio Internacional canadense, Maninder Sidhu, disse que a Índia aceitou estabelecer cotas para a importação de determinados volumes de lentilhas e ervilhas amarelas sem cobrança de tarifas, além da eliminação de tarifas sobre outros produtos agrícolas. Sidhu não informou os volumes das cotas. Já Nova Délhi afirmou que o pacto protegerá setores sensíveis, como laticínios e agricultura.",
+   "Pelo lado indiano, o ministro do Comércio, Piyush Goyal, afirmou que o acordo deve beneficiar pequenas empresas, artesãos e exportadores de têxteis, calçados e joias, além de abrir espaço para farmacêuticas, para os setores aeroespacial, de defesa e de autopeças. Sidhu citou empresas canadenses como Bombardier e CAE entre as possíveis beneficiadas.",
+   "O texto ainda precisa passar por análise jurídica e ser debatido no Parlamento canadense. Os dois países planejam assinar o documento em 2027. O acordo também prevê investimentos de fundos de pensão canadenses em projetos na Índia, e Sidhu indicou interesse em setores nuclear e de aeroportos, sem confirmar valores."
+  ],
+  "tags": [
+   "Canadá",
+   "Índia",
+   "acordo comercial",
+   "tarifas"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Canadá e Índia acertam acordo comercial com redução de tarifas agrícolas",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/canada-e-india-acertam-acordo-comercial-com-reducao-de-tarifas-agricolas.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/X-vJXoRlIZWFQFEZGknN050BqdY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/06/54187145168_1024cceef7_o.jpg?itok=qwJI3VmB",
+   "credito": "© Ricardo Stuckert / PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T20:25:18+00:00"
+ },
+ {
+  "id": "afbf80a9cb",
+  "slug": "jogador-do-detroit-lions-e-expulso-apos-soco-em-adversario-e-protesta-afbf80",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Jogador do Detroit Lions é expulso após soco em adversário e protesta contra árbitros",
+  "linha_fina": "Safety Chuck Clark agrediu o linebacker JC Latham do Tennessee Titans durante partida no Ford Field, em Detroit, neste domingo.",
+  "corpo": [
+   "Um jogador do Detroit Lions foi expulso após desferir um soco em um adversário durante a partida contra o Tennessee Titans, realizada no Ford Field, em Detroit, neste domingo (13), pela NFL. O episódio ocorreu com pouco mais de sete minutos restantes no segundo quarto.",
+   "Na ocasião, os Titans, que perdiam por 14 pontos, pediram tempo e enfrentavam uma quarta descida na metade defensiva adversária. Enquanto parte da equipe se dirigia à lateral para a unidade de field goal, o left tackle JC Latham permaneceu em campo em uma discussão com o safety Chuck Clark, dos Lions. A discussão evoluiu para um confronto corporal, e Clark tirou o capacete do adversário e o atingiu com um soco antes que companheiros de ambas as equipes conseguissem separá-los.",
+   "Após revisar a jogada, a arbitragem marcou falta pessoal contra os dois jogadores, o que anulou as penalidades e manteve a bola no mesmo lugar. Clark, porém, foi expulso pela agressão. Inconformado, ele arremessou o capacete ao gramado e avançou em direção ao árbitro principal, sendo contido pelo linebacker Bobby Wagner e outros companheiros, antes de deixar o campo em direção ao vestiário.",
+   "A conduta do jogador resultou ainda em uma punição por conduta antidesportiva aplicada aos Lions, o que permitiu ao Tennessee conquistar a primeira descida e avançar até a linha de 12 jardas. Os Titans aproveitaram a oportunidade para marcar seu primeiro touchdown na partida, reduzindo a diferença no placar ao fim da primeira metade."
+  ],
+  "tags": [
+   "NFL",
+   "Detroit Lions",
+   "Tennessee Titans",
+   "Chuck Clark"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Jogador dos Lions soca adversário, é expulso e tenta atacar árbitros",
+    "url": "https://ge.globo.com/futebol-americano/nfl/noticia/2026/12/13/jogador-dos-lions-soca-adversario-e-expulso-e-tenta-atacar-arbitros.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-13T20:25:24+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "dc80512852",
+  "slug": "trump-deve-receber-novo-premie-de-israel-na-florida-para-tratar-de-ira-dc8051",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Trump deve receber novo premiê de Israel na Flórida para tratar de Irã e Gaza",
+  "linha_fina": "Encontro em Mar-a-Lago, sem data confirmada, ocorre após Gadi Eisenkot assumir o governo israelense no lugar de Netanyahu.",
+  "corpo": [
+   "O presidente dos Estados Unidos, Donald Trump, deve receber o novo primeiro-ministro de Israel, Gadi Eisenkot, na Flórida para discutir a situação no Irã, a guerra em Gaza e outros temas de interesse dos dois países. A informação foi confirmada à Associated Press por um funcionário do governo americano, que não quis ser identificado por não estar autorizado a comentar o assunto publicamente.",
+   "A reunião deve ocorrer no resort Mar-a-Lago, em Palm Beach, onde Trump passa parte das férias de fim de ano. Segundo a fonte, o presidente interromperá o descanso para receber o líder israelense. A data exata ainda não foi divulgada, mas a expectativa é que o encontro aconteça entre o fim de dezembro e o início de janeiro.",
+   "Eisenkot assumiu o cargo na semana passada, depois que o Parlamento israelense, conhecido como Knesset, aprovou seu governo minoritário por 58 votos a favor, 50 contrários e 11 abstenções. Ele substitui Benjamin Netanyahu, que mantinha relação próxima com Trump.",
+   "Apesar da proximidade entre Trump e Netanyahu, o presidente americano sinalizou apoio ao sucessor. Ele afirmou ter conversado diversas vezes com Eisenkot desde a posse e disse acreditar que será um primeiro-ministro excelente. Por sua vez, Eisenkot ressaltou a amizade entre os dois países e afirmou que ambos concordaram em manter contato próximo e regular."
+  ],
+  "tags": [
+   "Gadi Eisenkot",
+   "Donald Trump",
+   "Israel",
+   "Irã"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Trump terá primeiro encontro com novo premiê de Israel na Flórida; Irã e Gaza estarão na pauta",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-israel-eisenkot.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ls4d0A2ObAVrLK_JnLl4eGJMtSw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/01/captura_de_tela_2026-03-01_165900_copy.jpg?itok=_dRnsrbE",
+   "credito": "© Benjamin Netanyah/X / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-13T20:25:27+00:00"
+ },
+ {
+  "id": "216bcbdfc1",
+  "slug": "avanco-da-ia-puxa-alta-recorde-nos-precos-de-computadores-216bcb",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Avanço da IA puxa alta recorde nos preços de computadores",
+  "linha_fina": "Demanda de data centers por chips de memória eleva custos de eletrônicos de consumo no ritmo mais rápido já registrado em diversos países.",
+  "corpo": [
+   "Os preços de computadores estão subindo no ritmo mais acelerado já registrado, revertendo anos de queda na tecnologia de consumo. Segundo análise do Financial Times, os valores nos Estados Unidos avançaram 10,5% no acumulado de 12 meses até novembro. Na Zona do Euro, a alta chegou a mais de 13% até outubro, enquanto no Canadá foi de 10,8% e no Reino Unido, de quase 8% no mesmo período.",
+   "Embora as agências de estatística de cada região usem definições diferentes de computadores, todas registram os maiores aumentos desde o início de suas séries atuais, há cerca de uma década. Em todos os casos, as altas superam mais que o dobro da inflação geral. A análise indica que o encarecimento deve atingir também smartphones e consoles de videogame, ainda que esses produtos não estejam incluídos nos números citados.",
+   "Segundo o economista Abiel Reinhart, do JPMorgan, os preços da memória devem contribuir com entre 20 e 40 pontos-base para o núcleo da inflação americana, dos quais cerca de metade já teria ocorrido. Ele afirmou que a onda de investimentos em inteligência artificial contribui para a pressão por meio dos produtos de tecnologia e também de seu efeito sobre a riqueza das famílias, embora não seja o principal risco para a inflação nos Estados Unidos.",
+   "O movimento ocorre em um momento delicado para os bancos centrais, que enfrentam inflação mais alta associada à guerra no Irã e às políticas tarifárias americanas. O Federal Reserve elevou os juros pela segunda vez neste ano na quarta-feira (9), e o Banco Central Europeu, que já subiu duas vezes desde junho, deve anunciar novo aumento de 0,25 ponto percentual em 17 de dezembro.",
+   "No centro da disparada está a Coreia do Sul, sede de Samsung e SK Hynix, as duas maiores fabricantes de memória do mundo. Dados do Banco da Coreia indicam que os preços de exportação dos chips DRAM, usados como memória de trabalho, mais que triplicaram em dólar no acumulado de 12 meses até outubro. Os preços da memória flash, que armazena dados com o aparelho desligado, também subiram.",
+   "A origem do problema está na prioridade dada pelos fabricantes à produção de chips para servidores de IA, como a memória de alta largura de banda (HBM), demandada pelos grandes provedores de nuvem. Isso reduz a oferta de memória convencional usada em smartphones e notebooks. A Apple elevou em cerca de 20% os preços de muitos produtos em junho, citando um aumento extraordinário na demanda por memória e armazenamento, e fabricantes de PCs como a HP sinalizaram novos reajustes. Para a economista Sonal Varma, da Nomura, a oferta segue muito atrás da demanda, o que sugere que a pressão deve continuar. A consultoria encontrou sinais de alta também na inflação de eletrônicos de consumo na Ásia, que chegou a quase 6% em setembro."
+  ],
+  "tags": [
+   "inteligência artificial",
+   "preços de computadores",
+   "inflação",
+   "chips de memória"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Avanço da IA impulsiona alta recorde nos preços de computadores",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-impulsiona-alta-recorde-nos-precos-de-computadores.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1494083306499-e22e4a457632?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8Y29tcHV0ZXIlMjBtZW1vcnklMjBjaGlwc3xlbnwxfDB8fHwxNzk3MTkzNjY0fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1494083306499-e22e4a457632?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8Y29tcHV0ZXIlMjBtZW1vcnklMjBjaGlwc3xlbnwxfDB8fHwxNzk3MTkzNjY0fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Brian Kostiuk / Unsplash",
+   "autor": "Brian Kostiuk",
+   "autor_url": "https://unsplash.com/@briankost?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "A computer processor held by black tweezers against a neutral background",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-13T20:25:34+00:00"
+ },
+ {
+  "id": "37e3013a39",
+  "slug": "album-de-stevie-wonder-lancado-em-1976-segue-atual-em-meio-a-tensoes-s-37e301",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Álbum de Stevie Wonder lançado em 1976 segue atual em meio a tensões sociais e políticas",
+  "linha_fina": "Songs in the Key of Life, lançado durante o bicentenário dos EUA, mantém força crítica e artística cinquenta anos depois, com turnê que lota arenas.",
+  "corpo": [
+   "O álbum duplo Songs in the Key of Life, do músico americano Stevie Wonder, foi lançado em setembro de 1976, durante as comemorações do bicentenário da independência dos Estados Unidos. Na época, o país atravessava um período de desencanto após o escândalo de Watergate e a Guerra do Vietnã, além da persistência de injustiças sociais e raciais.",
+   "Algumas das faixas mais conhecidas do disco refletem aquele contexto. Love's in Need of Love Today une uma melodia melancólica de soul a um apelo pelo cultivo e pela renovação do amor. Village Ghetto Land combina instrumentos de corda sintetizados com críticas à pobreza, à desigualdade e à omissão do poder público. Pastime Paradise, com arranjos elaborados e influência do gospel, alerta contra a nostalgia excessiva e o materialismo, em vez da busca por um futuro melhor para todos.",
+   "Segundo o DJ e produtor britânico Gerry Lyseight, Wonder vivia uma fase especialmente criativa e se tornava mais engajado politicamente, em sintonia com uma geração de artistas como Marvin Gaye e Curtis Mayfield. Antes do disco, o músico chegou a planejar uma despedida dos palcos americanos e cogitou se mudar para Gana. A gravadora Motown, por meio de Berry Gordy, ofereceu um contrato milionário com mais autonomia criativa, e o projeto reuniu mais de 130 artistas nas sessões de gravação.",
+   "O álbum estreou em primeiro lugar na parada da Billboard, rendeu quatro prêmios Grammy a Wonder e originou sucessos como I Wish, Sir Duke, Isn't She Lovely e As. Em 2013, o músico apresentou o trabalho na íntegra pela primeira vez em um show beneficente em Los Angeles, ocasião em que afirmou que a realidade retratada em Village Ghetto Land ainda existe, citando o aumento de pessoas em situação de rua e o debate sobre armas.",
+   "Hoje, cinquenta anos após o lançamento, uma turnê comemorativa lota grandes arenas internacionais. A professora Daphne Brooks, da Universidade Yale, descreve Wonder como um 'griô do soul', ao narrar esperanças, desejos e tristezas de sua comunidade. Para ela, a obra dialoga com a memória da população negra americana e com debates que seguem atuais sobre a identidade do país."
+  ],
+  "tags": [
+   "Stevie Wonder",
+   "Songs in the Key of Life",
+   "música",
+   "soul"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "O álbum de Stevie Wonder que reagiu ao desespero político dos anos 1970 e cuja força segue viva",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/o-album-de-stevie-wonder-que-reagiu-ao-desespero-politico-dos-anos-1970-e-cuja-forca-segue-viva.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-13T20:25:40+00:00",
+  "sem_foto_ok": true
+ },
+ {
   "id": "35b1230ef2",
   "slug": "buscas-por-15-pescadores-desaparecidos-apos-naufragio-no-rs-seguem-nes-35b123",
   "editoria": "brasil",
@@ -133,7 +410,12 @@
     "url": "https://www.agazeta.com.br/economia/nutrien-confirma-encerramento-de-operacoes-de-varejo-no-brasil-1226"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://incaper.es.gov.br/media/imagens/ac0a8971-808d-4c6c-959f-01ba42ac0072.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=S34L2%2FBhiH3pW0kamHunBX9Qab%2BKop%2FHpV2wzrXjOFw%3D",
+   "credito": "INCAPER-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-13T19:43:37+00:00",
   "sem_foto_ok": true
  },
@@ -20911,290 +21193,5 @@
   },
   "publicado_em": "2026-12-11T18:44:04+00:00",
   "sem_foto_ok": true
- },
- {
-  "id": "9ab2431ffa",
-  "slug": "sbt-encerra-producao-de-a-praca-e-nossa-apos-39-anos-no-ar-9ab243",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "SBT encerra produção de 'A Praça É Nossa' após 39 anos no ar",
-  "linha_fina": "Carlos Alberto de Nóbrega, apresentador do programa, decidiu se aposentar; atração seguirá com reprises na emissora.",
-  "corpo": [
-   "O SBT decidiu encerrar a produção do humorístico 'A Praça É Nossa', que estava no ar de forma ininterrupta na emissora desde maio de 1987. A equipe do programa foi comunicada oficialmente da decisão nesta sexta-feira (11).",
-   "A medida faz parte de uma ampla reestruturação financeira da rede, com o objetivo de economizar e evitar prejuízos em 2027. Antes, a direção já havia sinalizado a necessidade de enxugar a folha de pagamento, com previsão de 164 demissões. Os cortes que começaram a ser executados nesta sexta-feira atingem diferentes setores da empresa.",
-   "O programa estreou em 7 de maio de 1987, sob o comando de Carlos Alberto de Nóbrega, e é uma adaptação de 'A Praça da Alegria', formato criado por seu pai, Manuel de Nóbrega, na década de 1950. O último programa inédito irá ao ar na próxima quinta-feira (17), com previsão de homenagem ao apresentador. Em 2027, a atração seguirá na grade com a exibição de reprises.",
-   "Segundo a emissora, Carlos Alberto de Nóbrega, que tem contrato com o SBT até 2028, decidiu se aposentar por causa de problemas de saúde recentes. Uma coluna informou que o fim do programa foi decisão da direção da emissora, e não do apresentador.",
-   "Em nota, o SBT afirmou que o apresentador procurou a emissora para comunicar a decisão de se aposentar, priorizando os cuidados com a saúde. A emissora destacou sua trajetória de mais de 70 anos de carreira e agradeceu pela parceria ao longo dos anos."
-  ],
-  "tags": [
-   "SBT",
-   "A Praça É Nossa",
-   "Carlos Alberto de Nóbrega",
-   "televisão"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "SBT decide acabar com 'A Praça É Nossa' após 39 anos no ar; Carlos Alberto se aposenta",
-    "url": "https://www.agazeta.com.br/hz/tv-e-famosos/sbt-decide-acabar-com-a-praca-e-nossa-apos-39-anos-no-ar-carlos-alberto-se-aposenta-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://esexpresso.com.br/midia/edicao-0cc731c81e-mxgihpfx.jpg",
-   "credito": "Marcelo de Carvalho",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T18:44:07+00:00"
- },
- {
-  "id": "1ba68e8ed3",
-  "slug": "pizza-grande-2-sabores-lidera-pedidos-no-ifood-no-espirito-santo-em-20-1ba68e",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Pizza grande 2 sabores lidera pedidos no iFood no Espírito Santo em 2026",
-  "linha_fina": "Segundo a Retrospectiva iFood 2026, o item mais pedido no estado superou 189 mil unidades entre janeiro e meados de novembro.",
-  "corpo": [
-   "A pizza grande de dois sabores, com oito pedaços, foi o item mais frequente nos pedidos feitos a restaurantes capixabas no aplicativo iFood entre 1º de janeiro e 15 de novembro de 2026. Ao todo, o produto aparece em mais de 189 mil pedidos, de acordo com a Retrospectiva iFood 2026.",
-   "No mesmo intervalo, os estabelecimentos do estado receberam mais de 18,8 milhões de pedidos pela plataforma, crescimento de 18,7% em relação ao mesmo período de 2025. Os dados mostram que o fim de semana concentra a maior parte das compras: sexta, sábado e domingo somaram 53,2% do total, com o domingo à frente dos demais dias.",
-   "O horário do jantar, entre 19h e 23h59, respondeu por 53,8% das compras. O pico foi registrado entre 19h e 19h59, com quase 3 milhões de pedidos. Já o período da manhã, entre 6h e 11h59, teve alta de 23% na comparação anual.",
-   "No recorte nacional, o hambúrguer lidera o ranking, com mais de 217 milhões de pedidos. A pizza aparece em segundo lugar, com 85,5 milhões, e o açaí completa o pódio, com 64,8 milhões. No país, o jantar também é o período mais procurado, com 509 milhões de pedidos, e o sábado foi o dia de maior movimento, com mais de 195 milhões.",
-   "A retrospectiva indica ainda que o aplicativo ampliou sua atuação para além das refeições. Farmácia, mercado, atacado, bebidas, pet e shopping já representam 35% da receita da plataforma. Nos mercados, produtos de limpeza lideraram as compras; nas farmácias, fraldas infantis somaram 4,6 milhões de unidades; entre as bebidas, a cerveja foi a preferida, com 7,6 milhões de pedidos; e, na categoria shopping, os buquês de flores foram os mais pedidos.",
-   "A experiência personalizada está disponível desde 9 de dezembro e permanece no ar até o dia 19. Para acessá-la, o usuário deve abrir o aplicativo, disponível para Android e iOS, localizar o banner ou ícone da retrospectiva na página inicial e navegar pelas telas. Entregadores e estabelecimentos parceiros também recebem retrospectivas próprias."
-  ],
-  "tags": [
-   "iFood",
-   "pizza",
-   "delivery",
-   "Espírito Santo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "O que os capixabas mais pediram por delivery em 2026? Um prato passou de 189 mil pedidos",
-    "url": "https://www.folhavitoria.com.br/gastronomia/o-que-os-capixabas-mais-pediram-por-delivery-em-2026-um-prato-passou-de-189-mil-pedidos/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/cIHkQSTIDhZVLUF9-VaIw3DnQ3s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/31/pint8161.jpg?itok=jZ0RpHWh",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T18:44:12+00:00"
- },
- {
-  "id": "48b924965b",
-  "slug": "dipirona-e-ibuprofeno-juntos-para-dor-de-dente-exigem-orientacao-profi-48b924",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Dipirona e ibuprofeno juntos para dor de dente exigem orientação profissional",
-  "linha_fina": "Especialistas da Rede Drogal alertam que a combinação soma riscos e que os analgésicos apenas aliviam o sintoma, sem tratar a causa da dor.",
-  "corpo": [
-   "Tomar dipirona e ibuprofeno ao mesmo tempo para aliviar dor de dente não deve ser decidido por conta própria. Segundo a farmacêutica responsável pela Rede Drogal, Eliane Messias Rodrigues, a combinação soma os riscos de cada medicamento, e a definição sobre o uso cabe ao dentista, ao médico ou ao farmacêutico, após avaliação do paciente, de sua saúde e dos remédios que ele já utiliza.",
-   "Os dois medicamentos pertencem a grupos diferentes. A dipirona é um analgésico e antitérmico com pouca ação anti-inflamatória, enquanto o ibuprofeno é um anti-inflamatório não esteroide, que também atua sobre inflamações e pode mascarar sinais de infecção. Já a associação de dois anti-inflamatórios, como ibuprofeno e diclofenaco, não é indicada, pois eleva o risco sem ganho proporcional de alívio.",
-   "A farmacêutica orienta que o paciente informe alergias, problemas de estômago, rim, coração ou pressão, gravidez, amamentação e o uso de outros medicamentos, inclusive os de venda livre, e que leia a bula antes de tomar qualquer analgésico.",
-   "Os especialistas ressaltam que nenhum dos dois medicamentos elimina a origem da dor, geralmente causada por cárie, inflamação da polpa, problema na gengiva, fratura ou infecção. O remédio reduz o sintoma por algumas horas, mas a causa permanece, e o uso repetido sem diagnóstico pode atrasar o tratamento. Sinais como inchaço no rosto, mandíbula ou pescoço, febre, dificuldade para abrir a boca ou engolir, e pus na gengiva exigem atendimento imediato, e em caso de falta de ar deve-se ligar para o SAMU, no 192."
-  ],
-  "tags": [
-   "dor de dente",
-   "dipirona",
-   "ibuprofeno",
-   "analgésicos"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Pode tomar ibuprofeno e dipirona juntos para a dor de dente?",
-    "url": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/11/pode-tomar-ibuprofeno-e-dipirona-juntos-para-a-dor-de-dente.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/cZAHGGc8GDvS4cmU9gEsKXYPk7k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/25603152244_b90e862721_o.jpg?itok=-i3F0dA2",
-   "credito": "© Arquivo/Andre Borges/Agência Brasília / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T18:44:18+00:00"
- },
- {
-  "id": "4a7217c280",
-  "slug": "mdb-acerta-com-lula-ficar-com-comunicacoes-e-transportes-apos-reuniao-4a7217",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "MDB acerta com Lula ficar com Comunicações e Transportes após reunião no Alvorada",
-  "linha_fina": "Cúpula do partido se encontrou com o presidente e espera anúncio dos ministros na semana seguinte à viagem de Lula ao G20, em Miami.",
-  "corpo": [
-   "A cúpula do MDB se reuniu com o presidente Luiz Inácio Lula da Silva (PT) nesta sexta-feira (11), no Palácio da Alvorada, e saiu do encontro com a promessa de que os nomes de seus ministros serão anunciados na semana seguinte, após a viagem do presidente ao G20, em Miami, nos Estados Unidos.",
-   "Participaram da conversa o presidente nacional da legenda, Baleia Rossi, o líder do partido na Câmara, Isnaldo Bulhões (AL), e os senadores Eduardo Braga (AM) e Marcelo Castro (PI). Os emedebistas descreveram o encontro como positivo.",
-   "Segundo a reportagem apurou, o partido não está totalmente satisfeito com a decisão de Lula de manter para si os ministérios dos Transportes e das Comunicações, mas aceitou a definição e não vê mais espaço para negociação com o governo. Inicialmente, o MDB queria permanecer com a pasta das Cidades, comandada por Jader Filho (PA) no atual governo. O ministério, porém, foi oferecido ao PSD, de Gilberto Kassab, depois que a legenda elegeu mais deputados.",
-   "Nas negociações com o centrão, o governo cobrou fidelidade e entrega de votos no Congresso Nacional. O PSD elegeu 43 deputados, enquanto o MDB elegeu 36 parlamentares na Casa.",
-   "Os nomes mais cotados são os de Renan Filho (AL), que deve assumir o Ministério dos Transportes após comandar a pasta no governo atual, e o deputado Jader Filho, ex-ministro das Cidades, para a pasta das Comunicações, que ficará com a bancada do Pará. Isnaldo Bulhões aparece como o mais cotado para o Ministério das Relações Institucionais, responsável pela articulação política do governo, embora seja considerado da cota pessoal de Lula."
-  ],
-  "tags": [
-   "MDB",
-   "Lula",
-   "ministérios",
-   "governo federal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "MDB se reúne com Lula e acerta ficar com Comunicações e Transportes",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-se-reune-com-lula-e-acerta-ficar-com-comunicacoes-e-transportes.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/I0SLsI7LsBNzv1AmCAgnvxhP7tc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/lulaelira.jpg?itok=vV-AjPdp",
-   "credito": "© Joédson Alves/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T18:44:25+00:00"
- },
- {
-  "id": "39eb373829",
-  "slug": "roteiristas-de-os-crentes-negam-satira-aos-evangelicos-em-especial-de-39eb37",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Roteiristas de \"Os Crentes\" negam sátira aos evangélicos em especial de comédia da Netflix",
-  "linha_fina": "Produção que estreia em 16 de dezembro retrata a rotina de células evangélicas com humor, segundo os criadores, todos cristãos.",
-  "corpo": [
-   "Os roteiristas do especial \"Os Crentes\", primeira comédia cristã da Netflix, afirmam que a produção não ironiza o público evangélico. A estreia está marcada para 16 de dezembro e o elenco reúne os atores Gabi Saadi, Pretha Sousa, Lara Santana, Felipe Simas e Gil Coelho.",
-   "Segundo o produtor e comediante Paulo Zamparo, que assina o roteiro ao lado de Vivian de Oliveira, Douglas di Lima, Lucio Sincero e Paulo Leal, o programa retrata a vida comunitária das igrejas evangélicas. Ele explica que a convivência cristã vai além dos cultos e inclui conversas, aconselhamento e orações nas chamadas células, pequenos grupos de até 15 pessoas que se reúnem semanalmente. O roteirista diz que esses temas são abordados com humor.",
-   "Douglas di Lima afirma que a comédia foi feita para ser identificada pelo próprio público evangélico, descrevendo-a como uma obra \"de crente para crente\". Ele também relata que, em sua carreira de comediante, já recebeu críticas de fiéis nas redes sociais, mas que as reclamações diminuíram. Segundo ele, suas piadas buscam não ferir os valores cristãos.",
-   "A trama acompanha Rebeca, interpretada por Gabi Saadi, e Beto, vivido por Gil Coelho. Enquanto ela planeja um jantar romântico para celebrar a mudança para um novo apartamento, ele convida amigos da igreja para uma célula na mesma noite, o que gera conflitos cômicos entre os personagens.",
-   "A produção será disponibilizada em 190 países. A repórter viajou a convite da Promoação."
-  ],
-  "tags": [
-   "Os Crentes",
-   "Netflix",
-   "comédia evangélica",
-   "evangélicos"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "'Não satirizamos os evangélicos', defendem roteiristas de \"Os Crentes\"",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/blogs/evangelicos/2026/12/nao-satirizamos-os-evangelicos-defendem-roteiristas-de-os-crentes.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Rsvz91u94xxaYY28I9svZjkFFdw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/30/_mg_4084.jpg?itok=MKRjA8UB",
-   "credito": "© Joédson Alves/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T18:44:30+00:00"
- },
- {
-  "id": "cef22367b3",
-  "slug": "tiktok-shop-se-torna-canal-de-vendas-de-livros-cobicado-por-editoras-cef223",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "TikTok Shop se torna canal de vendas de livros cobiçado por editoras",
-  "linha_fina": "Lançado no Brasil em maio de 2025, o modelo de compras dentro do aplicativo ganha espaço na estratégia comercial de grandes editoras.",
-  "corpo": [
-   "O TikTok, já reconhecido como a rede social de maior impacto no mercado editorial e como incentivo ao hábito de leitura entre jovens, passa a ocupar também o papel de ponto de vendas, cada vez mais prioritário para as editoras. Desde maio de 2025 o TikTok Shop opera no Brasil e permite que o usuário compre produtos sem sair do aplicativo, a partir dos vídeos que está assistindo.",
-   "Segundo Gustavo Mondo, diretor do TikTok Shop, o mercado de livros foi considerado estratégico desde o início por causa da força da comunidade BookTok. O modelo se apoia em influenciadores que já falam de livros no dia a dia e que firmam parcerias com editoras, mediadas pela plataforma. Eles recebem comissão sobre as vendas realizadas.",
-   "Para as editoras, o canal tem sido visto com bons olhos. Luciana Borges, diretora comercial da Companhia das Letras, afirma que a editora investiu por meses em tecnologia de automação para abrir sua loja na plataforma, o que ocorreu em julho. Segundo ela, as vendas vêm crescendo de forma contínua, embora o período de operação ainda seja curto e o potencial do canal ainda não esteja dimensionado.",
-   "A Intrínseca também aposta no formato, descrito pela gerente de marketing Vanessa Oliveira como um modelo de \"live commerce\". Em setembro, a editora realizou um evento de inauguração de sua loja virtual, com centenas de influenciadores ao longo de três dias, e o faturamento obtido no canal cresceu 958%, de acordo com a executiva. Ela avalia que ainda há muita oportunidade de expansão."
-  ],
-  "tags": [
-   "TikTok Shop",
-   "mercado editorial",
-   "BookTok",
-   "vendas online"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "TikTok Shop vira ponto de venda de livros cobiçado por editoras",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/walter-porto/2026/12/tiktok-shop-vira-ponto-de-venda-de-livros-cobicado-por-editoras.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1569728723358-d1a317aa7fba?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8Ym9va3N0b3JlJTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk3MDE1MDIxfDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1569728723358-d1a317aa7fba?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8Ym9va3N0b3JlJTIwc2hlbHZlc3xlbnwxfDB8fHwxNzk3MDE1MDIxfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "YJ Lee / Unsplash",
-   "autor": "YJ Lee",
-   "autor_url": "https://unsplash.com/@youthreee?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "assorted book on shelf",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-11T18:44:36+00:00"
- },
- {
-  "id": "439b7b39d3",
-  "slug": "eisenkot-assume-governo-em-israel-e-promete-reduzir-divisoes-internas-439b7b",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Eisenkot assume governo em Israel e promete reduzir divisões internas",
-  "linha_fina": "Novo primeiro-ministro toma posse sob pressão de Netanyahu, que convocou protesto contra o gabinete e passou a se apresentar como 'próximo primeiro-ministro'.",
-  "corpo": [
-   "O ex-chefe do Estado-Maior Gadi Eisenkot, de 66 anos, iniciou nesta sexta-feira (11) seu governo em Israel, com a promessa de reduzir as divisões internas do país. A posse ocorreu após o Parlamento conceder, na noite de quinta-feira (10), voto de confiança ao seu gabinete minoritário e heterogêneo, que reúne representantes que vão da esquerda à direita nacionalista, incluindo partidos ultraortodoxos. O governo obteve 58 votos a favor e 50 contra, com o apoio decisivo dos oito deputados do partido árabe-israelense Raam.",
-   "A transição encerra o longo mandato de Benjamin Netanyahu, de 77 anos, que governou o país por 19 anos em diferentes períodos desde 1996. Ele deixa o cargo com a imagem do país afetada pela guerra em Gaza e pelo aumento da violência de colonos israelenses contra palestinos na Cisjordânia, território ocupado por Israel desde 1967.",
-   "Menos de 24 horas após a nomeação, o novo ministro da Defesa, Avigdor Lieberman, anunciou o restabelecimento da detenção administrativa para colonos israelenses que cometam atos violentos ou prejudiquem o projeto de assentamentos. Esse mecanismo permite manter suspeitos presos por longos períodos sem acusação formal enquanto as investigações avançam. Ele havia sido abolido para israelenses pelo governo anterior, que o aplicava com frequência crescente contra palestinos desde o início da guerra em Gaza, em 2023.",
-   "Em sua primeira reunião de gabinete, Eisenkot disse ter consciência da gravidade da missão e afirmou que ouviria a raiva e a inquietação de uma sociedade polarizada. Ele declarou que é preciso garantir que os debates não se transformem em violência. Já Netanyahu, na oposição, convocou os israelenses a protestar na noite de sábado (12) em Tel Aviv e passou a se apresentar em sua biografia na rede X como 'presidente do Likud e próximo primeiro-ministro de Israel'.",
-   "No plano diplomático, Eisenkot telefonou primeiro para o presidente dos Estados Unidos, Donald Trump, e manifestou o desejo de fortalecer a cooperação com Washington. O ministro das Relações Exteriores, Yair Lapid, prevê um encontro em breve com a chefe da diplomacia europeia, Kaja Kallas. Países de diversas regiões felicitaram o novo governante, e França e Reino Unido expressaram a expectativa de um novo começo após as tensões do mandato anterior. Nas ruas de Tel Aviv, houve celebrações, mas parte da população segue cética quanto à duração do novo governo."
-  ],
-  "tags": [
-   "Israel",
-   "Gadi Eisenkot",
-   "Benjamin Netanyahu",
-   "Cisjordânia"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Eisenkot ordena medidas contra colonos violentos; Netanyahu muda status para 'próximo primeiro-ministro'",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/11/eisenkot-da-primeiros-passos-como-premie-de-israel-e-ordena-medidas-contra-colonos-violentos.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/J8aagC4qzGss3tnmkbhH8RQOQ-I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_3012189468rj.jpg?itok=8lRNSRDI",
-   "credito": "© Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T18:44:41+00:00"
- },
- {
-  "id": "d767990141",
-  "slug": "camara-aprova-em-segundo-turno-pec-do-ajuste-fiscal-promulgacao-ocorre-d76799",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova em segundo turno PEC do ajuste fiscal; promulgação ocorre nesta sexta",
-  "linha_fina": "Texto foi aprovado por 362 votos a 121 após retirada de dois trechos; medida prevê economia de cerca de R$ 78 bilhões por ano a partir de 2027.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou, em segundo turno, a Proposta de Emenda à Constituição 26/2026, conhecida como PEC do ajuste fiscal, por 362 votos a 121. A versão final será promulgada nesta sexta-feira (11), às 17h, após a sessão deliberativa em que os deputados retiraram dois dispositivos do texto enviado pelo Senado na véspera.",
-   "O primeiro trecho suprimido tratava dos repasses do Fundo de Participação dos Estados (FPE), do Fundo de Participação dos Municípios (FPM) e da complementação da União ao Fundo de Manutenção e Desenvolvimento da Educação Básica (Fundeb). A proposta previa que esses valores ficassem limitados, até 2030, ao que estivesse previsto no Orçamento de cada ano. A retirada foi aprovada por 446 votos a 10.",
-   "O segundo ponto retirado estabelecia um teto para doações de pessoas jurídicas a campanhas eleitorais, equivalente a 30% do valor destinado ao Fundo Especial de Financiamento de Campanha em 2026, corrigido pelo IPCA. A manutenção do trecho obteve 212 votos favoráveis e 174 contrários, com uma abstenção, mas não alcançou os 308 votos necessários, e o dispositivo foi suprimido. Com isso, o texto passa a prever apenas que o financiamento de campanhas por pessoas físicas e jurídicas será permitido nos termos da lei, sem limite na Constituição.",
-   "Os deputados também suprimiram, por 418 votos a 14, um trecho sobre precatórios. A redação rejeitada determinava que decisões judiciais já transitadas em julgado fossem submetidas à futura câmara de conciliação de precatórios, o que, segundo a avaliação que embasou a votação, gerava contradição, risco de judicialização e possível nulidade jurídica.",
-   "A PEC integra a segunda fase do ajuste fiscal proposto pelo governo federal e prevê economia de cerca de R$ 78 bilhões por ano a partir de 2027. O texto aprovado estabelece limites para o crescimento das despesas públicas e prevê cortes no custeio administrativo e nas emendas parlamentares.",
-   "Entre os mecanismos de contenção, a proposta determina que, em anos em que a dívida pública aumentar em relação ao Produto Interno Bruto (PIB), o crescimento real das despesas fique limitado a 1,8%, e os gastos com pessoal sejam corrigidos apenas pela inflação."
-  ],
-  "tags": [
-   "PEC do ajuste fiscal",
-   "Câmara dos Deputados",
-   "ajuste fiscal",
-   "despesas públicas"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara aprova PEC do ajuste fiscal em segundo turno; proposta será promulgada hoje",
-    "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261210205144559-1-768x473.jpg",
-   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-11T17:43:14+00:00"
  }
 ]
