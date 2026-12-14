@@ -1,5 +1,422 @@
 [
  {
+  "id": "b1e3e06984",
+  "slug": "comissao-aprova-regra-de-atendimento-telefonico-prioritario-para-idoso-b1e3e0",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão aprova regra de atendimento telefônico prioritário para idosos em bancos",
+  "linha_fina": "Projeto exige fila preferencial e atendimento humano em operações sensíveis, mas permite uso de IA nas etapas iniciais do contato.",
+  "corpo": [
+   "A Comissão de Defesa do Consumidor da Câmara dos Deputados aprovou projeto de lei que estabelece regras de prioridade no atendimento telefônico a pessoas idosas por bancos, cooperativas de crédito e empresas de concessão de crédito. A proposta ainda precisa passar por outras etapas antes de se tornar lei.",
+   "Pelo texto aprovado, essas instituições deverão garantir um fluxo de atendimento telefônico prioritário e acessível, com identificação do cliente idoso e encaminhamento preferencial na fila de espera. Em serviços considerados sensíveis, como contratação, renegociação, cancelamento, contestação ou reclamação sobre operações de crédito, o cliente deverá ter a opção de concluir a demanda com um atendente humano. O projeto veda que essas questões sejam resolvidas de forma definitiva apenas por sistemas automatizados ou por inteligência artificial.",
+   "Por outro lado, o texto admite o uso de ferramentas automatizadas e de inteligência artificial nas etapas iniciais do contato, limitadas à autenticação do usuário, à triagem e ao encaminhamento.",
+   "A versão aprovada é um substitutivo apresentado pelo relator, deputado Clodoaldo Magalhães (PV-PE), ao Projeto de Lei 711/24, de autoria do deputado Marx Beltrão (União-AL). O texto original previa a criação de um canal telefônico exclusivo para idosos, operado somente por atendentes humanos, com proibição total do uso de inteligência artificial durante o atendimento.",
+   "Ao justificar a mudança, Clodoaldo Magalhães afirmou que a vedação total à tecnologia seria inviável para o funcionamento dos bancos. Segundo ele, um canal exclusivo também poderia criar dificuldades operacionais e desafios relacionados à autenticação e à segurança das informações. Para o relator, soluções automatizadas podem atuar na autenticação, na triagem inicial, na organização das filas e no direcionamento prioritário, sem prejuízo do atendimento humano nas operações financeiras mais sensíveis.",
+   "A proposta tramita em caráter conclusivo e seguirá para análise da Comissão de Constituição e Justiça e de Cidadania. Ela já foi aprovada também pela Comissão de Defesa dos Direitos da Pessoa Idosa. Para virar lei, precisará ser aprovada pela Câmara e pelo Senado."
+  ],
+  "tags": [
+   "idosos",
+   "bancos",
+   "atendimento telefônico",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova proposta sobre atendimento telefônico prioritário para idosos em bancos",
+    "url": "https://www.camara.leg.br/noticias/1329044-comissao-aprova-proposta-sobre-atendimento-telefonico-prioritario-para-idosos-em-bancos"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20251105150451362-768x473.jpg",
+   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T16:43:11+00:00"
+ },
+ {
+  "id": "fd2196536d",
+  "slug": "comissao-da-camara-debate-emissao-fraudulenta-de-documentos-brasileiro-fd2196",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara debate emissão fraudulenta de documentos brasileiros a estrangeiros",
+  "linha_fina": "Audiência pública, pedida pelo deputado General Pazuello, será realizada nesta terça-feira (15) com foco nos riscos à segurança.",
+  "corpo": [
+   "A Comissão de Relações Exteriores e de Defesa Nacional da Câmara dos Deputados realiza nesta terça-feira (15) uma audiência pública para discutir a emissão fraudulenta de documentos públicos brasileiros a cidadãos estrangeiros.",
+   "A reunião está marcada para as 14h30, no plenário 9 da Câmara.",
+   "A audiência foi proposta pelo deputado General Pazuello (PL-RJ). Segundo ele, a fabricação de documentos por organizações criminosas representa um risco à segurança nacional e pode facilitar o acesso indevido de estrangeiros a passaportes, cadastros e serviços públicos.",
+   "O debate reúne integrantes da comissão em torno de um tema que envolve a integridade de registros oficiais e os mecanismos de controle usados na concessão de documentos a pessoas que não são brasileiras.",
+   "A lista de convidados para a audiência também foi divulgada pela comissão, mas o material disponível não detalha os nomes das autoridades e especialistas que participarão do encontro."
+  ],
+  "tags": [
+   "Câmara dos Deputados",
+   "documentos falsos",
+   "segurança pública",
+   "Pazuello"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão discute emissão fraudulenta de documentos brasileiros para estrangeiros",
+    "url": "https://www.camara.leg.br/noticias/1328300-comissao-discute-emissao-fraudulenta-de-documentos-brasileiros-para-estrangeiros"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261125145538008-1-768x473.jpeg",
+   "credito": "Vinicius Loures / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T16:43:14+00:00"
+ },
+ {
+  "id": "a135f8ce0a",
+  "slug": "caixa-nao-deve-comprar-o-brb-diz-ministro-dario-durigan-a135f8",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Caixa não deve comprar o BRB, diz ministro Dario Durigan",
+  "linha_fina": "Decisão do Ministério da Fazenda surpreendeu o governo do Distrito Federal, que esperava avanço na federalização do banco distrital.",
+  "corpo": [
+   "O ministro da Fazenda, Dario Durigan, afirmou na manhã desta segunda-feira, 14, que a Caixa Econômica Federal não deve adquirir o Banco de Brasília (BRB). Segundo ele, os estudos da instituição já foram concluídos e a aquisição não é o caminho a ser seguido. A declaração surpreendeu a cúpula do governo do Distrito Federal, que até a semana passada trabalhava com a expectativa de avanço na negociação para federalizar o banco.",
+   "A governadora Celina Leão (PP) havia defendido a federalização como a melhor saída para o banco regional e afirmou que o processo caminhava nesse sentido. Durigan deve se reunir com a governadora às 16 horas desta segunda-feira para comunicar a decisão.",
+   "A mudança de posição ocorre após técnicos da Caixa concluírem que a compra do BRB representaria um ônus para o banco federal. O BRB sofreu um rombo decorrente de fraudes bilionárias praticadas com o Banco Master e precisaria de um aporte de capital para manter as operações. Problemas administrativos da instituição distrital, citados em relatórios do próprio banco e do Tribunal de Contas do Distrito Federal, também pesaram na avaliação. Na quinta-feira, 10, a Caixa havia informado, em comunicado, que qualquer operação dependeria da conclusão de análises de viabilidade.",
+   "Na semana passada, a Câmara Legislativa do Distrito Federal aprovou projeto que autoriza a federalização ou a privatização do BRB. Sem acordo com a Caixa, o governo do DF pode seguir com o processo de privatização. Em conversa reservada com deputados distritais, o presidente do BRB, Nelson Antônio de Souza, disse que ao menos quatro instituições privadas demonstraram interesse no banco, mas que a prioridade ainda era a venda para a Caixa."
+  ],
+  "tags": [
+   "BRB",
+   "Caixa Econômica",
+   "Banco Master",
+   "Celina Leão"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Governo Lula não deve socorrer BRB após avaliação da Caixa e surpreende cúpula do Distrito Federal",
+    "url": "https://www.folhavitoria.com.br/cotidiano/governo-lula-nao-deve-socorrer-brb-apos-avaliacao-da-caixa-e-surpreende-cupula-do-distrito-federal/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Z-3GzrSFWQDx2S8STkRob64vJFM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/19/0d4a9209.jpg?itok=0TulD7G5",
+   "credito": "© Joédson Alves/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:43:18+00:00"
+ },
+ {
+  "id": "e602982b9c",
+  "slug": "estudante-perde-movimentos-apos-onda-em-primeira-experiencia-no-bodybo-e60298",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Estudante perde movimentos após onda em primeira experiência no bodyboard em Vila Velha",
+  "linha_fina": "Frederico Pontoppidan, de 26 anos, foi atingido por uma onda grande na praia de Coqueiral de Itaparica e segue internado em Vitória; amigos fazem vaquinha para custear o tratamento.",
+  "corpo": [
+   "Um estudante de Marketing de 26 anos, Frederico Pontoppidan, sofreu uma lesão na coluna depois de ser atingido por uma onda de grande porte durante sua primeira experiência com o bodyboard. O episódio ocorreu na terça-feira (8), na praia de Coqueiral de Itaparica, em Vila Velha.",
+   "Acompanhado de um amigo, Frederico, conhecido como Freddy, foi encontrado desacordado, de bruços no mar e já ingerindo água, após o amigo perceber que a prancha estava sozinha na superfície. Segundo as informações, ele não conseguia virar o corpo por ter perdido imediatamente os movimentos. Outro banhista ajudou a retirá-lo da água, e os guarda-vidas prestaram os primeiros atendimentos até a chegada do Samu. Em seguida, foi levado ao Hospital Estadual de Urgência e Emergência (Heue), em Vitória.",
+   "De acordo com a mãe, a dona de casa Melissa Pontoppidan, o jovem teve luxação e fratura nas vértebras cervicais C5 e C6. Na quarta-feira (9), ele passou por uma cirurgia de emergência, na qual foi colocada uma placa de titânio para estabilizar as vértebras lesionadas e a C7. Melissa relatou que o filho consegue movimentar parcialmente um dos braços e a cabeça, mas ainda não consegue se sustentar ou virar o corpo. Ela afirmou que os médicos consideram a preservação da sensibilidade um sinal positivo para a recuperação dos movimentos.",
+   "Frederico permanece internado na Unidade de Terapia Intensiva (UTI), intubado e sob sedação parcial, após apresentar desconforto respiratório.",
+   "Amigos do estudante organizam uma campanha de arrecadação para ajudar a família a custear os cuidados necessários, como uma cama hospitalar e sessões de fisioterapia. Melissa é responsável também pela própria mãe e tem como renda apenas um salário mínimo. A meta inicial da vaquinha era de R$ 9 mil; com a mobilização, o valor chegou a R$ 13 mil, e o objetivo foi ampliado para R$ 20 mil. Além das doações, os amigos preparam a venda de palha italiana e arrecadam prêmios para uma rifa. \"O Freddy não tem amigos, ele tem anjos na vida dele, muitos\", disse Melissa."
+  ],
+  "tags": [
+   "bodyboard",
+   "Vila Velha",
+   "Coqueiral de Itaparica",
+   "vaquinha solidária"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Universitário perde movimentos após onda na 1ª vez no bodyboard em Vila Velha",
+    "url": "https://www.agazeta.com.br/es/cotidiano/universitario-perde-movimentos-apos-onda-na-1-vez-no-bodyboard-em-vila-velha-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Noticias/Ma%C3%ADra%20Viana%20-%20Campe%C3%A3%20Mundial%202024%20Foto%20Heriberto%20Sim%C3%B5es%20%282%29.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Boas Ondas Imagens / Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:43:23+00:00"
+ },
+ {
+  "id": "403baa78cf",
+  "slug": "empresas-temem-caos-operacional-na-estreia-da-reforma-tributaria-em-ja-403baa",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Empresas temem caos operacional na estreia da reforma tributária em janeiro",
+  "linha_fina": "Setores cobram adiamento das regras por falta de API, testes e definição de alíquotas a poucas semanas da entrada em vigor.",
+  "corpo": [
+   "Empresas de diferentes setores da economia brasileira temem que a entrada em vigor da reforma tributária provoque problemas operacionais já na virada do ano, com dificuldades para emitir notas fiscais e faturar nos primeiros dias de janeiro. Entidades pedem ao governo federal que adie as regras por um ano ou, no mínimo, por três meses.",
+   "Entre os principais entraves está a falta de acesso à API do Recolhimento pelo Adquirente (RAD), ferramenta que permite a comunicação entre sistemas e é necessária para integrar o mecanismo às companhias. Segundo o material, a Receita Federal publicou apenas a documentação técnica. Também houve atraso na definição da alíquota da Contribuição sobre Bens e Serviços (CBS), que substituirá PIS e Cofins e só foi fixada na semana anterior à reportagem.",
+   "O layout das notas fiscais eletrônicas também foi alterado várias vezes, com as duas últimas atualizações publicadas em 4 e 9 de dezembro. Edgard de Castro, presidente da Associação Brasileira de Tecnologia para o Comércio e Serviços (Afrac), afirmou que ainda não está claro se os preços dos produtos chegarão às gôndolas com a CBS embutida e que a Receita propõe um ajuste manual no sistema, o que pode gerar erros involuntários. Ele defende ao menos três meses de testes para garantir a segurança do sistema.",
+   "Rodrigo Sartorio, diretor-executivo de produtos da empresa de software TOTVS, criticou as atualizações de última hora, que dificultam a distribuição e a parametrização dos sistemas pelas empresas de tecnologia. Anna Flávia Izelli, sócia da área tributária do Felsberg Advogados, citou ainda a indefinição sobre a inclusão da CBS na base de cálculo do ICMS, tema em que apenas nove estados se pronunciaram, e a existência de contribuintes que já recorrem à Justiça.",
+   "Setores como turismo e farmácias também apontam riscos. Gilberto Alvarenga, da Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), afirmou que janeiro responde por 20% a 25% das receitas do setor de turismo, podendo chegar a 40% em alguns casos. Já Álvaro da Silveira Júnior, vice-presidente do Sindiatacadista-DF, disse que pode haver falta pontual de medicamentos no início do mês, com normalização esperada após o dia 15. Márcio Telles, da Confederação Nacional da Indústria (CNI), relatou atraso de empresas médias e pequenas na implementação de sistemas.",
+   "A Receita Federal informou, em nota, que o modelo prevê transição gradual e que o recém-anunciado programa de conformidade (PNCT 2027) busca facilitar a adequação. Segundo o órgão, também não haverá multa para quem não cumprir as regras no primeiro momento, desde que haja boa-fé, medida que Sartorio considerou vaga."
+  ],
+  "tags": [
+   "reforma tributária",
+   "CBS",
+   "notas fiscais",
+   "economia"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Novo ‘bug do milênio’? Empresas temem caos operacional na estreia da reforma tributária em janeiro",
+    "url": "https://www.folhavitoria.com.br/economia/novo-bug-do-milenio-empresas-temem-caos-operacional-na-estreia-da-reforma-tributaria-em-janeiro/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/OlLGDpXcKOSvu24x0n8UcjDobfU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704364526_feeddba1cd_o.jpg?itok=3Yl-Bnsw",
+   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:43:28+00:00"
+ },
+ {
+  "id": "1fd90f7a90",
+  "slug": "livro-de-javier-sinay-investiga-falhas-e-misterios-da-tragedia-da-chap-1fd90f",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Livro de Javier Sinay investiga falhas e mistérios da tragédia da Chapecoense dez anos depois",
+  "linha_fina": "Obra do jornalista argentino reconstrói a cadeia de responsabilidades do acidente de 2016 e por que seis pessoas sobreviveram.",
+  "corpo": [
+   "Dez anos após a queda de um avião que levava a equipe da Chapecoense para a primeira final internacional da história do clube, o jornalista argentino Javier Sinay lançou o livro El secreto de los sobrevivientes, ainda sem edição no Brasil. A obra, concluída em janeiro de 2026, reconstrói as falhas que levaram ao acidente ocorrido na noite de 28 de novembro de 2016, nas proximidades de Medellín, na Colômbia. Das 77 pessoas a bordo, 71 morreram e seis sobreviveram.",
+   "O livro busca responder por que apenas Helio Neto, Alan Ruschel, Jakson Follmann, Rafael Henzel, Ximena Suárez e Erwin Tumiri escaparam da tragédia. Segundo Sinay, a resposta é um conjunto de fatores: a lógica econômica de companhias aéreas e seguradoras, a posição de cada passageiro na cabine e a extensão da destruição da fuselagem no ponto do impacto. Há ainda elementos que, nas palavras do próprio autor, não conseguem ser explicados.",
+   "A causa técnica é conhecida desde 2018, quando a Aerocivil, autoridade de aviação da Colômbia, concluiu em seu relatório final que o avião caiu por esgotamento de combustível. O documento atribuiu o acidente à gestão inadequada de risco da LaMia, companhia boliviana que operava o voo. Segundo a investigação, o plano de voo apresentava autonomia quase igual ao tempo de viagem, sem escala para reabastecimento. Uma funcionária da autoridade aeroportuária boliviana fez observações ao plano, mas nenhuma foi corrigida, e o voo foi autorizado.",
+   "No campo do seguro, o livro reconstrói a cadeia de empresas envolvidas, a partir do relatório final da CPI da Chapecoense do Senado brasileiro. Segundo a obra, a seguradora boliviana Bisa teria vendido uma nova apólice à LaMia mesmo sabendo da situação financeira da companhia, sem informar a autoridade de aviação. Depois do acidente, as seguradoras recusaram a cobertura, alegando descumprimento de condições contratuais. Em 2022, após negociação em Londres, o valor de um fundo de assistência às famílias foi elevado para US$ 25 milhões.",
+   "Em maio de 2026, a 2ª Vara Cível de Chapecó condenou o clube a indenizar a família do jornalista Giovani Klein, vítima do acidente. Segundo a decisão, o clube escolheu a LaMia pelo menor preço e não fiscalizou os planos de voo. A Chapecoense não comentou o caso porque o processo segue em tramitação. O litígio se espalha por tribunais do Brasil, Bolívia, Colômbia, Estados Unidos e Inglaterra."
+  ],
+  "tags": [
+   "Chapecoense",
+   "acidente aéreo",
+   "LaMia",
+   "Javier Sinay"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga falhas e mistérios da tragédia 10 anos depois",
+    "url": "https://www.agazeta.com.br/mundo/qual-o-segredo-dos-sobreviventes-da-chapecoense-livro-investiga-falhas-e-misterios-da-tragedia-10-anos-depois-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/AcqMQP_TaqXcHxyDLTDXgtSl-K4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/o_time_da_chapecoense_-_foto_marcio_cunha_agencia_lusa.jpg?itok=RvEIPU9S",
+   "credito": "© Marcio Cunha/Agência Lusa / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:43:33+00:00"
+ },
+ {
+  "id": "5b9cc7e81b",
+  "slug": "mercado-eleva-projecao-de-inflacao-para-2026-e-2027-e-reduz-estimativa-5b9cc7",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Mercado eleva projeção de inflação para 2026 e 2027 e reduz estimativa de PIB",
+  "linha_fina": "Relatório Focus mostra alta nas expectativas de IPCA e do dólar, com Selic projetada em 13% no fim de 2027.",
+  "corpo": [
+   "O mercado financeiro elevou ligeiramente a projeção para a inflação oficial em 2026 e 2027, segundo o relatório Focus divulgado pelo Banco Central. A mediana das estimativas para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) de 2026 passou de 5,18% para 5,20%, patamar 0,70 ponto percentual acima da meta de 4,50% perseguida pela autoridade monetária. Entre as projeções atualizadas nos últimos cinco dias úteis, a mediana saiu de 5,20% para 5,23%.",
+   "Para 2027, a estimativa intermediária do mercado para o IPCA permaneceu em 5,32%, acima dos 5% registrados um mês antes. Já a projeção para 2028 ficou em 4,02%, e a de 2029, em 4%, mantida pela quinta semana seguida. O próprio Banco Central, no comunicado da reunião de dezembro do Comitê de Política Monetária (Copom), projeta alta de 5,5% para o IPCA em 2026 e de 5,1% em 2027.",
+   "No campo dos juros, a mediana para a taxa Selic ao fim de 2027 seguiu em 13%, após o Copom manter a taxa em 13,75% ao ano na última reunião do ano, decisão unânime e a segunda consecutiva nesse nível. O colegiado havia interrompido, em novembro, um ciclo de cinco cortes de 0,25 ponto percentual cada.",
+   "Na atividade econômica, a mediana para o crescimento do Produto Interno Bruto em 2026 permaneceu em 1,70%, enquanto a projeção para 2027 caiu de 0,71% para 0,70%, quinta redução consecutiva. As estimativas do mercado ficam abaixo das do Banco Central, de 1,8% para 2026 e 1,4% para 2027, segundo o Relatório de Política Monetária do terceiro trimestre.",
+   "Quanto ao câmbio, a mediana para a cotação do dólar ao fim de 2026 seguiu em R$ 5,60, com estimativa intermediária de R$ 5,65 entre as projeções mais recentes. Para o fim de 2027, a expectativa é de R$ 5,50."
+  ],
+  "tags": [
+   "Focus",
+   "inflação",
+   "Selic",
+   "PIB"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Mercado eleva projeção para a inflação no ano e espera PIB menor em 2027",
+    "url": "https://www.folhavitoria.com.br/economia/mercado-eleva-projecao-para-a-inflacao-no-ano-e-espera-pib-menor-em-2027/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Cj2WmsXWU4W3zJ1qn7SEPvgsA5Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/raf03857.jpg?itok=V6076K3L",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:43:37+00:00"
+ },
+ {
+  "id": "f76bcd205a",
+  "slug": "divida-publica-juros-e-ajuste-fiscal-movem-mercados-apos-as-eleicoes-d-f76bcd",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Dívida pública, juros e ajuste fiscal movem mercados após as eleições de 2026",
+  "linha_fina": "Após o primeiro e o segundo turno, Ibovespa e dólar reagiram com força, enquanto a dívida bruta chegou a 82,9% do PIB em agosto.",
+  "corpo": [
+   "O presidente Luiz Inácio Lula da Silva afirmou, em entrevista ao Jornal Nacional no fim de agosto, que não se preocupa com a dívida pública. Para ele, 80% do PIB em dívida não é muito quando comparado a Estados Unidos, Japão e Itália. Em comício em Curitiba, semanas depois, defendeu deixar de lado a busca por superávit primário. Os mercados, porém, reagiram de forma oposta em dois momentos das eleições presidenciais de 2026.",
+   "Em 5 de outubro, após o primeiro turno, o Ibovespa chegou a subir cerca de 8% e fechou aos 206.912 pontos, depois de superar 209 mil pontos durante o pregão. O dólar recuou 4,12% e chegou a ser negociado abaixo de R$ 5. Já em 26 de outubro, após a reeleição de Lula com 51,79% dos votos válidos, o Ibovespa caiu 13,88%, aos 176.608 pontos, e acionou o circuit breaker. O dólar subiu 8,21%, para R$ 5,403, e os juros futuros avançaram.",
+   "Segundo o Banco Central, a Dívida Bruta do Governo Geral atingiu 82,9% do PIB em agosto, o equivalente a R$ 11,1 trilhões, o maior nível em cinco anos. Nos doze meses encerrados em agosto, os juros nominais somaram R$ 1,18 trilhão, ou 8,8% do PIB. Com déficit primário de 0,62% do PIB, o déficit nominal ficou próximo de 9,5% do PIB.",
+   "Economistas citados na análise apontam que a comparação com Japão e Itália ignora o custo da dívida. Enquanto o Japão gasta cerca de 2,5% do PIB com juros, o Brasil destina 8,8%. Com a Selic em 13,75% ao ano e expectativa de inflação de cerca de 5% para 2027, o juro real fica em torno de 9%. Pela Teoria Fiscal do Nível de Preços, a dúvida sobre superávits futuros pressiona câmbio, inflação e prêmio de risco.",
+   "Projeções da Instituição Fiscal Independente do Senado, de junho de 2025, indicam dívida de 100% do PIB em 2030 e de 124,9% em 2035 no cenário base. O pacote fiscal do governo avança no Senado, mas é considerado insuficiente diante da expansão dos gastos obrigatórios, enquanto a carga tributária já chega a 32,4% do PIB."
+  ],
+  "tags": [
+   "dívida pública",
+   "ajuste fiscal",
+   "Ibovespa",
+   "Selic"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "O fiscal é, sim, um problema: dívida, juros e o preço do ajuste",
+    "url": "https://www.folhavitoria.com.br/economia/o-fiscal-e-sim-um-problema-divida-juros-e-o-preco-do-ajuste/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/D0fHeqwx-979Lxx6VFsmET9uq5w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/zecruz.jpg?itok=-xWDeg7J",
+   "credito": "© José Cruz/Agencia Brasil / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:43:41+00:00"
+ },
+ {
+  "id": "a049147e66",
+  "slug": "moradores-de-ourania-montam-decoracao-de-natal-com-materiais-reaprovei-a04914",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Moradores de Ourânia montam decoração de Natal com materiais reaproveitados",
+  "linha_fina": "Enfeites feitos com peças de TV, sucata e sobras de obra ganham casinha do Papai Noel e trenó neste ano em Natividade.",
+  "corpo": [
+   "Moradores do distrito de Ourânia, em Natividade, no Noroeste Fluminense, montaram a decoração de Natal da localidade com peças reaproveitadas, como televisores, partes de berço e sobras de obra. Neste ano, a montagem incluiu também uma casinha do Papai Noel e um trenó, que são novidades para as crianças que visitam o espaço.",
+   "Os preparativos começaram em agosto e reuniram voluntários da comunidade. Parte deles trabalhou na confecção e na instalação dos enfeites, enquanto outros contribuíram com dinheiro ou com materiais que seriam descartados. Para custear as despesas, os moradores organizaram bingos e rifas e receberam apoio de patrocinadores locais.",
+   "A tradição de decorar o distrito começou com uma árvore de Natal feita de bambu. Depois, a comunidade passou a usar eucalipto. Em 2025, com o dinheiro arrecadado, foi possível construir uma árvore com estrutura metálica. Neste ano, foram empregados materiais como sucatas de ferro, tapumes de obra, garrafas, sobras de eucalipto, taboca e papelão.",
+   "Com as luzes acesas, o local se tornou ponto de encontro para as famílias do distrito."
+  ],
+  "tags": [
+   "Natal",
+   "Natividade",
+   "Ourânia",
+   "reaproveitamento"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Moradores montam decoração de Natal com materiais reaproveitados em Natividade",
+    "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/14/moradores-montam-decoracao-de-natal-com-materiais-reaproveitados-em-natividade.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2021/12/06/95846/normal@2x.jpg",
+   "credito": "Leonardo Silveira / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:43:45+00:00"
+ },
+ {
+  "id": "97997c78d6",
+  "slug": "oeirense-inicia-pre-temporada-com-20-atletas-para-o-piauiense-2027-97997c",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Oeirense inicia pré-temporada com 20 atletas para o Piauiense 2027",
+  "linha_fina": "Clube de Oeiras começou a preparação em estádio local, com elenco ainda incompleto e estreia marcada para 9 de janeiro.",
+  "corpo": [
+   "O Oeirense deu início à preparação para o Campeonato Piauiense de 2027 nesta segunda-feira (14), no estádio Gerson Campos, em Oeiras. A comissão técnica, comandada pelo treinador Zé Augusto, recebeu 20 jogadores para os primeiros trabalhos, que se limitaram, nesta etapa, ao reconhecimento do gramado e da praça esportiva.",
+   "Antes de entrar em campo, o elenco passou no domingo (13) por exames e testes físicos acompanhados pela equipe de fisioterapia. A partir de 15 de dezembro, as atividades passarão a ocorrer em dois turnos.",
+   "Dos 23 atletas previstos para a apresentação, três não compareceram: o goleiro Johnathan, o volante Jhow e o meia Aurélio. Segundo o clube, o goleiro deve chegar no dia 18 de dezembro, enquanto o volante e o meia devem se apresentar na terça-feira (15).",
+   "A diretoria espera fechar o elenco com 27 jogadores. Para isso, busca mais um atleta no mercado e pretende promover outros três nomes da base.",
+   "Na última edição da Primeira Divisão estadual, o Oeirense foi eliminado na primeira fase, ficando na quinta colocação com 10 pontos. O clube será o único representante do interior do estado na competição. A estreia será contra o River-PI, em 9 de janeiro, às 15h45, no estádio Gerson Campos. Em seguida, a equipe enfrenta Flamengo-PI, Altos, Fluminense-PI, Piauí, Teresina e Atlético-PI, conforme a tabela divulgada para a fase inicial."
+  ],
+  "tags": [
+   "Oeirense",
+   "Campeonato Piauiense",
+   "pré-temporada",
+   "Oeiras"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Oeirense se apresenta e inicia pré-temporada com 20 atletas para o Campeonato Piauiense 2027",
+    "url": "https://ge.globo.com/pi/futebol/times/oeirense/noticia/2026/12/14/oeirense-se-apresenta-e-inicia-pre-temporada-com-20-atletas-para-o-campeonato-piauiense-2027.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/eIzD1bZJz4VpcuXN2a3na-UOQJ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/09/19/53996771585-22eb5da27a-k.jpg?itok=vb4CJlaE",
+   "credito": "© CBF/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:43:52+00:00"
+ },
+ {
+  "id": "d224cb52c8",
+  "slug": "coreia-do-sul-lanca-servico-gratuito-de-ia-nacional-para-concorrer-com-d224cb",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Coreia do Sul lança serviço gratuito de IA nacional para concorrer com ChatGPT",
+  "linha_fina": "Iniciativa do governo sul-coreano, com três operadoras e uma empresa de tecnologia, começa a funcionar nesta terça-feira com modelos desenvolvidos no país.",
+  "corpo": [
+   "O governo da Coreia do Sul apresentou em Seul um serviço gratuito de inteligência artificial que passa a ficar disponível a partir desta terça-feira (15). Batizado de \"AI for All\", o projeto foi lançado pelo Ministério da Ciência em parceria com as operadoras de telecomunicações SK Telecom e KT e com a empresa de tecnologia Kakao, e se apresenta como alternativa nacional a serviços estrangeiros, como o ChatGPT, da OpenAI. Segundo as informações divulgadas, os assistentes utilizam modelos de IA desenvolvidos no próprio país.",
+   "O acesso ocorrerá pelo menos às 10h de terça-feira no horário local, o que equivale às 22h de segunda-feira em Brasília. Parte dos serviços poderá ser usada por aplicativos e sites, e outros também por telefone, mensagens de texto, aplicativos de mensagens e televisão. O ministro da Ciência, Bae Kyung-hoon, afirmou que a população, de estudantes a idosos e pequenos empresários, poderá recorrer a assistentes em diferentes etapas da vida.",
+   "Cada operadora desenvolveu funções próprias. O agente da SK Telecom pode enviar informativos periódicos, fazer ligações e reservas. O serviço da Kakao permite obter certificados públicos e reservar passagens de trem, mediante autorização e verificação de identidade. Já a KT oferece agentes especializados em sete áreas, de imóveis e finanças a assistência social, além de indicar benefícios públicos aos quais o usuário pode ter direito e ajudar em sua solicitação.",
+   "O lançamento ocorre em um mercado já aquecido. Segundo a OpenAI, a Coreia do Sul está entre os cinco principais países em número de assinantes do ChatGPT Pro. Dados da empresa de pesquisa WiseApp Retail indicam que, em setembro, o aplicativo do ChatGPT tinha 24,7 milhões de usuários ativos mensais no país, cerca de metade da população, estimada em 51,06 milhões de habitantes em novembro.",
+   "O ministro Bae afirmou em reunião ministerial que a capacidade do serviço equivale a quase 90% do desempenho de serviços estrangeiros pagos, sem informar quais foram os serviços comparados nem os critérios usados. Já a plataforma de avaliação Artificial Analysis atribuiu aos modelos das operadoras notas entre 8 e 11 em seu índice de inteligência, contra 65 do modelo da Anthropic, líder do ranking na segunda-feira. Para o ex-diplomata norte-americano Henry Haggard, consultor da AI Diplomatic Engagement Network, não é realista supor que o país concorra de igual para igual com Estados Unidos e China, e o objetivo seria manter a Coreia do Sul no debate.",
+   "O governo reservou cerca de 250 bilhões de wones (US$ 189 milhões) para o serviço no orçamento de 2027, dos quais aproximadamente 170 bilhões destinam-se a recursos computacionais, como unidades de processamento gráfico. Bae disse que tokens, pontos ou vouchers só poderão ser introduzidos quando houver modalidades pagas ou mais avançadas, e reiterou que o compromisso de oferta gratuita permanece. Um período de testes públicos de 16 dias, de 15 a 30 de dezembro, deverá colher avaliações sobre precisão, viés e segurança."
+  ],
+  "tags": [
+   "Coreia do Sul",
+   "inteligência artificial",
+   "ChatGPT",
+   "tecnologia"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Coreia do Sul lançará nesta terça sua versão de chatbot de IA para não depender de estrangeiros",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/coreia-do-sul-lancara-nesta-terca-sua-versao-de-chatbot-de-ia-para-nao-depender-de-estrangeiros.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/8ywg3FTu-Zvh6Uji-OnzVpr53A0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/03/54181699545_3304ce6935_o.jpg?itok=g2zmR8cN",
+   "credito": "© Geraldo Magela/Agência Senado / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:44:00+00:00"
+ },
+ {
+  "id": "5ac00d6590",
+  "slug": "van-hattem-diz-que-povo-sem-parlamento-livre-e-povo-escravo-as-vespera-5ac00d",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Van Hattem diz que povo sem parlamento livre 'é povo escravo' às vésperas de julgamento no STF",
+  "linha_fina": "Deputado eleito ao Senado criticou ministros do Supremo e afirmou que vai trabalhar pelo impeachment de dois deles após receber medalha na Assembleia gaúcha.",
+  "corpo": [
+   "Às vésperas de um julgamento no Supremo Tribunal Federal (STF) que pode torná-lo réu, o deputado federal e senador eleito Marcel Van Hattem (Novo-RS) afirmou que a população precisa de um parlamento livre para expressar suas opiniões. Ao discursar, ele também criticou a postura de ministros da Corte.",
+   "A declaração foi feita após o parlamentar receber a Medalha do Mérito Farroupilha na Assembleia Legislativa do Rio Grande do Sul. Na ocasião, Van Hattem propôs uma atualização da frase exposta na fachada da casa legislativa gaúcha, afirmando que 'povo sem parlamento livre e independente é povo escravo'. Ele associou a mudança aos desafios atuais e lembrou que a Constituição foi emendada com o termo 'quaisquer' para ampliar a extensão da imunidade parlamentar.",
+   "Ao comentar a atuação do STF, o deputado disse que os ministros decidirão o tema em afronta ao que prevê a Constituição. Ele também afirmou que dois ministros, além de não honrarem a toga, deveriam ter se declarado suspeitos no caso. Van Hattem anunciou que vai trabalhar pelo impeachment dos dois magistrados quando tomar posse no Senado."
+  ],
+  "tags": [
+   "Marcel Van Hattem",
+   "STF",
+   "imunidade parlamentar",
+   "impeachment"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Às vésperas de julgamento no STF, Van Hatten diz que povo sem parlamento livre 'é povo escravo'",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/as-vesperas-de-julgamento-no-stf-van-hatten-diz-que-povo-sem-parlamento-livre-e-povo-escravo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Y0MdHLowVhQ7hfF8kYU46OeB2TU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_supremo_tribunal_federal250620213574.jpg?itok=pYUuoiCA",
+   "credito": "© Fabio Rodrigues Pozzebom/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T16:44:05+00:00"
+ },
+ {
   "id": "becbc2e52a",
   "slug": "mercado-eleva-previsao-da-inflacao-para-5-2-em-2026-e-ve-selic-em-13-a-becbc2",
   "editoria": "economia",
@@ -20600,424 +21017,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-12T13:43:28+00:00"
- },
- {
-  "id": "31ce69f4c4",
-  "slug": "artistas-negros-de-diferentes-geracoes-se-reunem-para-falar-de-funk-e-31ce69",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Artistas negros de diferentes gerações se reúnem para falar de funk e dança afro no ES",
-  "linha_fina": "Encontro promovido pela HZ colocou veteranos e novos nomes do funk e da dança afro capixaba frente a frente para trocar experiências.",
-  "corpo": [
-   "A HZ promoveu um encontro entre artistas de duas gerações do funk e da dança afro capixaba, reunindo nomes veteranos e novos para trocar experiências sobre o início de carreira, os desafios enfrentados e o futuro da cena cultural no Espírito Santo. A proposta foi discutir o que mudou e o que ainda precisa mudar no caminho de quem abre espaço na arte, com a valorização da cultura afro-brasileira e o combate ao racismo tratados como pautas permanentes, e não apenas no Dia Nacional da Consciência Negra, celebrado em 20 de novembro.",
-   "No funk, participaram Jefeson Batista da Silva, conhecido como Jefinho Faraó, de 50 anos, natural de Vitória e com 30 anos de carreira, e Mateus Oliveira Augusto, o MC Guru de Santuba, de 29 anos, também nascido em Vitória e com nove anos de trajetória. Jefinho começou como integrante da dupla Jefferson e Flavinho e depois seguiu carreira solo. Ele relembrou a primeira vez em que subiu ao palco de um baile, na Quadra do Novo Império, em Caratoíra, e afirmou que a carreira nunca foi fácil. Já MC Guru contou que sua estreia aconteceu em um palco improvisado de madeirite, durante uma quadrilha organizada por sua prima, e que suas primeiras músicas foram gravadas com amigos, usando um notebook comprado com o dinheiro da venda de guarda-chuvas.",
-   "Na dança afro, a conversa reuniu Sarita Faustino, de 55 anos, natural de Santa Cruz, e Terezinha Moreira dos Santos, professora de educação física de 41 anos, nascida em Vitória. As duas chegaram à dança pela mesma referência, a mestra Ariane Celestino. Sarita relatou ter enfrentado o racismo no ambiente escolar e encontrou na dança uma forma de expressão. Integrou o grupo NegraÔ nos anos 1990 e se formou no curso técnico de dança afro em 2017, junto com a amiga Lúcia Cristina, já falecida. Terezinha, que ingressou na rede municipal de ensino de Vitória em 2011, afirmou trabalhar para combater o racismo por meio do ensino e para desconstruir um currículo eurocêntrico. Ela também citou a especialização em dança realizada na Universidade Federal da Bahia.",
-   "Ao falar sobre o futuro, os artistas do funk defenderam o reconhecimento da trajetória da cena capixaba. Jefinho lembrou que os bailes funk deixaram de acontecer no Espírito Santo, algo que, segundo ele, unia as comunidades. MC Guru disse que pretende crescer ao lado de artistas da própria gravadora, tanto os que começaram com ele quanto os que vieram antes. Na dança afro, Sarita e Terezinha manifestaram expectativas positivas, com foco na memória e na formação de novas gerações."
-  ],
-  "tags": [
-   "funk capixaba",
-   "dança afro",
-   "cultura negra",
-   "Espírito Santo"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Na arte capixaba, ninguém abre caminho sozinho: encontro reúne artistas negros de diferentes gerações",
-    "url": "https://www.agazeta.com.br/hz/cultura/na-arte-capixaba-ninguem-abre-caminho-sozinho-encontro-reune-artistas-negros-de-diferentes-geracoes-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2023/11/22/122518/normal@2x.jpg",
-   "credito": "Jansen Lube / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T13:43:33+00:00"
- },
- {
-  "id": "b537682ecf",
-  "slug": "natal-solidario-acolhe-maes-e-familias-de-pessoas-com-deficiencia-em-c-b53768",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Natal Solidário acolhe mães e famílias de pessoas com deficiência em Cariacica",
-  "linha_fina": "Quarta edição do projeto Cuidando de Quem Cuida reúne cerca de 50 responsáveis e 45 crianças em encontro no bairro Rosa da Penha.",
-  "corpo": [
-   "Cerca de 50 mães e responsáveis por pessoas com deficiência participam neste sábado (12), a partir das 14h, da quarta edição do Natal Solidário do projeto Cuidando de Quem Cuida, no bairro Rosa da Penha, em Cariacica. O evento também deve receber aproximadamente 45 crianças.",
-   "A iniciativa é idealizada por Aline Sampaio e conta com apoio do Instituto Veredas. Seu objetivo é oferecer acolhimento e momentos de convivência a mulheres que dedicam boa parte da rotina ao cuidado de filhos e familiares com deficiência. Enquanto as mães participam de atividades voltadas a elas, as crianças têm um espaço de recreação, o que possibilita às responsáveis um período reservado ao próprio bem-estar.",
-   "Segundo a idealizadora, o projeto nasceu da convivência com crianças com deficiência e suas famílias. Ao acompanhar o cotidiano dessas mulheres, ela percebeu que suas necessidades costumavam ficar em segundo plano diante das demandas de tratamentos e terapias dos filhos. \"Quando convivemos com essas famílias, percebemos que existe uma mulher por trás de cada rotina de cuidados\", afirmou Aline.",
-   "Inicialmente realizado em encontros anuais, o Cuidando de Quem Cuida passou a promover reuniões mensais em 2026, o que, de acordo com a organização, fortaleceu os vínculos entre as participantes e a rede de apoio construída pela iniciativa. O Natal Solidário também conta com voluntários, empresas e instituições parceiras.",
-   "O encontro é restrito às famílias já acompanhadas pelo projeto e não está aberto a inscrições do público em geral. O local é a Rua Quinta do Sol, nº 140, no Rosa da Penha, próximo ao Colégio Inovação."
-  ],
-  "tags": [
-   "Cariacica",
-   "pessoas com deficiência",
-   "Natal Solidário",
-   "cuidadoras"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Natal Solidário acolhe famílias de pessoas com deficiência em Cariacica",
-    "url": "https://www.folhavitoria.com.br/solidariedade/natal-solidario-acolhe-familias-de-pessoas-com-deficiencia-em-cariacica/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/10/150887/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T13:43:37+00:00"
- },
- {
-  "id": "0dd651fa8a",
-  "slug": "jovem-com-sequelas-de-reacao-alergica-grave-apos-cheirar-pimenta-e-int-0dd651",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Jovem com sequelas de reação alérgica grave após cheirar pimenta é internada em Goiânia",
-  "linha_fina": "Thais Medeiros foi internada após apresentar quadro febril durante consulta, segundo informou sua mãe, Adriana Medeiros.",
-  "corpo": [
-   "A jovem Thais Medeiros foi internada em Goiânia depois de apresentar um quadro febril durante uma consulta médica. A informação foi divulgada por sua mãe, Adriana Medeiros, que acompanha a filha desde um episódio de reação alérgica grave provocado pelo contato com pimenta, ocorrido em 2023.",
-   "Segundo a família, a reação deixou sequelas graves na jovem, o que exige cuidados constantes. Adriana tem se dedicado à rotina de tratamento e acompanhamento da filha desde o incidente.",
-   "O material disponível não informa o diagnóstico que motivou a febre, nem o estado atual de saúde de Thais após a internação."
-  ],
-  "tags": [
-   "Thais Medeiros",
-   "reação alérgica",
-   "Goiânia",
-   "internação"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Jovem que teve reação alérgica grave após cheirar pimenta é internada em Goiânia",
-    "url": "https://g1.globo.com/go/goias/noticia/2026/12/12/jovem-que-teve-reacao-alergica-grave-apos-cheirar-pimenta-e-internada-em-goiania.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/h0UBNCabzZ9c7Zgyo0Q-ZSiTyis=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/02/27/_mg_6463.jpg?itok=eV00ywDv",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T13:43:40+00:00"
- },
- {
-  "id": "aa0a4e0856",
-  "slug": "deputado-cotado-para-o-turismo-destinou-emendas-a-area-onde-familia-er-aa0a4e",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Deputado cotado para o Turismo destinou emendas a área onde família erguerá resort",
-  "linha_fina": "Moses Rodrigues enviou R$ 1,6 milhão para obras no entorno da Fazenda Thanks, em Umirim (CE), onde parentes planejam complexo turístico.",
-  "corpo": [
-   "O deputado federal Moses Rodrigues (União Brasil-CE), apontado como o principal nome cotado para assumir o Ministério do Turismo no governo Lula, destinou R$ 1,6 milhão em emendas parlamentares a melhorias urbanas no entorno de um imóvel onde sua família pretende construir um grande empreendimento turístico em Umirim, no Ceará. O nome do parlamentar foi incluído na negociação do presidente Lula com o União Brasil e outros partidos do centrão para ampliar a base de apoio no Congresso. Caso se confirme, ele deve assumir a pasta no início de 2027.",
-   "Segundo a reportagem, duas emendas foram direcionadas à região da Fazenda Thanks: R$ 955 mil para pavimentar estradas de terra que dão acesso ao local e R$ 620 mil para a canalização da comunidade Carnaúbas, vizinha ao imóvel. No terreno funciona o campus de medicina veterinária da Uninta, rede universitária pertencente à Aiamis (Associação Igreja Adventista Missionária), em nome de Daniel Rodrigues, irmão do deputado. Na mesma fazenda, a família planeja erguer o que chama de \"maior complexo turístico do Ceará\", batizado de Resort Thanks Cidade Encantada e registrado em nome de Daniel, do pai Oscar Rodrigues, prefeito de Sobral, e de outros familiares. Há planos de uma cidade medieval cenográfica no sertão cearense, onde já foram construídos um castelo e uma escultura de cavaleiro templário.",
-   "Ao ser procurado, Moses Rodrigues afirmou, por meio da assessoria, que o repasse \"não é um benefício para o empreendimento, e sim para toda a população da cidade de Umirim\". Segundo a nota, o deputado destina recursos a Umirim e a cidades vizinhas porque a região é uma de suas principais bases de atuação parlamentar. A assessoria também sustentou que a pavimentação dá acesso a um campus universitário situado a 1,5 km do centro comercial da cidade, e que o deputado deixou os quadros da Aiamis há 12 anos. A assessoria não respondeu sobre a intenção da família de erguer um empreendimento turístico no local.",
-   "De acordo com os dados levantados, Moses é o parlamentar que mais envia recursos ao município, com mais de R$ 9 milhões desde 2021. Entre os objetivos citados está atrair turistas para Umirim, cidade distante cerca de 96 km de Fortaleza. Outras emendas incluem o financiamento da Festa de Emancipação de Umirim deste ano, da qual o deputado participou como convidado de honra ao lado do filho e do pai, e a requalificação do Balneário de Caxitoré, região de lagos próxima ao município."
-  ],
-  "tags": [
-   "Moses Rodrigues",
-   "Ministério do Turismo",
-   "emendas parlamentares",
-   "Umirim"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Emenda de cotado para Turismo no governo Lula beneficia área onde família prepara resort",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/emenda-de-cotado-para-turismo-no-governo-lula-beneficia-area-onde-familia-prepara-resort.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/dX9y4wOIMBHhX-Yu-z9LOtdt8yM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/124a1543-8.jpg?itok=xLg1j88-",
-   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T13:43:48+00:00"
- },
- {
-  "id": "f60945eed8",
-  "slug": "meta-lanca-edits-plus-versao-paga-do-app-de-edicao-de-videos-para-conc-f60945",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Meta lança Edits Plus, versão paga do app de edição de vídeos para concorrer com o CapCut",
-  "linha_fina": "Assinatura de US$ 4,99 por mês inclui 200 GB de armazenamento em nuvem e limites ampliados de recursos de inteligência artificial.",
-  "corpo": [
-   "A Meta anunciou o lançamento do Edits Plus, um plano de assinatura paga para o Edits, seu aplicativo de edição de vídeos curtos. O serviço custará US$ 4,99 por mês, o equivalente a cerca de R$ 30 na conversão direta, e está disponível para dispositivos Android e iOS. Segundo a empresa, o plano não chegou ao Brasil até o momento.",
-   "O principal diferencial do plano é o armazenamento de 200 GB em nuvem. De acordo com a Meta, a funcionalidade foi pensada para resolver a falta de espaço nos celulares de criadores de conteúdo. Com ela, é possível fazer backup de projetos, liberar memória interna e continuar a edição em diferentes aparelhos. Em comunicado ao site TechCrunch, o líder de gerenciamento de produto do Edits, Gaurav Savla, afirmou que a sincronização é opcional, permitindo ao usuário escolher o que enviar para a nuvem e o que remover do aparelho.",
-   "Os assinantes também terão limites de uso ampliados em funções que são restritas na versão gratuita. Entre elas estão as transições geradas automaticamente, a reestilização de vídeos e o assistente do Edits, que utiliza dados do Instagram para sugerir ideias de conteúdo.",
-   "A novidade acontece em meio à disputa com o CapCut, aplicativo de edição concorrente operado pela chinesa ByteDance. O Edits foi lançado pela Meta no ano passado e, com a versão paga, busca ganhar espaço entre criadores de conteúdo e abrir uma nova fonte de receita para a companhia. Recentemente, o aplicativo também passou a ser disponibilizado para Macs, após pedidos da comunidade."
-  ],
-  "tags": [
-   "Meta",
-   "Edits",
-   "CapCut",
-   "assinatura"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "Meta lança versão paga do Edits para concorrer com CapCut",
-    "url": "https://www.estadao.com.br/tecmundo/produto-e-review/meta-lanca-versao-paga-do-edits-para-concorrer-com-capcut/"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1623414036027-db90ec9aa802?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8dmlkZW8lMjBlZGl0aW5nJTIwYXBwJTIwc21hcnRwaG9uZXxlbnwxfDB8fHwxNzk3MDgzMTg0fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1623414036027-db90ec9aa802?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8dmlkZW8lMjBlZGl0aW5nJTIwYXBwJTIwc21hcnRwaG9uZXxlbnwxfDB8fHwxNzk3MDgzMTg0fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Onur Binay / Unsplash",
-   "autor": "Onur Binay",
-   "autor_url": "https://unsplash.com/@onurbinay?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "a person holding a cell phone with a picture of a woman on the screen",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-12T13:43:52+00:00"
- },
- {
-  "id": "84c5a3a716",
-  "slug": "wilson-moreira-sambista-ligado-a-portela-e-a-mocidade-completaria-90-a-84c5a3",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Wilson Moreira, sambista ligado à Portela e à Mocidade, completaria 90 anos",
-  "linha_fina": "Homenagens marcam a data em que o compositor, morto em 2018, faria 90 anos; cantora Marina Íris lança disco dedicado à obra dele.",
-  "corpo": [
-   "A cantora Marina Íris apresenta, no dia 12 de dezembro, o show de lançamento de \"Banzo Batucada\", álbum em que homenageia o sambista Wilson Moreira. Na mesma data, o compositor completaria 90 anos, e a data reúne outras homenagens ao artista, morto em 2018. O disco havia chegado às plataformas no período do segundo turno eleitoral, com pouca divulgação, e a cantora optou por aguardar a data simbólica para o show.",
-   "Nascido e criado em Realengo, na zona oeste do Rio de Janeiro, Moreira era descendente de jongueiros de Avelar, em Minas Gerais, que migraram para Paraíba do Sul. Trabalhou como agente penitenciário entre 1962 e 1997 e aproveitava a escala para cumprir compromissos artísticos. Sem tocar cordas, criava melodias cantarolando e as guardava de memória.",
-   "Moreira fundou a Unidos de Água Branca, que se uniu a outras agremiações para dar origem à Mocidade Independente de Padre Miguel, e foi coautor de dois sambas-enredo da escola, \"Brasil no Campo Cultural\" (1962) e \"As Minas Gerais\" (1963). Nos anos 1970, a convite de Natal da Portela, passou a integrar a escola e formou o grupo \"Partido em 5\". Em 1974 conheceu Nei Lopes, com quem compôs sambas gravados por Clara Nunes, Zezé Motta e Alcione, além de dois sambas-enredo para a Quilombo.",
-   "A carreira solo teve discos financiados pelo produtor japonês Katsunori Tanaka, que produziu os primeiros álbuns do compositor em 1986 e 1989. Após um AVC em 1997, os lançamentos ficaram mais espaçados, e Paulão Sete Cordas produziu os discos \"Entidades\", de 2002, e \"Tá com Medo, Tabaréu?\", de 2018. Segundo Camilo Árabe, há cerca de 80 músicas inéditas no acervo de Moreira, e Germano Fehr e Camilo Árabe finalizam há 15 anos um filme sobre o artista. Além do show de Marina Íris no Centro do Rio, há programação em São Paulo, com o Dia Nacional Wilson Moreira promovido pelo Dois-Dois."
-  ],
-  "tags": [
-   "Wilson Moreira",
-   "samba",
-   "Portela",
-   "Mocidade Independente"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Quem foi Wilson Moreira, que colaborou com a Portela e a Mocidade Independente",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/quem-foi-wilson-moreira-que-colaborou-com-a-portela-e-a-mocidade-independente.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/i4RzZktgPr4QTdn7Ssjs0HvUAjY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/wilson_moreira_tv_brasil-1.jpg?itok=XjPxP8TD",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T13:43:58+00:00"
- },
- {
-  "id": "e4a3bdc158",
-  "slug": "marica-rj-recebe-pedra-fundamental-da-primeira-fabrica-de-tratores-vol-e4a3bd",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Maricá (RJ) recebe pedra fundamental da primeira fábrica de tratores voltada à agricultura familiar",
-  "linha_fina": "Unidade, resultado de parceria entre MST, prefeitura, empresa OZ e grupo chinês, deve produzir 3 mil máquinas por ano a partir de 2028.",
-  "corpo": [
-   "O município de Maricá, no Rio de Janeiro, recebeu no início do mês a pedra fundamental da primeira fábrica de tratores dedicada à agricultura familiar no Brasil. A unidade foi concebida para produzir máquinas ajustadas às pequenas propriedades rurais.",
-   "Além dos tratores, o projeto prevê o desenvolvimento de colheitadeiras de grãos adaptadas às cooperativas, voltadas ao cultivo de arroz, feijão, trigo, centeio e milho. Segundo o dirigente da frente de mecanização do Movimento dos Trabalhadores Sem Terra (MST), Francisco Elias de Araújo, os equipamentos atenderão às demandas da agricultura familiar em todo o país, tanto na produção de grãos e hortaliças quanto na cadeia do leite e da pecuária. Ele afirmou que o movimento aguarda a fábrica com grande expectativa.",
-   "De acordo com Araújo, a planta fabricará tratores compactos de 25 e 50 cavalos de potência, destinados às diversas atividades desenvolvidas pela agricultura familiar.",
-   "A iniciativa é fruto de uma articulação entre o MST, a Prefeitura de Maricá, a empresa OZ, a Associação Internacional para a Cooperação Popular (Baobá) e o conglomerado estatal chinês Sinomach, por meio de suas subsidiárias Grupo YTO e Sinomach Digital Technology.",
-   "Ainda segundo a prefeitura, a unidade terá capacidade projetada para produzir 3 mil máquinas por ano a partir de 2028 e deverá gerar mais de 300 empregos diretos.",
-   "Em nota, a empresa OZ disse que a escolha de Maricá se deve ao alinhamento entre os objetivos do grupo e as políticas públicas locais de fomento ao campo. A companhia afirmou que o fortalecimento da agricultura familiar integra sua estratégia socioambiental e destacou a existência, no município, de estruturas dedicadas a esse fim, como a Companhia Maricá de Alimentos."
-  ],
-  "tags": [
-   "agricultura familiar",
-   "Maricá",
-   "tratores",
-   "MST"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/gFo8xTd15TwvBFYuTLAHK83i4p8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1089297-vcapto_abr_2408172796_1.jpg?itok=LZXccC7e",
-   "credito": "© Valter Campanato/ Arquivo Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-12T12:43:09+00:00"
- },
- {
-  "id": "7028ea75c3",
-  "slug": "palmeiras-enfrenta-mamelodi-sundowns-neste-sabado-por-vaga-na-final-do-7028ea",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Palmeiras enfrenta Mamelodi Sundowns neste sábado por vaga na final do Mundial de Clubes",
-  "linha_fina": "Jogo acontece às 14h, no Catar, e o vencedor enfrenta o Paris Saint-Germain na decisão.",
-  "corpo": [
-   "O Palmeiras enfrenta o Mamelodi Sundowns, da África do Sul, neste sábado (12), às 14h de Brasília, no estádio Jassim bin Hamad, em Al-Rayyan, no Catar. O vencedor garante vaga na final da Copa Intercontinental, contra o Paris Saint-Germain, que já está classificado.",
-   "Depois de eliminar o Toluca, do México, na fase anterior, a equipe brasileira concentrou sua preparação na recuperação física dos jogadores. O técnico Abel Ferreira deve manter a formação que venceu os últimos três duelos decisivos da temporada, diante de Estudiantes, Grêmio e Toluca. O único desfalque entre os titulares é o lateral-esquerdo Joaquín Piquerez, que segue lesionado, e em seu lugar permanece Arthur.",
-   "Segundo a organização, a participação no torneio garante ao Palmeiras uma premiação de pelo menos US$ 4 milhões, cerca de R$ 23 milhões na cotação informada. O campeão recebe mais US$ 1 milhão. Assim como na fase anterior, o vencedor da partida levantará um troféu, etapa batizada pela Fifa de Challenger Cup.",
-   "Em caso de empate no tempo regulamentar, haverá prorrogação de 30 minutos. Se a igualdade persistir, a definição ficará com a disputa de pênaltis. A arbitragem será do jordaniano Adham Mohammad Tumah Makhadmeh. A partida será transmitida pela Globo, SporTV, GeTV e CazéTV."
-  ],
-  "tags": [
-   "Palmeiras",
-   "Mamelodi Sundowns",
-   "Mundial de Clubes",
-   "Abel Ferreira"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Palmeiras x Mamelodi Sundowns: escalação, horário e onde assistir ao vivo",
-    "url": "https://www.folhavitoria.com.br/esportes/palmeiras-x-mamelodi-sundowns-escalacao-horario-e-onde-assistir-ao-vivo/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/0CBYjqLSsVBh_xWc_CXQmLU00po=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/27/54419577202_4f60e168bc_o.jpg?itok=oi9W-rJb",
-   "credito": "© Vitor_Silva / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T12:43:12+00:00"
- },
- {
-  "id": "ad39943ed0",
-  "slug": "pf-lanca-novo-formulario-de-passaporte-integrado-ao-gov-br-a-partir-de-ad3994",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "PF lança novo formulário de passaporte integrado ao gov.br a partir de segunda",
-  "linha_fina": "Mudança simplifica o preenchimento do pedido, mas a etapa presencial em unidade da Polícia Federal continua obrigatória.",
-  "corpo": [
-   "A Polícia Federal passará a oferecer, a partir desta segunda-feira (14), um novo formulário para solicitação de passaporte integrado à plataforma gov.br. A ferramenta, disponível no portal do órgão, foi desenvolvida para simplificar o preenchimento do pedido.",
-   "De acordo com a instituição, o formulário utilizará dados já cadastrados pelo cidadão no gov.br, o que reduz a necessidade de digitação e, segundo o órgão, diminui a incidência de erros no envio das informações. A PF também afirma que a navegação foi tornada mais acessível e que a página é compatível com os principais navegadores.",
-   "Para utilizar o novo sistema, o solicitante deverá ter uma conta gov.br de nível bronze ou superior. A exigência vale também para crianças e adolescentes, que precisarão de cadastro próprio na plataforma para iniciar o pedido.",
-   "A mudança alcança apenas a fase de preenchimento. Concluído o formulário, o cidadão ainda terá de comparecer pessoalmente a uma unidade da Polícia Federal para a conferência dos documentos, a captura da fotografia facial e a coleta das impressões digitais. As orientações sobre o novo procedimento foram divulgadas pela própria corporação em publicação oficial."
-  ],
-  "tags": [
-   "passaporte",
-   "Polícia Federal",
-   "gov.br",
-   "documentos"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Polícia Federal altera sistema para tirar passaporte mais rápido; veja o que muda",
-    "url": "https://www.folhavitoria.com.br/cotidiano/policia-federal-altera-sistema-para-tirar-passaporte-mais-rapido-veja-o-que-muda/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/6M_a2SII7I4hGeYV28XCpOagCKg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/f33ce904-0caa-41a0-a6ae-e78f9be0e74e.jpeg?itok=m3d9MCuX",
-   "credito": "© Polícia Federal/ Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T12:43:15+00:00"
- },
- {
-  "id": "0def741aef",
-  "slug": "senado-aprova-projeto-que-equipara-misoginia-ao-racismo-debate-divide-0def74",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Senado aprova projeto que equipara misoginia ao racismo; debate divide opiniões",
-  "linha_fina": "Texto aprovado por 67 votos a zero prevê pena de dois a cinco anos e recebeu críticas sobre possível restrição à crítica a figuras públicas.",
-  "corpo": [
-   "A primeira-dama Janja da Silva afirmou que a fama de gastadeira que a acompanha em viagens oficiais é \"misoginia pura\" e defendeu o PL 896/2023, que equipara a misoginia ao racismo com pena de dois a cinco anos de prisão.",
-   "O projeto foi aprovado no Senado por 67 votos a zero e tramita em regime de urgência na Câmara dos Deputados. Ele define misoginia como conduta que exteriorize ódio ou aversão às mulheres. Durante a votação, o plenário rejeitou uma emenda que excluía da punição manifestações jornalísticas, acadêmicas, artísticas e religiosas sem intenção discriminatória.",
-   "Críticos argumentam que a definição é ampla e que a simples abertura de investigação pode inibir quem se manifesta. Como precedente, é citada a condenação do ex-ministro Ciro Gomes, em maio, por violência política de gênero, após ofensas dirigidas a uma adversária.",
-   "Em defesa da proposta, o argumento é o de que a legislação deve proteger mulheres contra a violência, a exemplo da Lei Maria da Penha. Dados citados no debate apontam 1.492 feminicídios registrados no Brasil em 2024, maior número da série histórica. Quem defende o projeto distingue agressão de fiscalização de gastos públicos.",
-   "O debate também se insere em discussões mais amplas sobre liberdade de expressão, incluindo decisões do Supremo Tribunal Federal sobre redes sociais e o Marco Civil da Internet, além do inquérito sobre fake news, que segue em andamento."
-  ],
-  "tags": [
-   "misoginia",
-   "PL 896/2023",
-   "liberdade de expressão",
-   "Janja da Silva"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Criticar não é misoginia",
-    "url": "https://www.folhavitoria.com.br/politica/criticar-nao-e-misoginia/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/D3xMcnRv35Upk02ztOUTcHvDRdk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_10052019_9651.jpg?itok=89_USuKd",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T12:43:19+00:00"
- },
- {
-  "id": "d2430b7779",
-  "slug": "creatina-no-verao-suplemento-nao-causa-desidratacao-mas-hidratacao-exi-d2430b",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Creatina no verão: suplemento não causa desidratação, mas hidratação exige atenção",
-  "linha_fina": "Especialistas afirmam que, nas doses recomendadas, a creatina não prejudica a hidratação nem os rins de adultos saudáveis, mas o calor pede cuidados redobrados.",
-  "corpo": [
-   "A creatina está entre os suplementos mais usados por quem pratica musculação e exercícios de força e potência. Com a chegada do verão, cresce a dúvida sobre se o produto exige mudanças na dose ou na ingestão de água nos dias mais quentes.",
-   "Segundo o material analisado, a creatina é produzida naturalmente pelo organismo e também obtida pela alimentação, sobretudo por meio de carnes e peixes. Sua função principal está ligada à energia rápida para as células musculares, o que explica o uso como apoio em treinos de alta intensidade.",
-   "Uma das preocupações mais frequentes é a de que o suplemento provoque desidratação. A explicação apresentada é que a creatina favorece o acúmulo de água dentro das células musculares, sobretudo nas primeiras fases de uso, mas isso não significa perda de água pelo corpo. A literatura científica citada não sustenta que o produto, usado adequadamente, prejudique a hidratação ou a regulação da temperatura durante o exercício.",
-   "Mesmo assim, a suplementação não dispensa cuidados com líquidos. A necessidade de água depende da temperatura ambiente, da duração e intensidade do treino, da transpiração, da alimentação e de características individuais. Por isso, não há recomendação universal para aumentar a dose ou fixar uma quantidade extra de água apenas por causa da creatina. A creatina também não substitui a água nem deve ser usada para prevenir desidratação.",
-   "Quanto aos rins, a creatina é considerada segura para adultos saudáveis quando usada nas doses recomendadas, mas pessoas com doença renal, alterações prévias nos exames de função renal ou que usam medicamentos com potencial impacto renal devem consultar um médico antes de iniciar o uso. O material também explica que o suplemento pode elevar a creatinina sanguínea, marcador da função renal, o que não indica necessariamente comprometimento dos rins e deve ser interpretado pelo profissional de saúde.",
-   "Na orientação apresentada, o verão não exige aumento de dose por conta própria. O foco deve estar na hidratação adequada, no planejamento dos treinos e na atenção a sinais como tontura, fraqueza, redução importante da urina ou mal-estar durante o exercício."
-  ],
-  "tags": [
-   "creatina",
-   "suplementação",
-   "hidratação",
-   "verão"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Creatina no calor: é preciso mudar a dose ou aumentar a ingestão de água?",
-    "url": "https://www.folhavitoria.com.br/saude/creatina-no-calor-e-preciso-mudar-a-dose-ou-aumentar-a-ingestao-de-agua/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/uLGm2BYRPx_y9SklrMZAYPhINEo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/calor_-_marcelo_camargo.jpg?itok=8hVwUUQV",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T12:43:22+00:00"
- },
- {
-  "id": "666f071f02",
-  "slug": "policia-liberta-motorista-feito-refem-apos-roubo-a-farmacia-na-barra-d-666f07",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Polícia liberta motorista feito refém após roubo a farmácia na Barra da Tijuca",
-  "linha_fina": "Quatro pessoas foram presas, entre elas um adolescente, suspeitas de integrar grupo ligado a roubos de medicamentos no Rio.",
-  "corpo": [
-   "Policiais civis libertaram, neste sábado (12), um motorista de aplicativo que era mantido refém por suspeitos de roubar uma farmácia na Barra da Tijuca, na Zona Sudoeste do Rio. Quatro pessoas foram detidas, entre elas um adolescente.",
-   "Segundo a Polícia Civil, o motorista foi rendido enquanto aguardava uma corrida em uma rua próxima à farmácia. Os criminosos entraram no carro, apontaram uma arma para a cabeça da vítima e o obrigaram a dirigir rumo à Zona Sul.",
-   "Agentes da 60ª DP (Campos Elíseos) e da 66ª DP (Piabetá), que voltavam de uma diligência, foram alertados por moradores sobre um Nissan March prata que seguia pela Avenida das Américas em direção ao Túnel do Joá. Os policiais seguiram o veículo e o interceptaram na Avenida Borges de Medeiros, na Lagoa. Ao ser abordado, o motorista desceu com as mãos levantadas e relatou que era mantido refém.",
-   "No carro estavam três mulheres trans e o adolescente. A polícia informou que uma delas tentou se desfazer de um revólver calibre 32, jogando a arma sob o veículo, e outra estava com uma faca. Os suspeitos admitiram aos policiais que os produtos encontrados no carro foram roubados de uma unidade da Drogaria Pacheco, na Avenida Armando Lombardi.",
-   "De acordo com a Polícia Civil, impressões digitais de dois dos envolvidos foram identificadas em cenas de outros roubos a farmácias. O adolescente teve digitais encontradas em uma unidade da Drogaria Pacheco em Vila Isabel, na Zona Norte, assaltada por três pessoas armadas com uma arma de fogo e uma faca. Uma das suspeitas teve digitais localizadas em uma unidade da Drogaria Raia no Itanhangá, na Zona Oeste, assaltada em junho deste ano. A investigação apura se o grupo participou de outros crimes do tipo na cidade. Os quatro envolvidos, as armas e os produtos recuperados foram levados à delegacia."
-  ],
-  "tags": [
-   "Gangue do Mounjaro",
-   "roubo a farmácia",
-   "Barra da Tijuca",
-   "Polícia Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Polícia liberta motorista de aplicativo feito refém por suspeitos da 'Gangue do Mounjaro' após roubo a farmácia no Rio",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/policia-liberta-motorista-de-aplicativo-feito-refem-apos-roubo-a-farmacia-no-rio.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2017/dsp_18_05_2.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T12:43:28+00:00"
  }
 ]
