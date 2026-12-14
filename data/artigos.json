@@ -1,5 +1,464 @@
 [
  {
+  "id": "03083c8e3e",
+  "slug": "experimento-com-uma-xicara-de-cha-deu-origem-a-metodos-estatisticos-us-03083c",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Experimento com uma xícara de chá deu origem a métodos estatísticos usados na ciência",
+  "linha_fina": "Teste feito por Ronald Fisher com a botânica Muriel Bristol, no início dos anos 1920, ajudou a sistematizar a estatística experimental",
+  "corpo": [
+   "O experimento que hoje é lembrado como ponto de partida da estatística moderna começou de forma informal, em uma tarde do início da década de 1920, no centro de pesquisa agrícola Rothamsted Research, no Reino Unido. O matemático e biólogo Ronald A. Fisher ofereceu uma xícara de chá à botânica Muriel Bristol, especializada em algas, que recusou a bebida por preferir o chá com o leite adicionado antes de ser servido. Fisher duvidou que a diferença fosse perceptível, e o químico William Roach, futuro marido de Bristol, propôs um teste para verificar a afirmação.",
+   "Para comprovar ou descartar a capacidade de Bristol, os pesquisadores prepararam oito xícaras, quatro com o leite servido primeiro e quatro com o chá servido primeiro, apresentadas em ordem aleatória. A tarefa era indicar quais quatro xícaras tinham sido preparadas de determinada forma. Há 70 maneiras possíveis de escolher quatro xícaras entre oito, de modo que um palpite totalmente aleatório acertaria o conjunto exato em apenas 1,4% das vezes. Segundo relatos citados sobre o episódio, Bristol identificou corretamente todas ou quase todas as xícaras.",
+   "O caso ilustra ideias que Fisher desenvolveu e sistematizou nos anos seguintes, reunidas em suas obras Statistical Methods for Research Workers, de 1925, e The Design of Experiments, de 1935. Entre elas estão a hipótese nula, que supõe inicialmente a ausência de efeito real, e o valor p, usado para avaliar se um resultado pode ser atribuído ao acaso. Fisher também defendeu o uso de amostras aleatórias, grupos de controle e a análise de variância, conhecida como ANOVA, métodos que passaram a orientar a pesquisa científica em diversas áreas."
+  ],
+  "tags": [
+   "Ronald Fisher",
+   "estatística",
+   "experimento",
+   "ciência de dados"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Por que uma xícara de chá mal servida transformou a estatística e abriu caminho para a ciência de dados",
+    "url": "https://www.agazeta.com.br/mundo/por-que-uma-xicara-de-cha-mal-servida-transformou-a-estatistica-e-abriu-caminho-para-a-ciencia-de-dados-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2024/11/11/133892/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:04+00:00"
+ },
+ {
+  "id": "a1d9c840f7",
+  "slug": "tati-machado-e-bruno-monteiro-falam-sobre-a-chegada-do-filho-rafael-ap-a1d9c8",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Tati Machado e Bruno Monteiro falam sobre a chegada do filho Rafael após a perda de Rael",
+  "linha_fina": "Em entrevista ao Fantástico, a apresentadora e o marido relataram os desafios da gestação, a internação do bebê e a homenagem ao primeiro filho.",
+  "corpo": [
+   "A apresentadora Tati Machado e o marido, Bruno Monteiro, comemoram o nascimento de Rafael, nascido em 17 de novembro. Em entrevista ao Fantástico, a apresentadora disse que o filho é tudo o que sempre sonhou e afirmou que os primeiros meses foram marcados por medo e insegurança.",
+   "Tati contou que a gravidez foi difícil desde o início, depois da perda do primeiro filho, Rael, na 33ª semana de gestação, em 2025. Segundo ela, no começo chegou a sentir receio de criar vínculo com o bebê. O casal, que até hoje não sabe o que provocou a morte de Rael, disse que passou a querer uma explicação ao engravidar novamente. Por precaução, a apresentadora usou anticoagulante de forma preventiva, sem que houvesse confirmação de que uma trombose tivesse causado a perda.",
+   "Durante a nova gestação, Tati recebeu o diagnóstico de diabetes gestacional, o que levantou a hipótese de que uma alteração silenciosa, não detectada nos exames de glicemia, pudesse ter relação com a primeira gravidez. Ela relatou ter passado mais de quatro meses sem consumir açúcar enquanto seguia trabalhando.",
+   "Rafael nasceu antes do esperado e precisou de assistência respiratória, sendo internado na UTI neonatal. Quatro dias após o parto, a apresentadora pôde ver o filho no quarto da maternidade. Aos poucos, o bebê deixou de usar o aparelho de respiração e passou a usar uma sonda pelo nariz, o que permitiu a amamentação. Tati disse que, na UTI, soube que havia cerca de 50 bebês internados e que a experiência a fez refletir sobre a própria trajetória.",
+   "Em casa, o casal divide as tarefas para ajudar Rafael a recuperar o peso perdido. Enquanto a mãe amamenta, o pai prepara o leite retirado anteriormente, que é oferecido ao bebê por meio de uma sonda, em uma técnica conhecida como translactação. O nome do caçula também carrega uma homenagem ao irmão mais velho: segundo Bruno, Rael está contido em Rafael. Na certidão de Rael, consta apenas a palavra \"natimorto\"."
+  ],
+  "tags": [
+   "Tati Machado",
+   "Bruno Monteiro",
+   "Rafael",
+   "Fantástico"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Tati Machado e marido falam sobre chegada de Rafael após perda do primeiro filho: 'O sonho acontecendo'",
+    "url": "https://g1.globo.com/fantastico/noticia/2026/12/13/tati-machado-e-marido-falam-sobre-chegada-de-rafael-apos-perda-do-primeiro-filho-o-sonho-acontecendo.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-14T00:43:10+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "f0c8ded09b",
+  "slug": "vakfbank-vence-eczacibasi-por-3-sets-a-0-e-conquista-o-mundial-de-club-f0c8de",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "VakıfBank vence Eczacibasi por 3 sets a 0 e conquista o Mundial de Clubes feminino",
+  "linha_fina": "Equipe turca soma a quinta taça da competição e retorna ao topo do pódio cinco anos após o último título.",
+  "corpo": [
+   "O VakıfBank, da Turquia, conquistou o título do Mundial de Clubes feminino de vôlei ao vencer o também turco Eczacibasi por 3 sets a 0, com parciais de 25/18, 25/22 e 25/19. A final foi disputada na noite deste domingo (13), no Ginásio Poliesportivo Wlamir Marques, em São Paulo.",
+   "Com a vitória, o VakıfBank chegou ao seu quinto troféu na competição, que já havia conquistado em 2011, 2013, 2017 e 2018. A equipe, comandada pelo técnico italiano Giovanni Guidetti, não perdeu nenhum set ao longo das cinco partidas disputadas no torneio.",
+   "A ponteira russa Marina Markova foi a principal pontuadora da decisão, com 20 pontos e 64% de aproveitamento no ataque, além de 50% no bloqueio. A oposta sérvia Tijana Boskovic somou 16 pontos. Pelo Eczacibasi, a italiana Ekaterina Antropova e a turca Yaprak Erkek foram as jogadoras que mais marcaram.",
+   "Antes da final, o Osasco venceu o Sesi-Bauru e conquistou a medalha de bronze da competição."
+  ],
+  "tags": [
+   "vôlei",
+   "Mundial de Clubes",
+   "VakıfBank",
+   "Eczacibasi"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "VakıfBank supera Eczacibasi e conquista a quinta taça no Mundial de Clubes feminino",
+    "url": "https://ge.globo.com/volei/noticia/2026/12/13/vakifbank-supera-eczacibasi-e-conquista-a-quinta-taca-no-mundial-de-clubes-feminino.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/IEIuPmR6Yg-WT4gykRRvBevLuso=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/14/osasco2.jpg?itok=cMzb51FR",
+   "credito": "© FIVB/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:14+00:00"
+ },
+ {
+  "id": "a7e8f3dacd",
+  "slug": "moraes-vota-para-condenar-ex-assessor-do-tse-a-11-anos-e-4-meses-de-pr-a7e8f3",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Moraes vota para condenar ex-assessor do TSE a 11 anos e 4 meses de prisão",
+  "linha_fina": "Relator no STF propõe pena por vazamento de mensagens e obstrução de investigações sobre a trama golpista; julgamento vai até 18 de dezembro.",
+  "corpo": [
+   "O ministro Alexandre de Moraes, relator no Supremo Tribunal Federal (STF), votou para condenar o ex-assessor Eduardo Tagliaferro a 11 anos e quatro meses de prisão, em regime inicial fechado. O voto foi apresentado no plenário virtual da Primeira Turma, em julgamento iniciado na sexta-feira (11). Os demais ministros têm até 18 de dezembro para votar.",
+   "Segundo a acusação da Procuradoria-Geral da República (PGR), Tagliaferro chefiava a Assessoria Especial de Enfrentamento à Desinformação do Tribunal Superior Eleitoral (TSE) quando Moraes presidia a Corte, durante as eleições de 2022. Ele responde pelo vazamento de mensagens de integrantes do gabinete do ministro ao longo daquele ano e pela obstrução das investigações sobre a trama golpista. Reportagem da Folha de S.Paulo citada na denúncia aponta que as conversas indicam o uso do TSE fora do rito para a produção de relatórios e a abertura de investigações contra bolsonaristas.",
+   "Ao votar, Moraes fixou as penas em 8 meses por violação de sigilo funcional, 1 ano e 4 meses por coação no curso do processo, 4 anos por embaraço à investigação de organização criminosa e 5 anos e 4 meses por abolição violenta do Estado democrático de Direito. Para o relator, a divulgação das mensagens foi usada para dar aparência de legitimidade a narrativas falsas contra as instituições, sobretudo o STF e o TSE, e para pressionar autoridades responsáveis por processos em andamento. Ele afirmou que não se tratava de crítica institucional ou de exercício da liberdade de expressão.",
+   "Tagliaferro está na Itália. Segundo o material, ao longo de 2025 ele participou de transmissões ao vivo com apoiadores do ex-presidente Jair Bolsonaro, prometeu novas revelações sobre Moraes e elaborou um dossiê para acusar o ministro no Parlamento europeu. Em outubro deste ano, a Corte de Apelação de Catanzaro negou o pedido brasileiro de extradição, acolhendo o argumento da defesa de que o julgamento no Brasil pode não assegurar direitos mínimos de defesa e de que há indícios de falta de imparcialidade, já que o processo está concentrado em um magistrado apontado como parte lesada. Cabia ainda recurso à Corte de Cassação italiana.",
+   "A defesa de Tagliaferro sustentou, na fase de recebimento da denúncia, que a acusação é inepta por não descrever a organização criminosa supostamente integrada pelo ex-assessor e por não narrar conduta que configure grave ameaça no crime de coação. O material não informa a posição da defesa sobre o voto do relator."
+  ],
+  "tags": [
+   "Eduardo Tagliaferro",
+   "Alexandre de Moraes",
+   "STF",
+   "trama golpista"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Moraes vota para condenar ex-assessor do TSE a 11 anos e 4 meses de prisão",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-vota-para-condenar-ex-assessor-do-tse-a-11-anos-e-4-meses-de-prisao.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/t3swfXJEWuFfDDq-HOe7zRjjq5M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/15/55530621830_84763f5195_o.jpg?itok=4yHsOhHd",
+   "credito": "© Alejandro Zambrana/STF / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:20+00:00"
+ },
+ {
+  "id": "4336cbf405",
+  "slug": "enfraquecido-em-casa-trump-recebe-lideres-do-g20-em-miami-em-busca-de-4336cb",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Enfraquecido em casa, Trump recebe líderes do G20 em Miami em busca de holofotes",
+  "linha_fina": "Cúpula reúne líderes de 35 países, mas há poucas perspectivas de grandes acordos, com tensões sobre comércio, China, IA e as guerras no Irã e na Ucrânia.",
+  "corpo": [
+   "O presidente dos Estados Unidos, Donald Trump, recebe nesta segunda e terça-feira (14 e 15 de dezembro) líderes mundiais em seu resort de golfe em Miami, na Flórida, para a cúpula do G20. O encontro reúne governos que representam 85% do PIB global e cerca de dois terços da população mundial. Segundo a reportagem, Trump chega ao evento após perder o controle do Congresso nas eleições de meio de mandato, o que, na avaliação de analistas citados, o levou a buscar uma exposição midiática positiva.",
+   "A pauta inclui o desenvolvimento da inteligência artificial e as crises que afetam as cadeias de abastecimento. As guerras no Irã e na Ucrânia, porém, seguem sem perspectiva de solução, o que dificulta declarações conjuntas. Lideranças de 35 países são esperadas, entre elas os presidentes chinês Xi Jinping, brasileiro Luiz Inácio Lula da Silva e argentino Javier Milei, além do chanceler alemão Friedrich Merz, do presidente francês Emmanuel Macron e da presidente da Comissão Europeia, Ursula von der Leyen. O russo Vladimir Putin participará por videoconferência, enquanto o sul-africano Cyril Ramaphosa foi excluído, algo sem precedentes na história do G20, e o príncipe herdeiro saudita, Mohamed bin Salman, cancelou a viagem.",
+   "A sede do encontro, o National Doral Miami, foi alvo de críticas por suposto favorecimento a negócios familiares do presidente, e várias delegações optaram por não se hospedar no local. Autoridades americanas afirmam que Trump deve assinar um acordo comercial com o Vietnã e que há boas chances de um tratado semelhante com a Índia. Não há expectativa de acordos com China, México e Canadá.",
+   "Trump planeja ainda um jantar com Xi Jinping na terça-feira, em Mar-a-Lago, em meio a tensões envolvendo tecnologia, controles de exportação e o acesso chinês a semicondutores avançados. A trégua comercial com Pequim deve expirar em 10 de janeiro, e o presidente americano afirmou esperar uma prorrogação, embora autoridades digam que as negociações seguem sem anúncio previsto durante a cúpula. Já as negociações para encerrar a guerra na Ucrânia não avançaram, segundo a reportagem."
+  ],
+  "tags": [
+   "G20",
+   "Donald Trump",
+   "Miami",
+   "cúpula"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jQ8RZv48uuqR80MuKtkwFpygsdg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/18/4.jpg?itok=5KYSzszn",
+   "credito": "© Tânia Rêgo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:25+00:00"
+ },
+ {
+  "id": "7e7e451e6b",
+  "slug": "49ers-vencem-rams-e-garantem-titulo-da-nfc-oeste-com-quatro-rodadas-de-7e7e45",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "49ers vencem Rams e garantem título da NFC Oeste com quatro rodadas de antecedência",
+  "linha_fina": "Com a 12ª vitória na temporada, San Francisco é o primeiro time classificado aos playoffs da NFL; Seattle também venceu, por 38 a 10.",
+  "corpo": [
+   "O San Francisco 49ers se tornou o primeiro time garantido nos playoffs da NFL e conquistou o título da divisão NFC Oeste ao vencer o Los Angeles Rams por 27 a 12, neste domingo (13), em Santa Clara, na Califórnia. A classificação foi confirmada com quatro rodadas de antecedência para o fim da temporada regular.",
+   "O time da casa abriu o placar com um field goal dos Rams, mas virou logo em seguida, com um passe de Brock Purdy para touchdown de George Kittle. Os donos da casa construíram vantagem de 24 a 6 com 17 pontos seguidos entre o segundo e o terceiro quartos. Purdy completou 20 passes para 217 jardas e dois touchdowns, e Christian McCaffrey somou 106 jardas entre corridas e recepções. A defesa aplicou quatro sacks e duas interceptações em Matthew Stafford. Os Rams pontuaram apenas com field goals, todos convertidos por Brandon McManus.",
+   "Com a 12ª vitória em 13 jogos, a equipe não pode mais ser alcançada por Rams e Seattle Seahawks na divisão, mesmo que perca as quatro partidas restantes. O próximo objetivo é garantir a primeira posição geral da NFC, que dá vaga direta à segunda rodada dos playoffs e mando de campo até o Super Bowl.",
+   "Na mesma rodada, o Seattle Seahawks, atual campeão, venceu o New York Giants por 38 a 10, no Lumen Field, em Seattle. Após um primeiro tempo equilibrado, os Seahawks anotaram três touchdowns consecutivos no segundo tempo, todos em recepções de Jaxon Smith-Njigba, que chegou a 1.548 jardas recebidas na temporada. Sam Darnold lançou cinco passes para touchdown, e a defesa forçou duas interceptações e três fumbles.",
+   "A derrota complica a situação dos Rams, favoritos na pré-temporada, que somam sua sexta derrota e ficaram uma vitória atrás dos Seahawks na disputa por vaga nos playoffs. Os Giants seguem líderes da NFC Leste, com sete vitórias, cinco derrotas e um empate, mas a vantagem sobre o Washington Commanders caiu para apenas uma vitória.",
+   "Outros resultados da Semana 14 incluem Detroit Lions 31 x 24 Tennessee Titans, Cincinnati Bengals 30 x 20 Kansas City Chiefs e Carolina Panthers 52 x 35 New Orleans Saints."
+  ],
+  "tags": [
+   "NFL",
+   "San Francisco 49ers",
+   "playoffs",
+   "NFC Oeste"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "49ers vencem Rams e garantem título da divisão com quatro rodadas de antecedência",
+    "url": "https://ge.globo.com/futebol-americano/nfl/noticia/2026/12/13/49ers-vencem-rams-e-garantem-titulo-da-divisao-com-quatro-rodadas-de-antecedencia.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1537882111161-c3379a777c8b?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8QW1lcmljYW4lMjBmb290YmFsbCUyMGdhbWV8ZW58MXwwfHx8MTc5NzIwOTE4NXww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1537882111161-c3379a777c8b?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8QW1lcmljYW4lMjBmb290YmFsbCUyMGdhbWV8ZW58MXwwfHx8MTc5NzIwOTE4NXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Muyuan Ma / Unsplash",
+   "autor": "Muyuan Ma",
+   "autor_url": "https://unsplash.com/@sammiamigo?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "closeup photo of football players",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-14T00:43:30+00:00"
+ },
+ {
+  "id": "361aa615d9",
+  "slug": "familia-fica-presa-em-carro-arrastado-por-enxurrada-na-br-163-em-ms-361aa6",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Família fica presa em carro arrastado por enxurrada na BR-163, em MS",
+  "linha_fina": "Quatro ocupantes passaram cerca de três horas dentro do veículo até serem resgatados com ajuda de um caminhoneiro, entre Caarapó e Juti.",
+  "corpo": [
+   "Uma família de Foz do Iguaçu, no Paraná, viveu momentos de tensão no último sábado (13), ao ser surpreendida por uma enxurrada na BR-163, no trecho entre Caarapó e Juti, em Mato Grosso do Sul. A força da água empurrou o veículo em que estavam e chegou a deixá-lo a poucos metros de um rio às margens da pista. Segundo relatos colhidos pela reportagem, a enxurrada teria sido provocada pelo rompimento de uma represa nas proximidades da rodovia.",
+   "Segundo o relato de Francisco Cardoso, um dos ocupantes, o grupo seguia de carro, um Onix branco, com o irmão, o pai e um colaborador da família. Ao perceberem que havia água sobre o asfalto, pararam o veículo, mas a correnteza logo ganhou força e atingiu o carro. A situação se agravou quando um caminhão colidiu na traseira do automóvel, empurrando-o para uma área de correnteza mais intensa. De acordo com Francisco, o motorista do caminhão não prestou socorro e deixou o local.",
+   "O carro ficou próximo da ribanceira até que um caminhoneiro que passava pela rodovia posicionou a própria carreta entre o veículo e o rio, servindo de barreira. Ainda conforme o relato, os ocupantes amarraram os cintos de segurança às ferragens da carreta para tentar manter o carro preso. Quando a água começou a invadir o veículo, o caminhoneiro lançou uma corda para ser presa à estrutura, mas, segundo Francisco, ela se rompeu. Com a diminuição da força da água em um trecho do percurso, outro veículo, do tipo prancha, foi acionado e retirou a família do local.",
+   "Francisco afirmou que o grupo permaneceu preso no carro das 7h às 10h. Todos passaram bem, mas o veículo ficou bastante danificado e precisou ser abandonado. Após o resgate, o pai ficou na rodovia com um dos filhos, enquanto Francisco e outro familiar seguiram até um posto de combustíveis em Juti. Segundo ele, o pai permaneceu na estrada até as 19h, sem se alimentar, até ser levado por um motorista de caminhonete a Caarapó, onde a família foi acolhida com ajuda de parentes em Naviraí.",
+   "No mesmo dia, a BR-163, em Juti, estava entre seis trechos de rodovias federais de Mato Grosso do Sul com interdição total, e outros seis trechos de rodovias estaduais também enfrentavam bloqueios."
+  ],
+  "tags": [
+   "BR-163",
+   "enxurrada",
+   "Mato Grosso do Sul",
+   "resgate"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Enxurrada arrasta carro e família \nfica presa em correnteza no meio da BR-163; veja vídeo",
+    "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/enxurrada-arrasta-carro-e-familia-fica-presa-em-correnteza-na-br-163-veja-video.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://esexpresso.com.br/midia/foto-99-mxgsp09r.jpg",
+   "credito": "Mathues Passos",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:35+00:00"
+ },
+ {
+  "id": "cd17c515a9",
+  "slug": "thamela-e-vic-ficam-com-a-prata-na-etapa-elite-de-itapema-do-circuito-cd17c5",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Thâmela e Vic ficam com a prata na etapa Elite de Itapema do Circuito Mundial de Vôlei de Praia",
+  "linha_fina": "Dupla brasileira perdeu a final para as holandesas Katja Nijeboer e Raïsa Schoon e somou cinco vitórias e uma derrota no torneio.",
+  "corpo": [
+   "As brasileiras Thâmela e Vic conquistaram a medalha de prata na etapa Elite de Itapema (SC) do Circuito Mundial de Vôlei de Praia. As finais foram disputadas neste domingo, na Meia Praia. No feminino, a dupla foi superada pelas holandesas Katja Nijeboer e Raïsa Schoon, que venceram por 2 sets a 0, com parciais de 21/17 e 23/21.",
+   "Antes da decisão, Thâmela e Vic chegaram à final invictas. Na partida decisiva, enfrentaram as atuais campeãs europeias. Na disputa pelo terceiro lugar, as alemãs Svenja Müller e Cinja Tillmann venceram as suíças Anouk e Zoé Vergé-Dépré por 2 a 0, com parciais de 22-20 e 21-14, e ficaram com o bronze.",
+   "No masculino, o ouro ficou com os russos Oleg Stoyanovskiy e Ilya Leshukov, que bateram os suecos Jacob Hölting Nilsson e Elmer Andersson por 2 sets a 0, com parciais de 21/12 e 21/19. A dupla russa voltou a disputar torneios internacionais após mais de cinco anos. O bronze foi para os israelenses Eylon Elazar e Kevin Cuzmiciov, que venceram os americanos Miles Partain e Jacob La Bouliere por 2 a 0, com parciais de 22-20 e 21-18.",
+   "A capixaba Thâmela e a sul-mato-grossense Vic acumularam cinco vitórias e uma derrota na etapa. O resultado foi a segunda medalha seguida da dupla em Itapema, já que elas haviam ficado com o bronze na edição de 2025, e o terceiro pódio de ambas em 2026. Com a prata, a dupla somou 1.020 pontos no Ranking Mundial, no qual ocupa a segunda colocação.",
+   "O evento abriu a temporada 2027 e marcou o início da corrida por pontos no Ranking Olímpico para Los Angeles 2028. Como o Brasil já garantiu uma vaga olímpica para 2026 com Thâmela e Vic pelo Campeonato Sul-Americano, as duas não participam das disputas pelo Ranking Olímpico."
+  ],
+  "tags": [
+   "vôlei de praia",
+   "Thâmela e Vic",
+   "Itapema",
+   "Circuito Mundial"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Thâmela e Vic ficam com a prata na etapa Elite do Circuito Mundial de Vôlei de Praia em Itapema",
+    "url": "https://ge.globo.com/sc/volei/noticia/2026/12/13/thamela-e-vic-ficam-com-a-prata-na-etapa-elite-do-circuito-mundial-de-volei-de-praia-em-itapema.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/74nvTpDV05XgqRiT2gHd2QTQn38=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51701358843_a551be9455_o.jpg?itok=1bSQM-7m",
+   "credito": "© Marcelo Cortes / Flamengo / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:40+00:00"
+ },
+ {
+  "id": "1875dfd44f",
+  "slug": "video-mostra-fio-eletrico-rompido-atingir-mulher-com-descarga-de-cerca-1875df",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Vídeo mostra fio elétrico rompido atingir mulher com descarga de cerca de 14 mil volts em São Paulo",
+  "linha_fina": "Letícia Caroline dos Santos, de 33 anos, sobreviveu após duas paradas cardiorrespiratórias e 30 dias de internação; Polícia Civil investiga possível negligência da Enel",
+  "corpo": [
+   "Um cabo da rede elétrica se rompeu e provocou uma descarga de cerca de 14 mil volts em uma mulher que caminhava pela calçada da Rua Teodoro Sampaio, na região de Pinheiros, em São Paulo, na manhã de 30 de outubro. O momento foi registrado por uma câmera de segurança, cujas imagens foram obtidas pelo Fantástico, da TV Globo.",
+   "A vítima é Letícia Caroline dos Santos, de 33 anos, analista de planejamento logístico, atingida na entrada do prédio onde trabalha. Ela sofreu queimaduras graves, teve duas paradas cardiorrespiratórias e ficou 30 dias internada, parte do tempo na UTI, onde foi intubada. Testemunhas acionaram os bombeiros, e uma enfermeira que trabalhava no prédio iniciou os primeiros socorros cerca de três minutos após o choque.",
+   "Segundo análise do engenheiro eletricista Edval Delbone, professor do Instituto Mauá de Tecnologia, a corrente passou por um ralo metálico, atravessou o corpo da vítima pelas pernas e, após ela cair sobre uma grade metálica, seguiu pelo braço e pelo coração. O sargento Ricardo Neves, do Corpo de Bombeiros, afirmou que uma descarga desse nível é incompatível com a vida, mas a vítima sobreviveu.",
+   "Técnicos da Enel, concessionária responsável pela distribuição de energia na região, estiveram no local no dia seguinte. Segundo uma conversa gravada, um deles disse que um dispositivo conhecido como \"cavalo-marinho\", usado para separar fios, poderia ter impedido o cabo de atingir o chão. Questionada sobre a ausência do equipamento, a empresa não respondeu. Em nota, afirmou que uma análise técnica identificou indícios de curtos-circuitos nas instalações elétricas particulares de um edifício comercial que podem ter danificado a rede. A Polícia Civil investiga se houve negligência.",
+   "No primeiro semestre deste ano, 139 pessoas morreram no Brasil em choques envolvendo a rede aérea de energia, segundo a Associação Brasileira de Conscientização para os Perigos da Eletricidade (Abracopel). Letícia recebeu alta no início de dezembro, mas ainda deve passar por nova cirurgia para tratar necrose em um dedo. Seu advogado afirma que o caso gerou danos materiais, morais, estéticos e existenciais."
+  ],
+  "tags": [
+   "Enel",
+   "rede elétrica",
+   "São Paulo",
+   "acidente elétrico"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Vídeo inédito flagra fio elétrico se romper e atingir mulher com descarga de quase 14 mil volts; ela sobreviveu",
+    "url": "https://g1.globo.com/fantastico/noticia/2026/12/13/video-fio-eletrico-mulher-descarga-14-mil-volts.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/8tnfjvWXYu_MazhdWrYqrqg17aI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/10/queda_arvores_01.jpg?itok=EtLdkd1Q",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:44+00:00"
+ },
+ {
+  "id": "c73374865d",
+  "slug": "princesa-do-solimoes-oficializa-volante-victor-leo-e-anuncia-lateral-s-c73374",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Princesa do Solimões oficializa volante Victor Léo e anuncia lateral Samuel para 2027",
+  "linha_fina": "Clube do Amazonas fechou as contratações para a temporada 2027, que terá estreia no Campeonato Amazonense contra o Manauara.",
+  "corpo": [
+   "O Princesa do Solimões oficializou a contratação do volante Victor Léo para a temporada 2027. O acerto já havia sido antecipado pelo ge. O clube também anunciou a chegada do lateral-esquerdo Samuel, de 22 anos.",
+   "Victor Léo, de 25 anos, chega ao clube após conquistar o título da Série A2 do Campeonato Carioca pelo Americano-RJ. Nesta temporada, ele disputou nove partidas pelo Princesa no Campeonato Amazonense, marcou dois gols e deu uma assistência. Eleito o melhor volante do Barezão de 2024, quando defendia o Parintins, ele vai para sua terceira temporada no Tubarão do Norte. Natural de Barra do Piraí, no Rio de Janeiro, o jogador foi revelado pelo Volta Redonda e também já atuou por Pérolas Negras, Rio Claro, União Barbarense e Aparecida.",
+   "Samuel Ferreira da Silva, de 22 anos, faz sua primeira experiência no futebol da região Norte. Revelado nas categorias de base do Capivariano, ele disputou o Campeonato Paulista Sub-20. Em 2026, atuou por Comercial, Santacruzense e Nova Lavras, sendo a última equipe a que defendeu.",
+   "O Princesa do Solimões estreia no Campeonato Amazonense de 2027 no dia 10 de janeiro, às 18h (horário de Manaus), contra o Manauara, na Arena da Amazônia, pela primeira rodada da competição."
+  ],
+  "tags": [
+   "Princesa do Solimões",
+   "Victor Léo",
+   "Samuel",
+   "Campeonato Amazonense"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Princesa do Solimões oficializa Victor Léo e anuncia lateral Samuel para temporada 2027",
+    "url": "https://ge.globo.com/am/futebol/times/princesa-do-solimoes/noticia/2026/12/13/princesa-do-solimoes-oficializa-victor-leo-e-anuncia-lateral-samuel-para-temporada-2027.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/QELLWoLSW7H_x0SAcu_sg6L6jxE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/14/novorizontino_conquista_a_serie_b_e_sobe_junto_com_o_juventude.jpg?itok=dwW1PYSC",
+   "credito": "© Juan Rodrigues/Novorizontino / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:48+00:00"
+ },
+ {
+  "id": "cc6fa2c3c2",
+  "slug": "dez-pescadores-sobrevivem-a-naufragio-no-rs-apos-36-horas-a-deriva-15-cc6fa2",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Dez pescadores sobrevivem a naufrágio no RS após 36 horas à deriva; 15 seguem desaparecidos",
+  "linha_fina": "Tripulantes do barco Alalunga V se agarraram a uma jangada improvisada até serem resgatados por outra embarcação; buscas por mar e ar continuam.",
+  "corpo": [
+   "Dez tripulantes do barco pesqueiro Alalunga V foram resgatados com vida após passarem 36 horas à deriva no mar, em alto-mar, a cerca de 74 quilômetros da costa do Rio Grande do Sul. Outros 15 pescadores continuam desaparecidos. A embarcação, que havia saído de Itajaí (SC) em 12 de novembro para a pesca do atum e voltava para casa, virou na quarta-feira (9), após ser atingida por ondas fortes, segundo relatos dos sobreviventes.",
+   "De acordo com os sobreviventes, a água tomou conta da embarcação em menos de um minuto, e não houve tempo de pegar os coletes salva-vidas. Sem equipamentos de segurança, parte da tripulação se agarrou a objetos que flutuavam e, com pedaços de madeira e galões, improvisou uma jangada. O grupo permaneceu nessa estrutura até ser avistado pela tripulação do barco Eduarda II, que já participava das buscas. Segundo o comandante desta embarcação, Gernane Brandão, o resgate exigiu cuidado e força, pois muitos sobreviventes estavam debilitados. Os resgatados foram levados a hospitais de Tramandaí (RS).",
+   "O mestre do Alalunga V, Ednilson Paulo da Silva, de 53 anos, sobreviveu ao naufrágio, mas sofreu um segundo infarto já em terra e morreu. Um dos sobreviventes, Luiz Gustavo, já recebeu alta e voltou para casa, em Santa Catarina, mas segue se recuperando de lesões físicas e emocionais.",
+   "As buscas pelos desaparecidos são conduzidas desde quinta-feira (10) pela Marinha e pela Força Aérea Brasileira, com 70 militares mobilizados em uma área de cerca de 6 mil quilômetros quadrados. A localização foi estimada a partir do último sinal transmitido pela embarcação, considerando ventos e correntes marítimas. Segundo o capitão de mar e guerra Ricardo Simonaio Morata, as equipes operam de dia e de noite, mesmo com condições meteorológicas desfavoráveis. Um navio de resgate encontrou destroços que podem pertencer à embarcação; eles estão sendo fotografados e filmados, e a causa do naufrágio ainda não foi determinada.",
+   "Em Navegantes (SC), familiares dos desaparecidos aguardam informações oficiais. A esposa de um dos pescadores desaparecidos, Ana Paula, afirmou que tem recebido rumores de morte por mensagens em grupos, sem qualquer contato direto das autoridades para esclarecer a situação."
+  ],
+  "tags": [
+   "Alalunga V",
+   "naufrágio",
+   "Rio Grande do Sul",
+   "pescadores"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Sem coletes e à deriva por 36 horas em jangada improvisada: como pescadores sobreviveram a naufrágio no RS; 15 seguem desaparecidos",
+    "url": "https://g1.globo.com/fantastico/noticia/2026/12/13/jangada-improvisada-pescadores-sobreviveram-naufragio.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ijLzn4r0AX0-E6FMNet21TWHtfc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/indice_29.jpg?itok=2OrJVecn",
+   "credito": "© Divulgação/Sedec-RJ / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:53+00:00"
+ },
+ {
+  "id": "fcf1059938",
+  "slug": "cafe-com-leite-quinari-montenegro-e-rio-branco-avancam-as-semifinais-d-fcf105",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Café com Leite, Quinari, Montenegro e Rio Branco avançam às semifinais do Sub-20 de futsal",
+  "linha_fina": "Quatro equipes garantiram vaga na próxima fase do Acreano de Futsal Sub-20; os cruzamentos estão definidos, mas a Fafs ainda não divulgou datas e locais.",
+  "corpo": [
+   "As equipes do Café com Leite, Rio Branco, Montenegro e Quinari estão entre os semifinalistas do Campeonato Acreano de Futsal Sub-20, após vencerem seus confrontos das quartas de final disputados neste sábado (12). As partidas foram realizadas em Porto Acre e Rio Branco e somaram 35 gols.",
+   "O maior placar da rodada foi registrado no Ginásio do Universitário, em Rio Branco, onde o Quinari venceu o Campo Grande por 13 a 2. Os demais resultados foram: Café com Leite 3 x 2 Fluminense da Bahia, em Porto Acre; Rio Branco 6 x 2 Brasiléia, na quadra da Escola Diogo Feijó, em Rio Branco; e Montenegro 5 x 2 Villa, também no Ginásio do Universitário.",
+   "Com o fim das quartas, os cruzamentos da próxima fase estão definidos: Café com Leite x Rio Branco e Montenegro x Quinari. Os vencedores disputarão a final do campeonato estadual da categoria.",
+   "A Federação Acreana de Futebol de Salão (Fafs), organizadora da competição, ainda não divulgou datas, horários e locais das semifinais, informações que devem ser confirmadas posteriormente pela entidade."
+  ],
+  "tags": [
+   "futsal",
+   "Sub-20",
+   "Acreano",
+   "semifinais"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Acreano de Futsal Sub-20 tem semifinalistas definidos após quartas de final com 35 gols",
+    "url": "https://ge.globo.com/ac/noticia/2026/12/13/acreano-de-futsal-sub-20-tem-semifinalistas-definidos-apos-quartas-de-final-com-35-gols.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/4UbtDz8IpmpQDLZhpHHe4jWGwMM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/arena_acreana_0.jpg?itok=rPWO6Al3",
+   "credito": "© Agência de Notícias do Acre / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:43:57+00:00"
+ },
+ {
+  "id": "11e29380a9",
+  "slug": "naufragio-no-rs-o-que-se-sabe-sobre-os-15-pescadores-desaparecidos-11e293",
+  "editoria": "brasil",
+  "modo": "original",
+  "titulo": "Naufrágio no RS: o que se sabe sobre os 15 pescadores desaparecidos",
+  "linha_fina": "Barco Alalunga V virou a cerca de 75 km da costa; dez tripulantes foram resgatados e Marinha e FAB mantêm buscas em área de 6 mil km².",
+  "corpo": [
+   "O pesqueiro Alalunga V afundou na quarta-feira (9) no litoral norte do Rio Grande do Sul, perto de Tramandaí. A embarcação havia saído do Porto de Itajaí (SC) em 12 de novembro, com 25 pessoas, para uma pescaria de atum, e já voltava para casa. A Marinha informa que o contato com o barco foi perdido às 6h54 daquele dia, quando se formava um ciclone extratropical na região, com temporais e ondas altas.",
+   "Segundo os sobreviventes, ondas fortes viraram o barco e a água tomou conta de tudo em menos de um minuto. Não houve tempo de pegar os coletes salva-vidas. Um pescador contou que o bote de emergência estava preso à embarcação por um cabo de aço. O naufrágio ocorreu a cerca de 74 a 75 quilômetros da costa gaúcha.",
+   "Dez tripulantes sobreviveram. Eles se agarraram a uma estrutura improvisada com materiais que boiavam, como madeira e cilindros de gás, e ficaram à deriva até serem avistados pelo pesqueiro Eduarda II, que já participava das buscas. Há versões diferentes sobre o tempo na água: um relato fala em 36 horas, outro em mais de 30. A Marinha situa o resgate por volta das 16h30 de quinta-feira (10). Alielson Soares, que montou a jangada, disse ter avisado os colegas de que vinha um barco.",
+   "O mestre da embarcação, Ednilson Paulo da Silva, de 53 anos, estava entre os resgatados e morreu no sábado (12), já em terra, após complicações de saúde. Um relato aponta que ele sofreu um segundo infarto. Dos demais sobreviventes, cinco tiveram alta na sexta-feira (11) e voltaram a Santa Catarina, e quatro continuavam internados, sob acompanhamento médico.",
+   "As buscas pelos 15 desaparecidos seguem neste domingo (13), coordenadas pela Marinha com apoio da Força Aérea Brasileira. A operação cobre cerca de 6 mil km² e concentra esforços na região onde os sobreviventes foram achados. Participam cerca de 70 militares, o rebocador de alto-mar Tritão, um helicóptero UH-15, aviões de patrulha marítima P-95 Bandeirante e SC-105 Amazonas, além de aeronaves da Base Aérea de Canoas. Um helicóptero H-60 Black Hawk fica de prontidão para eventuais resgates.",
+   "As aeronaves seguem protocolos internacionais de busca e salvamento: permanecem na área até o limite de autonomia, voltam para abastecer, trocam tripulações e retomam a operação em seguida. Na sexta-feira, equipes aéreas viram pequenos objetos que podem ser destroços do barco. Pelo tamanho, eles não foram recolhidos, mas estão sendo fotografados para ajudar a investigação.",
+   "Ainda está em aberto o que causou exatamente o naufrágio e por que o bote e os coletes não puderam ser usados, pontos que hoje se apoiam nos relatos dos sobreviventes. Entre as informações disponíveis, não constam a abertura formal de inquérito, prazos de apuração nem medidas para a segurança da pesca. A única providência de investigação divulgada é o registro fotográfico dos possíveis destroços."
+  ],
+  "tags": [
+   "naufrágio",
+   "Rio Grande do Sul",
+   "Marinha",
+   "pesca"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Sem coletes e à deriva por 36 horas em jangada improvisada: como pescadores sobreviveram a naufrágio no RS; 15 seguem desaparecidos",
+    "url": "https://g1.globo.com/fantastico/noticia/2026/12/13/jangada-improvisada-pescadores-sobreviveram-naufragio.ghtml"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/HJPlRznKeZakTeq3gSqcSwL-fhE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/06/53703999728_af0d47e528_o.jpg?itok=-R45PNhW",
+   "credito": "© Gustavo Mansur/ Palácio Piratini / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T00:44:21+00:00"
+ },
+ {
   "id": "7ef985d25a",
   "slug": "tulum-no-mexico-enfrenta-queda-de-turistas-apos-anos-de-boom-turistico-7ef985",
   "editoria": "mundo",
@@ -20722,465 +21181,5 @@
    "ilustrativa": false
   },
   "publicado_em": "2026-12-11T21:43:32+00:00"
- },
- {
-  "id": "7a4b5b6836",
-  "slug": "trt-es-multa-sindirodoviarios-em-r-150-mil-por-descumprir-liminar-na-g-7a4b5b",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "TRT-ES multa Sindirodoviários em R$ 150 mil por descumprir liminar na greve",
-  "linha_fina": "Tribunal considerou ilegais os dois primeiros dias de paralisação do Transcol; greve seguiu dentro dos parâmetros legais nos dias seguintes.",
-  "corpo": [
-   "O Tribunal Regional do Trabalho do Espírito Santo (TRT-ES) considerou ilegais os dois primeiros dias da greve dos trabalhadores do Sistema Transcol. A decisão foi tomada por unanimidade, nesta sexta-feira (11), durante o julgamento do dissídio coletivo dos rodoviários, na sede do órgão, em Vitória.",
-   "Segundo o tribunal, o Sindicato dos Trabalhadores em Empresas de Transporte Rodoviário (Sindirodoviários) descumpriu, na segunda-feira (7) e na terça-feira (8), a liminar que obrigava a categoria a manter parte da frota em circulação: 70% nos horários de pico, das 6h às 9h e das 17h às 20h, e 60% nos demais períodos. Pelo descumprimento, o sindicato foi multado em R$ 150 mil.",
-   "A relatora, desembargadora Daniele Corrêa Santa Catarina, teve seu voto acompanhado por todos os integrantes do colegiado. A relatoria também entendeu que a paralisação ocorreu dentro dos parâmetros legais nos dias seguintes: quarta-feira (9), quinta-feira (10) e sexta-feira (11).",
-   "O principal ponto de divergência da greve é a jornada de trabalho após o fim da escala 6x1 e a adoção da jornada de cinco dias de trabalho com duas folgas semanais. O Sindirodoviários defende a manutenção do limite de sete horas diárias. As empresas propõem jornada de 8h24 por dia, distribuída em cinco dias, totalizando 42 horas semanais, conforme previsto na proposta de emenda constitucional (PEC) aprovada."
-  ],
-  "tags": [
-   "Transcol",
-   "greve rodoviários",
-   "TRT-ES",
-   "Sindirodoviários"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "TRT-ES multa Sindirodoviários em R$ 150 mil por greve ilegal nos dois primeiros dias",
-    "url": "https://www.agazeta.com.br/es/cotidiano/trt-es-multa-sindirodoviarios-em-r-150-mil-por-greve-ilegal-nos-dois-primeiros-dias-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/YOm5KRLzMTIBshuhrqPOe25BJX0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_0178.jpg?itok=UiSfpDdX",
-   "credito": "© Joédson Alves/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:43:35+00:00"
- },
- {
-  "id": "23389b17ad",
-  "slug": "camara-conclui-votacao-de-projeto-que-cria-tributacao-para-big-techs-e-23389b",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Câmara conclui votação de projeto que cria tributação para big techs e bancos",
-  "linha_fina": "Texto, parte da segunda fase do ajuste fiscal do governo, segue para sanção presidencial após aprovação na madrugada desta sexta-feira.",
-  "corpo": [
-   "A Câmara dos Deputados concluiu, na madrugada desta sexta-feira (11), a votação do Projeto de Lei 6155/26, que prevê a tributação de grandes empresas de tecnologia, conhecidas como big techs, e o aumento de impostos sobre bancos e investimentos. O texto segue agora para sanção presidencial.",
-   "A proposta integra a segunda fase do ajuste fiscal do governo federal, que reúne medidas para elevar a arrecadação e reduzir despesas. Segundo o pacote, a economia prevista é de cerca de R$ 78 bilhões por ano a partir de 2027. O projeto foi aprovado na forma de um substitutivo do relator, deputado Claudio Cajado (PP-BA), a partir de proposta de Paulo Pimenta (PT-RS), e incorpora uma emenda do Senado sobre fundos de investimento.",
-   "Pelo texto, será criada a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital), com alíquota de 5% sobre a receita bruta mensal obtida no Brasil por grandes empresas de tecnologia. A cobrança alcançará companhias que, no ano anterior, tenham tido receita global de pelo menos € 750 milhões (cerca de R$ 4,5 bilhões) e receita mínima de R$ 100 milhões com serviços digitais tributáveis no país ou exploração econômica de dados de titulares localizados no Brasil. Entre as atividades tributadas estão publicidade digital, intermediação digital e exploração econômica de dados. A contribuição começará a ser cobrada em abril de 2027.",
-   "No setor financeiro, a proposta eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos, também a partir de abril de 2027. O projeto ainda estabelece cobrança de 5% de Imposto de Renda sobre rendimentos de pessoas físicas em títulos hoje isentos, como Letras de Crédito do Agronegócio (LCA), Letras de Crédito Imobiliário (LCI), Recibos de Crédito do Agronegócio (RCA), Recibos de Crédito Imobiliário (RCI) e Letras Imobiliárias Garantidas (LIG). Rendimentos de fundos imobiliários (FIIs) e fundos do agronegócio (Fiagros) em aplicações financeiras também deixarão de ser isentos. Títulos emitidos e integralizados até 31 de dezembro de 2026 manterão a isenção, inclusive quando negociados posteriormente.",
-   "O texto também aumenta de 3,5% para 7% a retenção feita pela Receita Federal como taxa de administração sobre recursos destinados ao Sistema S, conjunto de entidades de formação profissional e assistência social. Além disso, incorpora a regulamentação do Imposto Seletivo prevista na Medida Provisória 1399/26."
-  ],
-  "tags": [
-   "big techs",
-   "ajuste fiscal",
-   "Câmara dos Deputados",
-   "tributação"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs",
-    "url": "https://www.folhavitoria.com.br/politica/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/et68Os-cGfTozW2J5EqaeBMjMSU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/img20261210225823605.jpg?itok=VxiC9zGb",
-   "credito": "© Bruno Spada / Câmara dos Deputados / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:43:39+00:00"
- },
- {
-  "id": "8a22db455a",
-  "slug": "jovem-de-20-anos-e-morto-a-tiros-em-rua-da-serra-pm-encontrou-corpo-ap-8a22db",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Jovem de 20 anos é morto a tiros em rua da Serra; PM encontrou corpo após ouvir disparos",
-  "linha_fina": "Vitor da Costa dos Santos foi encontrado caído na Vista da Serra I, na noite de quinta-feira (10); carro usado por suspeitos fugiu da abordagem.",
-  "corpo": [
-   "Um jovem de 20 anos, identificado como Vitor da Costa dos Santos, foi morto a tiros em uma rua do bairro Vista da Serra I, na Serra, na noite de quinta-feira (10). Segundo a Polícia Militar, a vítima foi localizada por uma equipe que patrulhava a região após os policiais ouvirem disparos de arma de fogo.",
-   "De acordo com a PM, o crime ocorreu por volta das 22h, em uma via próxima a um bar. Ao seguirem na direção dos tiros, os militares viram um carro manobrando para deixar o local, enquanto um homem encapuzado tentava entrar no veículo. Após a ordem de abordagem, o motorista não parou e fugiu em alta velocidade.",
-   "Reforços foram acionados e as equipes realizaram buscas e acompanharam o veículo, mas não conseguiram alcançá-lo. Ainda segundo a corporação, os policiais não efetuaram disparos durante a perseguição porque havia várias pessoas na rua. Ao retornarem ao ponto onde ouviram os tiros, encontraram Vitor caído no chão, aparentemente sem vida.",
-   "O Serviço de Atendimento Móvel de Urgência (Samu) foi acionado e confirmou a morte no local. Pouco depois, a mãe do jovem chegou ao local e ajudou na identificação. O corpo foi encaminhado ao Instituto Médico Legal (IML), da Polícia Científica, para exame cadavérico e posterior liberação à família.",
-   "A Polícia Civil investiga o caso, com o objetivo de identificar os responsáveis e esclarecer a motivação do crime. A ocorrência está sob apuração da Delegacia de Homicídios e Proteção à Pessoa (DHPP) da Serra."
-  ],
-  "tags": [
-   "Serra",
-   "homicídio",
-   "Polícia Militar",
-   "Vista da Serra"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "PM ouve tiros durante patrulhamento e encontra jovem morto na Serra",
-    "url": "https://www.folhavitoria.com.br/policia/jovem-de-20-anos-e-morto-a-tiros-na-serra-suspeitos-fugiram/"
-   }
-  ],
-  "imagem": {
-   "url": "https://pm.es.gov.br/media/Noticias/9bpm%2025.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=0j%2FV3Zf%2BxZAC4MMhTUPjpWGhdkBNha1S2m8epxCdGkU%3D",
-   "credito": "PMES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:43:42+00:00"
- },
- {
-  "id": "001ab1ccd5",
-  "slug": "spyro-a-realm-beyond-chega-em-2-de-abril-de-2027-com-mundo-aberto-001ab1",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Spyro: A Realm Beyond chega em 2 de abril de 2027 com mundo aberto",
-  "linha_fina": "Novo capítulo da franquia, desenvolvido pela Toys for Bob, terá voo livre em Emestria e pré-venda com skin exclusiva.",
-  "corpo": [
-   "A Activision anunciou que Spyro: A Realm Beyond, novo capítulo da franquia protagonizada pelo dragão roxo, será lançado em 2 de abril de 2027. O jogo chega para Xbox Series X|S, Xbox Cloud Gaming, Xbox Game Pass, PlayStation 5, Nintendo Switch 2 e PC, por meio do Xbox no PC e da Steam. O desenvolvimento é da Toys for Bob, que apresenta o título como a maior aventura da série até hoje, com mundo aberto e uma história inédita.",
-   "Pela primeira vez na franquia, os jogadores poderão explorar um mundo aberto com voo livre por Emestria, um reino descrito pela empresa como repleto de magia, mistérios, tesouros e perigos. Segundo a divulgação, as diferentes regiões oferecerão atividades, desafios, segredos e missões secundárias, e o personagem poderá voar, escalar, mergulhar e rolar pelo cenário.",
-   "A narrativa apresenta os Scavs, uma antiga força maligna que despertou com o objetivo de roubar a magia do reino. De acordo com o anúncio, Spyro pretende retornar ao seu lar, nos Reinos dos Dragões, mas decide ajudar os habitantes de Emestria a enfrentar os invasores e restaurar o equilíbrio local.",
-   "Na jogabilidade, a desenvolvedora destacou um novo sistema de voo, que combina movimentos acrobáticos com controle de impulso, e uma mecânica de resistência voltada a dar mais liberdade estratégica ao jogador. O combate passará a integrar ataques de garras e fogo em um sistema inédito, além de habilidades desbloqueáveis que ampliam as capacidades do dragão ao longo da jornada.",
-   "As pré-vendas já estão abertas. Quem adquirir qualquer edição até 2 de abril de 2027 receberá a skin Spyro Bolotudo, uma versão mais robusta do personagem. A Edição Digital Deluxe oferece até três dias de acesso antecipado e 10 skins adicionais, com visuais que vão de inspirações retrô a aparências mágicas e fantásticas."
-  ],
-  "tags": [
-   "Spyro",
-   "Activision",
-   "Toys for Bob",
-   "videogames"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Spyro: A Realm Beyond chega em 2 de abril de 2027",
-    "url": "https://www.folhavitoria.com.br/games/spyro-a-realm-beyond/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/1d4qhWIkHqYa53SR8EqjHh7yzAg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/zelda_nintnedo.jpg?itok=H98CBL2-",
-   "credito": "© Nintendo/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:43:46+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "f193708b3c",
-  "slug": "justica-suspende-shows-do-cafe-de-la-musique-em-vila-velha-incluindo-r-f19370",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Justiça suspende shows do Café de La Musique em Vila Velha, incluindo Réveillon",
-  "linha_fina": "Decisão atende pedido do Ministério Público por descumprimento de condicionantes ambientais e reclamações de barulho de moradores.",
-  "corpo": [
-   "A Justiça determinou que a casa de shows Café de La Musique Vila Velha, na orla de Itaparica, suspenda imediatamente a realização de shows e eventos com som amplificado. A decisão alcança a apresentação prevista para a noite desta sexta-feira (11) e os eventos anunciados para os dias 18, 19 e 31 de dezembro, incluindo a festa de Réveillon.",
-   "A medida atende a um pedido do Ministério Público do Espírito Santo (MPES). Segundo o órgão, a licença ambiental concedida ao estabelecimento previa condicionantes como obras de isolamento acústico e o encerramento dos eventos à meia-noite, exigências que, de acordo com o MPES, não estariam sendo cumpridas.",
-   "Na ação, o MPES afirma que moradores do Jockey de Itaparica e de bairros vizinhos reclamam do barulho desde a inauguração da casa, em julho de 2024, com relatos de som alto até a madrugada, vibrações nas residências e prejuízo ao sono. A Prefeitura de Vila Velha recebeu mais de 30 reclamações formais, além de um abaixo-assinado com mais de 200 assinaturas. Relatórios ambientais apontaram níveis de ruído acima dos limites permitidos, o que resultou em sucessivas autuações e na interdição do estabelecimento. Ainda segundo o órgão, a casa teria seguido vendendo ingressos e promovendo apresentações. A autorização judicial anterior para eventos era válida somente até 22 de agosto.",
-   "Pela decisão, o Café de La Musique deverá suspender os shows até obter nova licença ambiental e comprovar a execução das obras de isolamento acústico, com aprovação da Secretaria Municipal de Meio Ambiente (Semma). A Justiça também determinou a suspensão da venda de ingressos e deu prazo de 24 horas para que o estabelecimento comunique o cancelamento nas redes sociais. Em caso de descumprimento, a multa será de R$ 50 mil por evento.",
-   "O estabelecimento foi procurado para comentar a decisão e esclarecer a situação de clientes que já compraram ingressos, mas o retorno ainda era aguardado."
-  ],
-  "tags": [
-   "Café de La Musique",
-   "Vila Velha",
-   "Ministério Público",
-   "Réveillon"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Justiça suspende shows no Café de La Musique em Vila Velha, incluindo Réveillon",
-    "url": "https://www.agazeta.com.br/hz/cultura/justica-suspende-shows-no-cafe-de-la-musique-em-vila-velha-incluindo-reveillon-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/09/06/141765/normal@2x.jpg",
-   "credito": "Leonardo Duarte / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:43:49+00:00"
- },
- {
-  "id": "30e4ba4ab0",
-  "slug": "congresso-conclui-pacote-fiscal-do-governo-lula-e-altera-varios-pontos-30e4ba",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Congresso conclui pacote fiscal do governo Lula e altera vários pontos do texto original",
-  "linha_fina": "Deputados e senadores excluíram trechos, modificaram itens e incluíram novas medidas; ganho previsto para 2027 caiu de R$ 100 bilhões para R$ 92 bilhões, segundo o Ministério do Planejamento.",
-  "corpo": [
-   "O Congresso Nacional concluiu nesta sexta-feira (11) a votação do pacote fiscal do governo Lula, conjunto de medidas que busca reequilibrar as contas públicas. Ao longo da tramitação, deputados e senadores retiraram trechos do texto enviado pelo Executivo, alteraram outros itens e acrescentaram novas propostas. A Proposta de Emenda à Constituição (PEC) será promulgada ainda nesta sexta, enquanto o Projeto de Lei (PL) segue para sanção presidencial.",
-   "Segundo o ministro do Planejamento e Orçamento, Bruno Moretti, a versão inicial do pacote previa um ganho de R$ 100 bilhões nas contas públicas em 2027. Após as mudanças feitas pelo Legislativo, a estimativa do ministério caiu para R$ 92 bilhões. Técnicos do Congresso e economistas do setor privado, porém, apresentam cálculos diferentes, com ganhos menores e uma redução estimada em cerca de R$ 30 bilhões.",
-   "Na PEC, o limite de crescimento real das despesas, fixado em 1,8% ao ano, passou a valer para todos os Poderes e órgãos autônomos, e não apenas para o Executivo. O corte nas emendas parlamentares caiu de 30% para 10%, e o fundo partidário foi retirado da redução. O fundo eleitoral manteve o corte de 30%. Também foi permitida a doação de empresas a campanhas, nos termos da lei, sem teto constitucional. Com o gatilho acionado, a folha de pagamento de cada Poder só poderá ser corrigida pelo IPCA, com exceções como reposição de servidores e sentenças judiciais. A economia obtida passou a ir inteiramente para o resultado primário, e o fundo de investimentos passou a receber apenas aportes do Orçamento e seus rendimentos.",
-   "No campo tributário, o projeto de lei manteve em 5% a Cide-Digital sobre as big techs, mas excluiu streaming licenciado, academias, segurança cibernética e atividades que já pagam a Cide-Tecnologia, além de prever redução de até 75% para empresas com uso intensivo de mão de obra formal. A CSLL dos bancos subirá de 20% para 25% a partir do quarto mês após a publicação da lei. Já a renda rural foi retirada do imposto mínimo sobre a alta renda. Foi instituído ainda Imposto de Renda de 5% na fonte sobre novos títulos como LCI, LCA, CRI e CRA a partir de 2027. O Imposto Seletivo passa a ser cobrado a partir de 4 de fevereiro de 2027, com alíquota de 0,5% para as loterias, e a taxa cobrada pela Receita para arrecadar contribuições do Sistema S dobrará, de 3,5% para 7%, também a partir de 2027.",
-   "O texto final também inclui itens que não estavam na proposta original, como a possibilidade de receitas extras obtidas com a alta do preço internacional da energia compensarem cortes de impostos aplicados para amenizar esse aumento. Uma mudança sobre o fim da escala 6x1 chegou a ser incluída, mas foi retirada antes da conclusão da votação. A promulgação da PEC e a sanção do projeto de lei definirão quando as novas regras entram em vigor."
-  ],
-  "tags": [
-   "pacote fiscal",
-   "Congresso Nacional",
-   "PEC",
-   "contas públicas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Pacote fiscal: veja o que propôs o governo Lula e o que foi modificado pelo Congresso",
-    "url": "https://www.folhavitoria.com.br/politica/pacote-fiscal-veja-o-que-propos-o-governo-lula-e-o-que-foi-modificado-pelo-congresso/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/MY5OU0AXdSoIw3vZo66QB0JsKhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb0284.jpg?itok=eaMnlM47",
-   "credito": "© Antônio Cruz/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:43:55+00:00"
- },
- {
-  "id": "ae2f8cf5fa",
-  "slug": "tevis-nao-esta-na-lista-de-retornos-do-cruzeiro-atacante-segue-emprest-ae2f8c",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Tevis não está na lista de retornos do Cruzeiro; atacante segue emprestado ao Yokohama Marinos",
-  "linha_fina": "Jovem atacante está cedido ao futebol japonês até meados de 2027 e não foi incluído nos jogadores que devem ser integrados ao elenco para o Mineiro.",
-  "corpo": [
-   "O Cruzeiro terá o retorno de jogadores que estavam em fim de empréstimo a outros clubes, mas o atacante Tevis não está entre os nomes que serão integrados ao elenco para o Campeonato Mineiro. Há atletas que devem ser aproveitados pelo clube, enquanto outros estão fora dos planos da comissão técnica.",
-   "O jogador está emprestado ao Yokohama Marinos, do Japão, desde o início do ano. Na ocasião, o clube japonês anunciou vínculo até dezembro de 2026. Apuração do ge, no entanto, indica que o empréstimo é válido até meados de 2027, quando termina a temporada vigente no Japão. Segundo a mesma apuração, não houve renovação ao longo deste ano; o que ocorreu foi um erro de comunicação dos japoneses no momento do anúncio da chegada do atleta.",
-   "Também houve dúvidas sobre o vínculo de Tevis com o Cruzeiro. Ele assinou com o clube em 2024 até dezembro daquele ano, mas, por se tratar do primeiro contrato profissional, o prazo foi prorrogado por duas temporadas, como prevê a legislação. Com isso, o vínculo vai até dezembro de 2028. As informações foram divulgadas inicialmente pelo portal Diário Celeste e confirmadas pelo ge.",
-   "O contrato com o Yokohama prevê cláusula de compra, mas, segundo a reportagem, ainda não há decisão sobre essa possibilidade. No clube japonês, Tevis tem 26 jogos e um gol. Pelo profissional do Cruzeiro, soma oito partidas e um gol. Ele também foi emprestado ao Athletico-PR no ano passado, quando atuou 17 vezes e participou da campanha de acesso à Série A do Campeonato Brasileiro."
-  ],
-  "tags": [
-   "Tevis",
-   "Cruzeiro",
-   "Yokohama Marinos",
-   "empréstimo"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Tevis volta ao Cruzeiro? Entenda situação de atacante emprestado ao futebol japonês",
-    "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/11/tevis-volta-ao-cruzeiro-entenda-situacao-de-atacante-emprestado-ao-futebol-japones.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Nkf-f6wzco5LGPoDXdVEzBc0gq4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/03/gabigol_santos_2026_emprestimo.jpg?itok=fFxc6wqy",
-   "credito": "© Reprodução X / Santos FC / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:44:00+00:00"
- },
- {
-  "id": "9e22daa680",
-  "slug": "zona-azul-de-petrolina-tera-cobranca-suspensa-em-tres-sabados-de-dezem-9e22da",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Zona Azul de Petrolina terá cobrança suspensa em três sábados de dezembro",
-  "linha_fina": "Medida da prefeitura busca estimular o comércio no período de compras de Natal e fim de ano na cidade pernambucana.",
-  "corpo": [
-   "A cobrança do estacionamento rotativo, conhecido como Zona Azul, será suspensa nos sábados 12, 19 e 26 de dezembro em Petrolina, no Sertão de Pernambuco. A decisão foi anunciada pela gestão municipal.",
-   "Segundo a prefeitura, a suspensão tem como objetivo estimular as compras de Natal e de fim de ano no comércio local. Durante os três dias, motoristas poderão usar gratuitamente as vagas da área comercial da cidade.",
-   "A Autarquia Municipal de Trânsito, Mobilidade e Acessibilidade de Petrolina (AMMPLA) informou que a iniciativa leva em conta o aumento do fluxo de veículos e da circulação de pessoas no Centro durante o mês de dezembro. A medida busca facilitar a mobilidade e ampliar a comodidade dos consumidores.",
-   "A AMMPLA também lembrou que a Zona Azul não é cobrada em feriados. Por isso, o estacionamento será gratuito nos dias 25 de dezembro, feriado de Natal, e 1º de janeiro, dia de Ano-Novo."
-  ],
-  "tags": [
-   "Zona Azul",
-   "Petrolina",
-   "estacionamento",
-   "comércio"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Zona Azul terá cobrança suspensa nos dias 12, 19 e 26 de dezembro em Petrolina",
-    "url": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/zona-azul-tera-cobranca-suspensa-nos-dias-12-19-e-26-de-dezembro-em-petrolina.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1740440661105-0e9772ca7e29?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8Y2l0eSUyMHBhcmtpbmclMjBtZXRlcnxlbnwxfDB8fHwxNzk3MDI1ODE1fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1740440661105-0e9772ca7e29?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8Y2l0eSUyMHBhcmtpbmclMjBtZXRlcnxlbnwxfDB8fHwxNzk3MDI1ODE1fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Zoshua Colah / Unsplash",
-   "autor": "Zoshua Colah",
-   "autor_url": "https://unsplash.com/@zoshuacolah?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "A car parked on the side of a street next to a parking meter",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-11T21:44:03+00:00"
- },
- {
-  "id": "441e654f3d",
-  "slug": "psol-e-oab-es-acionam-stf-contra-promulgacao-de-emenda-do-ajuste-fisca-441e65",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "PSOL e OAB-ES acionam STF contra promulgação de emenda do ajuste fiscal",
-  "linha_fina": "Ação alega irregularidades na tramitação da proposta, aprovada no Senado e na Câmara e promulgada no mesmo dia.",
-  "corpo": [
-   "A deputada federal Fernanda Melchionna (PSOL-RS) e a Ordem dos Advogados do Brasil seccional Espírito Santo protocolaram mandado de segurança no Supremo Tribunal Federal (STF) para impedir a promulgação da proposta de emenda constitucional do ajuste fiscal, que prevê cortes de gastos. A ação, segundo o material disponível, questiona o procedimento de tramitação, e não o conteúdo da medida.",
-   "De acordo com a petição, o texto foi aprovado no Senado na terça-feira (8) e na Câmara dos Deputados nesta sexta-feira (11), com promulgação no mesmo dia. A deputada afirma que o rito violou o dispositivo constitucional que exige discussão e votação em dois turnos em cada Casa do Congresso Nacional. Em declaração, Melchionna afirmou que a cúpula do Congresso costuma conduzir matérias de interesse sem respeitar o regimento e disse que não aceitará isso diante de um pacote que, em sua avaliação, ataca a população.",
-   "Ainda segundo a ação, a proposta não foi analisada pela Comissão de Constituição e Justiça do Senado e não passou por comissões na Câmara, onde foi apensada a um projeto de 2016 como atalho regimental. Outro ponto questionado é a alteração feita pela Câmara em trecho que tratava da volta do financiamento empresarial de campanhas; pelo argumento apresentado, essa mudança deveria ter obrigado o texto a retornar ao Senado, o que não ocorreu, e a emenda foi promulgada mesmo assim.",
-   "O material não informa a posição do STF sobre o mandado de segurança nem manifestações do governo ou das presidências das Casas sobre as alegações."
-  ],
-  "tags": [
-   "ajuste fiscal",
-   "STF",
-   "PEC",
-   "OAB-ES"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Deputada do PSOL e OAB capixaba vão ao STF contra emenda do ajuste fiscal",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-do-psol-e-oab-capixaba-vao-ao-stf-contra-emenda-do-ajuste-fiscal.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/xg63ffWZFN6A7kZ0IX8m6antcJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img20261210205144559med.jpg?itok=xDUbSOGg",
-   "credito": "© Kayo Magalhães / Câmara dos Deputados / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:44:15+00:00"
- },
- {
-  "id": "012ae3f4a2",
-  "slug": "openai-lanca-gpt-6-3-astra-com-compreensao-nativa-de-audio-e-video-012ae3",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "OpenAI lança GPT-6.3 Astra, com compreensão nativa de áudio e vídeo",
-  "linha_fina": "Novo modelo de fronteira da empresa passa a processar áudio e vídeo sem transcrições e pode trabalhar por horas ou dias em uma única tarefa.",
-  "corpo": [
-   "A OpenAI anunciou nesta sexta-feira (11) o GPT-6.3 Astra, seu modelo de inteligência artificial mais avançado. Segundo a empresa, a ferramenta é a mais poderosa do seu portfólio e disputa espaço com o Gemini 4 Neon, do Google, e o Claude Fable 5.2, da Anthropic, em capacidade cognitiva, velocidade e custo.",
-   "Uma das principais novidades é a capacidade de processar áudio e vídeo de forma nativa, consumindo tokens diretamente, sem depender de transcrições externas ou da extração de quadros estáticos. De acordo com a OpenAI, isso permite captar tons de voz, sons de fundo e movimentos, o que tornaria a análise de vídeos longos mais coesa.",
-   "Junto com o modelo, a empresa apresentou o chamado \"Modo Persistente\", que permite ao Astra trabalhar de forma independente por horas, ou até dias, em uma única solicitação no Codex e na API Responses. Para exemplificar, a OpenAI citou a criação de um renderizador personalizado para animações e a simulação de milhares de partidas para ajustar a dificuldade de jogos. Em testes internos, o modo, com até 24 horas de execução, alcançou 78,5% de acerto em um conjunto de problemas difíceis de pesquisa matemática.",
-   "Segundo a companhia, o modelo também supera o Gemini 4 Neon e o Claude Fable 5.2 no Terminal-Bench 4.1, com custo por tarefa equivalente a um décimo do cobrado pelo modelo da Anthropic.",
-   "O GPT-6.3 Astra começou a ser liberado no ChatGPT e no Codex para usuários dos planos Plus, Pro, Business, Edu e Enterprise, e também pode ser acessado pela API com o identificador gpt-6.3-astra. Os preços são de US$ 8 por milhão de tokens de entrada (cerca de R$ 46) e US$ 40 por milhão de tokens de saída (cerca de R$ 230). A compreensão nativa de áudio e vídeo está disponível no ChatGPT e no Codex, bastando enviar um arquivo de vídeo ou áudio para interagir com a IA."
-  ],
-  "tags": [
-   "OpenAI",
-   "GPT-6.3 Astra",
-   "inteligência artificial",
-   "ChatGPT"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "OpenAI lança GPT-6.3 Astra com compreensão nativa de áudio e vídeo",
-    "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-lanca-gpt-63-astra-com-compreensao-nativa-de-audio-e-video/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/aBRAkQvDNg4RIHy0hFVppN94t9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/2017-05-17t130902z_1_lynxnped4g0y5_rtroptp_4_cyber-attack.jpg?itok=MO3W2Cg8",
-   "credito": "© KACPER PEMPEL / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:44:19+00:00"
- },
- {
-  "id": "df16dbe0d2",
-  "slug": "ataques-israelenses-deixam-ao-menos-10-mortos-em-gaza-entre-eles-atlet-df16db",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Ataques israelenses deixam ao menos 10 mortos em Gaza, entre eles atleta palestino",
-  "linha_fina": "Bombardeios em diferentes pontos do território atingiram tendas e escolas com deslocados; Forças Armadas israelenses não comentaram os episódios.",
-  "corpo": [
-   "Ataques aéreos israelenses mataram pelo menos 10 pessoas em diferentes pontos da Faixa de Gaza nesta sexta-feira (11), segundo autoridades de saúde palestinas. Entre as vítimas está Musa Khaled Musa, jogador da seleção palestina de basquete e também atleta do clube local Khadamat Al-Maghazi. Socorristas informaram que ele morreu em um bombardeio no campo de refugiados de Maghazi, na região central do território.",
-   "Segundo o Comitê Olímpico da Palestina, a morte de Musa eleva para 1.023 o número de integrantes de movimentos esportivos, juvenis e escoteiros palestinos mortos em Gaza desde o início da guerra. As Forças Armadas israelenses não se manifestaram de imediato sobre a morte do atleta.",
-   "Além dele, outras vítimas foram registradas em episódios distintos. No bairro de Zeitoun, na Cidade de Gaza, um casal morreu quando um ataque atingiu uma tenda que abrigava pessoas deslocadas. Em Saftawi, também na Cidade de Gaza, dois irmãos foram mortos. Em Darraj, duas pessoas morreram em uma escola que servia de abrigo. Outras mortes foram relatadas em Khan Yunis, no sul, em Nuseirat, na região central, e no norte da Cidade de Gaza. Os militares israelenses não comentaram nenhum desses incidentes.",
-   "As mortes ocorreram no primeiro dia completo de Gadi Eisenkot como primeiro-ministro de Israel. Ex-chefe do Exército, ele deve adotar, segundo a expectativa mencionada em análises, um tom mais moderado que Binyamin Netanyahu sobre a questão palestina, com possível contenção de ataques de colonos contra palestinos na Cisjordânia ocupada, embora mantenha a oposição à criação de um Estado palestino independente.",
-   "Um cessar-fogo apoiado pelos Estados Unidos, firmado em outubro de 2025, interrompeu os principais combates, mas não encerrou os ataques israelenses nem garantiu o desarmamento do Hamas. Israel acusa o grupo de tentar se reorganizar e se rearmar, e intensificou operações nos últimos meses. O Hamas nega as acusações, diz estar comprometido com o acordo e acusa Israel de tentar inviabilizá-lo. Desde o início do cessar-fogo, mais de 1.700 palestinos e cinco soldados israelenses morreram.",
-   "Em comunicado divulgado nesta sexta-feira, o porta-voz do Hamas, Hazem Qassem, pediu que o Conselho da Paz de Donald Trump pressione Israel a cumprir o cessar-fogo e a ativar um mecanismo internacional para monitorar violações."
-  ],
-  "tags": [
-   "Faixa de Gaza",
-   "Israel",
-   "Hamas",
-   "ataques aéreos"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Ataque de Israel mata 10 pessoas em Gaza, incluindo atleta palestino",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-de-israel-mata-10-pessoas-em-gaza-incluindo-atleta-palestino.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/vU6Ss2Vgl3F6zrdbjR7o1jomEOY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2023-09-20t114150z_1_lynxmpej8j0fq_rtroptp_4_israel-palestinians-gaza-workers.jpg?itok=ablM7pye",
-   "credito": "© IBRAHEEM ABU MUSTAFA / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-11T21:44:25+00:00"
- },
- {
-  "id": "265ff203fd",
-  "slug": "industria-acumula-dois-anos-de-falta-de-confianca-aponta-cni-265ff2",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Indústria acumula dois anos de falta de confiança, aponta CNI",
-  "linha_fina": "Índice de confiança do empresário industrial subiu em dezembro, mas segue abaixo de 50 pontos desde dezembro de 2024.",
-  "corpo": [
-   "A confiança dos empresários da indústria brasileira fechou 2026 com dois anos consecutivos abaixo do nível considerado positivo. É o que aponta o Índice de Confiança do Empresário Industrial (Icei), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11), em um cenário de juros elevados e desaceleração da economia.",
-   "Em dezembro, o indicador subiu dois pontos e chegou a 42,2 pontos. Ainda assim, o resultado permanece abaixo da marca de 50 pontos, que separa a confiança da falta de confiança. A última vez que o índice ficou acima desse patamar foi em dezembro de 2024, quando atingiu 50,1 pontos. Desde então, perdeu 7,9 pontos.",
-   "Segundo a CNI, o principal fator de pessimismo é a manutenção dos juros em patamar alto. O gerente de Análise Econômica da entidade, Marcelo Azevedo, afirmou que a indústria enfrenta essas condições há muito tempo. Ele lembrou que a Selic ficou em 15% por quase nove meses e, mesmo após os cortes realizados neste ano, está em 13,75%, o que encarece o crédito, adia investimentos e enfraquece a demanda.",
-   "Além dos juros, a entidade cita outros fatores que pesam sobre o setor: tarifas impostas pelos Estados Unidos, que dificultam setores ligados ao comércio exterior; a concorrência de produtos importados; a alta do petróleo e dos fretes, que encarece matérias-primas e transporte; a incerteza fiscal, que dificulta o planejamento; e a redução da jornada de trabalho, que, na avaliação da CNI, pode elevar os custos de produção.",
-   "O Índice de Condições Atuais, que mede a percepção sobre o momento presente, subiu um ponto e foi a 38,7 pontos. Dentro dele, a avaliação da economia brasileira chegou a 31,3 pontos, e a da situação das próprias empresas, a 42,4 pontos. Os números indicam que os empresários estão menos pessimistas do que em novembro, mas ainda avaliam negativamente tanto o ambiente nacional quanto seus negócios.",
-   "Já o Índice de Expectativas, que reflete a visão dos próximos seis meses, teve alta maior, de 2,5 pontos, passando de 41,5 para 44 pontos. As expectativas para as empresas chegaram a 48,1 pontos, mais perto da faixa de confiança, enquanto as projeções para a economia ficaram em 35,8 pontos. Para Azevedo, a melhora de dezembro não muda o quadro geral. Ele avaliou que, com os cortes de juros interrompidos e um cenário externo adverso, a confiança dificilmente se recuperará de forma firme no início de 2027.",
-   "A pesquisa ouviu 1.121 empresas entre 1º e 8 de dezembro de 2026, sendo 475 pequenas, 399 médias e 247 grandes."
-  ],
-  "tags": [
-   "CNI",
-   "Icei",
-   "indústria",
-   "confiança empresarial"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "CNI: indústria completa dois anos de pessimismo",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cni-industria-completa-dois-anos-de-pessimismo"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/0pz48-z7AA-9N2AsN8QkIgahEnY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/cni.jpg?itok=nja-4_uF",
-   "credito": "© CNI/Divulgação / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-11T20:43:14+00:00"
- },
- {
-  "id": "fef7f7f0ca",
-  "slug": "governo-bloqueia-mais-de-126-mil-sites-de-apostas-ilegais-em-2026-fef7f7",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Governo bloqueia mais de 126 mil sites de apostas ilegais em 2026",
-  "linha_fina": "Balanço do Ministério da Justiça também aponta remoção de 383 aplicativos e notificações sobre operações financeiras suspeitas.",
-  "corpo": [
-   "O governo federal bloqueou mais de 126 mil sites irregulares de apostas e retirou do ar 383 aplicativos ao longo de 2026, segundo balanço divulgado nesta sexta-feira (11) pelo Ministério da Justiça e Segurança Pública (MJSP). As medidas também atingiram o fluxo financeiro das operações clandestinas.",
-   "Entre 25 de setembro e 7 de dezembro, foram bloqueados 87.692 endereços eletrônicos e removidos 183 aplicativos. Antes desse intervalo, as autoridades já haviam retirado do ar mais de 39 mil sites e 200 aplicativos. A ofensiva se intensificou após a edição da Medida Provisória 1.394/2026, publicada em setembro, que proibiu a exploração, oferta, intermediação e publicidade de loterias de apostas de quota fixa no país, modalidade em que o apostador sabe de antemão a proporção do prêmio que pode receber.",
-   "A MP estabelece mecanismos para interromper o funcionamento das plataformas e a circulação de recursos ligados a essas operações. Entre as determinações estão o bloqueio de sites e aplicativos que oferecem apostas proibidas, a vedação a bancos e instituições de pagamento que processarem transações destinadas a essas atividades e a possibilidade de bloqueio ou redirecionamento de páginas irregulares. A Agência Nacional de Telecomunicações (Anatel) é responsável por repassar às empresas de telecomunicações as ordens de bloqueio dos endereços eletrônicos.",
-   "No campo financeiro, foram encaminhadas cerca de 1,6 mil notificações sobre operações suspeitas a instituições financeiras, além do encerramento de centenas de contas bancárias ligadas a atividades irregulares. A Polícia Federal também conduz a Operação Véu de Maia, deflagrada em julho, que investiga suposto esquema de lavagem de dinheiro e evasão de divisas relacionado à exploração ilegal de apostas. A investigação começou a partir de informações enviadas pela Secretaria de Prêmios e Apostas do Ministério da Fazenda e resultou no cumprimento de nove mandados de busca e apreensão em municípios de Goiás, São Paulo e Rio Grande do Sul.",
-   "Segundo as apurações, 87 empresas são suspeitas de participar da movimentação de recursos de operadores irregulares. A PF também investiga possíveis remessas de dinheiro ao exterior por meio de criptoativos.",
-   "Outra frente do pacote é a portaria conjunta que estabelece novas regras de transparência para anúncios digitais. Pelo texto, plataformas com mais de 1 milhão de usuários ativos mensais no Brasil deverão manter repositórios públicos, gratuitos e pesquisáveis de anúncios, com informações sobre os conteúdos e seus anunciantes, disponíveis por pelo menos um ano após o fim das campanhas. A norma também prevê a verificação da identidade de anunciantes de produtos e serviços financeiros e da autorização para exercerem suas atividades. O objetivo, segundo o governo, é facilitar a identificação de publicidade enganosa, abusiva ou fraudulenta, inclusive de plataformas ilegais de apostas, e ampliar a proteção ao consumidor."
-  ],
-  "tags": [
-   "apostas ilegais",
-   "bets",
-   "Ministério da Justiça",
-   "Polícia Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/9sKTu-W0CMa-3nDn6htWut2qQls=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/06/0d4a2639.jpg?itok=hKdqVVZf",
-   "credito": "© Joédson Alves/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-11T20:43:19+00:00"
  }
 ]
