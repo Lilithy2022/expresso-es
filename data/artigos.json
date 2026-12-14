@@ -1,5 +1,635 @@
 [
  {
+  "id": "39c89d3091",
+  "slug": "comissao-aprova-projeto-que-cria-monitoramento-de-estudantes-com-defic-39c89d",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão aprova projeto que cria monitoramento de estudantes com deficiência nas universidades",
+  "linha_fina": "Proposta obriga o governo federal a divulgar anualmente dados detalhados sobre acesso, permanência e conclusão de cursos desses alunos no ensino superior.",
+  "corpo": [
+   "A Comissão de Defesa dos Direitos das Pessoas com Deficiência da Câmara dos Deputados aprovou projeto de lei que obriga o governo federal a divulgar, todos os anos, dados mais detalhados sobre estudantes com deficiência matriculados no ensino superior.",
+   "De acordo com o texto, o relatório deverá reunir informações sobre o acesso, a permanência e a conclusão de cursos em universidades públicas e privadas, o número de alunos por tipo de deficiência, curso e instituição, as taxas de evasão e a disponibilidade de tecnologias assistivas e serviços de apoio em cada unidade de ensino.",
+   "A proposta, de autoria do deputado Amom Mandel (Republicanos-AM), foi recomendada para aprovação pela relatora na comissão, deputada Dra. Alessandra Haber (Pode-PA), com as mudanças já feitas pela Comissão de Educação. Diferentemente da versão original, o texto não cria uma nova lei, mas acrescenta a regra ao Estatuto da Pessoa com Deficiência (Lei 13.146/15).",
+   "Segundo a relatora, o Censo da Educação Superior já coleta anualmente dados que permitem acompanhar a trajetória dos estudantes, e o desafio está em organizar essas informações e torná-las públicas de forma adequada. Ela também defendeu que a produção de indicadores sobre cada etapa do percurso acadêmico ajuda a identificar obstáculos que não aparecem quando a análise se limita ao número de ingressantes.",
+   "Pelo texto aprovado, os dados deverão ser publicados em formato aberto, acessível e interoperável, nas páginas oficiais da União na internet, com o objetivo de embasar políticas públicas de inclusão educacional, pesquisas e o desenvolvimento de tecnologias assistivas.",
+   "A proposta também passou pelas comissões de Educação e de Ciência, Tecnologia e Inovação. Agora, segue para a Comissão de Constituição e Justiça e de Cidadania, em caráter conclusivo. Para virar lei, ainda precisará ser aprovada pela Câmara e pelo Senado."
+  ],
+  "tags": [
+   "pessoas com deficiência",
+   "ensino superior",
+   "Câmara dos Deputados",
+   "inclusão educacional"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova projeto que cria monitoramento de estudantes com deficiência nas universidades",
+    "url": "https://www.camara.leg.br/noticias/1329022-comissao-aprova-projeto-que-cria-monitoramento-de-estudantes-com-deficiencia-nas-universidades"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20251014201752238-768x473.jpg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T19:43:24+00:00"
+ },
+ {
+  "id": "869b2c9f7b",
+  "slug": "comissao-do-senado-debate-violencia-vicaria-e-formas-de-proteger-mulhe-869b2c",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão do Senado debate violência vicária e formas de proteger mulheres e crianças",
+  "linha_fina": "Audiência pública nesta terça-feira (15) discute como o uso de filhos e familiares para atingir mulheres pode ser coibido.",
+  "corpo": [
+   "A Comissão Permanente Mista de Combate à Violência contra a Mulher realiza nesta terça-feira (15) uma audiência pública para discutir a violência vicária, forma de agressão que atinge a mulher de maneira indireta, por meio de manipulações e violências contra filhos, familiares e pessoas próximas.",
+   "A reunião está marcada para as 14h30, no Plenário 6 da Ala Senador Nilo Coelho, no Senado. O formato será interativo, e o público poderá enviar perguntas pelos canais indicados pela comissão.",
+   "Segundo a pauta divulgada, o debate vai abordar diferentes manifestações desse tipo de violência. Entre elas estão ameaças de tomada da guarda dos filhos, o uso do direito de visitas para intimidar e controlar a mulher, a negligência e até o assassinato de crianças.",
+   "A audiência também pretende discutir caminhos para garantir que mulheres e crianças não sejam submetidas a esse tipo de violência, tema que costuma ser pouco visível nas estatísticas de agressão contra mulheres."
+  ],
+  "tags": [
+   "violência vicária",
+   "violência contra a mulher",
+   "Senado",
+   "proteção infantil"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão debate violência vicária e formas de proteger mulheres e crianças",
+    "url": "https://www.camara.leg.br/noticias/1328579-comissao-debate-violencia-vicaria-e-formas-de-proteger-mulheres-e-criancas"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/trbr9997-768x512.jpg",
+   "credito": "Tânia Rêgo/Agência Brasil / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T19:43:32+00:00"
+ },
+ {
+  "id": "f321c8db39",
+  "slug": "comissao-da-camara-aprova-projeto-que-pode-barrar-condenados-por-viole-f321c8",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara aprova projeto que pode barrar condenados por violência contra mulheres de estádios",
+  "linha_fina": "Texto ainda precisa passar pela CCJ e pelos plenários da Câmara e do Senado para virar lei.",
+  "corpo": [
+   "A Comissão do Esporte da Câmara dos Deputados aprovou um projeto de lei que autoriza a Justiça a proibir o acesso de condenados a estádios e a outros eventos esportivos. A medida atinge pessoas condenadas por violência contra a mulher, feminicídio, crimes contra a dignidade sexual e maus-tratos a animais.",
+   "Pelo texto aprovado, a restrição também poderá ser aplicada a quem deixar de pagar pensão alimentícia de forma voluntária e reiterada. Em todos os casos, a proibição dependerá de decisão judicial fundamentada, que levará em conta as circunstâncias de cada situação e a proporcionalidade da medida.",
+   "A versão aprovada é um substitutivo do relator, deputado Julio Cesar Ribeiro (Republicanos-DF), ao Projeto de Lei 2629/26, de autoria do deputado Marcos Tavares (PDT-RJ). Segundo o relator, a mudança preserva os objetivos original da proposta, ao prever tanto a restrição judicial de acesso a eventos esportivos quanto medidas educativas de conscientização e responsabilização.",
+   "Além de impedir a entrada nos eventos, a Justiça poderá determinar que os envolvidos participem de atividades educativas compatíveis com a natureza da infração, voltadas à prevenção da violência, à promoção de direitos e à mudança de comportamento. O texto altera a Lei Geral do Esporte, e os procedimentos de aplicação, fiscalização e cumprimento das restrições serão definidos posteriormente em regulamento, respeitada a legislação de proteção de dados pessoais.",
+   "O projeto ainda será analisado em caráter conclusivo pela Comissão de Constituição e Justiça e de Cidadania. Para se tornar lei, precisará ser aprovado pela Câmara dos Deputados e pelo Senado."
+  ],
+  "tags": [
+   "estádios",
+   "violência contra mulheres",
+   "Câmara dos Deputados",
+   "projeto de lei"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova projeto que permite barrar condenados por violência contra mulheres em estádios",
+    "url": "https://www.camara.leg.br/noticias/1329180-comissao-aprova-projeto-que-permite-barrar-condenados-por-violencia-contra-mulheres-em-estadios"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261202155413010-768x473.jpeg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T19:43:36+00:00"
+ },
+ {
+  "id": "7c64df0897",
+  "slug": "comissao-da-camara-debate-impacto-do-plp-16-25-na-base-de-calculo-do-i-7c64df",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara debate impacto do PLP 16/25 na base de cálculo do ICMS",
+  "linha_fina": "Audiência na terça-feira (15) discute a transição da reforma tributária do consumo e a inclusão de IBS e CBS no cálculo do ICMS.",
+  "corpo": [
+   "A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na terça-feira (15), audiência pública para discutir os efeitos do Projeto de Lei Complementar (PLP) 16/25 sobre a reforma tributária do consumo. O debate começa às 14h, no plenário 4, e foi solicitado pelos deputados Kim Kataguiri (Missão-SP) e Rodrigo da Zaeli (PL-MT).",
+   "O projeto propõe que o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) deixem de compor a base de cálculo do Imposto sobre Circulação de Mercadorias e Serviços (ICMS). A proposta altera as Leis Complementares 87/96 e 214/25.",
+   "Segundo Kim Kataguiri, a mudança tem como objetivo impedir um aumento artificial da carga tributária e a cobrança de tributo sobre tributo durante a transição para o novo sistema. Essa fase deve ocorrer entre 2026 e 2032, período em que os tributos atuais e os novos vão coexistir.",
+   "O parlamentar argumenta que a inclusão do IBS e da CBS na base do ICMS pode afrontar os princípios de neutralidade, transparência e simplificação previstos na reforma. Ele também avalia que a medida poderia elevar a complexidade operacional para empresas e para as administrações tributárias.",
+   "Além do tema central, a audiência vai tratar dos efeitos econômicos, fiscais, federativos e concorrenciais do projeto, o que inclui possíveis impactos sobre estados e municípios e sobre o ambiente de competição entre empresas."
+  ],
+  "tags": [
+   "reforma tributária",
+   "ICMS",
+   "PLP 16/25",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+    "url": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261104163331800-768x474.jpg",
+   "credito": "Renato Araújo / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T19:43:40+00:00"
+ },
+ {
+  "id": "fb0d5794fe",
+  "slug": "prefeitura-de-vitoria-reforca-protecao-da-restinga-de-camburi-durante-fb0d57",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Prefeitura de Vitória reforça proteção da restinga de Camburi durante Réveillon e Arena Verão",
+  "linha_fina": "Estruturas do evento ficarão concentradas perto do segundo píer, com grades, passarelas, vigilância e plano de recuperação da vegetação.",
+  "corpo": [
+   "A Prefeitura de Vitória vai realizar mais uma edição do Réveillon e da Arena Verão na praia de Camburi. Segundo a administração municipal, as estruturas do evento ficarão concentradas na região próxima ao segundo píer, em uma área ampla que já é destinada ao uso público. Para preservar a restinga, serão instaladas grades e passarelas que restringem a circulação do público nas áreas de preservação.",
+   "Além das barreiras físicas, a prefeitura adotará duas medidas complementares. A Guarda Municipal e demais equipes de apoio farão a vigilância dos limites entre o espaço do evento e a vegetação natural. Também será usado o sistema de som da programação para conscientizar o público sobre a importância da restinga.",
+   "A administração municipal prevê ainda um plano de recuperação após o evento, caso haja danos à vegetação. Para isso, a Secretaria Municipal de Meio Ambiente (Semmam) mantém no Viveiro de Restinga um estoque com capacidade para mais de 20 mil mudas, prontas para plantio imediato.",
+   "Segundo a Semmam, o solo da área vizinha aos eventos é formado por aterro marinho, pobre em nutrientes e muito exposto ao vento, o que dificulta o desenvolvimento de plantas. Por isso, a secretaria realiza plantios recorrentes de espécies rasteiras para cobrir e recuperar o terreno. Entre as espécies já utilizadas estão a ipomeia e o feijão-da-praia.",
+   "Em 2027, a secretaria passará a plantar também a salsa-da-praia, conhecida como pinheirinho-da-praia. De acordo com o órgão, a planta resiste ao pisoteio, cobre bem o solo e rebrota com facilidade, o que reduz a necessidade de novos replantios. Exemplares introduzidos anteriormente em outras áreas de solo fraco apresentaram expansão vigorosa e já fornecem propágulos para ampliar seu uso.",
+   "A Semmam afirma que, com o acúmulo de conhecimento técnico e a ampliação das ações de manejo, busca conciliar a conservação da restinga de Camburi com o interesse da população pelas atividades culturais, turísticas, esportivas e recreativas realizadas na orla."
+  ],
+  "tags": [
+   "Camburi",
+   "restinga",
+   "Réveillon Vitória",
+   "Arena Verão"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Vitória reforça proteção da restinga de Camburi para Réveillon e Arena Verão",
+    "url": "https://www.vitoria.es.gov.br/noticia/vitoria-reforca-protecao-da-restinga-de-camburi-para-reveillon-e-arena-verao-57980"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/01/06/135544/normal@2x.jpg",
+   "credito": "Jansen Lube / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T19:43:44+00:00"
+ },
+ {
+  "id": "b1d93810e5",
+  "slug": "banco-de-alimentos-e-restaurante-popular-atendem-423-pessoas-em-acao-n-b1d938",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Banco de Alimentos e Restaurante Popular atendem 423 pessoas em ação na Praça de Itararé",
+  "linha_fina": "Ação integrante do Vitória com Você encerrou o calendário de 2026 com mais de 6.300 atendimentos no total.",
+  "corpo": [
+   "Os equipamentos de segurança alimentar e nutricional da Secretaria de Assistência Social de Vitória, o Banco de Alimentos Herbert de Souza e o Restaurante Popular, realizaram 423 atendimentos neste sábado (12), na Praça de Itararé, durante a última edição do Vitória com Você de 2026.",
+   "Segundo o levantamento divulgado pela prefeitura, o Banco de Alimentos orientou 209 pessoas e distribuiu 500 quilos de alimentos. O Restaurante Popular, por sua vez, registrou 214 atendimentos, levando informações sobre seus serviços diretamente à comunidade.",
+   "A gerente de Segurança Alimentar e Nutricional, Roseane Fernandes, afirmou que levar esses serviços para os territórios facilita o acesso das famílias a uma alimentação adequada e reforça o acompanhamento feito pela rede socioassistencial. Para ela, a presença no bairro permite que a população conheça o funcionamento dos equipamentos e tire dúvidas sobre o direito a uma alimentação de qualidade.",
+   "A secretária de Assistência Social em exercício, Graziella Lorentz, destacou que levar as ações do Sistema de Segurança Alimentar e Nutricional para além das unidades de atendimento dá visibilidade à política pública e contribui para garantir o Direito Humano à Alimentação Adequada.",
+   "O Vitória com Você encerrou o calendário de 2026 com dez edições ao longo do ano. No total, foram mais de 40 serviços gratuitos e 6.300 atendimentos. A iniciativa é promovida pela Secretaria Municipal de Cidadania, Direitos Humanos e Trabalho (Semcid) e reúne equipes de diversas secretarias municipais e instituições parceiras para aproximar a população de direitos básicos nos bairros."
+  ],
+  "tags": [
+   "Banco de Alimentos",
+   "Restaurante Popular",
+   "Vitória com Você",
+   "segurança alimentar"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Banco de Alimentos e Restaurante Popular somam 423 atendimentos no Vitória com Você",
+    "url": "https://www.vitoria.es.gov.br/noticia/banco-de-alimentos-e-restaurante-popular-somam-423-atendimentos-no-vitoria-com-voce-57979"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/14/150945/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T19:43:49+00:00"
+ },
+ {
+  "id": "0d0913d874",
+  "slug": "prefeitura-de-vitoria-moderniza-emissao-de-receitas-de-medicamentos-co-0d0913",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Prefeitura de Vitória moderniza emissão de receitas de medicamentos controlados",
+  "linha_fina": "Secretaria de Saúde organiza fluxo para liberar numerações de receituários eletrônicos a prescritores da rede pública e privada.",
+  "corpo": [
+   "A Secretaria Municipal de Saúde de Vitória (Semus) passou a organizar um fluxo para liberação de numerações destinadas à emissão de receituários eletrônicos de medicamentos sujeitos a controle especial. A medida busca tornar a prescrição desses remédios mais ágil, segura e controlada.",
+   "De acordo com a Semus, a iniciativa segue as diretrizes da Agência Nacional de Vigilância Sanitária (Anvisa), estabelecidas pela RDC nº 1.000/2025, e utiliza o Sistema Nacional de Controle de Receituários (SNCR), plataforma que gerencia as numerações das notificações de receita. Na rede municipal, o procedimento também foi integrado à plataforma Rede Bem-Estar (RBE).",
+   "Entre 30 de setembro e 14 de dezembro de 2026, a secretaria atendeu 498 profissionais prescritores para a liberação de notificações eletrônicas: 298 da rede privada e 200 da rede municipal. Para os servidores municipais, a liberação começou em 9 de novembro e, desde então, foram disponibilizadas 20 mil numerações para 200 prescritores, vinculados a 24 unidades e serviços municipais de saúde.",
+   "Para viabilizar a mudança, a Semus criou um fluxo específico para a rede municipal, com canal exclusivo para o recebimento das solicitações, mecanismos de controle interno e procedimentos padronizados para a liberação das numerações. O processo foi regulamentado pela Portaria Municipal nº 167/2026, publicada no Diário Oficial do Município em 30 de novembro.",
+   "A secretária de Saúde de Vitória, Magda Lamborghini, afirmou que a iniciativa faz parte da transformação digital da saúde. \"A tecnologia é uma importante aliada na qualificação dos serviços de saúde\", disse. Segundo ela, o novo fluxo fortalece o controle das prescrições, padroniza procedimentos e facilita o trabalho dos profissionais.",
+   "De acordo com a prefeitura, o uso de receituários eletrônicos reduz a circulação de documentos físicos, simplifica processos administrativos e fortalece o controle sanitário sobre medicamentos controlados. A integração entre os sistemas também contribui para a rastreabilidade das numerações e para a prevenção de fraudes."
+  ],
+  "tags": [
+   "receita eletrônica",
+   "medicamentos controlados",
+   "Semus Vitória",
+   "Anvisa"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Vitória moderniza processo de emissão de receitas de medicamentos controlados",
+    "url": "https://www.vitoria.es.gov.br/noticia/vitoria-moderniza-processo-de-emissao-de-receitas-de-medicamentos-controlados-57978"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/10/15/149846/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-14T19:43:53+00:00"
+ },
+ {
+  "id": "d414b64e40",
+  "slug": "policia-vai-analisar-celular-de-jovem-investigada-por-ameacar-pazolini-d414b6",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Polícia vai analisar celular de jovem investigada por ameaçar Pazolini",
+  "linha_fina": "Aparelho foi apreendido em Vila Velha; investigação apura a autoria de publicação que anunciava ameaça de morte ao governador eleito.",
+  "corpo": [
+   "A Polícia Civil do Espírito Santo vai analisar os dados armazenados no celular de uma jovem de 18 anos investigada por publicar uma ameaça de morte contra o governador eleito Lorenzo Pazolini (Republicanos). Segundo a corporação, a suspeita mora em Vila Velha e não possui antecedentes criminais.",
+   "O aparelho foi apreendido na manhã desta segunda-feira (14), durante o cumprimento de um mandado de busca e apreensão em uma residência no bairro Praia de Itaparica, em Vila Velha. A operação contou com equipes do Centro de Inteligência e Análise Telemática (Ciat) e da Delegacia de Repressão às Ações Criminosas Organizadas (Draco). A jovem também foi ouvida pela Polícia Civil.",
+   "Com autorização judicial, os investigadores vão extrair e analisar os dados do aparelho. De acordo com a corporação, o objetivo é confirmar a autoria das publicações e verificar se havia planejamento concreto, acesso a armas ou participação de outras pessoas. O caso passou a ser tratado em regime de urgência por causa da gravidade da ameaça, do alcance das publicações nas redes sociais e da possibilidade de o conteúdo ser apagado. Para identificar a responsável pelo perfil, os policiais acionaram os canais de emergência da rede social X, antigo Twitter, e solicitaram dados a outras empresas.",
+   "A ameaça foi publicada na última quarta-feira (9), quando um perfil na rede social X compartilhou uma postagem com uma foto de Pazolini. Segundo o relato, a autora escreveu que mataria o governador a tiros. A publicação teve cerca de 3,5 mil visualizações, 387 curtidas e 78 republicações. Na quinta-feira (10), Pazolini registrou boletim de ocorrência na Superintendência de Polícia Regional Metropolitana (SPRM) e prestou depoimento no Ciat, apresentando capturas de tela das publicações.",
+   "O caso é investigado como crime de ameaça, previsto no artigo 147 do Código Penal, mas outros crimes podem ser identificados no decorrer das apurações. As investigações seguem sob sigilo, e o nome da jovem não será divulgado. O Folha Vitória não conseguiu contato com a investigada nem com a defesa dela, e o espaço segue aberto para manifestação."
+  ],
+  "tags": [
+   "Lorenzo Pazolini",
+   "ameaça de morte",
+   "Polícia Civil",
+   "Vila Velha"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Polícia vai analisar celular de jovem investigada por ameaçar Pazolini",
+    "url": "https://www.folhavitoria.com.br/politica/policia-vai-analisar-celular-de-jovem-investigada-por-ameacar-pazolini/"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2026/WhatsApp%20Image%202026-03-27%20at%2012.58.55.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:43:57+00:00"
+ },
+ {
+  "id": "e6a380716b",
+  "slug": "ano-do-sol-de-2027-deve-trazer-novos-romances-para-cinco-signos-segund-e6a380",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Ano do Sol de 2027 deve trazer novos romances para cinco signos, segundo astrologia",
+  "linha_fina": "Previsões astrológicas apontam que a energia do Sol e os movimentos de Júpiter favorecerão encontros e compromissos amorosos em 2027.",
+  "corpo": [
+   "Previsões astrológicas divulgadas para 2027, apelidado de Ano do Sol, indicam que o amor deve ganhar destaque no próximo ano. Segundo o material analisado, a energia do Sol deve estimular a autoestima, a autenticidade e a coragem de demonstrar sentimentos, enquanto os movimentos de Júpiter poderiam favorecer encontros especiais e mudanças na forma de se relacionar.",
+   "De acordo com as projeções, após períodos de aprendizados emocionais, muitas pessoas poderiam buscar relações mais maduras, leves e recíprocas, deixando para trás padrões afetivos que já não combinam com seus desejos. A leitura astrológica também sugere que o ano seja propício a novas histórias afetivas.",
+   "Cinco signos aparecem como os que teriam mais motivos para abrir o coração em 2027. Para Áries, o primeiro semestre poderia trazer romances e a paixão renovada, com amor vivido de forma mais madura sem perder a espontaneidade. Já para Aquário, a movimentação de Júpiter no setor dos relacionamentos poderia trazer uma pessoa capaz de mudar a forma de enxergar a vida a dois.",
+   "Sagitário, segundo a previsão, deve ficar mais aberto a pessoas com visões de mundo diferentes, com viagens, estudos e novas experiências como possíveis cenários de encontros. Peixes teria no segundo semestre a fase mais favorável, com possibilidade de conhecer alguém disposto a uma relação baseada em reciprocidade e companheirismo. Touro, por fim, poderia viver uma paixão significativa com a chegada de Júpiter a Virgem.",
+   "Como principal aprendizado amoroso do período, a previsão aponta a compreensão de que uma relação saudável não deve apagar a identidade individual de nenhuma das partes."
+  ],
+  "tags": [
+   "Ano do Sol",
+   "horóscopo 2027",
+   "astrologia",
+   "signos"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Ano do Sol: 5 signos que poderão encontrar um grande amor em 2027",
+    "url": "https://www.agazeta.com.br/hz/astrologia/ano-do-sol-5-signos-que-poderao-encontrar-um-grande-amor-em-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/uz0K5YJSjRVCD151xVeUL9aJtzw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dia_do_beijo_imagem.png?itok=PsdxpBGk",
+   "credito": "© Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:01+00:00"
+ },
+ {
+  "id": "971365075b",
+  "slug": "edp-compra-distribuidora-santa-maria-por-r-800-milhoes-e-amplia-atuaca-971365",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "EDP compra distribuidora Santa Maria por R$ 800 milhões e amplia atuação no ES",
+  "linha_fina": "Operação inclui a Empresa Luz e Força Santa Maria, que atende 123 mil clientes em 11 municípios do interior capixaba.",
+  "corpo": [
+   "A EDP anunciou nesta segunda-feira (14) a compra da Empresa Luz e Força Santa Maria, distribuidora de energia elétrica que atende 123 mil clientes em 11 municípios do interior do Espírito Santo. A operação considera o valor de R$ 800 milhões pela companhia. Segundo o anúncio, a EDP Brasil assinou contrato para adquirir até 100% do capital social da empresa capixaba.",
+   "Atualmente, a EDP Espírito Santo atua em mais de 90% do território do estado, com presença em 70 municípios e uma rede de distribuição de 70,2 mil quilômetros. Com a aquisição, a companhia passa a reunir cerca de 1,95 milhão de clientes e uma rede de 78,9 mil quilômetros.",
+   "De acordo com a concessionária, a operação deve permitir integrar estruturas, ganhar eficiência operacional e melhorar a qualidade dos serviços de distribuição no estado. A compra também amplia a participação do segmento de distribuição nos negócios do grupo português no Brasil.",
+   "A Santa Maria iniciou em setembro deste ano um novo ciclo regulatório de cinco anos, o que dá à distribuidora maior previsibilidade sobre as receitas com a prestação do serviço até setembro de 2031. Segundo a EDP, essa condição oferece mais segurança ao planejamento financeiro e operacional.",
+   "A conclusão da aquisição depende do cumprimento de uma série de condições, entre elas a obtenção de aprovações dos órgãos reguladores competentes. A empresa não informou prazo para a conclusão da operação nem detalhou os planos de integração das duas distribuidoras no Espírito Santo."
+  ],
+  "tags": [
+   "EDP",
+   "Santa Maria",
+   "distribuidora de energia",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "EDP anuncia compra da Santa Maria por R$ 800 milhões e amplia presença no ES",
+    "url": "https://www.folhavitoria.com.br/economia/edp-anuncia-compra-da-santa-maria-por-r-800-milhoes-e-amplia-presenca-no-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/5U_XeSaOmf9g77ILRclasnupneI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/14/bom_retiro_luz02.jpg?itok=O6tzSVyI",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:04+00:00"
+ },
+ {
+  "id": "415927cf65",
+  "slug": "adolescentes-sao-mantidas-como-escravas-em-sumba-na-indonesia-por-sist-415927",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Adolescentes são mantidas como escravas em Sumba, na Indonésia, por sistema de castas",
+  "linha_fina": "Relatos de vítimas e de defensores de direitos humanos expõem abusos em uma região remota da ilha, onde a escravidão segue ilegal, mas persiste.",
+  "corpo": [
+   "Uma mulher identificada como Maria, nome fictício, afirma ter sido mantida em cativeiro por 14 anos por uma família da casta aristocrática maramba, na ilha de Sumba, na Indonésia. Segundo seu relato, ela foi levada quando tinha oito anos e submetida a tarefas domésticas e agrícolas sem remuneração e sem acesso à escola, além de agressões físicas e abuso sexual. Organizações internacionais de direitos humanos classificam essa situação como escravidão.",
+   "Maria conta que, aos 14 anos, foi trancada em um quarto e violentada por um homem adulto. Ela relata ter engravidado aos 15 anos e que seus filhos foram retirados dela após a amamentação. Segundo ela, a família também a forçou a manter relações com outros homens. Em 2025, ela deixou a casa da família e reencontrou parentes após pedir carona até uma pequena mercearia.",
+   "Um caso semelhante foi relatado por Marta, de 19 anos, que vivia em cativeiro ao lado da mãe. Ela afirma ter sido obrigada a trabalhar em uma loja por longas jornadas e, após ser acusada de furto, agredida com um fio elétrico e teve os cabelos raspados. Segundo seu relato, a família ameaçou as duas de morte. Elas foram libertadas em uma ação noturna conduzida por membros de um movimento estudantil cristão, com apoio de policiais locais, mas retiraram a denúncia em seguida.",
+   "Segundo a Anistia Internacional Indonésia, o governo tem conhecimento da situação em Sumba, mas não adotou, até o momento, medidas para eliminar a escravidão, de acordo com Haeril Halim. As estimativas de pessoas escravizadas na região variam de cerca de 1,7 mil a vários milhares. A ilha tem 685 mil habitantes, e sua população é majoritariamente cristã, com influência do sistema de crenças marapu, que combina animismo e culto aos antepassados.",
+   "Em posição contrária, o vice-presidente do Conselho de Gestão de Marapu em Sumba Oriental, Umbu Remi, afirma que os marambas mantêm tradicionalmente serventes atas, que deveriam ter acesso à escola e à vida independente, e que não devem sofrer violência. Ele afirma que abolir o sistema de castas seria uma traição à religião. Maria, por sua vez, diz que ainda sente medo e busca sustento para os filhos, e Marta afirma querer viver em liberdade."
+  ],
+  "tags": [
+   "Indonésia",
+   "Sumba",
+   "escravidão",
+   "direitos humanos"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "A ilha onde adolescentes são obrigadas a ter filhos para serem escravizados",
+    "url": "https://www.agazeta.com.br/mundo/a-ilha-onde-adolescentes-sao-obrigadas-a-ter-filhos-para-serem-escravizados-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/KK49VzHdRIo8XaYaCps1Xi5ef-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/trabalho_escravo_0.jpg?itok=a80_sjCV",
+   "credito": "© Divulgação MPT / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:09+00:00"
+ },
+ {
+  "id": "433cdd55d1",
+  "slug": "sorveteiros-capixabas-apresentam-picoles-de-arroz-com-feijao-e-tomate-433cdd",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Sorveteiros capixabas apresentam picolés de arroz com feijão e tomate com manjericão",
+  "linha_fina": "Encontro em Vitória reúne fabricantes e comerciantes do setor para mostrar lançamentos da próxima temporada de verão.",
+  "corpo": [
+   "Sabores inusitados como arroz com feijão e tomate com manjericão serão apresentados em versão gelada no Encontro de Sorveteiros, nesta segunda-feira (14), a partir das 18h, no Edifício Findes, em Vitória. O evento é gratuito, mas exige inscrição prévia.",
+   "O encontro é promovido pelo Sindicato da Indústria de Sorvetes do Espírito Santo (Sincongel) e prevê exposição, degustação e apresentação de produtos que devem chegar ao mercado na próxima temporada. A programação é voltada principalmente a fabricantes, fornecedores e comerciantes de sorvetes, picolés, gelatos e açaí.",
+   "Entre as apostas, o sorveteiro Welhington Reis, da Bananas Sorvetes, levará os picolés de arroz com feijão e de tomate com manjericão. Segundo ele, a proposta é mostrar que os sabores, apesar do nome incomum, agradam quem os experimenta. A Doce Dupla exporá geladinhos gourmet de bolinho de chuva e pão de mel, e a gelateria 4 Estações apresentará gelato de jaca e água de coco.",
+   "Também estão previstos lançamentos da indústria local, como picolés proteicos de chocolate e baunilha, sem açúcar e sem lactose, além de picolés de pitaya com maracujá e linha K-Pop Ice. As sorveterias Luigi e Paletitas devem incluir sorvete de chocotone para as festas de fim de ano.",
+   "Segundo o presidente do Sincongel, Renato Bragança Domingues, a entidade espera crescimento de até 40% nas vendas nesta temporada, acima dos cerca de 30% registrados em verões considerados normais. Dados de pesquisa da Abrasorvete em parceria com a FGV indicam consumo de 10,31 litros de sorvete por habitante ao ano no Espírito Santo, contra média nacional de 8,68 litros.",
+   "A programação inclui ainda orientação sobre a escala de trabalho 5x2, conduzida pelo especialista em relações do trabalho da Findes, Marco Antonio Redinz. As inscrições são feitas pelo Sympla, e mais informações podem ser obtidas pelo telefone (27) 99755-5681."
+  ],
+  "tags": [
+   "sorvetes",
+   "Sincongel",
+   "Vitória",
+   "picolés"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Picolé de arroz com feijão? Sabores inusitados serão apresentados em Vitória",
+    "url": "https://www.folhavitoria.com.br/cotidiano/picole-de-arroz-com-feijao-sabores-inusitados-serao-apresentados-em-vitoria/"
+   }
+  ],
+  "imagem": {
+   "url": "https://aderes.es.gov.br/media/Imagens/Festival%20Capixaba%20do%20Sorvete2.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=NYn%2BHSKjpVfY6i1NZXLOjbZDMzSe1PVvKzhs07VZpS4%3D",
+   "credito": "ADERES-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:13+00:00"
+ },
+ {
+  "id": "14411f9fcd",
+  "slug": "policia-conclui-que-lavrador-desaparecido-em-castelo-foi-morto-em-embo-14411f",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Polícia conclui que lavrador desaparecido em Castelo foi morto em emboscada",
+  "linha_fina": "Duas pessoas foram indiciadas por homicídio qualificado e ocultação de cadáver; o corpo da vítima ainda não foi localizado.",
+  "corpo": [
+   "A Polícia Civil do Espírito Santo concluiu que Rodrigo Salles Quintino, de 31 anos, foi assassinado em uma emboscada, em Castelo, no Sul do estado. Ele estava desaparecido desde 21 de março de 2026. Mesmo sem o corpo ter sido encontrado, a corporação reuniu provas que, segundo ela, comprovam o homicídio.",
+   "Os indiciados são Talita dos Santos Oinhas, de 20 anos, ex-namorada da vítima, e Deusdete Batista de Oliveira, de 48 anos, ex-companheiro dela. Segundo a investigação, Talita atraiu Rodrigo para um trecho de estrada combinado previamente, onde ele foi abordado por Deusdete, que estava em um carro e o ameaçou com uma arma. Ao tentar fugir para uma área de mata, Rodrigo foi perseguido, e um terceiro homem, ainda não identificado, teria participado da ação. A polícia afirma que um disparo foi ouvido em seguida.",
+   "De acordo com o delegado Estevão Oggione, titular da Delegacia de Polícia de Castelo, a motivação está ligada a desentendimentos entre os envolvidos, já que a vítima havia denunciado Deusdete à polícia. Talita declarou ter participado por ser ameaçada pelo ex-companheiro. Os exames periciais no carro usado por Deusdete e imagens de videomonitoramento que registraram o veículo acompanhando a motocicleta do casal foram decisivos para a conclusão do caso.",
+   "Inicialmente tratado como desaparecimento, o caso passou a ser investigado como homicídio após Talita apresentar versões contraditórias sobre o paradeiro do namorado. Deusdete foi preso temporariamente em 9 de outubro deste ano. Talita ficou foragida por algumas semanas e se apresentou espontaneamente, acompanhada de advogado, na Delegacia de Castelo em 23 de novembro. Após a conclusão do inquérito, o Ministério Público do Espírito Santo ofereceu denúncia, que foi recebida pela Justiça. Ambos tornaram-se réus e permanecem presos preventivamente.",
+   "Deusdete exerceu o direito de permanecer em silêncio e afirmou que só se manifestará em juízo. Talita disse não saber onde o corpo foi ocultado. O paradeiro de Rodrigo Salles Quintino segue desconhecido, e a possível participação de um terceiro homem continua sob investigação. A reportagem tentou contato com as defesas dos dois, mas não obteve retorno até a publicação."
+  ],
+  "tags": [
+   "Castelo",
+   "homicídio",
+   "Polícia Civil",
+   "desaparecimento"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Lavrador desaparecido em Castelo foi morto em emboscada, conclui Polícia Civil",
+    "url": "https://www.agazeta.com.br/es/policia/lavrador-desaparecido-em-castelo-foi-morto-em-emboscada-conclui-policia-civil-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2024/WhatsApp%20Image%202024-11-05%20at%2009.55.57.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Adorisio Leal / Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:18+00:00"
+ },
+ {
+  "id": "3f20ccf16c",
+  "slug": "luizinho-calixto-recebe-titulo-de-doutor-honoris-causa-da-ufcg-3f20cc",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Luizinho Calixto recebe título de Doutor Honoris Causa da UFCG",
+  "linha_fina": "Músico paraibano é homenageado por mais de 50 anos de carreira dedicada à música e à cultura nordestina.",
+  "corpo": [
+   "O músico e instrumentista paraibano Luizinho Calixto recebeu, na tarde desta segunda-feira (14), o título de Doutor Honoris Causa da Universidade Federal de Campina Grande (UFCG). A solenidade começou às 14h, no Centro de Eventos Rosa Tânia, no campus sede da instituição, em Campina Grande, no Agreste paraibano. A homenagem reconhece mais de cinco décadas de trajetória dedicadas à música e à valorização da cultura nordestina.",
+   "A concessão foi aprovada por unanimidade pelo Colegiado Pleno do Conselho Universitário da UFCG em reunião realizada em 1º de outubro. O título é destinado a personalidades que se destacam pelo saber ou pela atuação nas artes, ciências, filosofia e letras, além de contribuírem para o entendimento entre os povos. A proposta foi apresentada pelos professores João Valter Filho e Vladimir Silva, da Unidade Acadêmica de Música (Unamus), que citaram a ligação do músico com projetos da universidade, como o Festival Internacional de Música de Campina Grande (Fimus) e o Programa de Arte e Cultura Funarte-UFCG, além do trabalho conjunto no álbum 8x88: FolePiano.",
+   "Em nota divulgada nas redes sociais após a aprovação, Luizinho Calixto comemorou a honraria e afirmou que receber o reconhecimento da universidade da cidade onde nasceu torna o momento ainda mais especial. Ele disse que o título representa também um reconhecimento ao fole de oito baixos, aos mestres que o antecederam, à família e aos músicos que o acompanharam ao longo da carreira.",
+   "Natural de Campina Grande, Luizinho Calixto nasceu em 21 de junho de 1956 e teve contato com a sanfona de oito baixos ainda criança, por influência do pai e dos irmãos, entre eles o sanfoneiro Zé Calixto. Começou a acompanhar o pai em apresentações de forró aos 13 anos e gravou seu primeiro disco aos 20, no Rio de Janeiro. Desde então, construiu carreira com apresentações no Brasil e no exterior. Conhecido como guardião do fole de oito baixos, é referência na execução do instrumento com afinação transportada e também se dedica ao ensino, com aulas presenciais e cursos on-line para formar novos instrumentistas.",
+   "Em entrevista ao g1 em maio de 2025, o músico ressaltou a importância de transmitir o conhecimento sobre o instrumento às novas gerações. \"Não é resgatar o instrumento, é dar sequência ao trabalho\", afirmou. Ao longo da carreira, ele também teve contato com nomes como Luiz Gonzaga e Dominguinhos, que cita como referências em sua formação musical."
+  ],
+  "tags": [
+   "Luizinho Calixto",
+   "UFCG",
+   "Doutor Honoris Causa",
+   "fole de oito baixos"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Luizinho Calixto recebe título de Doutor Honoris Causa da UFCG",
+    "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/luizinho-calixto-recebe-titulo-de-doutor-honoris-causa-da-ufcg.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/zhs1UWjYcg0n2K4-EUvy0P4X0SI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/_int7050.jpg?itok=W_wDzD54",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:24+00:00"
+ },
+ {
+  "id": "4faa9277da",
+  "slug": "pt-lanca-nucleo-de-influenciadores-para-formar-base-politica-e-mobiliz-4faa92",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "PT lança núcleo de influenciadores para formar base política e mobilizar nas redes",
+  "linha_fina": "Grupo digital terá coordenação-geral, secretaria e grupos de trabalho, e busca transformar militantes digitais em participantes da vida partidária.",
+  "corpo": [
+   "O PT lança nesta segunda-feira (14) seu núcleo de influenciadores, estrutura que, segundo minuta do próprio partido, tem como objetivo aproximar militantes, fortalecer vínculos com diretórios e movimentos e fazer a base participar da construção de decisões.",
+   "A iniciativa nasce da avaliação interna de que a atuação da militância nas redes durante as eleições foi decisiva. O documento cita o chamado \"efeito Janones\", em referência ao deputado André Janones (Rede-MG), cujas estratégias digitais, como a criação do canal do Exército do Lula, são vistas no partido como fundamentais para a vitória do presidente Lula.",
+   "Pela proposta, o núcleo não se limitará a divulgar decisões já tomadas. A minuta afirma que o grupo não pretende ser uma agência de comunicação nem um clube de grandes influenciadores, e sim uma ferramenta de formação de base e de mobilização. Entre as metas está ouvir quem enfrenta problemas reais e transformar essas demandas em propostas e cobranças, além de oferecer formação política e técnica sobre o funcionamento do próprio partido.",
+   "Segundo o texto, a estrutura será permanente, com coordenação-geral, secretaria e grupos de trabalho. Inicialmente será formada por militantes filiados ao PT, mas deve ser aberta a pessoas ainda não filiadas. Para a legenda, vídeos, artes e publicações conjuntas são instrumentos importantes, mas não constituem, por si só, organização política: o ambiente virtual é apenas a ferramenta, enquanto a organização partidária é a missão."
+  ],
+  "tags": [
+   "PT",
+   "influenciadores digitais",
+   "militância",
+   "redes sociais"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "PT lança núcleo de influenciadores com missão de formar base política e mobilização nas redes",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-lanca-nucleo-de-influenciadores-com-missao-de-formar-base-politica-e-mobilizacao-nas-redes.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/5Hq6bGaPHwL4Ti6tY9kHiBOKD9M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/06/15/camila_3.jpg?itok=PvvGDKbK",
+   "credito": "© Festival 3i/divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:32+00:00"
+ },
+ {
+  "id": "6f1640c976",
+  "slug": "faustao-aceita-convite-da-globo-e-grava-depoimento-para-documentario-s-6f1640",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Faustão aceita convite da Globo e grava depoimento para documentário sobre guerra de audiência com Gugu",
+  "linha_fina": "Produção da emissora carioca sobre a disputa dos domingos nos anos 1990 e início dos 2000 está em fase de edição e tem estreia prevista para o primeiro semestre de 2027.",
+  "corpo": [
+   "O apresentador Fausto Silva aceitou o convite da TV Globo e participa de um documentário sobre a disputa de audiência aos domingos que o colocou em concorrência direta com Gugu Liberato (1959-2019) nos anos 1990 e no início dos anos 2000.",
+   "Segundo o material disponível, o depoimento de Fausto foi gravado no mês de outubro, em São Paulo, em sigilo e com equipe reduzida. A produção já está na fase de edição dos episódios.",
+   "A estreia da série está prevista para o primeiro semestre de 2027, na emissora carioca. Não há, no material, detalhes sobre o formato dos episódios nem sobre outros entrevistados."
+  ],
+  "tags": [
+   "Faustão",
+   "Gugu Liberato",
+   "Globo",
+   "audiência"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Faustão aceita convite da Globo e grava documentário sobre guerra de ibope contra Gugu",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/faustao-aceita-convite-da-globo-e-grava-documentario-sobre-guerra-de-ibope-contra-gugu.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/f6NGNgkt-Sr3Z2XSyHlpDdaZWtA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20190412-record_gugu_liberato_chahestian_free_big_fixed_big-620x292.jpg?itok=0uvqE4ie",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:37+00:00"
+ },
+ {
+  "id": "6f241f2e3e",
+  "slug": "openai-libera-skydive-ferramenta-que-permite-controlar-o-computador-do-6f241f",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "OpenAI libera Skydive, ferramenta que permite controlar o computador do ChatGPT por voz",
+  "linha_fina": "Recurso acompanha a tela em tempo real e executa comandos enquanto o usuário fala, começando pelo Mac e pelos planos mais caros.",
+  "corpo": [
+   "A OpenAI começou a liberar nesta segunda-feira (14) um novo recurso do ChatGPT chamado Skydive, que permite ao usuário operar o computador por voz, sem depender do teclado. Segundo a empresa, a ferramenta possibilita controlar o aparelho \"na velocidade do pensamento\". A função movimenta o cursor, clica e digita em diferentes programas conforme a solicitação do usuário.",
+   "De acordo com a companhia, a inteligência artificial pode iniciar uma tarefa enquanto a pessoa ainda descreve o que deseja, e novas instruções podem ser dadas enquanto o resultado aparece na tela. Também é possível alternar entre comandos de voz e de texto. O Skydive ainda pode desenhar e fazer anotações sobre a tela; em um exemplo apresentado pela OpenAI, o usuário pede que a IA destaque os botões que devem ser clicados para aprender uma função de um editor de fotos.",
+   "Inicialmente, a ferramenta está disponível apenas no aplicativo do ChatGPT para Mac, da Apple, e para assinantes dos planos Pro e Business Premium no Brasil. A empresa afirma que trabalha para levar o recurso ao Windows, mas não informou data.",
+   "Diferentemente da versão anterior, que dependia de capturas de tela enviadas ao modelo a cada etapa, o Skydive recebe transmissão contínua de vídeo da área de trabalho e da voz do usuário. Em um teste de desempenho chamado OSWorld 2.1, a OpenAI afirma que a nova ferramenta levou cerca de dois minutos por tarefa, contra 11 minutos da anterior, com taxas de acerto semelhantes usando o mesmo modelo. A empresa ressalva que a velocidade também depende do tempo de resposta de sites e aplicativos.",
+   "A OpenAI diz não armazenar imagens, vídeos da tela ou áudio captado pelo microfone. Caso seus sistemas de segurança identifiquem algum risco, porém, a transcrição das instruções, um resumo do conteúdo da tela e o registro das ações podem ser guardados. Antes de operações como enviar uma mensagem ou excluir um arquivo permanentemente, o sistema pede revisão do usuário e aguarda alguns segundos. O usuário pode ajustar a velocidade do cursor e retomar o controle movendo o mouse. A companhia reconhece que o sistema pode ter dificuldade quando duas pessoas lado a lado dão comandos ao mesmo tempo, e afirma dispor de mecanismos para retardar ou recusar operações consideradas indevidas.",
+   "O uso do Skydive consome a cota do assinante, inclusive quando a ferramenta apenas ouve. Segundo estimativas da empresa, quem dedicar toda a cota à ferramenta na velocidade padrão terá cerca de cinco horas semanais no plano Pro 100 (US$ 100 mensais, cerca de R$ 577), dez horas no Pro 200 (US$ 200, cerca de R$ 1.154) e 25 horas no Pro 500 (US$ 500, cerca de R$ 2.885). No mesmo dia, a OpenAI anunciou a unificação das abas Chat e Work do ChatGPT, que passarão a compartilhar uma cota com o Codex, seu assistente de programação, começando pelos planos Plus, Pro e Business, com chegada aos clientes Enterprise nas próximas semanas."
+  ],
+  "tags": [
+   "OpenAI",
+   "ChatGPT",
+   "inteligência artificial",
+   "Skydive"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "OpenAI lança interface do ChatGPT que promete controlar computador 'na velocidade do pensamento'",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/openai-lanca-interface-do-chatgpt-que-promete-controlar-computador-na-velocidade-do-pensamento.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1709120395858-92f1c7c577f5?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NXx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMGNvbXB1dGVyfGVufDF8MHx8fDE3OTcyNzc2NTR8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1709120395858-92f1c7c577f5?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NXx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMGNvbXB1dGVyfGVufDF8MHx8fDE3OTcyNzc2NTR8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Numan Ali / Unsplash",
+   "autor": "Numan Ali",
+   "autor_url": "https://unsplash.com/@king_designer99?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "The letters AI in white 3D block font on a dark teal circuit board",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-14T19:44:45+00:00"
+ },
+ {
+  "id": "69349ceab8",
+  "slug": "google-lanca-assistente-de-ia-do-gemini-que-destaca-e-mails-urgentes-e-69349c",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Google lança assistente de IA do Gemini que destaca e-mails urgentes e executa tarefas em segundo plano",
+  "linha_fina": "Recurso permite acompanhar ofertas e organizar a agenda sem manter o aplicativo aberto; Brasil ficou fora da primeira fase.",
+  "corpo": [
+   "O Google lançou nesta segunda-feira (14) um assistente de inteligência artificial do Gemini capaz de destacar e-mails urgentes, organizar a agenda do usuário e executar tarefas em segundo plano. Com a ferramenta, é possível pedir, por exemplo, que o sistema acompanhe uma oferta sem que o aplicativo precise permanecer aberto.",
+   "Disponível na aba \"Agent\" do aplicativo, o recurso está sendo liberado gratuitamente para usuários elegíveis nos Estados Unidos, no Canadá, na Austrália e na Coreia do Sul. A expansão para outros países está prevista para o início de 2027, e o Brasil ficou de fora desta primeira fase.",
+   "No Gmail, o assistente pode destacar mensagens urgentes e preparar rascunhos de respostas. Na agenda, auxilia na organização dos compromissos. Nas compras, compara preços e monitora ofertas; nos Estados Unidos, também é possível concluir pagamentos pelo Google Pay. Em alguns mercados, a ferramenta pode ligar para empresas em nome do usuário. Segundo a companhia, ações como enviar uma mensagem ou concluir uma compra dependem de aprovação do usuário.",
+   "O Google também adicionou funções de assistente ao Gemini Live, disponível para Android e iOS em mais de 70 idiomas. Nessa versão, o usuário pode compartilhar a imagem da câmera ou a tela do celular e pedir uma tarefa, que pode continuar sendo executada mesmo após o fim da sessão.",
+   "O lançamento se insere em uma disputa entre empresas de tecnologia por sistemas de IA que, além de responder perguntas, executam tarefas. A Meta lançou o Muse, que faz compras, reserva viagens, envia e-mails e efetua pagamentos, enquanto a OpenAI apresentou os dots, assistentes que permanecem ativos para cumprir objetivos do usuário em diferentes aplicativos. Em outubro, o Google Cloud já havia lançado um assistente do Gemini voltado ao trabalho, integrado ao Gmail, Docs e Planilhas."
+  ],
+  "tags": [
+   "Google",
+   "Gemini",
+   "inteligência artificial",
+   "assistente virtual"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Google lança assistente de IA que avisa sobre e-mails urgentes, organiza a agenda e executa tarefas em segundo plano",
+    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/NmbcQmYZfodJnrIv43zqRsr6MuM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/05/festival_ai_film_awars_brasil.jpg?itok=xOJ_K2ng",
+   "credito": "© Arte festival AI Film Awars Brasil / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:44:49+00:00"
+ },
+ {
   "id": "0d262376f7",
   "slug": "lula-critica-desregulamentacao-defendida-por-trump-no-g20-e-cobra-mais-0d2623",
   "editoria": "mundo",
@@ -364,7 +994,12 @@
     "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/incendio-destroi-camara-de-vereadores-do-municipio-de-serra-do-navio-no-ap.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/DazM-HuGYkp-aKTxBNySk8jbEoQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/_int2376.jpg.jpg?itok=q0my40hv",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-14T18:44:30+00:00",
   "sem_foto_ok": true
  },
@@ -1570,10 +2205,16 @@
     "url": "https://www.agazeta.com.br/agora/prefeitura-de-viana-nao-vai-pagar-abono-natalino-aos-servidores-1226"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-14T15:43:23+00:00",
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/yXe-mepq38YqqnUb2NUGelOtGW8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220040_1.jpg?itok=RmOtaXf2",
+   "credito": "© José Cruz/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T19:47:39+00:00",
   "_aviso": 123,
-  "_aviso_em": "2026-12-14T15:50:31+00:00"
+  "_aviso_em": "2026-12-14T15:50:31+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "65b108ee08",
@@ -20435,626 +21076,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-12T17:43:16+00:00"
- },
- {
-  "id": "1c0ea9ced9",
-  "slug": "calor-de-ate-35-c-atrai-banhistas-as-praias-da-grande-vitoria-neste-sa-1c0ea9",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Calor de até 35 °C atrai banhistas às praias da Grande Vitória neste sábado",
-  "linha_fina": "Previsão indica sol entre nuvens, pancadas de chuva à tarde e alerta de tempestade do Inmet para 55 cidades capixabas.",
-  "corpo": [
-   "Praias da Grande Vitória já registravam grande movimento na manhã deste sábado (12), com o sol e o calor que marcaram o início do dia no Espírito Santo. A Praia da Costa e a Praia da Sereia, em Vila Velha, ficaram cheias durante a manhã. Segundo o Climatempo, os termômetros podem chegar a 35 °C na região.",
-   "Apesar do tempo quente, o instituto prevê pancadas de chuva em algumas regiões do estado durante a tarde e a noite. Na Grande Vitória, a previsão é de sol com muitas nuvens e chuva à tarde, com temperaturas entre 25 °C e 35 °C. À noite, o céu deve permanecer nublado, sem expectativa de chuva.",
-   "Em outras regiões, o cenário também combina sol e nuvens. Em São Mateus, no Norte, a mínima será de 23 °C e a máxima de 34 °C, sem previsão de chuva. Em Cachoeiro de Itapemirim, no Sul, as temperaturas devem variar entre 24 °C e 34 °C, com pancadas à tarde e à noite. Na Região Serrana, Domingos Martins terá mínima de 21 °C e máxima de 30 °C, também com chuva nos dois períodos.",
-   "Para o domingo (13), a possibilidade de chuva aumenta em diferentes pontos do estado, segundo o Climatempo. Em Vitória, são previstas pancadas à tarde e à noite, com termômetros entre 24 °C e 33 °C. Em Domingos Martins, a previsão aponta chuva forte à tarde.",
-   "Além da previsão para o fim de semana, o Instituto Nacional de Meteorologia (Inmet) emitiu alerta de tempestade para 55 municípios capixabas, válido até as 23h59 deste sábado. De acordo com o órgão, são esperados volumes de chuva entre 20 e 30 milímetros por hora, podendo chegar a 50 milímetros por dia, além de ventos de 40 a 60 km/h e possibilidade de queda de granizo. O aviso é classificado como de perigo potencial. Entre os riscos listados estão interrupções no fornecimento de energia, danos em plantações, queda de galhos e alagamentos, embora o Inmet considere baixa a chance de ocorrência desses transtornos.",
-   "Entre as cidades sob aviso estão Cachoeiro de Itapemirim, Colatina, Domingos Martins, Guaçuí, Iúna, Santa Maria de Jetibá, Santa Teresa e Venda Nova do Imigrante, além de dezenas de outros municípios do interior. Quem pretende permanecer no litoral ou em passeios ao ar livre à tarde deve acompanhar as atualizações da previsão."
-  ],
-  "tags": [
-   "previsão do tempo",
-   "Espírito Santo",
-   "Inmet",
-   "praias"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Calorão e sol pocando: praias ficam cheias na Grande Vitória; veja a previsão",
-    "url": "https://www.folhavitoria.com.br/tempo/calorao-e-sol-praias-ficam-cheias-na-grande-vitoria-veja-a-previsao/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/fdEQI8uAB11151YeVySZeasnqn8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/06-10-2020_inmet.jpg?itok=YIALeWC6",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T17:43:21+00:00"
- },
- {
-  "id": "1ed185d6ff",
-  "slug": "findes-apoia-adiamento-da-escala-52-e-cobra-prazo-para-empresas-se-ada-1ed185",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Findes apoia adiamento da escala 5×2 e cobra prazo para empresas se adaptarem",
-  "linha_fina": "Entidade industrial capixaba considera prudente postergar as novas regras após parecer favorável da PGR no STF.",
-  "corpo": [
-   "A Federação das Indústrias do Espírito Santo (Findes) considera prudente e responsável adiar a implementação da escala 5×2 e da redução da jornada de trabalho. A posição foi divulgada neste sábado (12), logo após o procurador-geral da República, Paulo Gonet, se manifestar a favor do adiamento do início das novas regras.",
-   "Em nota, o presidente da entidade, Paulo Baraona, afirmou que o prazo atualmente previsto é insuficiente para que as empresas realizem as adequações necessárias, sobretudo por causa da diversidade de atividades e processos produtivos da indústria. A federação também disse acompanhar, junto à Confederação Nacional da Indústria (CNI), as ações sobre o tema no Supremo Tribunal Federal (STF), entre elas a Ação Direta de Inconstitucionalidade (ADI) 8.051, protocolada pela CNI no fim de novembro. A ação questiona o Decreto nº 13.173/2026 e a Portaria MTE nº 2.041/2026.",
-   "Segundo a Findes, a entidade espera que o plenário do STF reconheça a necessidade de ampliar o prazo de adequação e defina regras de transição claras, preservando a negociação coletiva e as particularidades de cada setor. Para a federação, uma mudança dessa dimensão precisa levar em conta impactos sobre custos, produtividade, competitividade e geração de empregos formais.",
-   "Em parecer enviado ao STF, Paulo Gonet defendeu o adiamento da primeira etapa da transição, prevista para começar em 16 de dezembro, por considerar insuficiente o prazo de dois meses dado às empresas. O pedido inclui adiar a redução da jornada semanal de 44 para 42 horas e a garantia de dois dias de descanso remunerado por semana, além da prorrogação do prazo para que deixem de valer cláusulas de acordos coletivos incompatíveis com os novos limites. Gonet também propôs que empresas adotem desde já as novas regras quando houver acordo coletivo e que a jornada não seja ampliada unilateralmente enquanto a escala 5×2 não entrar em vigor. A decisão caberá ao ministro Flávio Dino, relator do caso."
-  ],
-  "tags": [
-   "escala 5x2",
-   "Findes",
-   "STF",
-   "jornada de trabalho"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Findes apoia adiamento da escala 5×2 e cobra prazo para empresas se adaptarem",
-    "url": "https://www.folhavitoria.com.br/economia/findes-apoia-adiamento-da-escala-5x2-e-cobra-prazo-para-empresas-se-adaptarem/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/_ySG1aHdaiHYYOOqRdSCtKACC3Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042023-pzzb9223.jpg?itok=WHuCJnUV",
-   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T17:43:25+00:00"
- },
- {
-  "id": "81e418824e",
-  "slug": "dois-motociclistas-morrem-em-acidente-na-es-164-em-vargem-alta-81e418",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Dois motociclistas morrem em acidente na ES 164, em Vargem Alta",
-  "linha_fina": "Vítimas foram socorridas pelo Samu e uma delas morreu no Pronto Atendimento do município; a Polícia Civil investiga as circunstâncias.",
-  "corpo": [
-   "Dois motociclistas morreram após um acidente registrado na madrugada deste sábado (12), na rodovia ES 164, nas proximidades da empresa Camar, em Vargem Alta, no Sul do Espírito Santo.",
-   "Segundo a Polícia Militar, os policiais foram acionados e encontraram os dois condutores caídos na pista, com ferimentos graves. O Serviço de Atendimento Móvel de Urgência (Samu/192) foi chamado para prestar socorro. Uma das vítimas teve a morte constatada ainda na rodovia. A outra foi encaminhada ao Pronto Atendimento de Vargem Alta, mas não resistiu e morreu na unidade.",
-   "As identidades e as idades das vítimas não foram divulgadas. As circunstâncias do acidente serão investigadas pela Polícia Civil."
-  ],
-  "tags": [
-   "Vargem Alta",
-   "ES 164",
-   "acidente de trânsito",
-   "motociclistas"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Motociclistas morrem em acidente na ES 164 em Vargem Alta",
-    "url": "https://www.agazeta.com.br/agora/motociclistas-morrem-em-acidente-na-es-164-em-vargem-alta-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/KwcBn_f48p5qEcqrCO6Xilf_TNA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/21/acidente_teofilo_otoni03.jpg?itok=H5sJ1k7I",
-   "credito": "© Corpo de bombeiros Militar/MG / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T17:43:27+00:00"
- },
- {
-  "id": "4bf9041677",
-  "slug": "ataques-hackers-avancam-no-brasil-e-brechas-internas-preocupam-empresa-4bf904",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Ataques hackers avançam no Brasil e brechas internas preocupam empresas",
-  "linha_fina": "Levantamentos apontam alto volume de tentativas de invasão e uso descontrolado de IA por funcionários como fragilidades",
-  "corpo": [
-   "O Brasil se tornou um dos principais alvos de ataques cibernéticos. Segundo a Fortinet, o país recebeu 753,8 bilhões de tentativas de ataque em 2025, cerca de 2 bilhões por dia. Já a Check Point Research informou que, em outubro de 2026, cada empresa brasileira sofreu em média 3.993 tentativas por semana, acima da média global de 2.550.",
-   "Especialistas afirmam que os criminosos não se tornaram mais sofisticados, mas que sistemas e comportamentos internos seguem vulneráveis. Robôs varrem a internet continuamente em busca de falhas em sistemas antigos sem manutenção, sites e plugins desatualizados e atualizações mal configuradas. Entre as principais portas de entrada estão os computadores de funcionários, que podem ficar expostos fora do ambiente corporativo.",
-   "O uso de ferramentas de inteligência artificial em contas pessoais também aumenta o risco. Segundo a Check Point, em outubro, um em cada 35 comandos enviados a IAs generativas em redes corporativas apresentava alto risco de vazamento de dados sensíveis. Um relato citado no material descreve um colaborador que carregou em uma conta pessoal de IA uma planilha com dados de clientes para gerar relatórios.",
-   "Para reduzir a exposição, a recomendação é começar pela governança: mapear como o trabalho é feito, quais ferramentas e contas são usadas, e contratar profissionais capazes de validar o que é desenvolvido. Segundo o texto, cortar investimentos em tecnologia é um dos erros mais comuns, já que a IA não substitui desenvolvedores e analistas de segurança.",
-   "Os custos de um incidente podem ser altos. A IBM informou que o custo médio de um vazamento de dados no Brasil chegou a R$ 7,44 milhões, recorde da série histórica. Além das perdas financeiras imediatas, empresas podem enfrentar queda no valor de mercado, perda de clientes e processos judiciais."
-  ],
-  "tags": [
-   "cibersegurança",
-   "ataques hackers",
-   "vazamento de dados",
-   "inteligência artificial"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Ataques hackers: a brecha está dentro de casa",
-    "url": "https://www.agazeta.com.br/artigos/ataques-hackers-a-brecha-esta-dentro-de-casa-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/aBRAkQvDNg4RIHy0hFVppN94t9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/2017-05-17t130902z_1_lynxnped4g0y5_rtroptp_4_cyber-attack.jpg?itok=MO3W2Cg8",
-   "credito": "© KACPER PEMPEL / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T17:43:30+00:00"
- },
- {
-  "id": "df5f82c6d1",
-  "slug": "sao-vicente-realiza-2a-parada-de-natal-com-32-atracoes-no-domingo-df5f82",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "São Vicente realiza 2ª Parada de Natal com 32 atrações no domingo",
-  "linha_fina": "Evento terá tema \"Natal no Circo\", cortejo a partir do Píer do Pelé e chegada do Papai Noel ao Brisamar Shopping.",
-  "corpo": [
-   "São Vicente, no litoral de São Paulo, realiza neste domingo (13) a 2ª edição da Parada de Natal, com o tema \"Natal no Circo\". Segundo a Prefeitura, o evento terá 32 apresentações temáticas e busca levar a programação natalina às ruas da cidade.",
-   "O cortejo começa às 18h, no Píer do Pelé, na Praia do Gonzaguinha. O percurso termina no Brisamar Shopping, onde o Papai Noel chegará em um carro conversível, acompanhado de personagens natalinos, e será recebido pelo público.",
-   "A parada é uma realização da Prefeitura de São Vicente em parceria com o Brisamar Shopping. Participam projetos culturais, grupos de teatro das AMEIs, instituições e organizações da sociedade civil. Entre as atrações estão apresentações circenses, musicais e personagens conhecidos do público, como a Troupe Circense, a Turma do Mickey Natalino, as Divas do Picadeiro, o Quebra-Nozes e os Ajudantes do Papai Noel e o Projeto Guri Natalino.",
-   "Após o desfile, o Papai Noel permanecerá no Brisamar Shopping até 24 de dezembro para receber crianças e tirar fotos. O atendimento ocorre de segunda a sábado, das 14h às 21h, e aos domingos, das 15h às 21h."
-  ],
-  "tags": [
-   "Parada de Natal",
-   "São Vicente",
-   "Brisamar Shopping",
-   "Papai Noel"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Parada de Natal terá 32 atrações e chegada de Papai Noel em São Vicente; confira",
-    "url": "https://g1.globo.com/sp/santos-regiao/o-que-fazer-em-santos/noticia/2026/12/12/parada-de-natal-tera-32-atracoes-e-chegada-de-papai-noel-em-sao-vicente-confira.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/09/16/149143/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T17:43:36+00:00"
- },
- {
-  "id": "cfbe6a9cc6",
-  "slug": "lula-se-opoe-a-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresario-cfbe6a",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Lula se opõe a adiamento da jornada 5x2 e cobra diálogo com empresários",
-  "linha_fina": "Presidente diz ter ligado ao procurador-geral Paulo Gonet para manifestar contrariedade ao pedido de adiamento da nova jornada.",
-  "corpo": [
-   "O presidente Lula (PT) afirmou nesta sexta-feira (11) que é contrário ao adiamento da entrada em vigor da jornada 5x2. Segundo ele, ligou para o procurador-geral da República, Paulo Gonet, para manifestar sua posição depois que o chefe do Ministério Público pediu o adiamento da transição para o novo modelo.",
-   "Em transmissão ao vivo ao lado do deputado André Janones (Rede-MG), Lula disse que eventuais empresários ou sindicatos prejudicados devem procurar o governo para negociar uma solução. Ele defendeu que o impasse seja tratado em uma mesa de diálogo e criticou empresários que, na avaliação dele, recorrem à Justiça para atrapalhar uma mudança aprovada pelo Congresso, sancionada pelo presidente e regulamentada por portarias do Ministério do Trabalho.",
-   "Ao lado do presidente, Janones afirmou que, com a autorização de Lula, a militância pode se mobilizar nas redes sociais e, se necessário, convocar manifestações de rua para impedir um eventual retrocesso na jornada 5x2.",
-   "O episódio ocorre após uma mudança apresentada pelo senador Camilo Santana (CE), líder do PT no Senado, dentro da PEC do ajuste fiscal. O texto previa que o descanso semanal extra deixasse de ser remunerado, alteração que contrariava a emenda aprovada durante o período eleitoral. Na madrugada de quinta-feira (10), Camilo anunciou que recuou, citando preocupações de trabalhadores, centrais sindicais e lideranças políticas. Lula afirmou ter telefonado ao senador para pedir que a mudança fosse retirada."
-  ],
-  "tags": [
-   "jornada 5x2",
-   "Lula",
-   "Paulo Gonet",
-   "escala 6x1"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Lula rejeita adiamento da jornada 5x2 e cobra diálogo com empresariado",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/mB4yPUbAMh1jQ4F-N97yMBbKF8c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548554_66f40f0d9b_o.jpg?itok=rS7bLv45",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T17:43:41+00:00"
- },
- {
-  "id": "1a38f62e26",
-  "slug": "trump-e-xi-jinping-terao-jantar-bilateral-em-meio-a-tensoes-comerciais-1a38f6",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais",
-  "linha_fina": "Encontro está previsto para a noite de terça-feira, ao final da cúpula do G20 em Miami, com a trégua comercial entre EUA e China em pauta.",
-  "corpo": [
-   "O presidente dos Estados Unidos, Donald Trump, e o presidente da China, Xi Jinping, devem se reunir em um jantar bilateral na noite de terça-feira (15), ao término da cúpula do G20 em Miami, segundo informou um funcionário da Casa Branca neste sábado (12). A informação foi repassada sob condição de anonimato.",
-   "De acordo com a fonte, o jantar será oferecido por Trump a pequenos grupos no Trump National Doral Miami, resort de golfe na região de Miami onde a cúpula ocorre na segunda e na terça-feira. A refeição tem como objetivo retribuir um almoço amistoso que os dois líderes tiveram em novembro, quando Trump esteve em Shenzhen, na China, para uma cúpula da Ásia-Pacífico.",
-   "A expectativa é que os líderes discutam a prorrogação da trégua comercial entre os dois países, que expira em 10 de janeiro. Segundo o funcionário da Casa Branca, os dois presidentes seguirão orientando uma relação econômica “justa e recíproca”, incluindo o tema das terras raras nas cadeias de suprimentos.",
-   "O governo americano tem buscado garantir o fornecimento nacional de minerais críticos para reduzir a dependência em relação à China. Segundo a reportagem, porém, muitos projetos de mineração nos EUA ainda estão a anos de entrar em produção, mesmo com bilhões de dólares em investimentos federais, o que mantém fabricantes americanos dependentes de materiais chineses usados em semicondutores, robótica, sistemas de armas e na indústria de inteligência artificial.",
-   "A relação entre as duas maiores economias do mundo enfrenta atritos, em especial pelas restrições impostas pelos EUA à exportação de chips de IA avançados, fabricados pela Nvidia e outros fornecedores, e pelo que Washington descreve como excesso de capacidade industrial chinesa. Trump, que chega à Flórida no sábado após assistir a um jogo de futebol americano universitário em Nova Jersey, será o protagonista de um quarto encontro com Xi neste ano e o quinto desde que retornou ao cargo, há quase dois anos."
-  ],
-  "tags": [
-   "Donald Trump",
-   "Xi Jinping",
-   "G20",
-   "tensões comerciais"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais entre EUA e China",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/12/trump-e-xi-jinping-terao-jantar-bilateral-em-meio-a-tensoes-comerciais-entre-eua-e-china.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/mrDjTR2zqhBRdsHsB9DYyyoKlEs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dolar_moeda_0803221206.jpg?itok=Lfnkvs7j",
-   "credito": "© Valter Campanato/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T17:43:48+00:00"
- },
- {
-  "id": "ecddf4bb08",
-  "slug": "peca-reality-show-do-grupo-mexa-mistura-realidade-e-ficcao-em-cartaz-n-ecddf4",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Peça 'Reality Show', do Grupo Mexa, mistura realidade e ficção em cartaz no Sesc Pompeia",
-  "linha_fina": "Espetáculo com nove performers confinados em casa cenográfica critica a fama e a rivalidade, inspirado no formato de competição televisiva.",
-  "corpo": [
-   "O espetáculo 'Reality Show', do Grupo Mexa, está em cartaz no Sesc Pompeia, em São Paulo, e parte da ideia de que, na experiência contemporânea, a admiração tende a se concentrar em ídolos inalcançáveis, enquanto as relações entre pessoas comuns são marcadas por indiferença ou rivalidade, conforme a leitura do filósofo alemão Peter Sloterdijk.",
-   "Na montagem, nove performers ficam confinados em uma casa cenográfica e são submetidos a provas de habilidades. Para o público que os acompanha de fora, eles se tornam ícones; dentro da casa, porém, prevalecem a discórdia e a falsidade entre os competidores.",
-   "A direção é de João Turchi, e o coletivo, formado em sua maioria por pessoas trans, tem origem em abrigos para pessoas em situação de rua em São Paulo. A companhia costuma investigar as relações entre corpo, identidade e representação. A peça traz esse repertório para o formato de competição televisiva, com disputas, confessionário e votações, e combina referências ao universo do 'Big Brother' com jogos parateatrais e cenas roteirizadas apresentadas como se fossem irrupções da realidade.",
-   "Ao público cabe votar, por meio de uma cédula, no participante que considerar mais convincente; o vencedor recebe 70% do cachê. A proposta lembra a instalação 'Bitte liebt Österreich', do diretor Christoph Schlingensief, realizada em Viena em 2000, na qual supostos requerentes de asilo foram colocados em contêineres e os mais votados seriam deportados, segundo o material analisado. Para a crítica, o espetáculo propõe uma reflexão social semelhante e explora a ambiguidade entre representação e performance."
-  ],
-  "tags": [
-   "Reality Show",
-   "Grupo Mexa",
-   "Sesc Pompeia",
-   "teatro"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Peça 'Reality Show' borra as fronteiras entre corpo real e fictício",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/peca-reality-show-borra-as-fronteiras-entre-corpo-real-e-ficticio.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/SEYpTikt96tq9oMPLDxL0l6Ebzk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/08/23/29._alexia_arte_sagrado.jpg?itok=yC_hyyPf",
-   "credito": "© Fotos Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T17:43:53+00:00"
- },
- {
-  "id": "a9084d86fb",
-  "slug": "lula-se-posiciona-contra-adiamento-da-escala-5x2-e-defende-dialogo-com-a9084d",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Lula se posiciona contra adiamento da escala 5x2 e defende diálogo com setores produtivos",
-  "linha_fina": "Presidente afirma não haver necessidade de postergar a nova jornada, enquanto procurador-geral da República defende adiamento parcial.",
-  "corpo": [
-   "O presidente Luiz Inácio Lula da Silva se manifestou contra os pedidos de adiamento da entrada em vigor da jornada de trabalho 5x2, que substitui a escala 6x1 e prevê cinco dias de trabalho seguidos de dois de descanso. A declaração foi feita neste sábado (12), durante uma transmissão ao vivo no YouTube com o deputado federal André Janones, realizada no Palácio da Alvorada.",
-   "Lula criticou iniciativas de entidades do comércio e da indústria que recorreram à Justiça para postergar a implementação da regra. Segundo ele, a mudança já cumpriu todas as etapas constitucionais e administrativas, foi debatida com movimentos sociais, aprovada pelo Congresso Nacional e sancionada. \"Não tem necessidade nenhuma de atrasar\", afirmou.",
-   "De acordo com o presidente, eventuais impasses levantados pelos setores produtivos devem ser resolvidos por meio de diálogo. \"Se tiver algum problema, se resolve numa mesa de conversação\", declarou. Ele afirmou ainda ter entrado em contato com o procurador-geral da República, Paulo Gonet, para comunicar sua posição contrária ao adiamento.",
-   "A discussão ocorre em meio a ações apresentadas ao Supremo Tribunal Federal (STF) pela Confederação Nacional do Comércio (CNC) e pela Confederação Nacional da Indústria (CNI). Na sexta-feira (11), Paulo Gonet manifestou-se no processo e acatou parcialmente os argumentos das entidades, ao considerar que o prazo de 60 dias fixado pelo Congresso Nacional seria insuficiente para adequar as jornadas e firmar acordos em convenções coletivas de diferentes categorias.",
-   "A nova regra está prevista na Emenda Constitucional nº 141/2026 e foi regulamentada pelo Decreto nº 13.173/2026. Em posicionamento público, Lula resumiu sua posição ao afirmar: \"Eu sou contra o adiamento. É para isso que vocês me elegeram\"."
-  ],
-  "tags": [
-   "escala 5x2",
-   "jornada de trabalho",
-   "Lula",
-   "STF"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/OlLGDpXcKOSvu24x0n8UcjDobfU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704364526_feeddba1cd_o.jpg?itok=3Yl-Bnsw",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-12T16:43:02+00:00"
- },
- {
-  "id": "8b4260fffb",
-  "slug": "lula-defende-pec-do-ajuste-fiscal-e-descarta-cortes-em-beneficios-soci-8b4260",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Lula defende PEC do ajuste fiscal e descarta cortes em benefícios sociais",
-  "linha_fina": "Presidente afirma que a medida aprovada pela Câmara é necessária para ampliar investimentos e assegura que programas sociais não terão redução.",
-  "corpo": [
-   "O presidente Luiz Inácio Lula da Silva defendeu neste sábado (12) a proposta de emenda constitucional (PEC) do ajuste fiscal, aprovada em segundo turno pela Câmara dos Deputados na sexta-feira (11). Em live transmitida no YouTube ao lado do deputado federal André Janones, o chefe do Executivo também afirmou que os benefícios sociais não serão reduzidos.",
-   "Na avaliação do presidente, a fatia do Produto Interno Bruto (PIB) destinada a investimentos vem diminuindo ao longo dos anos. Segundo ele, o percentual era de 21% em seu primeiro mandato e hoje está em 16%. Para Lula, sem o ajuste não será possível gerar empregos de qualidade para a população jovem que hoje estuda.",
-   "Ainda de acordo com o presidente, a intenção do governo é reorganizar o orçamento da União para abrir espaço a mais recursos disponíveis, o que, a seu ver, permitiria ampliar investimentos públicos e atrair capital privado. Lula também rebateu a possibilidade de cortes em programas sociais e disse que o salário mínimo voltou a crescer acima da inflação. Ele afirmou que, sem os reajustes atrelados ao crescimento do PIB, o piso estaria em R$ 900, e não nos atuais R$ 1.621. Ao questionar a razão de cortes recaírem sobre quem ganha menos, declarou: \"Não vou. Esse pecado não cometerei\".",
-   "A PEC foi promulgada pelo Congresso Nacional na sexta-feira (11) como Emenda Constitucional 143, de 2026. A sessão solene foi presidida pelo presidente do Senado e do Congresso, Davi Alcolumbre (União-AP), e contou com a presença do presidente da Câmara, Hugo Motta (Republicanos-PB), além dos ministros da Previdência, Wolney Queiroz; da Casa Civil, Miriam Belchior; e do Planejamento, Bruno Moretti.",
-   "Segundo o texto aprovado, a Câmara definiu em dois turnos que, caso a dívida bruta cresça em relação ao PIB, deverão ser aplicados cortes de 30% nas despesas. A proposta também reintroduz o financiamento privado de campanhas eleitorais e cria um fundo voltado a obras consideradas estruturantes.",
-   "Pelo texto, se a dívida bruta apurada aumentar em relação ao ano anterior, a Lei Orçamentária do exercício seguinte deverá adotar novos limites para as despesas primárias. No caso de 2027, a referência será o crescimento da dívida entre 2025 e 2026, e assim sucessivamente nos anos seguintes."
-  ],
-  "tags": [
-   "ajuste fiscal",
-   "Lula",
-   "PEC",
-   "orçamento"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/WNohLEeM0J0xTlV0O9diWm-n_cs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548439_7685e3bd6c_o.jpg?itok=1c77-sVV",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-12T16:43:07+00:00"
- },
- {
-  "id": "f93cd4cff5",
-  "slug": "medica-de-lourdes-examina-cientificamente-casos-de-cura-atribuidos-ao-f93cd4",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Médica de Lourdes examina cientificamente casos de cura atribuídos ao santuário",
-  "linha_fina": "Giana Monami, médica do Escritório de Constatações Médicas, investiga curas inexplicáveis pela medicina e diz que a fé não conflita com a ciência.",
-  "corpo": [
-   "A médica e farmacêutica italiana Giana Monami atua como médica permanente do Escritório de Constatações Médicas do Santuário de Nossa Senhora de Lourdes, na França. Ela é responsável por investigar relatos de pessoas que afirmam ter se curado após visitar o local, função que, segundo ela, se diferencia da prática médica usual porque os pacientes a procuram após a cura, e não durante a doença.",
-   "Monami afirma que, do ponto de vista científico, o trabalho é de medicina, e não de milagres. Ela explica que o escritório estuda a possibilidade de curas que a medicina atual não consegue explicar. Quando não há explicação médica, a avaliação passa à Igreja Católica, que decide se o caso pode ser reconhecido como milagre.",
-   "O santuário foi criado após relatos de que a Virgem Maria teria aparecido em 1858 a Bernadette Soubirous, então com 14 anos, em uma gruta da cidade de Lourdes, nos Pireneus franceses. Desde então, o local recebe milhões de peregrinos por ano, que bebem e se banham na água da fonte, atribuída a propriedades curativas.",
-   "Segundo o material, o escritório registrou mais de 7 mil casos desde sua criação, há cerca de duas décadas. Desses, 72 foram reconhecidos oficialmente como milagres pela Igreja. Monami cita o caso de Antonia Raco, italiana com esclerose lateral primária, que se recuperou após mergulhar nas piscinas em 2009. A Comissão Médica Internacional concluiu, no inverno de 2024, que não havia explicação médica, e em abril de 2025 o bispo de sua diocese reconheceu a cura como milagre.",
-   "A médica ressalta que a maioria dos peregrinos doentes retorna para casa sem melhora. Ela também afirma que a fé a ajuda em seu trabalho e que não vê oposição entre religião e ciência."
-  ],
-  "tags": [
-   "Lourdes",
-   "Giana Monami",
-   "milagres",
-   "medicina"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Giana Monami, a médica que examina cientificamente os milagres do santuário de Lourdes",
-    "url": "https://www.agazeta.com.br/mundo/giana-monami-a-medica-que-examina-cientificamente-os-milagres-do-santuario-de-lourdes-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/bW9B8951CeUVLXAvmgjtUYflYLM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/12/0d9a2137.jpg?itok=0fJHrXoz",
-   "credito": "© Jose Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T16:43:11+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "f78a3eb763",
-  "slug": "homem-e-esfaqueado-ao-tentar-defender-irma-de-agressao-do-marido-em-vi-f78a3e",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Homem é esfaqueado ao tentar defender irmã de agressão do marido em Vila Velha",
-  "linha_fina": "Caso aconteceu em frente a uma escola do bairro Ulisses Guimarães; suspeito foi preso em flagrante por tentativa de homicídio.",
-  "corpo": [
-   "Um homem foi esfaqueado na manhã de sexta-feira (11), no bairro Ulisses Guimarães, em Vila Velha, ao intervir em uma agressão praticada pelo marido de sua irmã. O caso ocorreu em frente a uma escola da região.",
-   "Segundo a Guarda Municipal, a mulher relatou ter sido atingida com dois socos no rosto pelo companheiro, que teria chegado em casa embriagado. Ao ouvir os pedidos de socorro, o irmão dela interveio e foi atacado com duas facas.",
-   "A corporação foi acionada por um mototaxista, que abordou uma equipe em patrulhamento e informou que um homem esfaqueava outro. Ao chegarem ao local, os agentes encontraram o suspeito contido por populares, o homem ferido com a camisa manchada de sangue e duas facas no chão. O Serviço de Atendimento Móvel de Urgência (Samu) encaminhou a vítima para a Unidade de Pronto Atendimento (UPA) de Riviera da Barra.",
-   "A esposa do suspeito também estava no local e apresentava escoriações no braço e no rosto. Ela contou aos agentes que já havia sido agredida em outras ocasiões e ameaçada de morte pelo companheiro, e que o irmão também teria recebido ameaças. Segundo o relato, ela declarou temer pela própria vida e manifestou interesse em solicitar medida protetiva contra o marido.",
-   "De acordo com a Polícia Civil, o suspeito foi autuado em flagrante por tentativa de homicídio e lesão corporal qualificada, após ser conduzido pela Guarda Municipal à Delegacia Regional de Vila Velha, e encaminhado ao Centro de Triagem do Complexo Penitenciário Rodrigo Figueiredo da Rosa. O nome do preso não foi divulgado para preservar a identidade da mulher, vítima de violência doméstica."
-  ],
-  "tags": [
-   "Vila Velha",
-   "violência doméstica",
-   "tentativa de homicídio",
-   "Guarda Municipal"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Irmão é esfaqueado ao defender irmã de agressões do marido em Vila Velha",
-    "url": "https://www.agazeta.com.br/es/policia/irmao-e-esfaqueado-ao-defender-irma-de-agressoes-do-marido-em-vila-velha-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2026/WhatsApp%20Image%202026-03-27%20at%2012.58.55.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T16:43:14+00:00"
- },
- {
-  "id": "7973cfeecb",
-  "slug": "motociclista-de-35-anos-morre-apos-colidir-com-poste-em-colatina-7973cf",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Motociclista de 35 anos morre após colidir com poste em Colatina",
-  "linha_fina": "Acidente aconteceu na manhã deste sábado, na Rua Jacinto Bassetti, no bairro São Silvano, no Noroeste do Espírito Santo.",
-  "corpo": [
-   "Um motociclista de 35 anos morreu após bater contra um poste na manhã deste sábado (12), na Rua Jacinto Bassetti, no bairro São Silvano, em Colatina, no Noroeste do Espírito Santo.",
-   "Segundo a Polícia Militar, quando os agentes chegaram ao local, a Guarda Municipal já organizava o trânsito. O Serviço de Atendimento Móvel de Urgência (Samu/192) atendeu a vítima e constatou a morte. A Polícia Científica informou que o corpo foi encaminhado à Seção Regional de Medicina Legal (SML) de Colatina. A identidade do motociclista não foi divulgada.",
-   "De acordo com a corporação, não houve feridos além da vítima. Até a publicação desta reportagem, não havia informações sobre a causa do acidente nem sobre o número de ocupantes do veículo."
-  ],
-  "tags": [
-   "Colatina",
-   "acidente de moto",
-   "trânsito",
-   "Samu"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Motociclista de 35 anos morre em acidente em Colatina",
-    "url": "https://www.agazeta.com.br/agora/motociclista-de-35-anos-morre-em-acidente-em-colatina-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://detran.es.gov.br/media/Fiscaliza%C3%A7%C3%A3o/CavalodeA%C3%A7o/Colatina26/WhatsApp%20Image%202026-10-31%20at%2023.57.05%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=evw6mTPrbISYP4f%2BFEgUgRHhkBRkWXSMycjF5GiNMNg%3D",
-   "credito": "Detran-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T21:48:12+00:00",
-  "_aviso": 118,
-  "_aviso_em": "2026-12-12T16:46:02+00:00",
-  "_aviso_fechado": true
- },
- {
-  "id": "4ebed26e14",
-  "slug": "receita-aplica-retencao-de-ir-a-lucros-de-empresas-do-simples-isencao-4ebed2",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Receita aplica retenção de IR a lucros de empresas do Simples; isenção está em debate",
-  "linha_fina": "Fisco entende que a Lei 15.270/2025 vale também para optantes do Simples Nacional, mas artigo da LC 123/2006 prevê isenção para esses lucros.",
-  "corpo": [
-   "A Lei nº 15.270/2025 passou a exigir, desde janeiro de 2026, a retenção de 10% de Imposto de Renda sobre lucros e dividendos distribuídos a uma mesma pessoa física acima de R$ 50 mil no mesmo mês. Quando o limite é ultrapassado, a retenção incide sobre o valor total distribuído, e não apenas sobre o excedente. A norma também criou uma tributação mínima anual para pessoas físicas com rendimentos superiores a R$ 600 mil.",
-   "A Receita Federal entende que essas regras também se aplicam às empresas optantes pelo Simples Nacional. Segundo o órgão, a nova lei teria afastado a isenção anteriormente prevista, o que obrigaria essas empresas a realizar a retenção.",
-   "O artigo 14 da Lei Complementar nº 123/2006, no entanto, isenta do Imposto de Renda, tanto na fonte quanto na declaração de ajuste do beneficiário, os valores efetivamente distribuídos ao sócio de microempresa ou empresa de pequeno porte optante pelo Simples Nacional. A regra ressalva pró-labore, aluguéis e serviços prestados e exige observância de limites e requisitos contábeis.",
-   "Há uma discussão sobre a forma da mudança. Parte da argumentação sustenta que a isenção foi criada em lei complementar, e que uma lei ordinária não poderia afastá-la por via indireta, sendo necessária a via legislativa adequada para alterar o regime diferenciado. O argumento da Receita de que o imposto recai sobre a pessoa física é contestado por essa corrente, já que o próprio artigo 14 abrange a declaração do sócio beneficiário. Não há, no material analisado, manifestação do Fisco rebatendo especificamente esse ponto."
-  ],
-  "tags": [
-   "Simples Nacional",
-   "Imposto de Renda",
-   "lucros e dividendos",
-   "Receita Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Simples Nacional: a isenção que a lei ordinária não pode apagar",
-    "url": "https://www.folhavitoria.com.br/economia/simples-nacional-a-isencao-que-a-lei-ordinaria-nao-pode-apagar/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/5ACOjU0BmGT_Z-dyrOe8MeNxubI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/economia_1609210412_0.jpg?itok=pEt_terf",
-   "credito": "© Marcello Casal JrAgência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T16:43:19+00:00"
- },
- {
-  "id": "c4ee56f69c",
-  "slug": "adolescente-de-12-anos-morre-afogado-em-praia-de-aracruz-c4ee56",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Adolescente de 12 anos morre afogado em praia de Aracruz",
-  "linha_fina": "Corpo foi localizado pelos bombeiros próximo ao píer da Praia da Balsa, em Coqueiral, após cerca de uma hora de buscas.",
-  "corpo": [
-   "Um adolescente de 12 anos morreu após se afogar na Praia da Balsa, em Coqueiral, no município de Aracruz, no Norte do Espírito Santo, na tarde de sexta-feira (11).",
-   "Os bombeiros foram acionados e uma equipe de mergulho iniciou as buscas pelo jovem. Cerca de uma hora depois, o corpo da vítima foi localizado nas proximidades do píer. A identidade do adolescente não foi divulgada.",
-   "O corpo foi encaminhado para a Seção Regional de Medicina Legal (SML) de Linhares, onde serão realizados os procedimentos periciais."
-  ],
-  "tags": [
-   "Aracruz",
-   "afogamento",
-   "Praia da Balsa",
-   "bombeiros"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Adolescente de 12 anos morre afogado em praia de Aracruz, no ES",
-    "url": "https://www.agazeta.com.br/es/cotidiano/adolescente-de-12-anos-morre-afogado-em-praia-de-aracruz-no-es-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://aracruz.es.gov.br/storage/portal-antigo/WhatsApp_Image_2018-03-23_at_15.37.37.jpeg",
-   "credito": "SECOM / ARACRUZ-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T16:43:21+00:00"
- },
- {
-  "id": "d57f3b3977",
-  "slug": "homem-aponta-revolver-para-pm-foge-e-e-detido-em-vila-velha-d57f3b",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Homem aponta revólver para PM, foge e é detido em Vila Velha",
-  "linha_fina": "Abordagem de um passageiro de carro de aplicativo terminou com disparos de policiais, munições apreendidas e prisão no bairro Cobilândia.",
-  "corpo": [
-   "Um homem de 22 anos foi detido na madrugada deste sábado (12), no bairro Cobilândia, em Vila Velha, após fugir de uma abordagem policial e apontar um revólver na direção de policiais militares. Durante a perseguição a pé, dois militares efetuaram disparos.",
-   "De acordo com a Polícia Militar, a equipe da Força Tática agiu após receber informações de que um passageiro de um carro branco exibia uma arma de fogo pela janela. Os militares localizaram o veículo e fizeram a abordagem na Avenida Jacinto Admiral. O automóvel era utilizado para transporte por aplicativo.",
-   "Segundo a corporação, o suspeito correu em direção a uma área com aglomeração de pessoas. Já na Avenida Papa João XXIII, sacou um revólver calibre .38 e fez menção de apontá-lo contra a equipe, o que levou dois policiais a atirar. O homem seguiu fugindo, escondeu-se atrás de um carro estacionado, deixou a arma embaixo do veículo e se rendeu. A PM informou que ele teve apenas uma escoriação superficial no cotovelo e recusou atendimento médico.",
-   "Na revista pessoal, foram encontradas outras 16 munições intactas de calibre .38. O revólver estava carregado com oito munições do mesmo calibre. Em buscas nas proximidades, os policiais localizaram ainda uma bolsa com 186 munições de diferentes calibres, sendo 106 de 9 mm, 37 de .380 e 43 de .38. A Polícia Militar não informou a quem pertencia a bolsa nem se há ligação entre o material e o detido.",
-   "O motorista do veículo e o outro passageiro foram liberados após a abordagem, pois, segundo a PM, nada de ilícito foi encontrado com eles ou no automóvel. O suspeito foi encaminhado à 2ª Delegacia Regional de Vila Velha, junto com o material apreendido."
-  ],
-  "tags": [
-   "Vila Velha",
-   "Polícia Militar",
-   "abordagem policial",
-   "Cobilândia"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Homem aponta revólver para PM, foge e acaba detido em Vila Velha",
-    "url": "https://www.agazeta.com.br/es/policia/homem-aponta-revolver-para-pm-foge-e-acaba-detido-em-vila-velha-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/Regional%20de%20Colatina.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T16:43:24+00:00"
- },
- {
-  "id": "5c27e1a24b",
-  "slug": "colegio-abc-de-cubatao-vence-final-masculina-da-copa-tv-tribuna-de-vol-5c27e1",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Colégio ABC, de Cubatão, vence final masculina da Copa TV Tribuna de Vôlei Escolar",
-  "linha_fina": "Equipe venceu o Colégio Celestin Freinet, de Praia Grande, por 2 sets a 0 no Sesc Santos e reverteu o resultado da edição anterior.",
-  "corpo": [
-   "O Colégio ABC, de Cubatão, conquistou neste sábado (12) o título masculino da 10ª Copa TV Tribuna de Vôlei Escolar. Na final, disputada no Sesc Santos, a equipe derrotou o Colégio Celestin Freinet, de Praia Grande, por 2 sets a 0, com parciais de 18 a 11 em ambos os sets.",
-   "O resultado representou uma virada em relação à edição anterior, quando o Celestin Freinet venceu a final e ficou com o troféu. Desta vez, a equipe de Cubatão superou o adversário e levou a taça para casa.",
-   "Na disputa pelo terceiro lugar, o Colégio Jean Piaget, de Santos, venceu a EE Parque dos Sonhos, de Cubatão, também por 2 sets a 0. O primeiro set foi equilibrado e terminou em 19 a 17 para a equipe santista; no segundo, o Jean Piaget ampliou a vantagem e fechou o jogo em 18 a 11, garantindo uma posição no pódio.",
-   "A Copa é realizada pela TV Tribuna, afiliada da Globo na Baixada Santista e no Vale do Ribeira, e tem como objetivo incentivar a prática do esporte entre crianças e adolescentes, promover a integração entre instituições de ensino e revelar novos talentos do voleibol na região."
-  ],
-  "tags": [
-   "vôlei escolar",
-   "Copa TV Tribuna",
-   "Colégio ABC",
-   "Cubatão"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Colégio ABC vence a final masculina da 10º Edição da Copa TV Tribuna de Vôlei Escolar",
-    "url": "https://ge.globo.com/sp/santos-e-regiao/copa-tv-tribuna-de-volei-escolar/noticia/2026/12/12/colegio-abc-vence-a-final-masculina-da-10o-edicao-da-copa-tv-tribuna-de-volei-escolar.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/IEIuPmR6Yg-WT4gykRRvBevLuso=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/14/osasco2.jpg?itok=cMzb51FR",
-   "credito": "© FIVB/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T16:43:28+00:00"
- },
- {
-  "id": "57d34606ba",
-  "slug": "irmaos-morrem-apos-colisao-de-moto-com-caminhao-na-mt-170-em-brasnorte-57d346",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Irmãos morrem após colisão de moto com caminhão na MT-170, em Brasnorte",
-  "linha_fina": "Weikyson e Anthony Vinicius morreram no local; motorista de um dos caminhões fugiu e é alvo de investigação da Polícia Civil.",
-  "corpo": [
-   "Os irmãos Weikyson Guilherme Pereira Chagas, de 23 anos, e Anthony Vinicius Pereira Espírito Santo, de 15, morreram na tarde desta sexta-feira (11) após um acidente envolvendo uma motocicleta e dois caminhões na MT-170, no município de Brasnorte, a cerca de 580 quilômetros de Cuiabá. Ambos morreram no local.",
-   "Segundo a Polícia Civil, a motocicleta, na qual os jovens seguiam, bateu na parte traseira de um caminhão carregado de lenha. De acordo com a corporação, o veículo de carga circulava sem iluminação na traseira, o que pode ter dificultado a visualização por parte do motociclista.",
-   "Com o impacto, os dois foram arremessados ao asfalto e foram atingidos por um segundo caminhão. O motorista do veículo que atingiu os irmãos deixou o local após o acidente.",
-   "A Polícia Civil investiga as circunstâncias da colisão para esclarecer a dinâmica do acidente e identificar o condutor que fugiu."
-  ],
-  "tags": [
-   "acidente de trânsito",
-   "Brasnorte",
-   "MT-170",
-   "Polícia Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Irmãos morrem em acidente entre moto e caminhões em MT",
-    "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/irmaos-morrem-em-acidente-entre-moto-e-caminhoes-em-mt.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/1HCTD3KxS0cttJrB9U-vEQnTAe0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/21/acidente_teofilo_otoni02.jpg?itok=zM1XFdUN",
-   "credito": "© Corpo de bombeiros Militar/MG / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T16:43:32+00:00"
  }
 ]
