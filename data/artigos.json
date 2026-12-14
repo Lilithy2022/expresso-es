@@ -1,5 +1,365 @@
 [
  {
+  "id": "ba5dfa9a5e",
+  "slug": "trump-recebe-lideres-do-g20-na-florida-em-cupula-marcada-por-tensoes-c-ba5dfa",
+  "editoria": "mundo",
+  "modo": "oficial",
+  "titulo": "Trump recebe líderes do G20 na Flórida em cúpula marcada por tensões comerciais",
+  "linha_fina": "Encontro no resort de Trump, em Doral, deve tratar de comércio e paz, sem expectativa de avanços sobre a guerra na Ucrânia.",
+  "corpo": [
+   "O presidente dos Estados Unidos, Donald Trump, recebe nesta segunda-feira (14) líderes do Grupo dos 20 (G20) em seu clube de golfe no sul da Flórida, para dois dias de negociações voltadas principalmente ao comércio e ao fortalecimento das relações entre as nações.",
+   "A cúpula acontece em um momento de fragilidade política para o republicano, que sofreu derrotas nas eleições de meio de mandato realizadas no mês passado. Apesar das tensões provocadas por suas políticas tarifárias em diversas regiões do mundo, Trump busca um encontro de clima positivo no resort Trump National Doral Miami. Ao chegar à região na noite de domingo (13), ele afirmou que serão discutidos temas como comércio, guerra e paz, e disse que o foco será a paz.",
+   "Entre os participantes estão o presidente chinês, Xi Jinping, e, possivelmente, o presidente russo, Vladimir Putin, que deve participar por videochamada. Não se espera nenhuma resolução para a guerra da Rússia na Ucrânia. Líderes europeus demonstram preocupação com a decisão de Trump de não convidar o presidente ucraniano, Volodymyr Zelenskiy, já que a Ucrânia não integra o grupo. O primeiro-ministro britânico, Andy Burnham, afirmou que pretende condenar a invasão russa caso Putin participe, e que usará o encontro para reafirmar o apoio de seu país a Kiev.",
+   "Na agenda desta segunda-feira, Trump deve assinar um acordo comercial com o Vietnã, conversar com o presidente turco, Tayyip Erdogan, e se reunir com líderes da Ásia Central, além de encontros previstos com os líderes da França e da Itália. Já na terça-feira (15), está previsto um jantar com Xi Jinping em Doral. A Casa Branca afirmou que não são esperados anúncios importantes nesse encontro, que deve abordar inteligência artificial, economia e geopolítica, além de um balanço do acordo comercial atual. Trump disse esperar prorrogar uma trégua que limita a 20% as tarifas entre EUA e China.",
+   "A cúpula também marca o fim da presidência rotativa dos EUA no G20, que passa ao Reino Unido no próximo ano. Segundo uma autoridade norte-americana, há boa chance de anúncio de conclusão substancial de um acordo comercial com a Índia. O grupo reúne 19 das maiores economias do mundo, além da União Europeia e da União Africana, e responde por cerca de 85% do PIB global.",
+   "A realização do evento em um resort particular do próprio presidente gerou debate. Analistas avaliam que, durante o primeiro mandato de Trump, a ideia de sediar uma cúpula do G7 em Doral causou indignação, enquanto desta vez houve pouca resistência. Alguns líderes, entre eles o presidente francês, Emmanuel Macron, e os presidentes do Uzbequistão e do Cazaquistão, não ficarão hospedados no resort. Trump deve ainda se reunir com líderes da Armênia, do Azerbaijão, do Uzbequistão e do Cazaquistão para discutir uma rota de transporte e comércio na região, batizada de Rota Trump para a Paz e a Prosperidade Internacionais."
+  ],
+  "tags": [
+   "G20",
+   "Donald Trump",
+   "comércio internacional",
+   "Flórida"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Trump reúne líderes mundiais no sul da Flórida para cúpula do G20",
+    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-reune-lideres-mundiais-no-sul-da-florida-para-cupula-do-g20"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/_2k3XUPyfzwCx290G1yvZU4M5L8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/07/23/1000004244.jpg?itok=a8LR5D07",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T11:43:21+00:00"
+ },
+ {
+  "id": "8351d59a45",
+  "slug": "falhas-simultaneas-da-meta-e-da-microsoft-afetam-redes-sociais-nuvem-e-8351d5",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Falhas simultâneas da Meta e da Microsoft afetam redes sociais, nuvem e voos",
+  "linha_fina": "Instabilidades atingiram WhatsApp, Facebook, Instagram e o serviço Azure; companhia aérea indiana cancelou centenas de voos.",
+  "corpo": [
+   "A Meta Platforms e a Microsoft trabalhavam para restabelecer seus serviços após uma sequência de interrupções que atingiu dezenas de milhares de usuários e impediu o acesso a ferramentas como WhatsApp, Facebook, Instagram, Azure e Muse, agente de inteligência artificial.",
+   "Segundo o Downdetector.com, plataforma que monitora falhas em serviços digitais, Instagram, WhatsApp e Facebook ficaram fora do ar para dezenas de milhares de usuários nos Estados Unidos no início da manhã desta segunda-feira, 14. A maior parte dos serviços da Meta foi restabelecida ainda na segunda-feira, e um porta-voz da empresa afirmou que a companhia trabalhava para normalizar todos eles.",
+   "Durante a noite, a Microsoft informou uma interrupção no Azure, seu serviço de armazenamento em nuvem, a segunda falha de grande porte em quatro semanas. O problema levou ao cancelamento de centenas de voos da IndiGo, maior companhia aérea da Índia, após afetar seus sistemas de reservas e check-in. A empresa atribuiu a falha a problemas no software que gerencia os servidores do Azure Storage, possivelmente ligados a uma mudança recente no software ou na configuração. Uma análise inicial não encontrou indícios de que uma violação de segurança tenha causado o problema.",
+   "Um porta-voz da Microsoft afirmou que o serviço foi restabelecido para clientes afetados e que as equipes de engenharia seguem concentradas em eventuais impactos residuais. O episódio se soma a uma onda de interrupções que vem atingindo milhões de usuários e empresas em todo o mundo. Em novembro, uma falha deixou governos, escolas e empresas sem acesso a serviços como o e-mail da Microsoft.",
+   "Especialistas apontam que o caso reforça a necessidade de resiliência operacional e de segurança. Ravi Rajendran, vice-presidente da Elastic, afirmou que, quando um serviço de nuvem compartilhado apresenta problemas, os efeitos se espalham por sistemas de reservas e pagamentos, atendimento ao cliente, logística e aplicativos internos."
+  ],
+  "tags": [
+   "Meta",
+   "Microsoft",
+   "Azure",
+   "falha tecnológica"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Falha global na Meta e na Microsoft afetam redes sociais e voos",
+    "url": "https://www.agazeta.com.br/economia/falha-global-na-meta-e-na-microsoft-afetam-redes-sociais-e-voos-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/SA5Ax6_pHg_r9UV9Y9MXrualBi4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/microsoft_reuters.jpg?itok=faB30GBv",
+   "credito": "© GONZALO FUENTES / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T11:43:25+00:00"
+ },
+ {
+  "id": "559be8b94e",
+  "slug": "selo-de-transparencia-publica-cresce-no-es-e-31-municipios-chegam-ao-n-559be8",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Selo de transparência pública cresce no ES e 31 municípios chegam ao nível Diamante",
+  "linha_fina": "Premiação reconhece 52 prefeituras em 2026, contra 29 em 2023; especialistas defendem continuidade das práticas e participação social.",
+  "corpo": [
+   "O Selo de Qualidade em Transparência e Governança Pública, iniciativa do ES em Ação com apoio da Transparência Capixaba, premiou 52 municípios do Espírito Santo em 2026, número que era de 29 na primeira edição, em 2023. O crescimento é de quase 80%. Na categoria Diamante, a mais alta, o total passou de 12 para 31 prefeituras.",
+   "A avaliação considera o Índice de Transparência e Governança Pública (ITGP), compromissos institucionais e recomendações de organizações de referência. São analisados itens como acesso à informação, canais de atendimento, controle interno, acompanhamento de obras, divulgação de receitas e despesas e espaços de participação social. A análise é feita por voluntários da sociedade civil, sob coordenação das duas entidades, e os municípios são classificados nas categorias Diamante, Ouro, Prata e Bronze.",
+   "Oito municípios permanecem no Diamante desde a primeira edição: Vitória, Vila Velha, Serra, Afonso Cláudio, Cachoeiro de Itapemirim, Alegre, Colatina e João Neiva. Segundo os diretores André Brito e Adila Damiani, essa continuidade indica que a transparência depende de práticas incorporadas à rotina administrativa, e não de ações pontuais ligadas a uma gestão específica. O resultado ganha destaque porque os critérios foram ampliados, com a inclusão do acompanhamento de obras públicas, e houve mudanças nas administrações municipais em 2025.",
+   "Municípios de portes e orçamentos diferentes chegaram ao Diamante, entre eles a capital, os maiores do estado e cidades menores como Afonso Cláudio, Alegre e João Neiva. Já as macrorregiões Metropolitana, Sul e Central concentram 30 dos 31 Diamantes. São Mateus foi o único município do Norte a alcançar a categoria em 2026. Os organizadores apontam a concentração regional como oportunidade de cooperação entre administrações.",
+   "Para os autores, a divulgação de dados só produz controle social quando as informações são claras, atualizadas e compreensíveis e quando os canais de participação funcionam. Eles afirmam que os 26 municípios que ainda não receberam o Selo devem ser estimulados a avançar, com vistas à classificação Ótima no Ranking Capixaba de Transparência e Governança Pública de 2027. Segundo o texto, a consolidação da transparência é responsabilidade compartilhada entre poder público, que deve garantir informações acessíveis e canais de participação, e sociedade, que deve acompanhar decisões e fiscalizar a aplicação dos recursos."
+  ],
+  "tags": [
+   "transparência pública",
+   "governança",
+   "Espírito Santo",
+   "municípios"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Transparência pública exige continuidade e participação da sociedade",
+    "url": "https://www.folhavitoria.com.br/politica/transparencia-publica-exige-continuidade-e-participacao-da-sociedade/"
+   }
+  ],
+  "imagem": {
+   "url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQceme_MsqGXmJJgrjrs29pRgk8Hft4snzCYMFcb1FSKWcQsYlMFb39eFiyuq6Gc1G3AOSaJyNt8hB-crEWJ1ryUUQZ02qtAHgCjpe2KsPh0Sn0rR7uxfbohzLL9aCVAXq2RojWf3FpbEw7VYETt0tmmF-61FM18V4RdBg5BXyjIYt-_Qis-0BgE8f7Ixcs=w16383",
+   "credito": "Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T11:43:31+00:00"
+ },
+ {
+  "id": "a4773c881e",
+  "slug": "simaria-diz-que-nao-beija-na-boca-ha-cinco-anos-e-explica-motivo-a4773c",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Simaria diz que não beija na boca há cinco anos e explica motivo",
+  "linha_fina": "Em entrevista ao programa The Noite, cantora afirma que só se envolve com quem desperta sentimento e fala sobre o divórcio de 2021.",
+  "corpo": [
+   "A cantora Simaria afirmou, em entrevista ao programa The Noite, apresentado por Danilo Gentili, que se considera uma mulher romântica e que só se envolve com um pretendente quando sente algo por ele. Segundo ela, não tem interesse em relações passageiras e só se aproxima de quem consegue despertar nela alguma emoção.",
+   "Durante a conversa, a artista fez uma comparação bem-humorada com a protagonista de uma novela mexicana, ao dizer que tem um pouco do perfil de Maria do Bairro.",
+   "Simaria se divorciou do empresário espanhol Vicente Escrig, de 47 anos, em 2021. O casal esteve junto desde 2007 e tem dois filhos, Giovanna, de 14 anos, e Pawel, de 10. Em 2022, a cantora já havia comentado publicamente a separação, dizendo que perdeu a admiração pelo ex-companheiro e que deixou de sentir prazer na relação. Ela também declarou que se sente muito mais feliz solteira."
+  ],
+  "tags": [
+   "Simaria",
+   "cantora",
+   "The Noite",
+   "divórcio"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Simaria diz que não beija na boca há cinco anos e explica motivo",
+    "url": "https://www.agazeta.com.br/hz/tv-e-famosos/simaria-diz-que-nao-beija-na-boca-ha-cinco-anos-e-explica-motivo-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/uz0K5YJSjRVCD151xVeUL9aJtzw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dia_do_beijo_imagem.png?itok=PsdxpBGk",
+   "credito": "© Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T11:43:33+00:00"
+ },
+ {
+  "id": "d2c1455a92",
+  "slug": "youtuber-sobrevoa-a-california-em-casa-presa-a-600-baloes-d2c145",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Youtuber sobrevoa a Califórnia em casa presa a 600 balões",
+  "linha_fina": "Michelle Khare fez a travessia a mais de 5 mil metros de altitude ao lado do piloto Jonathan Trappe, em tentativa de recorde mundial.",
+  "corpo": [
+   "A youtuber Michelle Khare sobrevoou o sul da Califórnia, nos Estados Unidos, a mais de 5 mil metros do chão, no dia 11 de dezembro. Ela viajou dentro de uma casa suspensa por 600 balões, numa montagem que lembra a cena inicial do filme de animação \"Up - Altas Aventuras\", da Pixar.",
+   "O voo foi feito ao lado do piloto de balões Jonathan Trappe e tinha como objetivo quebrar o recorde mundial de voo mais longo com balões a hélio, segundo informou o jornal The Washington Post.",
+   "Trappe já detém um recorde do Guinness Book pelo voo de maior duração com balões a hélio. Em 2010, ele utilizou 57 balões para sobrevoar a Carolina do Norte por 13 horas.",
+   "Khare é apresentadora do programa \"Challenge Accepted\" (desafio aceito), que tem mais de 5 milhões de inscritos no YouTube. Em outro desafio do canal, ela recriou uma cena do filme \"Missão: Impossível\", em que um personagem se prende a um avião militar durante a decolagem."
+  ],
+  "tags": [
+   "Michelle Khare",
+   "balões",
+   "Califórnia",
+   "recorde mundial"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Youtuber sobrevoa Califórnia dentro de casa presa a 600 balões em referência a filme da Pixar",
+    "url": "https://www.agazeta.com.br/hz/tv-e-famosos/youtuber-sobrevoa-california-dentro-de-casa-presa-a-600-baloes-em-referencia-a-filme-da-pixar-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/hPgpqgpsaKGC58c5JYyasnx1eY8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/14-bis_de_alberto_santos_dumont.jpg?itok=c7pRBnLy",
+   "credito": "© Jules Beau/Domínio público / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T11:43:36+00:00"
+ },
+ {
+  "id": "6af8c79322",
+  "slug": "governo-britanico-aponta-russia-como-responsavel-por-ciberataque-ao-se-6af8c7",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Governo britânico aponta Rússia como responsável por ciberataque ao setor energético",
+  "linha_fina": "Primeiro-ministro diz ser quase certo que o FSB esteve por trás de ataque de junho; Moscou nega as acusações.",
+  "corpo": [
+   "O primeiro-ministro do Reino Unido, Andy Burnham, afirmou que é quase certo que a Rússia esteve por trás de um ataque cibernético contra o setor energético britânico ocorrido em junho. Segundo o governo, trata-se da primeira ação ofensiva desse tipo atribuída ao Estado russo contra o país. Burnham disse que a operação teria partido de um braço do Serviço Federal de Segurança da Rússia (FSB). O Kremlin classificou a acusação como infundada e sem qualquer base factual.",
+   "De acordo com as autoridades, o impacto foi limitado e não atingiu nenhuma instalação nuclear. Também não houve risco de interrupção no fornecimento de energia ou de apagão. Por outro lado, o governo não divulgou qual era o alvo, por quanto tempo durou a ação nem quem foi afetado. O ministro da Segurança, Dan Jarvis, descreveu o episódio como um ataque de pequena escala e afirmou que ele não representou ameaça significativa ao abastecimento, embora tenha reconhecido que o momento é perigoso.",
+   "Após o episódio, o governo, então liderado por Keir Starmer, disse ter adotado medidas imediatas, orientando os presidentes executivos das empresas de energia sobre como reagir. Também sancionou o grupo conhecido como Centro 16 do FSB, apontado como responsável pela ação. As medidas incluem, em geral, proibição de viagens e congelamento de bens, mas as autoridades não informaram quantas pessoas serão atingidas.",
+   "A mesma unidade do FSB é suspeita de ter conduzido uma operação cibernética contra a rede elétrica da Polônia em dezembro de 2025, segundo o Reino Unido e a União Europeia. De acordo com o governo britânico, aquele ataque, se bem-sucedido, poderia ter deixado cerca de 500 mil poloneses sem eletricidade no inverno.",
+   "Burnham disse que levará o tema ao presidente russo, Vladimir Putin, durante a cúpula do G20 em Miami, onde pretende também tratar da invasão da Ucrânia. Autoridades britânicas vêm alertando para ameaças cibernéticas russas. A chefe do MI6, Blaise Metreweli, afirmou que Moscou intensifica operações digitais com uso de inteligência artificial, enquanto o chefe do MI5, Ken McCallum, disse que as ameaças de adversários estrangeiros quadruplicaram na última década, com a Rússia como o principal agressor. Em outubro, o governo lançou a campanha Esteja Preparado, que orienta famílias a se organizarem para possíveis interrupções de serviços essenciais."
+  ],
+  "tags": [
+   "Reino Unido",
+   "Rússia",
+   "ciberataque",
+   "setor energético"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Por que a Rússia pode estar por trás de ciberataque ao Reino Unido, segundo o governo britânico",
+    "url": "https://www.agazeta.com.br/mundo/por-que-a-russia-pode-estar-por-tras-de-ciberataque-ao-reino-unido-segundo-o-governo-britanico-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/aBRAkQvDNg4RIHy0hFVppN94t9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/2017-05-17t130902z_1_lynxnped4g0y5_rtroptp_4_cyber-attack.jpg?itok=MO3W2Cg8",
+   "credito": "© KACPER PEMPEL / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T11:43:41+00:00"
+ },
+ {
+  "id": "8dfda0a9bf",
+  "slug": "vinicius-drumond-herdeiro-de-bicheiro-e-executado-na-barra-da-tijuca-n-8dfda0",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Vinícius Drumond, herdeiro de bicheiro, é executado na Barra da Tijuca, no Rio",
+  "linha_fina": "Apontado como participante de uma nova cúpula do jogo do bicho, empresário era investigado como suspeito de mandar matar ex-funcionário do pai.",
+  "corpo": [
+   "Vinícius Pereira Drumond, de 38 anos, foi executado na última terça-feira (8), quando deixava uma academia em um shopping na Barra da Tijuca, na Zona Sudoeste do Rio de Janeiro. Filho de Luizinho Drumond, um dos principais nomes da antiga cúpula do jogo do bicho na capital fluminense, ele integrava, segundo a Polícia Civil, uma nova cúpula da contravenção formada ao lado de Rogério Andrade e Adilson Oliveira, o Adilsinho.",
+   "De acordo com as investigações, a aliança foi criada com o objetivo de tomar pontos de jogo do bicho controlados por Bernardo Bello, que havia fugido por ser investigado por homicídio, organização criminosa e lavagem de dinheiro. Após o assassinato do miliciano Marquinho Catiri, em 2022, o grupo de Adilsinho passou a confrontar o de Bello de forma armada e dividiu os pontos tomados entre os três, com uma fatia menor para Vinícius.",
+   "A sociedade, porém, teria sido abalada em setembro de 2024, quando Manuel Agostinho de Miranda, ex-braço direito de Luizinho Drumond, foi morto com mais de 30 tiros. Segundo a Polícia Civil, ele havia dito à família que se aposentaria da contravenção, mas passou a trabalhar para Adilsinho. Vinícius era tratado pelos investigadores como o principal suspeito de mandar matar o ex-funcionário do pai, e a polícia avalia que o crime provocou um rompimento entre ele e Adilsinho e uma onda de violência.",
+   "Em outubro de 2024, um ex-policial militar e um PM da ativa que faziam a escolta de Vinícius também foram mortos. Em julho de 2025, ele sobreviveu a uma emboscada na Barra da Tijuca: o Porsche que dirigia, atingido por 30 tiros de fuzil ao sair de uma academia, teve a blindagem e a reação dos seguranças como fatores que o protegeram, e ele sofreu apenas ferimentos leves. O Ministério Público denunciou cinco homens pela emboscada; quatro estão presos, entre eles Adilsinho, cuja defesa nega envolvimento. O único foragido é Rafael Ferreira da Silva, o Cachoeira, apontado como autor dos disparos.",
+   "Documentos de um inquérito, obtidos pelo Fantástico, mostram gastos mensais de Vinícius de cerca de R$ 700 mil em abril de 2023. Segundo pessoas próximas, ele deixou de receber parte da renda dos pontos de jogo do bicho, devolveu carros de luxo, acumulou dívidas com agiotas, mudou-se para uma casa menor e passou a circular sem carro blindado e sem escolta. A mudança na situação financeira é uma das linhas de investigação do assassinato, que, segundo a polícia, foi planejado com conhecimento da rotina do bicheiro."
+  ],
+  "tags": [
+   "jogo do bicho",
+   "Vinícius Drumond",
+   "Rio de Janeiro",
+   "Adilsinho"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Da aliança ao racha: a participação de Vinícius Drumond, executado no Rio, na nova cúpula do bicho",
+    "url": "https://g1.globo.com/fantastico/noticia/2026/12/14/da-alianca-ao-racha-a-participacao-de-vinicius-drumond-executado-no-rio-na-nova-cupula-do-bicho.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/3XigbVH2qowKAUn781iYutMNKsw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/08/viniciusdrumond.jpg?itok=8FYAsmAt",
+   "credito": "© GRES Em Cima da Hora/Divulgaçã / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T11:43:47+00:00"
+ },
+ {
+  "id": "76abeb3a7a",
+  "slug": "bp-vende-ultimos-polos-de-petroleo-no-mar-do-norte-a-serica-por-ate-us-76abeb",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "BP vende últimos polos de petróleo no Mar do Norte à Serica por até US$ 3,6 bi",
+  "linha_fina": "Negócio encerra mais de 60 anos de operações da petrolífera britânica em águas do Reino Unido e torna a Serica a maior empresa de capital aberto da região.",
+  "corpo": [
+   "A petrolífera BP concordou em vender a maior parte de seus ativos no Mar do Norte à Serica Energy, companhia listada em Londres, por até US$ 3,6 bilhões (cerca de R$ 20,69 bilhões). O anúncio foi feito na noite de domingo (13) e encerra mais de seis décadas de operações da BP em petróleo e gás nas águas britânicas.",
+   "Pelo acordo, a Serica assumirá três polos principais da bacia. A operação será financiada por uma emissão de direitos de subscrição e colocação de ações no valor de 339 milhões de libras (cerca de R$ 2,52 bilhões), além de uma linha de crédito-ponte de US$ 2,5 bilhões. Segundo a BP, o valor total inclui US$ 2,45 bilhões pagos à vista e até US$ 1,15 bilhão condicionados à produção futura e a outros marcos dos projetos. A trading suíça Mercuria, que detém quase um quarto da Serica, e a área de comercialização da própria BP fecharam acordos para comprar a produção dos campos.",
+   "Segundo a presidente-executiva da BP, Meg O'Neill, a venda faz parte de uma estratégia para simplificar a companhia e aplicar mais disciplina aos investimentos. Em comunicado, ela afirmou que, dentro do portfólio global atual da empresa, a bacia do Mar do Norte não é competitiva na disputa por capital. O anúncio antecede em dois dias a apresentação da nova estratégia corporativa da BP, em Nova York, onde a executiva deve detalhar seus planos de médio prazo.",
+   "A BP foi a primeira petrolífera internacional a iniciar a produção no Mar do Norte e foi pioneira no desenvolvimento da região a partir do fim da década de 1960. A descoberta do gigantesco campo de Forties ajudou a garantir o futuro da empresa depois que países do Oriente Médio e do Norte da África nacionalizaram campos nos anos 1970.",
+   "Para a Serica, a transação é considerada transformadora. A empresa começou a ser negociada na bolsa de Londres apenas em outubro e, na sexta-feira, tinha valor de mercado de 871 milhões de libras, cerca de um terço do valor máximo do negócio. Com a incorporação dos ativos, a produção da companhia deve triplicar, para cerca de 120 mil barris de óleo equivalente por dia, e cerca de um quinto do petróleo e do gás do Mar do Norte britânico passará por suas instalações. O presidente-executivo da Serica, Chris Cox, afirmou que a operação acrescenta ativos de classe mundial. O negócio ainda depende da aprovação dos acionistas, e a empresa informou que os dois maiores apoiam a operação.",
+   "A saída da BP da região deve levantar questionamentos sobre a estratégia energética do Reino Unido e o futuro de sua indústria de petróleo e gás, embora a companhia e outras grandes petrolíferas já tenham deslocado seu foco para outras partes do mundo há bastante tempo."
+  ],
+  "tags": [
+   "BP",
+   "Serica Energy",
+   "Mar do Norte",
+   "petróleo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "BP vende últimos polos de petróleo no Reino Unido para Serica por US$ 3,6 bilhões",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/bp-vende-ultimos-polos-de-petroleo-no-reino-unido-para-serica-por-us-36-bilhoes.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1787770048282-ac20bd9452f1?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8Tm9ydGglMjBTZWElMjBvaWwlMjBwbGF0Zm9ybXxlbnwxfDB8fHwxNzk3MjQ4ODE0fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1787770048282-ac20bd9452f1?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8Tm9ydGglMjBTZWElMjBvaWwlMjBwbGF0Zm9ybXxlbnwxfDB8fHwxNzk3MjQ4ODE0fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Paul Einerhand / Unsplash",
+   "autor": "Paul Einerhand",
+   "autor_url": "https://unsplash.com/@pauleinerhand?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "A small offshore oil platform on a calm and hazy blue sea",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-14T11:43:57+00:00"
+ },
+ {
+  "id": "9562fa54c9",
+  "slug": "novo-governo-de-israel-cria-comissao-independente-para-investigar-falh-9562fa",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Novo governo de Israel cria comissão independente para investigar falhas do 7 de Outubro",
+  "linha_fina": "Decisão do primeiro-ministro Gadi Eisenkot atende a promessa de campanha e foi aprovada por unanimidade pelo conselho de ministros.",
+  "corpo": [
+   "O novo governo de Israel aprovou por unanimidade, nesta segunda-feira (14), a criação de uma comissão de investigação independente para apurar as falhas de segurança que possibilitaram o ataque do Hamas de 7 de outubro de 2023, considerado o mais letal da história do país.",
+   "A medida cumpre uma das principais promessas de campanha do primeiro-ministro Gadi Eisenkot, que assumiu o cargo na semana passada, encerrando a era de Binyamin Netanyahu à frente do governo. Segundo o texto, o ex-premiê era contrário à abertura de uma investigação desse tipo. Ao defender a decisão, Eisenkot afirmou que a criação de uma comissão estatal independente e profissional, em conformidade com a lei, é o melhor caminho para obter respostas e evitar uma nova catástrofe.",
+   "A comissão deverá examinar as decisões e omissões das autoridades israelenses antes do ataque. A pressão por essa apuração ganhou força nos últimos meses, em meio a acusações dirigidas a Netanyahu. Em setembro, o jornal Haaretz publicou reportagem segundo a qual o então primeiro-ministro teria sido alertado sobre a possibilidade de um ataque cerca de dez dias antes da ofensiva, pelo xeque dos Emirados Árabes Unidos. Netanyahu nega ter recebido o aviso e também rejeita reportagens da imprensa local que o apontam como responsável por ter adiado o resgate de reféns por razões políticas.",
+   "Durante a mesma reunião do conselho de ministros, Eisenkot se comprometeu a eliminar a ameaça representada pelo Hamas. Segundo ele, o governo se compromete a destruir ou desarmar o grupo em até um ano e meio. Antes, após a abertura da nova legislatura, em 10 de novembro, o partido Yashar, de Eisenkot, havia apresentado projeto para instituir a comissão estatal de inquérito. Na cerimônia de abertura do Parlamento, o presidente Isaac Herzog defendeu que os deputados investigassem os acontecimentos de 7 de Outubro."
+  ],
+  "tags": [
+   "Israel",
+   "7 de Outubro",
+   "Hamas",
+   "Gadi Eisenkot"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Novo governo de Israel cria comissão para investigar falhas do 7 de Outubro",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-governo-de-israel-cria-comissao-para-investigar-falhas-do-7-de-outubro.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/zOFV2Qrq_8dVO3A6ZR0drULDL9U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/20/frame_video_tpi.jpg?itok=gL6zqKpt",
+   "credito": "© Frame TPI/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-14T11:44:02+00:00"
+ },
+ {
+  "id": "e409b2130a",
+  "slug": "bbb-27-sorteia-10-pessoas-para-disputar-vaga-no-reality-e409b2",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "BBB 27 sorteia 10 pessoas para disputar vaga no reality",
+  "linha_fina": "Seletiva exclusiva faz parte da promoção 'Você no BBB'; dez sorteados passarão por banca de avaliação antes da votação popular.",
+  "corpo": [
+   "A Globo sorteou neste domingo (13), durante o Fantástico, dez participantes que vão disputar uma vaga no BBB 27. O anúncio foi feito pelo apresentador Tadeu Schmidt, que revelou os nomes dos contemplados ao fim do programa.",
+   "Os sorteados são Giliarde (Paraíba), Guilherme (Paraná), Driele (São Paulo), Nuria (Rio de Janeiro), Erivania (Bahia), Richard (Santa Catarina), Adriana (Rio de Janeiro), Alanda (Rio de Janeiro), Rafaela (São Paulo) e Fernando (Maranhão). Cada um foi identificado pelo número de inscrição na promoção.",
+   "O sorteio integra a promoção 'Você no BBB', na qual os participantes concorriam a um kit do reality e a uma vaga em uma seletiva exclusiva. Segundo Tadeu Schmidt, a produção entrará em contato com cada um dos dez sorteados, que receberão kits do programa e participarão de uma banca de avaliação.",
+   "Pela dinâmica explicada pelo apresentador, os dois candidatos com melhor desempenho na banca seguirão para votação popular. O público escolherá entre essas duas pessoas a campeã da promoção, que terá lugar garantido no BBB 27.",
+   "A nova temporada tem estreia programada para 11 de janeiro. Na semana anterior, a produção anunciou que a natureza será a principal inspiração para a decoração da casa, e que os quatro elementos (fogo, ar, água e terra) vão orientar o visual do programa."
+  ],
+  "tags": [
+   "BBB 27",
+   "Big Brother Brasil",
+   "Tadeu Schmidt",
+   "Globo"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "'BBB 27' sorteia 10 pessoas para concorrer a vaga no reality",
+    "url": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/bbb27-sorteia-10-pessoas-para-concorrer-a-vaga-no-reality.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1651465531201-7e430660fd82?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8cmVhbGl0eSUyMHNob3clMjB0ZWxldmlzaW9uJTIwc3R1ZGlvfGVufDF8MHx8fDE3OTcyNDg4MTV8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1651465531201-7e430660fd82?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8cmVhbGl0eSUyMHNob3clMjB0ZWxldmlzaW9uJTIwc3R1ZGlvfGVufDF8MHx8fDE3OTcyNDg4MTV8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Brad Weaver / Unsplash",
+   "autor": "Brad Weaver",
+   "autor_url": "https://unsplash.com/@bweaver?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "a room with a camera and equipment",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-14T11:44:06+00:00"
+ },
+ {
   "id": "796a3604b8",
   "slug": "violencia-politica-no-mundo-sobe-16-em-2026-e-atinge-1-4-bilhao-de-pes-796a36",
   "editoria": "mundo",
@@ -198,7 +558,12 @@
     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/14/aos-42-anos-guerrero-conquista-titulo-pelo-clube-do-coracao-mais-importante-da-carreira.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/VzN-4R5jn0n3jJ52iHA1tEhfmw8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/06/10/2024-06-01t204644z_182537378_up1ek611lpujy_rtrmadp_3_soccer-champions-dor-mad-report.jpg?itok=yqCXIjOF",
+   "credito": "© SARAH MEYSSONNIER / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-14T10:43:26+00:00",
   "sem_foto_ok": true
  },
@@ -20676,362 +21041,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-12T07:43:12+00:00"
- },
- {
-  "id": "06edb1bbf1",
-  "slug": "diretor-da-tap-preve-alta-de-12-em-passagens-internacionais-com-reform-06edb1",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Diretor da TAP prevê alta de 12% em passagens internacionais com reforma tributária",
-  "linha_fina": "Carlos Antunes afirma que bilhetes entre Brasil e Europa podem ficar mais caros a partir de janeiro de 2027, quando a reforma passa a valer.",
-  "corpo": [
-   "O diretor da TAP, Carlos Antunes, afirmou que as passagens aéreas internacionais podem ficar até 12% mais caras a partir de janeiro, quando entra em vigor a Reforma Tributária. A declaração foi feita nesta sexta-feira (11), durante evento do Instituto Diálogos Estruturantes para o Desenvolvimento e a Integração Setorial, em que Antunes foi homenageado.",
-   "Segundo o executivo, o aumento levaria bilhetes para a Europa que hoje custam entre 600 e 700 euros a patamares próximos de 900 euros. Ele criticou o modelo tributário brasileiro ao dizer que o país adotará um tributo que, em sua avaliação, não é aplicado em nenhum outro lugar do mundo, o que encareceria os voos de e para o Brasil.",
-   "A TAP é a principal companhia aérea na ligação entre o Brasil e a Europa. Atualmente, a empresa atende 15 cidades brasileiras e opera mais de 100 voos por semana.",
-   "No setor aéreo, a projeção é que os novos impostos atinjam uma alíquota superior a 26%. Alguns segmentos econômicos têm pedido o adiamento da reforma, que está prevista para começar a valer em 1º de janeiro de 2027.",
-   "Representantes do setor avaliam que o encarecimento das tarifas pode reduzir a procura por voos e, com isso, pesar na decisão das companhias de manter ou ampliar rotas. Menndel Macedo, presidente do instituto, foi o responsável por essa avaliação."
-  ],
-  "tags": [
-   "TAP",
-   "reforma tributária",
-   "passagens aéreas",
-   "aviação"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Diretor da TAP diz que passagens internacionais devem subir 12% por causa da reforma tributária",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/diretor-da-tap-diz-que-passagens-internacionais-devem-subir-12-por-causa-da-reforma-tributaria.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/XCPtdpL319veCmg47jwUFayt_KI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/20/img_2035-1.jpg?itok=pdtlFr6Z",
-   "credito": "© Rafa Neddermeyer/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:43:17+00:00"
- },
- {
-  "id": "a536774b40",
-  "slug": "governo-prepara-sobretaxa-de-25-sobre-importadores-de-veiculos-e-preoc-a53677",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Governo prepara sobretaxa de 25% sobre importadores de veículos e preocupa setor",
-  "linha_fina": "Minuta do decreto do programa Mover prevê tributação sobre a receita de empresas sem produção nacional e P&D; importadoras de carros premium alertam para alta de preços.",
-  "corpo": [
-   "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) deve publicar na próxima semana o decreto que define os próximos passos do programa Mover (Mobilidade Verde e Sustentabilidade). A minuta em discussão prevê a cobrança de 25% sobre a receita das empresas que não investirem em produção nacional e em pesquisa e desenvolvimento (P&D). Se a fabricante cumprir o investimento exigido, o valor cobrado será devolvido na forma de crédito tributário. O governo chama a tributação de malus e o estorno de bônus.",
-   "Segundo empresas afetadas, a cobrança começaria até o fim do primeiro semestre de 2027, após uma etapa de escalonamento. O MDIC não respondeu aos contatos da reportagem até a publicação deste texto. Pelo desenho da medida, o objetivo é estimular o adensamento da indústria nacional, pleito de montadoras associadas à Anfavea (Associação Nacional dos Fabricantes de Veículos Automotores), preocupadas com o avanço acelerado de marcas chinesas no país.",
-   "A Abeifa, entidade que reúne os importadores, avalia que a regra pode inviabilizar as operações de marcas de luxo, como Volvo, Porsche e Mercedes-Benz. A associação estima que os preços dos automóveis premium possam subir até 45%, o que tornaria as importações inviáveis. Marcelo Godoy, presidente da entidade, afirmou que pode haver uma saída generalizada de marcas do país, com grande prejuízo para os concessionários. Segundo a Abeifa, as associadas geram cerca de 90 mil empregos diretos e indiretos e recolhem R$ 10 bilhões em impostos por ano. Os argumentos foram apresentados na quinta-feira (10) a Márcio Elias Rosa, sucessor de Geraldo Alckmin na chefia do MDIC.",
-   "Entre as marcas chinesas, as mais afetadas seriam as de grande volume que ainda não iniciaram a montagem local, como Baic, Jetour e Omoda Jaecoo. Um representante de uma dessas empresas calculou que um SUV hoje vendido por R$ 150 mil passaria a custar entre R$ 180 mil e R$ 200 mil com a tributação adicional, e afirmou que as montadoras não conseguiriam absorver o imposto por operarem com margens apertadas. Já as fabricantes que iniciaram operações no Brasil, mesmo em regimes CKD e SKD, em que os veículos chegam desmontados ou parcialmente montados, estão menos expostas. Entre elas estão BYD, GWM, MG e GAC.",
-   "No segmento premium europeu, algumas marcas já encerraram a produção local por baixo volume, como a Jaguar Land Rover, que interrompeu em julho a montagem em Itatiaia (RJ), e a Mercedes-Benz, cuja antiga linha em Iracemápolis (SP) foi repassada à chinesa GWM. Há precedente no país: em 2011, durante o governo de Dilma Rousseff, foi criada sobretaxa de 30 pontos percentuais sobre o Imposto de Importação, seguida de um sistema de cotas, quando veículos da China e da Coreia do Sul já competiam em preço com modelos fabricados no Brasil.",
-   "Dados da Anfavea mostram que a montagem de veículos leves e pesados cresceu 7,7% entre janeiro e novembro, mas a alta real seria de 0,8%, segundo o cálculo da entidade, que considera apenas os modelos com todas as principais etapas de produção realizadas no país. Os demais seguem os regimes CKD e SKD."
-  ],
-  "tags": [
-   "programa Mover",
-   "importadores de veículos",
-   "sobretaxa",
-   "indústria automotiva"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos e preocupa montadoras",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/governo-planeja-sobretaxa-de-25-a-importadores-de-veiculos-e-preocupa-montadoras.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/dlSNG22ZhreJtIRPYcHtZHXQSII=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/15/pint4989.jpg?itok=u1WXp-9B",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:43:24+00:00"
- },
- {
-  "id": "5562e7cd6e",
-  "slug": "socios-do-santos-elegem-novo-presidente-neste-sabado-conheca-os-candid-5562e7",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Sócios do Santos elegem novo presidente neste sábado; conheça os candidatos",
-  "linha_fina": "Marcelo Teixeira disputa a reeleição contra Ivan Luduvice e Maurício Maruca; votação é virtual e presencial, na Vila Belmiro.",
-  "corpo": [
-   "Os sócios do Santos decidem neste sábado quem comandará o clube no triênio 2027/2029. Marcelo Teixeira busca a reeleição e enfrenta Ivan Luduvice e Maurício Maruca na disputa pela presidência.",
-   "A votação será realizada de forma virtual, pelo site votasantosfc.com.br, e presencialmente no ginásio da Vila Belmiro, das 10h às 17h (horário de Brasília). Podem votar associados com mais de 18 anos, com três anos de associação ininterrupta e com as obrigações financeiras em dia.",
-   "Entre os temas em debate estão o futebol profissional, a situação financeira e as dívidas do clube, a renovação do contrato do atacante Neymar, o futebol feminino e a proposta de Sociedade Anônima do Futebol (SAF). Os três candidatos defendem a competitividade da equipe, mas divergem sobre o caminho para alcançá-la.",
-   "Sobre as finanças, Maurício Maruca classificou a situação como grave, mas afirmou que há solução, e propõe contratar uma auditoria independente. Marcelo Teixeira afirmou que o clube hoje mantém equilíbrio entre receitas e despesas e comparou a arrecadação do Santos à de clubes como o Flamengo. Ivan Luduvice sustentou que não há relação direta entre dívida e desempenho esportivo.",
-   "Quanto à SAF, Ivan Luduvice declarou-se contrário ao modelo apresentado pela atual gestão, enquanto Maurício Maruca afirmou ser favorável, desde que seja feita com planejamento. Marcelo Teixeira disse esperar que o Conselho Deliberativo aprove a mudança estatutária necessária."
-  ],
-  "tags": [
-   "Santos",
-   "eleição",
-   "Marcelo Teixeira",
-   "Vila Belmiro"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Santos escolhe novo presidente neste sábado; conheça os candidatos e suas propostas",
-    "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/12/santos-escolhe-novo-presidente-neste-sabado-conheca-os-candidatos-e-suas-propostas.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Nkf-f6wzco5LGPoDXdVEzBc0gq4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/03/gabigol_santos_2026_emprestimo.jpg?itok=fFxc6wqy",
-   "credito": "© Reprodução X / Santos FC / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:43:29+00:00"
- },
- {
-  "id": "77cb3d4885",
-  "slug": "serie-delegado-renova-o-genero-policial-ao-fugir-das-formulas-da-tv-77cb3d",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Série 'Delegado' renova o gênero policial ao fugir das fórmulas da TV",
-  "linha_fina": "Produção do Canal Brasil acompanha um delegado idealista na periferia do Recife e encerra a primeira temporada sem resolver todos os conflitos.",
-  "corpo": [
-   "A série 'Delegado', criada pelos cineastas Leonardo Lacca, Marcelo Lordello e Tião, encerrou sua primeira temporada na sexta-feira, dia 11, no Canal Brasil. A produção é assinada pelo casal Kleber Mendonça Filho e Emilie Lesclaux e se afasta das fórmulas que predominam no gênero policial na televisão brasileira.",
-   "A trama acompanha Felipe, interpretado por Johnny Massaro, um jovem de classe média recém-formado na Academia de Polícia Civil que assume uma delegacia na periferia do Recife. Filho de um policial preso por corrupção, ele busca não repetir os erros do pai, mas seu idealismo logo esbarra nos métodos irregulares de subordinados e em uma rede de interesses que envolve criminosos, empresários e agentes do Estado.",
-   "Segundo a análise publicada, a série se aproxima de produções como 'Homicide: Life on the Street' e 'The Wire', interessando-se tanto pela rotina policial quanto pelos crimes investigados, sem obrigação de resolver todos os conflitos. Um exemplo é a personagem Dagmar, vivida por Hermila Guedes, cujo envolvimento com roubo de motocicletas e lavagem de dinheiro por meio de um pet shop não chega a uma prisão no fim da temporada.",
-   "Ao mesmo tempo, a produção é elogiada pelo humor e pela representação do Recife, que foge dos estereótipos comuns sobre o Nordeste na ficção televisiva. O texto também destaca as atuações de Johnny Massaro, Virginia Cavendish, Alice Carvalho e Rubens Santos. Para o crítico, a série é uma das melhores produções policiais brasileiras dos últimos anos e merece alcançar um público mais amplo, para além dos canais por assinatura e do Globoplay."
-  ],
-  "tags": [
-   "Delegado",
-   "Canal Brasil",
-   "ficção policial",
-   "séries brasileiras"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "'Delegado' encontra no cotidiano uma forma de renovar o gênero policial",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/delegado-encontra-no-cotidiano-uma-forma-de-renovar-o-genero-policial.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/47eCyAAenIkCQbugAxoK_oOw_jc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/19/largetv.jpg?itok=BxqvrDU4",
-   "credito": "© TV Brasil / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:43:33+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "67cafd3f99",
-  "slug": "queda-de-netanyahu-reabre-possibilidade-de-reaproximacao-entre-brasil-67cafd",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Queda de Netanyahu reabre possibilidade de reaproximação entre Brasil e Israel",
-  "linha_fina": "Governo brasileiro avalia que a troca no comando israelense pode destravar relações em crise desde 2024, mas condiciona avanços à postura de Eisenkot sobre a questão palestina.",
-  "corpo": [
-   "A saída de Binyamin Netanyahu do cargo de primeiro-ministro de Israel e a posse de Gadi Eisenkot, na quinta-feira (10), abriram, na avaliação de integrantes da diplomacia brasileira, a chance de uma reaproximação entre Brasil e Israel. Os dois países vivem uma das crises diplomáticas mais graves de sua história recente, e não têm embaixadores em suas respectivas capitais há mais de um ano.",
-   "A crise teve origem em fevereiro de 2024, durante uma viagem do presidente Luiz Inácio Lula da Silva (PT) à Etiópia. Em entrevista a jornalistas, Lula comparou as ações militares israelenses na Faixa de Gaza ao Holocausto praticado pelo regime nazista. Israel reagiu acusando o presidente de banalizar o Holocausto. Na sequência, o então chanceler Israel Katz declarou Lula persona non grata, gesto de forte reprovação política. O Brasil respondeu chamando seu embaixador para consultas e, em maio do mesmo ano, retirou o diplomata do posto. Lula não apresentou o pedido de desculpas exigido por Netanyahu.",
-   "Segundo um representante do governo brasileiro, ouvido sob condição de anonimato, a retomada plena das relações dependerá não só da saída de Netanyahu, mas também da linha de Eisenkot sobre a questão palestina e a Cisjordânia. Diplomatas brasileiros afirmam que ele não defendeu a solução de dois Estados, historicamente apoiada pelo Brasil. Também seguem sem definição medidas do novo governo para coibir ações de colonos israelenses, embora Eisenkot tenha criticado essa atuação.",
-   "Eisenkot é general reformado, já foi chefe do Estado-Maior das Forças de Defesa de Israel e integrou o gabinete de guerra formado após os ataques do Hamas, em outubro de 2023. Ele declarou que sua prioridade era encerrar o governo Netanyahu, mas não é visto como reformista ou moderado na questão palestina. Já o governo israelense, por sua vez, defende as operações em Gaza como proteção contra novos ataques do Hamas.",
-   "No Brasil, a posse de Lula para o quarto mandato está marcada para 5 de janeiro, e o governo analisa se convida Eisenkot para a cerimônia. Até então, a avaliação era de que Netanyahu, que declarou apoio ao senador Flávio Bolsonaro (PL-RJ) nas eleições presidenciais deste ano, não seria convidado. Segundo a mesma fonte, a possibilidade de convite a um representante israelense não está descartada e dependerá das sinalizações do novo governo nos próximos dias. Interlocutores do Planalto afirmam que não interessa ao Brasil manter a crise e que o país está disposto a retomar o diálogo, caso Israel abra essa porta."
-  ],
-  "tags": [
-   "Israel",
-   "Brasil",
-   "Lula",
-   "Netanyahu"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-o-governo-brasileiro-espera-de-israel-apos-queda-de-netanyahu.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/J8aagC4qzGss3tnmkbhH8RQOQ-I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr_3012189468rj.jpg?itok=8lRNSRDI",
-   "credito": "© Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:43:39+00:00"
- },
- {
-  "id": "28ff2bcb71",
-  "slug": "jovens-atletas-hibridos-combinam-treino-intenso-com-festas-e-alcool-28ff2b",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Jovens 'atletas híbridos' combinam treino intenso com festas e álcool",
-  "linha_fina": "Estilo que foge da rotina rígida da cultura wellness ganha espaço nas redes sociais, enquanto consumo de álcool entre jovens de 18 a 24 anos cai.",
-  "corpo": [
-   "Um número crescente de jovens tem se descrito nas redes sociais como 'atletas híbridos', um perfil que combina treinos intensos com uma vida social ativa, incluindo festas e consumo de álcool. O movimento surge na contramão de rotinas estritas de exercícios e alimentação que se multiplicaram na internet nos últimos anos, em meio à expansão da cultura wellness, também chamada de indústria do bem-estar. Os participantes não são atletas profissionais; o termo faz referência ao treino híbrido, que mistura modalidades como corrida e musculação.",
-   "A arquiteta Julia Sabanelli, de 29 anos, pratica musculação, pilates, ioga e atividades aeróbicas seis vezes por semana, mas afirma sair todos os fins de semana para shows e festas de música eletrônica. Segundo ela, a ressaca costuma durar até dois dias, mas não deixa de fazer os exercícios. Já o influenciador Felipe Ramos, de 35 anos, diz que se considera uma pessoa comum, com contradições, e que sair à noite nunca prejudicou seu treino no dia seguinte.",
-   "Em paralelo a esse comportamento, dados mostram mudanças no consumo de álcool. Levantamento da Ipsos-Ipec indica que a parcela de pessoas de 18 a 24 anos que não bebem subiu de 46%, em 2023, para 64%, em 2025. No mesmo período, a venda de cervejas sem álcool cresceu quase 600% entre 2024 e 2025, segundo dados do Ministério da Agricultura e Pecuária. Também se multiplicaram clubes de corrida e as 'coffee parties', festas matinais em cafeterias.",
-   "Para a pesquisadora Simone Evangelista, da UERJ, a expansão da indústria de bem-estar ganhou escala após a pandemia de Covid e está ligada à popularização de vídeos sobre rotinas fitness no TikTok. Segundo ela, há uma disseminação de regras sobre qual rotina seguir para obter o corpo desejado. O Brasil aparece como o 11º maior mercado de saúde e bem-estar do mundo e líder na América Latina, com movimentação estimada em US$ 111,1 bilhões por ano, conforme a consultoria Hand Gestão Compartilhada.",
-   "O profissional de educação física Wesley Soares afirma que sair à noite e consumir álcool ocasionalmente não costuma comprometer a saúde de quem pratica esportes. Ele alerta, porém, que treinar de ressaca ou após uma noite mal dormida pode reduzir o desempenho e aumentar o risco de mal-estar durante a prática, e que a fadiga muscular surge mais rápido sem descanso adequado. Nesses casos, a recomendação é tirar uma folga do treino. A pesquisadora Simone Evangelista avalia que o novo estilo também pode gerar outras pressões, como a busca por um corpo que treina, sai à noite e dá conta de tudo."
-  ],
-  "tags": [
-   "atletas híbridos",
-   "cultura wellness",
-   "consumo de álcool",
-   "saúde"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Na contramão da onda wellness, 'atletas híbridos' treinam pesado sem abrir mão de festas e álcool",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/na-contramao-da-onda-wellness-atletas-hibridos-treinam-pesado-sem-abrir-mao-de-festas-e-alcool.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/03/25/145618/normal@2x.jpg",
-   "credito": "Leonardo Duarte / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:43:45+00:00"
- },
- {
-  "id": "e1cb931c21",
-  "slug": "uberlandia-e-minas-gerais-sao-condenados-a-pagar-r-100-mil-por-expor-c-e1cb93",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Uberlândia e Minas Gerais são condenados a pagar R$ 100 mil por expor crianças nas redes",
-  "linha_fina": "Tribunal manteve condenação por divulgação de foto de duas crianças de 11 anos apontadas como líderes de gangue.",
-  "corpo": [
-   "O Tribunal de Justiça de Minas Gerais (TJMG) condenou o Município de Uberlândia e o Estado de Minas Gerais a pagar, cada um, R$ 50 mil por danos morais coletivos, somando R$ 100 mil, em razão da divulgação indevida da imagem de duas crianças nas redes sociais e em grupos de WhatsApp. A decisão foi divulgada nesta sexta-feira (11) e ainda admite recurso.",
-   "O julgamento, unânime, foi proferido pela 6ª Câmara Cível e confirmou a sentença de primeira instância em uma Ação Civil Pública movida pelo Ministério Público de Minas Gerais (MPMG). Segundo o órgão, a Promotoria de Justiça de Defesa da Educação e dos Direitos da Criança e do Adolescente de Uberlândia recebeu a denúncia em 20 de maio de 2024. A imagem não foi divulgada por órgão público e já foi retirada da internet.",
-   "De acordo com o processo, a foto mostra duas meninas de 11 anos ao lado de uma policial militar fardada. O registro foi feito enquanto as crianças estavam sob responsabilidade de agentes públicos e, em seguida, circulou amplamente acompanhado de um texto depreciativo que as apontava como supostas líderes de uma gangue envolvida em assaltos em Uberlândia. A publicação gerou mensagens ofensivas e expôs as crianças a risco de represálias.",
-   "Ao analisar o caso, os desembargadores entenderam que o Estado e o Município não cumpriram o dever de proteger a imagem e a dignidade das crianças, o que caracterizou dano moral coletivo. Além do pagamento, a decisão proíbe agentes públicos de divulgar imagens de crianças e adolescentes acusados de atos infracionais, sob pena de multa.",
-   "Até a última atualização, a Prefeitura de Uberlândia e o governo estadual não haviam se manifestado sobre a decisão."
-  ],
-  "tags": [
-   "Uberlândia",
-   "TJMG",
-   "direitos da criança",
-   "Ministério Público"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Uberlândia e MG são condenados a pagar R$ 100 mil por expor crianças como 'líderes de gangue' nas redes sociais",
-    "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/uberlandia-e-mg-sao-condenados-a-pagar-r-100-mil-por-expor-criancas-como-lideres-de-gangue-nas-redes-sociais.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/hb_ms8cT9dip1JzYA2U6qHE509U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/17/0d7a7517_0.jpg?itok=hp7v5GDQ",
-   "credito": "© Valter Campanato/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:43:50+00:00"
- },
- {
-  "id": "d0efc22bda",
-  "slug": "justica-do-rio-determina-que-volvo-pague-r-4-600-por-mes-por-carro-sem-d0efc2",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Justiça do Rio determina que Volvo pague R$ 4.600 por mês por carro sem reparo em recall",
-  "linha_fina": "Decisão liminar atinge o EX30 com risco de superaquecimento e incêndio nas baterias; montadora avalia medidas jurídicas.",
-  "corpo": [
-   "A Justiça do Rio de Janeiro determinou que a Volvo Car Brasil pague R$ 4.600 por mês para cada veículo ainda não reparado em um recall motivado pelo risco de superaquecimento e incêndio das baterias do modelo elétrico EX30. A decisão foi proferida nesta sexta-feira (11) pelo juiz Victor Agustin Jaccoud Diz Torres, da 6ª Vara Empresarial da Comarca da Capital. Ainda cabe recurso.",
-   "Os pagamentos deverão ser feitos até a substituição do módulo da bateria e serão depositados em conta judicial, sendo liberados aos consumidores apenas ao final do processo. Assim, a determinação não representa, de imediato, indenização aos motoristas. Segundo a sentença, a montadora também deverá oferecer carro reserva de categoria equivalente ou reembolsar aluguel de veículo em alguns casos, e poderá ser multada em R$ 1.500 por dia e por carro em caso de descumprimento do cronograma de atendimento.",
-   "O juiz reconsiderou uma sentença anterior proferida por ele mesmo e considerou insuficientes as medidas adotadas pela fabricante para garantir a segurança dos proprietários. Dos 5.039 veículos que aguardam reparo, cerca de 91% estão sujeitos a prazos condicionados a fatores logísticos, como a chegada de peças e a liberação alfandegária. O magistrado observou que, mesmo após 11 meses do primeiro comunicado do recall, os últimos clientes poderão esperar mais oito meses pelo conserto.",
-   "Enquanto aguardam a reparação, os proprietários estão submetidos à limitação de recarga a 70% da capacidade das baterias e continuam expostos ao risco de superaquecimento e incêndio, segundo a decisão. A ação civil pública foi movida pelo Instituto Abradecont, que defende direitos de consumidores.",
-   "Em nota, a Volvo afirmou que a decisão relativa aos modelos EX30 Single Motor Extended Range E60, anos 2024 e 2025, tem caráter liminar e não representa julgamento definitivo. A empresa disse que está avaliando as medidas jurídicas cabíveis e segue trabalhando na execução da campanha, na disponibilização dos componentes necessários aos reparos e no atendimento aos clientes."
-  ],
-  "tags": [
-   "Volvo",
-   "recall",
-   "EX30",
-   "baterias elétricas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Justiça determina que Volvo pague R$ 4.600 mensais por carro não reparado em recall de baterias",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/justica-determina-que-volvo-pague-r-4600-mensais-por-carro-nao-reparado-em-recall-de-baterias.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/8JjtTObqUPc7XKqWQ82QTl2Kwec=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/carro_eletrico_3.png?itok=ZSrc5h7T",
-   "credito": "© Edwirges Nogueira / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:43:56+00:00"
- },
- {
-  "id": "90093d8209",
-  "slug": "gabriel-batista-assume-o-gol-do-botafogo-e-encerra-crise-sob-as-traves-90093d",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Gabriel Batista assume o gol do Botafogo e encerra crise sob as traves em 2026",
-  "linha_fina": "Contratado em julho, goleiro virou titular, substituiu Warleson após lesão e segue com contrato até 2029, mesmo com o rebaixamento do clube.",
-  "corpo": [
-   "O goleiro Gabriel Batista foi apontado como a principal surpresa entre os reforços do Botafogo na temporada 2026, que terminou com o rebaixamento do clube para a Série B do Campeonato Brasileiro. Contratado em julho, ele assumiu a titularidade e ajudou a superar um período de instabilidade na posição.",
-   "Antes da chegada do novo arqueiro, o Botafogo teve cinco goleiros sob as traves ao longo do ano: Neto, Léo Linck, Raul, Warleson e Gabriel Batista. Os três primeiros disputaram a posição no primeiro semestre, mas falhas em jogos importantes comprometeram a sequência de cada um. Neto somou 21 gols sofridos em 18 partidas e foi expulso em sua última partida pelo clube, contra o Bahia, após xingar o árbitro.",
-   "Na janela de meio de ano, o clube reformulou o setor e negociou os três goleiros anteriores, trazendo Warleson e Gabriel Batista. Warleson foi o primeiro titular entre os dois, mas sofreu um corte no queixo na partida contra o Cienciano, o que abriu espaço para Gabriel Batista, que não deixou mais a meta.",
-   "Os números defensivos do time, porém, foram os piores do clube no formato atual do Brasileirão, com 64 gols sofridos em 38 rodadas. Gabriel Batista teve a maior média de gols sofridos entre os cinco goleiros, com 30 em 17 jogos, mas foi destacado por defesas que, em algumas partidas, evitaram derrotas por diferenças maiores. Após o rebaixamento, o goleiro lamentou o resultado nas redes sociais e recebeu comentários de torcedores que o consideraram 'o menor dos culpados'. Seu contrato com o clube vai até 2029."
-  ],
-  "tags": [
-   "Botafogo",
-   "Gabriel Batista",
-   "Brasileirão",
-   "goleiros"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Surpresa do ano? Como Gabriel Batista sanou crise no gol do Botafogo para terminar 2026 em alta",
-    "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/12/surpresa-do-ano-como-gabriel-batista-sanou-crise-no-gol-do-botafogo-para-terminar-2026-em-alta.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/kZz3N6CyCPHJ8t1qabd8eAQUxeg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/whatsapp_image_2026-11-29_at_18.56.19.jpeg?itok=N3WH_c7A",
-   "credito": "© JP Pinheiro/Agencia Mirassol / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:44:01+00:00"
- },
- {
-  "id": "3e7648082a",
-  "slug": "por-que-a-praca-e-nossa-deixa-de-ter-episodios-ineditos-no-sbt-3e7648",
-  "editoria": "entretenimento",
-  "modo": "original",
-  "titulo": "Por que 'A Praça é Nossa' deixa de ter episódios inéditos no SBT",
-  "linha_fina": "Aposentadoria de Carlos Alberto de Nóbrega e falta de patrocinadores aparecem em versões distintas sobre o fim do humorístico, no ar há 39 anos.",
-  "corpo": [
-   "'A Praça é Nossa' deixa de ser produzido com episódios novos no SBT. Há duas explicações em circulação para o fim da atração, que está há 39 anos no ar: a aposentadoria do apresentador e humorista Carlos Alberto de Nóbrega e a dificuldade de a emissora atrair patrocinadores. As versões não são idênticas, e o material disponível não esclarece se uma exclui a outra.",
-   "Pela versão oficial, a saída está ligada à decisão do próprio humorista. Em comunicado, o SBT informou que Carlos Alberto de Nóbrega, de 90 anos, procurou a emissora para avisar que vai se aposentar após 70 anos de carreira, priorizando a saúde e o desejo de descansar. Segundo a emissora, o programa continuará na grade, mas apenas com reprises.",
-   "Outra versão atribui o fim a razões comerciais. De acordo com essa apuração, a emissora enfrentou dificuldade para atrair marcas e fechar cotas de patrocínio, o que tornou inviável manter o humorístico. O programa daria prejuízo desde 2023, pelo menos, mas era preservado por ser considerado uma bandeira da casa. Ainda segundo essa versão, a emissora, ligada à família Abravanel, pretende reduzir R$ 200 milhões em custos.",
-   "O contexto de saúde ajuda a entender o pedido de aposentadoria, mas o material não o apresenta como causa direta. Em outubro de 2026, o humorista foi internado após contrair o vírus Coxsackie tipo 2, que agravou um quadro de insuficiência cardíaca já existente. Ele teve bradicardia, redução dos batimentos cardíacos, além de outras arritmias, e passou por cirurgia para implantar um marcapasso.",
-   "A trajetória do programa também dá dimensão à mudança. Carlos Alberto de Nóbrega deu continuidade ao legado do pai, Manoel de Nóbrega, criador de 'A Praça da Alegria'. No comunicado, o SBT afirma que o humorista conquistou o carinho de milhões de brasileiros e que sua história 'se confunde com a própria história da televisão brasileira'.",
-   "Para o público, a mudança mais concreta é que o programa segue na programação, mas sem material inédito. O material disponível não informa horários, duração do período de reprises, o futuro do elenco nem se o espaço será ocupado por outra atração depois.",
-   "Também ficam em aberto os efeitos mais amplos para a TV aberta. O que se sabe é que o caso reúne dois elementos: a saída de uma figura histórica do humor televisivo e a dificuldade de sustentar, pelo lado comercial, uma atração de longa duração. Não há, nas informações reunidas, detalhes sobre o plano de corte de custos do SBT nem sobre outras atrações que possam ser afetadas."
-  ],
-  "tags": [
-   "A Praça é Nossa",
-   "SBT",
-   "Carlos Alberto de Nóbrega",
-   "Televisão"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "SBT decidiu acabar com 'A Praça é Nossa' após 39 anos por falta de patrocinadores",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-decidiu-acabar-com-a-praca-e-nossa-apos-39-anos-por-falta-de-patrocinadores.shtml"
-   },
-   {
-    "nome": "g1",
-    "titulo": "Carlos Alberto de Nóbrega se aposenta e SBT anuncia que 'A Praça é Nossa' seguirá apenas com reprises",
-    "url": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/11/carlos-alberto-de-nobrega-se-aposenta-e-sbt-anuncia-que-a-praca-e-nossa-seguira-apenas-com-reprises.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/vM2Jmw_ZFMXx4j0F0fYQnjrZt5Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/carlos_alberto_nobrega.jpg?itok=I4OJvgJS",
-   "credito": "© Divulgação/TV Brasil / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-12T07:44:23+00:00"
  }
 ]
