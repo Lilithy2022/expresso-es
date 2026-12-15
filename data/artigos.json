@@ -1,5 +1,564 @@
 [
  {
+  "id": "0a5a85ba7b",
+  "slug": "latam-registra-instabilidade-em-site-e-app-e-cancela-voos-em-congonhas-0a5a85",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Latam registra instabilidade em site e app e cancela voos em Congonhas por mau tempo",
+  "linha_fina": "Compra de passagens e serviços do Latam Pass ficaram indisponíveis nesta terça-feira; companhia pede chegada antecipada aos aeroportos.",
+  "corpo": [
+   "A companhia aérea Latam enfrentou nesta terça-feira (15) instabilidades em seu site e em seu aplicativo. Segundo a empresa, o problema afetou a compra de passagens, o resgate de milhas e os serviços do Latam Pass, que ficaram indisponíveis para os clientes durante parte do dia.",
+   "Diante da situação, a companhia orientou os passageiros com voos programados para esta terça-feira a chegarem aos aeroportos com mais antecedência do que o habitual, já que o atendimento presencial pode demorar mais. Em nota, a Latam informou que quem precisar resolver algo urgente relacionado à viagem pode procurar a Central de Atendimento pelo WhatsApp, e que, no momento, a prioridade são os passageiros com voos marcados para as próximas 24 horas.",
+   "De acordo com a empresa, a instabilidade digital não afetou a operação dos voos, que seguia normal. Ainda assim, foram registrados cancelamentos na manhã desta terça-feira no Aeroporto de Congonhas, em São Paulo.",
+   "Segundo o site da Aena Brasil, concessionária que administra aeroportos, sete voos da Latam que sairiam de Congonhas foram cancelados entre 6h e 8h50. Os destinos previstos eram Rio de Janeiro, Belo Horizonte, Porto Alegre, Florianópolis, Fortaleza, Vitória e Curitiba.",
+   "A Latam afirmou que os cancelamentos não têm relação com a falha em seu site e aplicativo. Em comunicado, a companhia atribuiu as alterações a condições meteorológicas adversas em São Paulo na noite de segunda-feira (14) e na madrugada desta terça-feira (15), fatores que, segundo a empresa, estavam fora de seu controle."
+  ],
+  "tags": [
+   "Latam",
+   "aeroporto de Congonhas",
+   "voos cancelados",
+   "Latam Pass"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Latam enfrenta instabilidade em site e aplicativo",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/latam-enfrenta-instabilidade-em-site-e-aplicativo"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/pzSzWKDtlptH46oi4pKVJZvmL40=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/21/img_9463-8.jpg?itok=-FCycznq",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T16:43:19+00:00"
+ },
+ {
+  "id": "badc74cacd",
+  "slug": "comissao-aprova-regra-para-agencias-de-turismo-online-exibirem-cnpj-e-badc74",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão aprova regra para agências de turismo online exibirem CNPJ e Cadastur em anúncios",
+  "linha_fina": "Projeto obriga identificação da empresa e do prestador intermediado em anúncios digitais, com o objetivo de coibir fraudes e publicidade enganosa.",
+  "corpo": [
+   "A Comissão de Defesa do Consumidor da Câmara dos Deputados aprovou projeto de lei que obriga agências de turismo que atuam pela internet a exibir, em anúncios digitais, o nome empresarial, o Cadastro Nacional da Pessoa Jurídica (CNPJ) e o número de cadastro no Ministério do Turismo (Cadastur). Pelo texto, o anúncio poderá trazer um link direto para a página com essas informações em destaque.",
+   "Na página de oferta do serviço, a agência também deverá informar o nome empresarial e o CNPJ do prestador intermediado, como um hotel ou uma pousada. Quando esse prestador estiver sujeito ao Cadastur ou já estiver inscrito nele, o número do cadastro também deverá ser divulgado. A regra vale ainda para anúncios e links patrocinados em plataformas eletrônicas de terceiros.",
+   "A proposta altera a Lei Geral do Turismo e foi elaborada pelo relator, deputado Carlos Henrique Gaguim (União-TO), a partir do Projeto de Lei 248/21, apresentado pelo ex-deputado Roberto de Lucena (SP), e de um substitutivo aprovado pela Comissão de Turismo.",
+   "Segundo Gaguim, a identificação do anunciante já no primeiro contato com o consumidor ajudará a prevenir fraudes e publicidade enganosa na internet. Em seu parecer, ele afirmou que a medida reforça os princípios da transparência e da boa-fé objetiva e facilita a fiscalização e a responsabilização.",
+   "Quem descumprir as regras ficará sujeito às penalidades previstas na Lei Geral do Turismo, sem prejuízo das sanções do Código de Defesa do Consumidor. O texto aprovado concede prazo de 180 dias para adaptação após a publicação da lei.",
+   "O projeto ainda será analisado, em caráter conclusivo, pela Comissão de Constituição e Justiça e de Cidadania. Para virar lei, precisará ser aprovado pela Câmara e pelo Senado."
+  ],
+  "tags": [
+   "agências de turismo",
+   "Câmara dos Deputados",
+   "publicidade enganosa",
+   "Cadastur"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova inclusão de dados obrigatórios das agências de turismo em anúncios na internet",
+    "url": "https://www.camara.leg.br/noticias/1329164-comissao-aprova-inclusao-de-dados-obrigatorios-das-agencias-de-turismo-em-anuncios-na-internet"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20260318112653563-768x473.jpg",
+   "credito": "Zeca Ribeiro / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T16:43:23+00:00"
+ },
+ {
+  "id": "4d441af4b1",
+  "slug": "comissao-da-camara-discute-regras-para-publicidade-eleitoral-em-plataf-4d441a",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara discute regras para publicidade eleitoral em plataformas digitais",
+  "linha_fina": "Audiência pública, solicitada pelo deputado Hildo Rocha, debate transparência e controle do impulsionamento político na internet.",
+  "corpo": [
+   "A Comissão de Comunicação da Câmara dos Deputados realiza nesta quarta-feira (16), às 14h, uma audiência pública para discutir as regras que devem orientar a publicidade eleitoral em plataformas digitais. A reunião acontece no plenário 11.",
+   "O debate foi proposto pelo deputado Hildo Rocha (MDB-MA). Segundo o parlamentar, o crescimento do impulsionamento de conteúdos torna mais difícil o controle da publicidade política no ambiente digital.",
+   "Entre os temas previstos está a transparência das peças patrocinadas e os mecanismos de controle desse tipo de publicidade. A discussão abrange plataformas como WhatsApp, Instagram, TikTok e Facebook, entre outras.",
+   "A audiência integra a pauta de trabalho da comissão, que já tem o tema listado para a sessão desta semana."
+  ],
+  "tags": [
+   "publicidade eleitoral",
+   "plataformas digitais",
+   "Câmara dos Deputados",
+   "impulsionamento"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão discute regras para publicidade eleitoral em plataformas digitais",
+    "url": "https://www.camara.leg.br/noticias/1329104-comissao-discute-regras-para-publicidade-eleitoral-em-plataformas-digitais"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261210214633065-768x473.jpg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T16:43:26+00:00"
+ },
+ {
+  "id": "a975240eab",
+  "slug": "comissao-da-camara-aprova-proibicao-de-marcas-improprias-em-uniformes-a97524",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara aprova proibição de marcas impróprias em uniformes infantojuvenis",
+  "linha_fina": "Projeto veda a exibição de apostas, fumígenos, bebidas alcoólicas e conteúdo sexual ou violento em uniformes de atletas menores de 18 anos.",
+  "corpo": [
+   "A Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara dos Deputados aprovou um projeto de lei que proíbe a exibição, em uniformes de atletas menores de 18 anos, de marcas, logotipos, nomes ou publicidade ligados a produtos ou serviços considerados impróprios para essa faixa etária. A proposta, identificada como PL 4754/25, é de autoria do deputado Bandeira de Mello (PV-RJ).",
+   "Pelo texto aprovado, estão incluídos na lista de itens vedados os jogos de azar, as apostas e atividades semelhantes, inclusive em formato eletrônico, além de produtos fumígenos, bebidas alcoólicas e conteúdos com conotação sexual ou violência explícita. A mudança será feita no Estatuto da Criança e do Adolescente (ECA).",
+   "A relatora, deputada Laura Carneiro (PSD-RJ), recomendou a aprovação sem alterações. Em seu parecer, ela afirmou que a medida busca regular a influência que atletas e equipes exercem sobre crianças e adolescentes. Segundo a relatora, a exposição a produtos não recomendados para a idade pode contribuir para a naturalização do consumo desses itens.",
+   "No parecer, a deputada sustentou que a vedação representa uma forma concreta de proteção à infância e à adolescência, conciliando a exploração econômica e publicitária do esporte com a prioridade que a Constituição confere aos direitos desse público.",
+   "Na sequência, o projeto será analisado de forma conclusiva pela Comissão de Constituição e Justiça e de Cidadania. Para se tornar lei, o texto ainda precisará ser aprovado pela Câmara dos Deputados e pelo Senado Federal."
+  ],
+  "tags": [
+   "uniformes esportivos",
+   "ECA",
+   "publicidade infantil",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova projeto que proíbe exposição de marcas impróprias em uniformes esportivos usados por crianças e adolescentes",
+    "url": "https://www.camara.leg.br/noticias/1329629-comissao-aprova-projeto-que-proibe-exposicao-de-marcas-improprias-em-uniformes-esportivos-usados-por-criancas-e-adolescentes"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261209173640121-768x473.jpeg",
+   "credito": "Caio Lopes / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T16:43:30+00:00"
+ },
+ {
+  "id": "bd61ebee57",
+  "slug": "comissao-da-camara-aprova-projeto-que-permite-ao-congresso-reagir-de-i-bd61eb",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara aprova projeto que permite ao Congresso reagir de imediato a sobretaxas tarifárias",
+  "linha_fina": "Proposta autoriza medidas de reciprocidade comercial contra países que elevem tarifas sobre produtos brasileiros fora das regras da OMC e agora segue para a CCJ.",
+  "corpo": [
+   "A Comissão de Desenvolvimento Econômico da Câmara dos Deputados aprovou um projeto de lei que autoriza o Congresso Nacional a permitir que o Brasil adote, de forma imediata, medidas de reciprocidade comercial contra países que aumentem tarifas sobre produtos brasileiros em desacordo com as regras da Organização Mundial do Comércio (OMC).",
+   "De acordo com o texto, que altera a Lei 14.353/22, seria possível suspender de forma preventiva concessões ou obrigações comerciais por razões de segurança nacional. Após o reconhecimento da situação pelo Congresso, caberia ao Poder Executivo regulamentar as medidas de retaliação econômica aplicáveis. O projeto também prevê que sua aplicação não prejudica os compromissos e os procedimentos habituais de solução de controvérsias da OMC.",
+   "O relator, deputado Vander Loubet (PT-MS), recomendou a aprovação da proposta, o Projeto de Lei 310/25, de autoria do deputado Murilo Galdino (Republicanos-PB). Ao defender a medida, Loubet afirmou que o Parlamento não pode se omitir na defesa da economia nacional. Segundo ele, esperar a conclusão de disputas multilaterais significaria arcar, por anos, com prejuízos para a indústria, a agricultura e o emprego.",
+   "Loubet também sustentou que o projeto complementa a Lei da Reciprocidade Econômica, dá respaldo político e legitimidade democrática às contramedidas e sinaliza aos parceiros comerciais a união das instituições brasileiras em defesa do setor produtivo.",
+   "Hoje, a Lei 14.353/22 atribui à Câmara de Comércio Exterior (Camex) a competência para suspender concessões ou outras obrigações do Brasil em casos de descumprimento de obrigações multilaterais por membro da OMC. Já a Lei da Reciprocidade Econômica autoriza o Poder Executivo a adotar contramedidas, como restrições às importações de bens e serviços e a suspensão de concessões comerciais, de investimentos e de obrigações previstas em acordos com outros países.",
+   "A proposta tramita em caráter conclusivo e segue agora para a Comissão de Constituição e Justiça e de Cidadania. Para se tornar lei, o texto ainda precisa ser aprovado pela Câmara e pelo Senado."
+  ],
+  "tags": [
+   "Câmara dos Deputados",
+   "reciprocidade comercial",
+   "OMC",
+   "tarifas"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova projeto que permite ao Congresso atuar imediatamente contra sobretaxas tarifárias",
+    "url": "https://www.camara.leg.br/noticias/1329159-comissao-aprova-projeto-que-permite-ao-congresso-atuar-imediatamente-contra-sobretaxas-tarifarias"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20260528120659362-768x473.jpg",
+   "credito": "Vinicius Loures / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T16:43:35+00:00"
+ },
+ {
+  "id": "79f11f3c95",
+  "slug": "motta-diz-que-votacao-sobre-supersalarios-deve-ficar-para-2027-79f11f",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Motta diz que votação sobre supersalários deve ficar para 2027",
+  "linha_fina": "Presidente da Câmara afirma que a pauta está cheia e que dificilmente haverá tempo para analisar o tema ainda neste ano.",
+  "corpo": [
+   "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta terça-feira (15) que dificilmente a Casa terá tempo hábil para votar, ainda em 2025, uma proposta que trata dos supersalários no serviço público. Segundo ele, a análise do texto dependerá da pauta de votações do Legislativo, que já está carregada.",
+   "De acordo com Motta, mesmo que o governo federal envie o projeto ao Congresso Nacional nesta semana, a tramitação não deve avançar rapidamente. \"Eu acho que vai ser difícil ter tempo hábil para votar, porque tem muita matéria na pauta\", declarou a jornalistas.",
+   "A declaração ocorre após uma reunião realizada na noite de segunda-feira (14) entre o presidente da Câmara e o vice-presidente da República, Geraldo Alckmin, para tratar do assunto. Não há, no material disponível, detalhes sobre o conteúdo discutido no encontro.",
+   "Motta disse que ainda avalia convocar o Colégio de Líderes nesta semana para discutir as propostas em tramitação na Casa, incluindo a que trata dos supersalários. A decisão sobre a eventual reunião, porém, ainda não estava definida."
+  ],
+  "tags": [
+   "Hugo Motta",
+   "supersalários",
+   "Câmara dos Deputados",
+   "serviço público"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Motta diz que votação de projeto sobre supersalários deve ficar para 2027",
+    "url": "https://www.camara.leg.br/noticias/1329637-motta-diz-que-votacao-de-projeto-sobre-supersalarios-deve-ficar-para-2027"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261210205121795-768x473.jpg",
+   "credito": "Acervo Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T16:43:38+00:00"
+ },
+ {
+  "id": "d448df4add",
+  "slug": "oficina-no-cras-inhangueta-discute-alimentacao-memorias-e-combate-ao-d-d448df",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Oficina no Cras Inhanguetá discute alimentação, memórias e combate ao desperdício",
+  "linha_fina": "Ação reuniu mais de 50 famílias acompanhadas pelo serviço e entregou 55 kits de alimentos ao final do encontro.",
+  "corpo": [
+   "Uma oficina educativa realizada no Centro de Referência de Assistência Social (Cras) Inhanguetá reuniu mais de 50 pessoas das famílias acompanhadas pelo serviço no território. O encontro teve como tema \"Alimentação, ciclos e afetos\" e terminou com a entrega de 55 kits de alimentos às participantes, como forma de reforço alimentar.",
+   "A condução ficou a cargo das nutricionistas da Gerência de Segurança Alimentar e Nutricional da Secretaria de Assistência Social (GSAN/Semas), Jucélia de Paula Barbosa Meireles e Maria de Lourdes Assis Rosa. Segundo elas, as atividades abriram espaço para diálogo e troca de experiências, com valorização dos saberes trazidos pelas participantes. A proposta reforçou a ideia de que a alimentação adequada é um direito, uma prática de cuidado e parte da convivência social.",
+   "A dinâmica também despertou lembranças ligadas ao preparo e ao consumo de alimentos no dia a dia. A moradora Josine Araujo do Nascimento relatou que a abordagem trouxe um ponto de vista diferente e a fez recordar da mãe e da infância. Já Eva Maria Ferreira disse ter encontrado um novo entendimento sobre o tema a partir do trabalho da equipe.",
+   "De acordo com a gerente de Segurança Alimentar e Nutricional, Roseane Fernandes, o objetivo foi estimular reflexões sobre a relação entre alimentação, fases da vida, memórias e afetos. Ela afirmou que a comida expressa cultura, identidade e vínculos, e que a iniciativa buscou respeitar a realidade de cada família ao incentivar hábitos saudáveis.",
+   "A secretária de Assistência Social em exercício, Graziella Lorentz, destacou que a ação une o acesso ao alimento à troca de conhecimento sobre saúde. Para ela, essa combinação fortalece o direito à alimentação e oferece condições para que as famílias cuidem da própria saúde e evitem o desperdício no cotidiano."
+  ],
+  "tags": [
+   "Cras Inhanguetá",
+   "segurança alimentar",
+   "alimentação",
+   "desperdício de alimentos"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Oficina no Cras Inhanguetá une afeto, educação nutricional e combate ao desperdício",
+    "url": "https://www.vitoria.es.gov.br/noticia/oficina-no-cras-inhangueta-une-afeto-educacao-nutricional-e-combate-ao-desperdicio-57983"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/15/150990/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T16:43:43+00:00"
+ },
+ {
+  "id": "d9a05908f1",
+  "slug": "republicanos-de-marcos-pereira-pode-ganhar-espaco-no-governo-lula-d9a059",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Republicanos de Marcos Pereira pode ganhar espaço no governo Lula",
+  "linha_fina": "Presidente da sigla foi convidado para o Ministério de Portos e Aeroportos, em aceno ao Centrão; partido apoiou Flávio Bolsonaro na eleição.",
+  "corpo": [
+   "O presidente Lula (PT) convidou o deputado federal reeleito Marcos Pereira (Republicanos-SP) para comandar o Ministério de Portos e Aeroportos, segundo informações da coluna de Letícia Gonçalves. O convite é visto como um aceno ao Centrão, bloco do qual o Republicanos faz parte.",
+   "A pasta já era ocupada por um integrante do partido: até março de 2026, o ministério era comandado pelo deputado federal Sílvio Costa Filho. Pereira, porém, é o presidente nacional da legenda, o que, na prática, daria ao maior líder do partido uma posição direta no governo petista.",
+   "O Republicanos é o partido do governador reeleito de São Paulo, Tarcísio de Freitas, e do governador eleito do Espírito Santo, Lorenzo Pazolini. Ambos apoiaram o senador Flávio Bolsonaro (PL-RJ) na disputa presidencial de 2026. Segundo a coluna, já se cogita em São Paulo a desfiliação de Tarcísio caso Pereira aceite o convite. Na eleição, a legenda manteve posição neutra no plano nacional, com diretórios estaduais divididos entre apoiar Lula e o candidato do PL.",
+   "Pereira, nascido em Linhares, no Espírito Santo, preside o Republicanos desde 2011 e foi ministro da Indústria, Comércio Exterior e Serviços entre 2016 e 2018, no governo Michel Temer (MDB). Segundo a coluna, o partido vive seu melhor momento no Espírito Santo após a eleição de Pazolini, tendo elegido dois deputados estaduais e um federal. A coluna não conseguiu contato com o presidente estadual da sigla, Erick Musso, até a publicação. Não há confirmação de que Pereira aceitará o cargo, mas a coluna avalia que dificilmente o partido ficaria fora do primeiro escalão do governo federal."
+  ],
+  "tags": [
+   "Marcos Pereira",
+   "Republicanos",
+   "Lula",
+   "Ministério de Portos e Aeroportos"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Partido de Pazolini a um passo de entrar no governo Lula 4",
+    "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/partido-de-pazolini-a-um-passo-de-entrar-no-governo-lula-4-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jMOf_YBhacIz0Zj6KyR7ZD0ECK0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/12/20240607_182817.jpg?itok=V90FNsAQ",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T16:43:47+00:00"
+ },
+ {
+  "id": "1d2d24b5cc",
+  "slug": "especialista-lista-cinco-praticas-para-fortalecer-a-lideranca-em-2027-1d2d24",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "Especialista lista cinco práticas para fortalecer a liderança em 2027",
+  "linha_fina": "Segundo Paulo Brenha, autor de livro sobre liderança, autoconhecimento, escuta e responsabilidade estão entre as competências humanas mais valorizadas.",
+  "corpo": [
+   "O especialista em liderança e gestão estratégica de pessoas Paulo Brenha, autor do livro \"Quem Você Se Torna Quando Lidera\", apresentou orientações para gestores que querem aprimorar sua atuação em 2027. Segundo ele, liderar vai além de alcançar metas: é preciso compreender como as próprias atitudes influenciam o comportamento e o desenvolvimento dos colaboradores. A reportagem não identificou local ou data específicos do anúncio das orientações.",
+   "Em um cenário de avanço da inteligência artificial, Brenha defende que habilidades humanas, como escuta, equilíbrio emocional e capacidade de adaptação, ganham peso. Em sua obra, ele afirma que a IA pode resumir documentos, sugerir opções e acelerar tarefas, mas não substitui o julgamento do gestor. \"A responsabilidade moral continua humana\", disse.",
+   "Entre as recomendações está a identificação de gatilhos emocionais. Para o especialista, a forma como o líder reage à pressão cria padrões que se tornam hábitos. Ele sugere registrar situações em que algo saiu do controle, observar sinais físicos de tensão e fazer uma pausa antes de responder. Outra orientação é escutar antes de apresentar soluções, com base na técnica da \"Escuta 3P\", que observa palavras, emoções e necessidades do interlocutor.",
+   "O autor também recomenda enfrentar conversas difíceis com respeito, estruturadas em verdade, cuidado e consequência, além de assumir erros com a sequência reconhecer, reparar e recalibrar. Por fim, orienta que os valores da empresa se traduzam em atitudes cotidianas, já que os comportamentos que o líder reconhece e tolera ajudam a definir a cultura organizacional."
+  ],
+  "tags": [
+   "liderança",
+   "gestão de pessoas",
+   "inteligência artificial",
+   "carreira"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "5 caminhos para aprimorar sua liderança em 2027",
+    "url": "https://www.agazeta.com.br/economia/5-caminhos-para-aprimorar-sua-lideranca-em-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1568992687947-868a62a9f521?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8YnVzaW5lc3MlMjBsZWFkZXIlMjB0ZWFtJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk3MzUzMjk2fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1568992687947-868a62a9f521?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8YnVzaW5lc3MlMjBsZWFkZXIlMjB0ZWFtJTIwbWVldGluZ3xlbnwxfDB8fHwxNzk3MzUzMjk2fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Redd Francisco / Unsplash",
+   "autor": "Redd Francisco",
+   "autor_url": "https://unsplash.com/@reddfrancisco?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "people sitting on chair",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-15T16:43:51+00:00"
+ },
+ {
+  "id": "64d3a5616a",
+  "slug": "piramide-financeira-da-target-23-causa-prejuizo-de-r-5-milhoes-a-30-vi-64d3a5",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Pirâmide financeira da Target 23 causa prejuízo de R$ 5 milhões a 30 vítimas no ES",
+  "linha_fina": "Polícia Civil prendeu cinco pessoas suspeitas de operar esquema que prometia lucros de até 20% ao mês em Vila Velha.",
+  "corpo": [
+   "A Polícia Civil do Espírito Santo investiga um esquema de pirâmide financeira conduzido pela empresa Target 23, sediada em Vila Velha e presidida por Luiz Gustavo Gonçalves de Castro, de 52 anos. Segundo a corporação, o grupo chegou a atrair cerca de 2 mil clientes.",
+   "De acordo com a investigação, a empresa não aplicava o dinheiro recebido nas modalidades anunciadas. Os pagamentos aos clientes mais antigos eram feitos com recursos de novos investidores. Entre as ofertas estavam a Operação Turbinada, que prometia lucro de 20% ao mês, a Aposentadoria Vitalícia, com contribuições de 15% do salário mínimo durante dez anos, e a compra de joias em leilões, com retorno de 10% ao mês. Apesar de se apresentar como educadora financeira, Luiz não tinha credenciais para a atividade, segundo a polícia.",
+   "O esquema veio à tona em junho deste ano, quando os repasses foram interrompidos e Luiz desapareceu. Ele saiu de casa em 15 de julho para uma reunião e não foi mais visto até retornar por iniciativa própria cerca de duas semanas depois. Antes de sumir, segundo as investigações, ele deixou salva nos rascunhos de seu e-mail uma confissão em que afirmava que o esquema não era sustentável.",
+   "Ao todo, 30 pessoas registraram boletim de ocorrência, com prejuízo somado de R$ 5 milhões. Uma delas sozinha perdeu R$ 2 milhões, após vender imóveis e entregar um deles ao suposto criminoso. Todas as vítimas são do Espírito Santo, a maioria da Grande Vitória.",
+   "No último dia 10, a polícia cumpriu mandados de busca nos endereços dos investigados e prendeu cinco pessoas, todas parentes entre si, segundo a corporação. Entre elas está a mulher apontada como responsável pela gestão contábil, além de outras três encarregadas de captar clientes. Foram apreendidos documentos, celulares, computadores e joias avaliadas em cerca de R$ 1 milhão. Os suspeitos foram indiciados por crime contra a economia popular, estelionato, organização criminosa e lavagem de capitais. A reportagem tentou contato com a defesa de Luiz, e o espaço segue aberto para manifestação.",
+   "O delegado Gabriel Monteiro, chefe do Departamento Especializado de Investigações Criminais (Deic), recomenda cautela: desconfiar de lucros elevados ou de ganhos em curto prazo, verificar se a empresa tem autorização da Comissão de Valores Mobiliários (CVM) e do Banco Central do Brasil, exigir clareza sobre como os rendimentos são obtidos e evitar propostas que pressionam por decisão imediata."
+  ],
+  "tags": [
+   "Target 23",
+   "pirâmide financeira",
+   "golpe de investimento",
+   "Polícia Civil ES"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Como funcionava a pirâmide financeira que deu prejuízo milionário no ES",
+    "url": "https://www.agazeta.com.br/es/policia/como-funcionava-a-piramide-financeira-que-deu-prejuizo-milionario-no-es-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/mPYZweLloIB61pVSaktWzLsb8VA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/policia_civil_tania_rego-arquivo_agencia_brasil.jpg?itok=wKVE_d2-",
+   "credito": "© Tânia Rego/Arquivo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T16:43:57+00:00"
+ },
+ {
+  "id": "3345b5df22",
+  "slug": "voto-secreto-e-consciencia-livre-historia-e-desafios-da-liberdade-poli-3345b5",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Voto secreto e consciência livre: história e desafios da liberdade política",
+  "linha_fina": "Texto analisa o voto de cabresto, o coronelismo e a pressão de grupos sobre a escolha política do eleitor.",
+  "corpo": [
+   "Durante boa parte da história brasileira, votar não significou necessariamente exercer uma escolha livre. Na Primeira República, sobretudo em regiões onde o poder político se confundia com a influência dos grandes proprietários, consolidou-se o chamado voto de cabresto. O eleitor tinha formalmente o direito de votar, mas sua decisão podia estar condicionada por dependências, favores e ameaças.",
+   "Esse mecanismo estava ligado ao coronelismo, sistema analisado por Victor Nunes Leal em obra clássica sobre o tema. Segundo o autor, o poder dos coronéis resultava de uma rede em que influência local, dependência econômica e poder público se reforçavam mutuamente, o que dava a essas lideranças capacidade de interferir nos resultados eleitorais.",
+   "A partir de 1932, o Código Eleitoral criou a Justiça Eleitoral, instituiu mecanismos de proteção ao sigilo do voto e reconheceu o voto feminino. A Constituição de 1934 incorporou parte desses avanços, mas o processo sofreu interrupções, como a supressão das eleições durante o Estado Novo, e as instituições só foram restabelecidas em 1945.",
+   "Para especialistas citados no debate, o voto secreto cria uma separação entre pressões externas e a decisão individual. Ainda assim, a pressão de grupos, o desejo de pertencimento e o ambiente das redes sociais seguem como desafios à liberdade política, na medida em que podem levar o eleitor a aderir a pacotes de opiniões sem exame crítico.",
+   "Autores como Alexis de Tocqueville e John Stuart Mill são mencionados para discutir o risco da pressão da maioria e o valor da divergência. Segundo essa linha de análise, escolher livremente exige avaliar informações que contrariem as próprias preferências e respeitar quem chega a conclusões diferentes."
+  ],
+  "tags": [
+   "voto secreto",
+   "coronelismo",
+   "liberdade política",
+   "Justiça Eleitoral"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "O voto é secreto, mas a consciência é livre?",
+    "url": "https://www.folhavitoria.com.br/politica/o-voto-e-secreto-mas-a-consciencia-e-livre/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/QCrcnC1hOkyWLv6CqxrEbZsRAWo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/04/_d6a9396.jpg?itok=Zfkyj-QS",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T16:44:01+00:00"
+ },
+ {
+  "id": "e49222943f",
+  "slug": "l-oreal-e-essilorluxottica-negociam-fatia-de-12-da-giorgio-armani-e49222",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "L'Oréal e EssilorLuxottica negociam fatia de 12% da Giorgio Armani",
+  "linha_fina": "Operação avalia o grupo de moda italiano em cerca de R$ 33 bilhões e faz parte de plano de venda previsto no testamento do estilista.",
+  "corpo": [
+   "Os acionistas da Giorgio Armani estão perto de fechar um acordo para vender 15% da grife italiana, segundo três fontes com conhecimento direto das negociações ouvidas pela agência Reuters. A venda será a primeira etapa de um processo previsto no testamento de Giorgio Armani, que morreu em setembro de 2025.",
+   "De acordo com as fontes, a negociação avalia o grupo em cerca de 5,3 bilhões de euros, o equivalente a aproximadamente R$ 33 bilhões. A gigante francesa de cosméticos L'Oréal e a fabricante de óculos EssilorLuxottica, parceiras comerciais da Armani há décadas, negociam a compra de 10% e 2% da empresa, respectivamente. Herdeiros do estilista discutem a aquisição dos 3% restantes. Segundo a Reuters, o acordo sobre a fatia de 15% avaliada em cerca de 800 milhões de euros poderia ser anunciado nesta quarta-feira (16), desde que os últimos detalhes sejam resolvidos. O grupo Armani não quis comentar.",
+   "O testamento do estilista determinou que até 70% da empresa fundada por ele em 1975 sejam vendidos após sua morte. Pelo plano, uma participação inicial de cerca de 15% deveria ser negociada entre 12 e 18 meses após o falecimento. Em uma segunda etapa, uma fatia adicional de 30% a 54,9% seria vendida ao mesmo comprador, ou a empresa poderia abrir seu capital na bolsa. Armani indicou como compradores preferenciais L'Oréal, EssilorLuxottica e o grupo LVMH, que desistiu da disputa. A Fondazione Giorgio Armani, criada para preservar o legado do estilista, supervisiona o processo.",
+   "Segundo a Reuters, os herdeiros são favoráveis a uma eventual abertura de capital, e a divisão da participação entre dois parceiros comerciais pode ajudar a preservar a independência da companhia no longo prazo. As empresas têm interesse em manter contratos de licenciamento que permitem a fabricação de perfumes e óculos com a marca, com validade até 2050 no caso da L'Oréal e 2037 no da EssilorLuxottica.",
+   "Em 2025, o grupo registrou receita de 2,2 bilhões de euros, queda de 2,8% desconsiderando a variação cambial. O indicador EBITDA cresceu 3,2%, para 153 milhões de euros, enquanto o lucro operacional foi de 52,6 milhões de euros. Ainda de acordo com cálculos da Reuters baseados em documentos da empresa, sem os valores recebidos pelo licenciamento de perfumes e óculos o grupo teria prejuízo. A operação ocorre em meio a uma crise prolongada no setor de luxo, que pressionou o valor de mercado das empresas."
+  ],
+  "tags": [
+   "Giorgio Armani",
+   "L'Oréal",
+   "EssilorLuxottica",
+   "moda de luxo"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "L'Oréal e EssilorLuxottica negociam fatia da Armani por R$ 33 bilhões",
+    "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/15/loreal-e-essilorluxottica-negociam-fatia-da-armani.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/qLaU8J1vk5BpUXkA4H2tTulh9XI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/04/2025-09-04t132414z_1_lynxmpel830mz_rtroptp_4_armani-succession.jpg?itok=lswuOpyv",
+   "credito": "© SARAH MEYSSONNIER / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T16:44:07+00:00"
+ },
+ {
+  "id": "85646baa8f",
+  "slug": "atacante-que-enfrentou-o-real-madrid-de-cr7-no-mundial-de-2016-vai-atu-85646b",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Atacante que enfrentou o Real Madrid de CR7 no Mundial de 2016 vai atuar no Campeonato Mineiro",
+  "linha_fina": "Fabrício Messias, de 36 anos, foi anunciado pelo Democrata de Sete Lagoas, equipe que retorna à elite estadual.",
+  "corpo": [
+   "O atacante Fabrício Messias, de 36 anos, foi anunciado pelo Democrata de Sete Lagoas e defenderá o clube no Campeonato Mineiro. A equipe da região central de Minas Gerais retorna à elite estadual.",
+   "Revelado pelo Corinthians, mas sem atuações profissionais pelo clube paulista, Fabrício também passou pelo Botafogo, em 2011, quando ficou apenas seis meses e disputou três partidas. Antes do Democrata, atuou pelo São Bento nesta temporada.",
+   "Sua carreira no exterior inclui passagens por Portugal, onde defendeu o Portimonense entre 2012 e 2018 e conquistou o título da Segunda Divisão, e pelo futebol asiático. Em 2016, foi emprestado ao Kashima Antlers, do Japão, e entrou em campo aos 22 minutos do segundo tempo da final do Mundial de Clubes contra o Real Madrid, de Cristiano Ronaldo. A equipe japonesa foi derrotada apenas na prorrogação.",
+   "Depois, Fabrício defendeu o Urawa Reds, também do Japão, entre 2018 e 2020, e o Guangxi Pingguo, da China, de 2022 a 2024. No ano passado, ele já havia vestido a camisa do Democrata, quando marcou três gols em 13 partidas, após período na Juventus."
+  ],
+  "tags": [
+   "Fabrício Messias",
+   "Democrata de Sete Lagoas",
+   "Campeonato Mineiro",
+   "Mundial de Clubes"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Achei! Adversário de CR7 em final de Mundial, ex-Corinthians e Botafogo vai jogar o Mineiro",
+    "url": "https://ge.globo.com/mg/futebol/noticia/2026/12/15/achei-adversario-de-cr7-em-final-de-mundial-ex-corinthians-e-botafogo-vai-jogar-o-mineiro.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-15T16:44:12+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "5b12b89f1c",
+  "slug": "pf-aponta-que-presidente-do-uniao-brasil-aproximou-vorcaro-do-nucleo-d-5b12b8",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "PF aponta que presidente do União Brasil aproximou Vorcaro do núcleo decisório do BRB",
+  "linha_fina": "Segundo a Polícia Federal, Antônio Rueda participou de tratativas sobre o Banco Master e recebeu R$ 15,4 milhões via escritório de advocacia, em investigação da 12ª fase da Compliance Zero.",
+  "corpo": [
+   "A Polícia Federal afirmou ao Supremo Tribunal Federal que o presidente do União Brasil, Antônio Rueda, tinha interesse nos negócios conduzidos em torno do Banco de Brasília (BRB) e do Banco Master e atuou para aproximar Daniel Vorcaro do núcleo decisório do BRB. De acordo com a corporação, Rueda participou das tratativas relacionadas ao Aumento de Capital Privado (ACP) e à aquisição do Banco Master.",
+   "Segundo os investigadores, mensagens indicam que Rueda mantinha diálogos com Vorcaro desde dezembro de 2023, e que ele acompanhava, entre outros pontos, a venda da BRB Financeira. A PF também aponta que o então presidente do BRB, Paulo Henrique Costa, foi apresentado a Vorcaro em uma reunião realizada em julho de 2024, articulada por Rueda.",
+   "Dados do celular de Vorcaro, segundo a PF, mostram que o escritório Rueda & Rueda recebeu, ao todo, R$ 15,4 milhões. Nas mensagens, o ex-dono do Banco Master repassa a um contato da instituição informações sobre contratações do escritório. Para a corporação, a informalidade da comunicação, os valores arredondados e a estrutura de entradas seguidas de parcelas podem indicar que os contratos serviam de aparência jurídica para transferências destinadas ao dirigente partidário.",
+   "Essas informações constam da investigação que embasou a 12ª fase da Operação Compliance Zero, deflagrada nesta terça-feira (15), que teve como alvo o ex-governador do Distrito Federal Ibaneis Rocha (MDB). Rueda não foi alvo de mandado de busca e apreensão na nova ação, autorizada pelo STF. Ainda segundo a reportagem citada pelo material, a Procuradoria-Geral da República também aponta suspeitas de que Ibaneis recebeu dinheiro em espécie de pessoas ligadas a Vorcaro, por meio de um operador.",
+   "A reportagem tentou contato com a defesa de Antônio Rueda, mas não obteve retorno até a conclusão deste texto."
+  ],
+  "tags": [
+   "Antônio Rueda",
+   "Banco Master",
+   "BRB",
+   "Compliance Zero"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Presidente do União Brasil aproximou Vorcaro do núcleo decisório do BRB, diz PF",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/15/presidente-do-uniao-brasil-aproximou-vorcaro-do-nucleo-decisorio-do-brb-diz-pf.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/DGKf9BF9SdeDHa6ACO2P5ic3i6s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/27/52306775613_6871610292_o.jpg?itok=L4AkaOmJ",
+   "credito": "© Renato Araújo/ Agência Brasília / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T16:44:17+00:00"
+ },
+ {
+  "id": "37bbd0b380",
+  "slug": "romance-inedito-de-john-le-carre-e-encontrado-seis-anos-apos-sua-morte-37bbd0",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Romance inédito de John le Carré é encontrado seis anos após sua morte",
+  "linha_fina": "Manuscrito escrito em 1968 e com George Smiley como protagonista foi achado na Biblioteca Bodleiana, em Oxford, e terá lançamento em outubro de 2027.",
+  "corpo": [
+   "Um romance até então desconhecido do escritor britânico John le Carré foi localizado seis anos após sua morte, ocorrida em 2020, e quase seis décadas depois de ter sido escrito, em 1968. A obra, intitulada \"The End of the Line\" (que pode ser traduzida como \"O fim da linha\"), está completa e já tem data definida para chegar ao público.",
+   "A descoberta foi feita pelo pesquisador Joseph Oldham na Biblioteca Bodleiana, vinculada à Universidade de Oxford, na Inglaterra. Oldham procurava o primeiro roteiro que Le Carré escreveu para a televisão, de um episódio da série britânica \"Armchair Theatre\", exibido em 1970 e também chamado \"The End of the Line\". Entre as páginas desse roteiro estava o manuscrito do romance, cujo protagonista é George Smiley, o personagem mais conhecido do autor.",
+   "Segundo o pesquisador, que falou ao jornal britânico The Guardian, Smiley foi sempre uma referência para o trabalho dele, e encontrar um caso até então perdido do autor foi um momento de grande emoção. Le Carré atuou nos serviços de inteligência britânicos antes de se dedicar à literatura de espionagem, gênero em que se tornou um dos nomes mais influentes, com títulos como \"O Espião que Sabia Demais\" e \"O Espião que Saiu do Frio\".",
+   "A Penguin Random House adquiriu os direitos da obra e anunciou que a publicará em 19 de outubro de 2027, simultaneamente nos Estados Unidos e no Reino Unido. A data coincide com os 96 anos que Le Carré completaria. A editora não é a única a trabalhar com o personagem: desde a morte do autor, seu filho, Nick Harkaway, assumiu a continuidade das histórias de Smiley, e o livro mais recente, \"The Taper Man\", foi lançado no Reino Unido no mês anterior à reportagem.",
+   "\"The End of the Line\" não será a primeira publicação póstuma de Le Carré. O último romance que ele escreveu, \"Silverview\", foi lançado em 2021, um ano após sua morte."
+  ],
+  "tags": [
+   "John le Carré",
+   "literatura",
+   "George Smiley",
+   "livro inédito"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Romance inédito de John Le Carré é encontrado seis anos após sua morte",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/romance-inedito-de-john-le-carre-e-encontrado-seis-anos-apos-sua-morte.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1785897899243-162c23d3d235?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8Sm9obiUyMGxlJTIwQ2FyciVDMyVBOSUyMGF1dGhvcnxlbnwxfDB8fHwxNzk3MzUzMjk5fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1785897899243-162c23d3d235?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8Sm9obiUyMGxlJTIwQ2FyciVDMyVBOSUyMGF1dGhvcnxlbnwxfDB8fHwxNzk3MzUzMjk5fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "aryatama045 / Unsplash",
+   "autor": "aryatama045",
+   "autor_url": "https://unsplash.com/@aryatama045?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "Two books with green covers stacked on a surface under warm red light",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-15T16:44:23+00:00"
+ },
+ {
+  "id": "4de4a0edff",
+  "slug": "lobista-ligada-a-lulinha-pede-ao-stf-autorizacao-para-viagens-ao-urugu-4de4a0",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Lobista ligada a Lulinha pede ao STF autorização para viagens ao Uruguai e à Suíça",
+  "linha_fina": "PGR se manifesta contra o pedido e argumenta que as restrições à investigada seguem necessárias para as apurações.",
+  "corpo": [
+   "A lobista Roberta Luchsinger, investigada por suspeitas de corrupção e tráfico de influência no governo federal em conjunto com Fábio Luís Lula da Silva, o Lulinha, solicitou ao Supremo Tribunal Federal (STF) autorização para viajar ao Uruguai e à Suíça por motivos familiares. A PGR (Procuradoria-Geral da República) já se posicionou contra a flexibilização. Roberta está proibida de deixar o país e precisou entregar o passaporte à Polícia Federal.",
+   "Segundo a petição enviada ao ministro André Mendonça, uma das viagens teria como destino Punta del Este, no Uruguai, entre 20 de dezembro e 10 de janeiro. A outra seria a Genebra, na Suíça, entre 15 e 30 de janeiro do próximo ano. A defesa afirma que a investigada mantém residência fixa em São Paulo e que retornaria ao Brasil após as viagens, comprometendo-se a devolver os passaportes ao STF em até 48 horas após o regresso da Suíça.",
+   "A PGR, no entanto, sustentou que não houve mudança no quadro que motivou a proibição. Para o órgão, a medida foi decretada com base em elementos concretos, para preservar a instrução criminal e assegurar a aplicação da lei penal, e razões pessoais não justificam o afastamento excepcional da restrição.",
+   "Além da relação com Lulinha, Roberta atuava em favor de interesses do também lobista Antônio Camilo Antunes, conhecido como Careca do INSS. Já Lulinha, filho mais velho do presidente Lula (PT) e também investigado, mudou-se para a Espanha no ano passado. A Polícia Federal suspeita de fuga para escapar das investigações, enquanto a defesa do empresário diz que ele está à disposição das autoridades e que a mudança foi planejada antes de ele se tornar alvo de inquérito.",
+   "A PF investiga suspeita de sociedade oculta entre Lulinha e Roberta para intermediar negócios de empresários junto ao governo federal, e indícios de que a lobista pagava despesas pessoais dele, como viagens. Ao pedir a prorrogação do inquérito, a corporação informou que produz relatórios sobre esses pagamentos e cruza dados de sigilo bancário. Mendonça autorizou a prorrogação no mês passado. Questionado sobre o caso, Lula afirmou que o filho não terá privilégios e que, embora acredite na inocência dele, Lulinha precisará comprová-la no processo."
+  ],
+  "tags": [
+   "Roberta Luchsinger",
+   "Lulinha",
+   "STF",
+   "PGR"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Lobista amiga de Lulinha pede aval ao STF para viajar à Suíça; PGR é contra saída do país",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lobista-amiga-de-lulinha-pede-aval-ao-stf-para-viajar-a-suica-pgr-e-contra-saida-do-pais.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/_AZRB9OSXjc6FnvkK1dR60mJ-ck=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb0243.jpg?itok=uJHZYDHP",
+   "credito": "© Antônio Cruz/ Agência Brasil/Arquivo",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T16:44:29+00:00"
+ },
+ {
   "id": "7f0d92692d",
   "slug": "trump-recebe-xi-em-jantar-privado-na-cupula-do-g20-com-tregua-comercia-7f0d92",
   "editoria": "mundo",
@@ -20530,548 +21089,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-13T16:43:22+00:00"
- },
- {
-  "id": "165e76836d",
-  "slug": "album-de-stevie-wonder-de-1976-reage-a-crise-politica-dos-eua-e-segue-165e76",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Álbum de Stevie Wonder de 1976 reage à crise política dos EUA e segue atual",
-  "linha_fina": "Songs in the Key of Life, lançado no bicentenário americano, mistura crítica social e otimismo, e ainda é celebrado 50 anos depois.",
-  "corpo": [
-   "O álbum duplo Songs in the Key of Life, do músico americano Stevie Wonder, foi lançado em setembro de 1976, durante as comemorações do bicentenário da independência dos Estados Unidos, em um período de desencanto após o escândalo de Watergate e a Guerra do Vietnã, marcado também pela persistência das desigualdades sociais e raciais.",
-   "Faixas como Love's in Need of Love Today, que abre o disco e pede que as pessoas cultivem o amor, Village Ghetto Land, que critica a pobreza e a negligência do poder público com um pop sofisticado, e Pastime Paradise, que alerta contra a nostalgia e o materialismo, refletem as tensões da época. Segundo o DJ e produtor britânico Gerry Lyseight, Wonder vivia uma fase extraordinariamente criativa e integrava uma geração de artistas, como Marvin Gaye e Curtis Mayfield, que passaram a abordar críticas sociais em suas músicas.",
-   "Após planejar uma espécie de show de despedida nos EUA, o músico recebeu da gravadora Motown, por iniciativa de Berry Gordy, um contrato multimilionário que lhe garantiu mais autonomia criativa. Mais de 130 artistas participaram das sessões de gravação, entre eles Herbie Hancock, Minnie Riperton, Deniece Williams e George Benson. O álbum estreou em primeiro lugar na parada da Billboard, rendeu quatro prêmios Grammy a Wonder e deu origem a sucessos como I Wish, Sir Duke e Isn't She Lovely.",
-   "Cinquenta anos depois, o disco segue em turnê comemorativa com apresentações em grandes arenas internacionais. Em 2013, Wonder já havia apresentado o trabalho na íntegra em um show beneficente em Los Angeles e afirmou, em entrevista coletiva, que o álbum continua a inspirá-lo. Para a professora Daphne Brooks, da Universidade Yale, a obra combina registros da memória e da experiência da população negra com uma sonoridade que, segundo ela, não envelheceu."
-  ],
-  "tags": [
-   "Stevie Wonder",
-   "Songs in the Key of Life",
-   "música",
-   "Motown"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "O álbum de Stevie Wonder que reagiu ao desespero político dos anos 1970 — e cuja força segue viva",
-    "url": "https://www.agazeta.com.br/mundo/o-album-de-stevie-wonder-que-reagiu-ao-desespero-politico-dos-anos-1970-e-cuja-forca-segue-viva-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/VaTsaL19lfBvVJGOXAKT3ZD3TPI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mostra-spcine-1.jpg?itok=53d8-7jB",
-   "credito": "© 45ª Mostra Internacional de Cinema em São Paulo / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T16:43:26+00:00"
- },
- {
-  "id": "b15877826c",
-  "slug": "homem-de-36-anos-morre-e-cinco-ficam-feridos-em-batida-na-es-257-em-ar-b15877",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Homem de 36 anos morre e cinco ficam feridos em batida na ES-257, em Aracruz",
-  "linha_fina": "Acidente entre dois carros ocorreu na tarde deste sábado, próximo ao aeródromo na região de Barra do Riacho.",
-  "corpo": [
-   "Um homem de 36 anos morreu em uma colisão entre dois carros na tarde deste sábado (12), na rodovia ES-257, nas proximidades do aeródromo, na região de Barra do Riacho, em Aracruz, no Norte do Espírito Santo. Outras cinco pessoas ficaram feridas e foram levadas a hospitais.",
-   "Segundo a Polícia Militar, os dois veículos de passeio apresentavam danos na parte frontal quando a equipe chegou ao local. O Corpo de Bombeiros e o Serviço de Atendimento Móvel de Urgência (Samu) prestaram atendimento às vítimas. Uma aeronave do Núcleo de Operações e Transporte Aéreo do Espírito Santo (Notaer) também foi acionada e deu apoio no encaminhamento de pelo menos uma das vítimas ao hospital.",
-   "O motorista do carro preto morreu no local. Uma mulher que estava no mesmo veículo foi socorrida para um hospital da Grande Vitória, e outro homem foi encaminhado ao Hospital São Camilo, em Aracruz. O condutor do carro branco e duas mulheres que estavam nesse veículo também foram levados para o mesmo hospital de Aracruz. Não há informações sobre o estado de saúde deles.",
-   "A Polícia Científica informou que foi acionada às 18h06 para atender a ocorrência. O corpo da vítima foi encaminhado à Seção Regional de Medicina Legal, em Linhares.",
-   "Horas depois, na noite de sábado, outro acidente com morte foi registrado na mesma rodovia, na região de Segato, em Aracruz. Segundo a Polícia Científica, a perícia foi acionada às 22h12 para atender a ocorrência, que vitimou um homem de 26 anos, cujo corpo também foi levado à Seção Regional de Medicina Legal, em Linhares. A reportagem procurou a Polícia Militar para obter detalhes desse segundo caso, mas ainda não houve resposta."
-  ],
-  "tags": [
-   "Aracruz",
-   "ES-257",
-   "acidente de trânsito",
-   "Barra do Riacho"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Homem morre e cinco pessoas ficam feridos em acidente entre dois carros em Aracruz",
-    "url": "https://www.folhavitoria.com.br/transito/homem-morre-e-cinco-pessoas-ficam-feridos-em-acidente-entre-dois-carros-em-aracruz/"
-   }
-  ],
-  "imagem": {
-   "url": "https://esexpresso.com.br/midia/foto-99-mxgsp09r.jpg",
-   "credito": "Mathues Passos",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T16:43:30+00:00"
- },
- {
-  "id": "afc9e0920e",
-  "slug": "santarem-vive-ha-dois-meses-sob-fumaca-de-queimadas-e-decreta-emergenc-afc9e0",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Santarém vive há dois meses sob fumaça de queimadas e decreta emergência em saúde",
-  "linha_fina": "Poluição do ar já provocou centenas de atendimentos e duas mortes, levou à suspensão de aulas e à investigação de possível uso criminoso do fogo.",
-  "corpo": [
-   "A cidade de Santarém, no oeste do Pará, enfrenta há cerca de dois meses uma crise causada pela fumaça de queimadas. Desde outubro, a poluição do ar tem afetado a rotina dos moradores e provocado problemas respiratórios, segundo as informações disponíveis.",
-   "A prefeitura decretou emergência em saúde pública em 27 de novembro. De acordo com a Secretaria Municipal de Saúde (Semsa), até 11 de dezembro a cidade havia registrado 687 atendimentos por intoxicação pela fumaça em 2026. Duas mortes passaram a ser associadas à inalação da fumaça: a de uma mulher de 42 anos, em 7 de dezembro, e a de uma idosa de 73 anos, cujo óbito foi relacionado às queimadas pela prefeitura no sábado (11), com menção à exposição à fumaça na declaração.",
-   "Os efeitos também alcançaram a rotina escolar e os eventos da cidade. As aulas presenciais da rede municipal foram suspensas, e foram cancelados eventos públicos como a Parada de Natal e os shows de réveillon.",
-   "Segundo a Universidade Federal do Oeste do Pará (Ufopa), a fumaça vem de incêndios em Santarém e em municípios vizinhos, e a estiagem combinada com os ventos agrava o problema, já que chuvas isoladas não bastam para dissipá-la. Enquanto isso, o Ministério Público Federal (MPF) e o Ibama investigam o possível uso criminoso do fogo para ocupação ilegal de terras e exploração econômica da floresta."
-  ],
-  "tags": [
-   "Santarém",
-   "queimadas",
-   "poluição do ar",
-   "emergência em saúde"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "INFOGRÁFICO: por que Santarém está há dois meses encoberta pela fumaça",
-    "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/13/infografico-por-que-santarem-esta-ha-dois-meses-encoberta-pela-fumaca.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/u9k7xC39Ne1j2ekqjKsUN5nzrdI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/santarem-pa-encoberta-por-densa-camada-de-fumaca-1796138468612_v2_900x506.png_copy.jpg?itok=22UsfzVU",
-   "credito": "© Agência Santarém/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T16:43:34+00:00"
- },
- {
-  "id": "cc73beb3c6",
-  "slug": "vigilia-em-nova-york-homenageia-imigrante-chines-morto-apos-ataque-no-cc73be",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Vigília em Nova York homenageia imigrante chinês morto após ataque no metrô",
-  "linha_fina": "Centenas de pessoas se reuniram no Sunset Park, no Brooklyn, uma semana após a morte de Jacky Jie Chai Liang, agredido por adolescentes em uma plataforma.",
-  "corpo": [
-   "Manifestantes lotaram ruas e calçadas do Sunset Park, no Brooklyn, em Nova York, neste sábado (12), em uma vigília em memória de Jacky Jie Chai Liang. Com rosas brancas e velas nas mãos, familiares, vizinhos, legisladores e centenas de outros moradores entoaram slogans e cantaram ao longo da tarde, até o pôr do sol. A vigília ocorreu cerca de uma semana depois de Jacky ser retirado do suporte de vida, após ter sido atacado em uma plataforma do metrô na noite anterior ao Dia de Ação de Graças.",
-   "Jacky era imigrante chinês e trabalhava como chef em um restaurante no Brooklyn. Segundo seu primo, Jimmy Wu, ele cumpria longas jornadas para enviar dinheiro ao filho de 11 anos e à mãe, de 75, que vivem na China. Na noite de 25 de novembro, após um turno de 11 horas, ele embarcou em um trem do metrô. De acordo com as autoridades, por volta das 21h30, três adolescentes começaram a provocá-lo. A discussão evoluiu para uma briga na plataforma, na qual dois deles o espancaram e um pisou em seu pescoço.",
-   "Os acusados são um menino de 12 anos, que já completou 13, um rapaz de 17 e uma menina de 15. O primeiro e o segundo respondem por homicídio doloso, enquanto a menina é acusada de ameaça e tentativa de agressão. Por causa da idade, os casos dos menores são julgados em tribunal de família. Legisladores asiáticos têm pressionado o prefeito Zohran Mamdani a adotar mais medidas de segurança, e algumas lideranças criticaram a resposta inicial da prefeitura. Já o presidente Donald Trump argumentou que as penas previstas para os adolescentes não são severas o suficiente.",
-   "Durante a vigília, legisladores e líderes religiosos evitaram falar de política ou reformas, a pedido da família, e preferiram relatar histórias sobre Jacky e a música que, segundo os parentes, dava sentido à sua vida. O participante Fei Bu, de 41 anos, disse estar com raiva, mas impressionado com a presença de tantas pessoas. Ao fim do evento, Wu começou a cantar uma canção chinesa de que Jacky gostava, acompanhado por um coro de vozes.",
-   "A morte também mobilizou apoio financeiro e simbólico. Uma campanha no GoFundMe organizada por Wu arrecadou mais de US$ 12 milhões, com cerca de 160 mil doadores. Restaurantes de Nova York anunciaram que destinarão parte de seus lucros à família, e um artista pintou um mural com a imagem de Jacky no SoHo. Após pedido do prefeito ao presidente Trump, familiares receberam vistos federais e chegaram à cidade, segundo Mamdani."
-  ],
-  "tags": [
-   "Jacky Jie Chai Liang",
-   "Sunset Park",
-   "ataque no metrô",
-   "Nova York"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Vigília e protestos em NY homenageiam chinês morto por adolescentes no metrô",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/vigilia-e-protestos-em-ny-homenageiam-chines-morto-por-adolescentes-no-metro.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-13T16:43:41+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "ae5f27ea42",
-  "slug": "atletico-pi-vence-o-traipu-nos-penaltis-e-conquista-o-bicampeonato-bra-ae5f27",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Atlético-PI vence o Traipu nos pênaltis e conquista o bicampeonato brasileiro de futsal",
-  "linha_fina": "Equipe piauiense superou a alagoana por 14 a 13 nas cobranças, após adiamento da decisão por queda de energia na Arena Verdão, em Teresina.",
-  "corpo": [
-   "O Atlético-PI conquistou o Campeonato Brasileiro de Futsal 2026 ao vencer o Traipu por 14 a 13 nas cobranças de pênaltis, na manhã deste domingo, na Arena Verdão, em Teresina, no jogo de volta da final. No tempo regulamentar, a equipe piauiense havia vencido por 3 a 0. Na partida de ida, disputada em Arapiraca, em Alagoas, o Traipu havia vencido por 4 a 3. Com o título, o Atlético-PI chegou ao segundo troféu da competição em sua história.",
-   "O confronto estava previsto para a noite de sábado, mas foi interrompido aos 16 segundos do primeiro tempo da prorrogação, em razão de uma queda de energia no ginásio. Após cerca de uma hora de espera, a equipe de arbitragem decidiu adiar a decisão para a manhã de domingo.",
-   "Na etapa normal, o Atlético-PI abriu o placar com Douglas e ampliou com Lucas, que acertou um chute de fora da área. No segundo tempo, Jé desperdiçou um pênalti, mas marcou pouco depois, em finalização de fora da área. Na prorrogação, nenhuma equipe balançou as redes, e a definição ficou para as penalidades.",
-   "Na disputa de pênaltis, o goleiro Lambão defendeu a última cobrança de Jorginho e garantiu o título ao Atlético-PI. O Atlético-PI já havia garantido vaga na Supercopa de Futsal de 2027 por ter vencido a Divisão Especial da Taça Brasil neste ano. O Traipu também garantiu vaga na competição ao chegar à final do Brasileiro. A Supercopa funciona como seletiva para a Copa Libertadores da modalidade, e o campeão do torneio representa o Brasil na competição internacional."
-  ],
-  "tags": [
-   "futsal",
-   "Atlético-PI",
-   "Traipu",
-   "Campeonato Brasileiro"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Brasileiro de Futsal 2026: Atlético-PI vence o Traipu nos pênaltis e fatura o bicampeonato",
-    "url": "https://ge.globo.com/pi/futsal/noticia/2026/12/13/brasileiro-de-futsal-2026-atletico-pi-vence-o-traipu-nos-penaltis-e-fatura-o-bicampeonato.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/vOxQ9wuqh8ivontx4DKRFZEb4Aw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/06/atleticopi2.jpg?itok=0sR07OtU",
-   "credito": "© Lucas Batista/CAP / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T16:43:46+00:00"
- },
- {
-  "id": "a3d8cf45b3",
-  "slug": "estudos-sugerem-que-ver-a-solitude-como-algo-positivo-pode-melhorar-a-a3d8cf",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Estudos sugerem que ver a solitude como algo positivo pode melhorar a saúde mental",
-  "linha_fina": "Pesquisas de universidades nos Estados Unidos, Áustria e Israel indicam que a forma como as pessoas interpretam o tempo sozinhas influencia seu bem-estar.",
-  "corpo": [
-   "Uma série de estudos recentes indica que as crenças das pessoas sobre a solidão podem se confirmar na prática e afetar sua saúde mental. Segundo os pesquisadores, quem associa o tempo sozinho a fracasso ou exclusão tende a sofrer mais com esses momentos, enquanto quem os enxerga como oportunidade de descanso, autonomia ou reflexão tende a se sentir melhor.",
-   "Em um dos experimentos, coordenado pela pesquisadora Micaela Rodríguez, da Universidade de Michigan, hoje na Universidade Yale, 274 estudantes com níveis moderados ou altos de isolamento social foram divididos em grupos. Um deles leu textos sobre os benefícios da solitude, como restauração mental, redução do estresse e criatividade. Ao ficarem sozinhos por um breve período, esses participantes relataram sentir-se mais calmos e felizes do que os dos demais grupos.",
-   "Na Universidade de Viena, na Áustria, a pesquisadora Jana Nikitin conduziu um estudo semelhante com mais de 200 participantes, que leram exemplos de atividades positivas para o tempo sozinho, como meditar, praticar hobbies ou passar tempo na natureza. Depois, obtiveram pontuações menores em uma escala padrão de solidão do que um grupo de controle. Em outro levantamento, feito na Universidade de Haifa, em Israel, com 520 adultos mais velhos, o pesquisador Sharon Ost-Mor observou que quem via oportunidades na solitude apresentava menor risco de depressão.",
-   "Os pesquisadores ressaltam, porém, que a mudança de mentalidade não resolve o isolamento crônico nem os problemas sociais que levam à solidão. Jana Nikitin afirmou que a redefinição da solitude é apenas uma ferramenta psicológica entre outras, e que a solidão deve ser levada a sério por causar dor e estar associada à deterioração da saúde física e mental. Segundo ela, é preciso evitar tratar todo momento sozinho como um problema.",
-   "O tema também ganhou espaço nas redes sociais, onde influenciadoras passaram a celebrar a liberdade de estar só. Parte da imprensa criticou essa tendência como uma glamourização do isolamento, mas Nikitin avaliou que esses conteúdos podem reduzir a vergonha associada a ficar sozinho e mostrar que isso não é necessariamente um sinal de fracasso."
-  ],
-  "tags": [
-   "saúde mental",
-   "solidão",
-   "bem-estar",
-   "psicologia"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Por que aceitar a solidão pode melhorar nossa saúde mental",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/por-que-aceitar-a-solidao-pode-melhorar-nossa-saude-mental.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/sAlXLYBZrKwA_lr3UUX-5ZXx1Kk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/enem_2020_prova_tmazs_2401214026.jpg?itok=CES8wWpY",
-   "credito": "© Tomaz Silva/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T16:43:52+00:00"
- },
- {
-  "id": "d5e3b465c7",
-  "slug": "epic-games-disponibiliza-jogo-gratuito-para-android-no-app-da-loja-hor-d5e3b4",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Epic Games disponibiliza jogo gratuito para Android no app da loja; Horn pode ser resgatado até 17 de dezembro",
-  "linha_fina": "Título de ação e aventura lançado em 2012 pode ser resgatado sem custo no aplicativo da Epic Games Store para celulares, que precisa ser baixado pelo site oficial.",
-  "corpo": [
-   "A Epic Games disponibilizou gratuitamente o jogo Horn para os usuários de celulares Android por meio do aplicativo da Epic Games Store. O título pode ser resgatado até as 13h (horário de Brasília) do dia 17 de dezembro.",
-   "Lançado originalmente em 2012 para iOS e Android, Horn é um jogo de ação e aventura em terceira pessoa desenvolvido pela Phosphor Games Studio e publicado pela Zynga. Segundo a descrição divulgada, a trama acompanha um jovem aprendiz de ferreiro que encontra sua vila dominada por criaturas monstruosas, transformadas por uma maldição. Ao longo da aventura, o protagonista explora diferentes regiões, enfrenta inimigos com espada e besta e resolve quebra-cabeças para tentar reverter a transformação, contando com a companhia de uma criatura pouco amigável.",
-   "Para resgatar o jogo, o usuário deve acessar o site oficial da Epic Games Store pelo navegador do celular ou do computador e baixar o instalador do aplicativo. Como o app não está disponível na Google Play Store, o sistema pode exibir um aviso de que o arquivo é potencialmente perigoso; nesse caso, a instalação é concluída ao selecionar a opção de baixar mesmo assim. Após o login na loja, os títulos reivindicados ficam salvos permanentemente na conta do usuário.",
-   "De acordo com a publicação de origem, a Epic Games mantém um programa semanal de jogos gratuitos também na versão para PC, e as ofertas do aplicativo para celulares passam a ser divulgadas com a mesma regularidade."
-  ],
-  "tags": [
-   "Epic Games",
-   "Horn",
-   "jogos grátis",
-   "Android"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (12)",
-    "url": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-12/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/303QTB_44SmcNJC2BsjDbeFRvtg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/games_celular_0204201449.jpg?itok=3FMtQxph",
-   "credito": "© Marcello Casal JrAgência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T16:43:56+00:00"
- },
- {
-  "id": "8dc1b53b80",
-  "slug": "nightwish-em-hiato-lanca-caixa-comemorativa-com-shows-historicos-e-doc-8dc1b5",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Nightwish, em hiato, lança caixa comemorativa com shows históricos e documentário",
-  "linha_fina": "Coletânea de 30 anos reúne trechos de apresentações em Amsterdã e Kitee, cidade natal do tecladista Tuomas Holopainen, enquanto a banda não tem previsão de shows.",
-  "corpo": [
-   "A banda finlandesa de metal sinfônico Nightwish lançou o disco especial \"The Greatest 30 Years on Earth\", uma caixa com três CDs e um Blu-Ray. O material reúne trechos de dois shows marcantes, faixas remixadas e um documentário com cenas das apresentações e entrevistas com os integrantes. A edição foi sugerida pela gravadora Nuclear Blast para atender aos fãs enquanto o grupo está sem atividades ao vivo.",
-   "As apresentações incluídas na caixa são duas: uma em Amsterdã, na Holanda, em 2022, com duas noites esgotadas para cerca de 15 mil pessoas cada, e outra em Kitee, na Finlândia, em 2023, cidade natal da banda. Segundo o tecladista e líder Tuomas Holopainen, de 49 anos, o reencontro com o público de Kitee foi especialmente emocionante.",
-   "A banda, que vendeu cerca de 10 milhões de discos em uma carreira de 30 anos e lançou dez álbuns de estúdio, está em hiato. Holopainen afirmou que o grupo não está pensando em shows e turnês no momento, sem dar mais detalhes. O mais recente disco de inéditas, \"Yesterwynde\", saiu em 2024 e não teve turnê de lançamento. A cantora Floor Jansen, integrante desde 2013, anunciou sua saída em outubro de 2026. O último show da banda ocorreu em 17 de junho de 2023, em Vaasa, na Finlândia.",
-   "Holopainen, que ainda vive em Kitee, relembra que a cidade, com menos de 10 mil habitantes nos anos 1980, tinha uma cena musical ativa. Ele começou a estudar piano e outros instrumentos na escola local e foi apresentado ao heavy metal pelo irmão mais velho, com discos de Iron Maiden e Saxon. Ao citar o sucesso do grupo nos anos 1990, o músico atribuiu parte da trajetória à originalidade das composições, a gravadoras que trabalharam bem a banda e ao momento do mercado fonográfico, anterior ao streaming.",
-   "Questionado sobre a possibilidade de uma apresentação no Brasil, Holopainen disse que, por questões pessoais, a banda segue em hiato. Ele afirmou ter boas lembranças do público brasileiro e sul-americano, que considerou muito emotivo."
-  ],
-  "tags": [
-   "Nightwish",
-   "metal sinfônico",
-   "Tuomas Holopainen",
-   "heavy metal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Em hiato, Nightwish lança disco especial com shows históricos e documentário",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/em-hiato-nightwish-lanca-disco-especial-com-shows-historicos-e-documentario.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-13T16:44:01+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "4387ceb9b5",
-  "slug": "lobby-empresarial-ve-volta-de-doacoes-de-campanha-como-forma-de-amplia-4387ce",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Lobby empresarial vê volta de doações de campanha como forma de ampliar influência no Congresso",
-  "linha_fina": "Representantes do setor privado comemoraram a autorização para financiar candidaturas durante a tramitação do pacote fiscal, aprovado com pouco debate.",
-  "corpo": [
-   "A votação do dispositivo que libera a volta das doações de empresas a campanhas políticas mobilizou representantes da iniciativa privada que atuam junto ao Congresso Nacional durante a tramitação do pacote fiscal na última semana. Para esses grupos, o financiamento privado é um caminho para ampliar sua força no Legislativo e defender interesses setoriais.",
-   "A autorização foi aprovada como reação à decisão do governo de cortar 30% do fundo eleitoral, que soma R$ 5 bilhões. Apenas PT, PCdoB e PSOL se posicionaram contra a retomada do financiamento privado. Lobistas ouvidos pela Folha, sob condição de anonimato, celebraram a possibilidade de voltar a patrocinar candidaturas e avaliaram que a aprovação do pacote quase sem debate indica um enfraquecimento atual do poder de influência dos empresários.",
-   "No mesmo pacote, o ajuste fiscal elevou a tributação sobre bancos, que passam de 20% para 25% da CSLL, e criou uma Cide de 5% sobre os rendimentos de big techs. O texto também dificultou a compensação de créditos tributários e encerrou a isenção de Imposto de Renda sobre investimentos em LCAs e LCIs. Representantes de setores afetados e de grandes companhias afirmam que as doações darão mais instrumentos para eleger bancadas capazes de defender seus interesses.",
-   "Segundo as fontes ouvidas, a relação entre lobbies e parlamentares combina alinhamento ideológico, argumentação técnica, convites para viagens e eventos, patrocínios e doações feitas por donos de empresas. Lobistas admitem que parte dessas iniciativas esbarra nos departamentos de compliance. Investigações da Polícia Federal já relataram casos de caixa dois e pagamento de propina para influenciar o poder público.",
-   "As doações empresariais foram proibidas pelo STF em 2015, por 8 votos a 3, no contexto da Lava Jato. Na ocasião, a ministra Cármen Lúcia afirmou que o mecanismo favorecia quem tinha melhores contatos com empresas, e não o interesse da população. Quando eram permitidas, as contribuições vinham sobretudo de bancos, mineradoras, empreiteiras e do agronegócio.",
-   "Partidos de centro e direita defendem que as doações privadas reduzem a necessidade de recursos públicos nas campanhas, com prestação de contas à Justiça Eleitoral, e aumentam a transparência sobre quais parlamentares atuam em cada setor. Já integrantes de partidos de esquerda afirmam que o poder financeiro ganharia mais peso sobre decisões e políticas públicas. Políticos também alertam que o direcionamento de emendas parlamentares, que hoje somam no mínimo R$ 43 milhões por deputado ao ano, poderia passar a atender doadores de campanha."
-  ],
-  "tags": [
-   "doações eleitorais",
-   "lobby",
-   "Congresso",
-   "pacote fiscal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261211142134145-768x473.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T16:44:08+00:00"
- },
- {
-  "id": "734d9f2cf0",
-  "slug": "ia-amplia-golpes-em-compras-de-fim-de-ano-nos-eua-aponta-visa-734d9f",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "IA amplia golpes em compras de fim de ano nos EUA, aponta Visa",
-  "linha_fina": "Fraudadores usam inteligência artificial para aplicar golpes de alto valor na Black Friday e na Cyber Monday, e perdas com crimes cibernéticos já chegam a quase US$ 21 bilhões.",
-  "corpo": [
-   "A temporada de compras de fim de ano nos Estados Unidos tem registrado um avanço de golpistas que recorrem à inteligência artificial para ampliar suas ações. Segundo a Visa, a empresa bloqueou 75% a mais de suspeitas de fraude em valor financeiro na Black Friday deste ano, na comparação com o mesmo período do ano passado, além de um aumento de 15% no número de transações barradas.",
-   "De acordo com a companhia, os criminosos deixaram de testar cartões roubados com pequenas cobranças e passaram a buscar golpes de valor mais alto no pico das compras de fim de ano. A Visa afirma que a IA tornou os ataques mais baratos e rápidos e estima que cerca de 90% das tentativas de fraude já possam envolver algum uso dessa tecnologia. Paul Fabara, diretor de risco e serviços ao cliente da Visa, afirmou que \"os golpes dispararam\".",
-   "Autoridades americanas emitiram alertas sobre o tema neste ano. O FBI orientou consumidores a desconfiar de réplicas de sites de marcas criadas por IA, e o governo de Nova York recomendou que os compradores verifiquem os sites antes de concluir uma compra. A procuradora-geral do estado, Letitia James, pediu que as pessoas se mantenham vigilantes contra possíveis golpes.",
-   "Os dados mostram a dimensão do problema. Segundo o FBI, as perdas com crimes cibernéticos atingiram quase US$ 21 bilhões em 2025, cinco vezes mais que os US$ 4,2 bilhões registrados em 2020, e a agência recebeu mais de 1 milhão de denúncias no ano passado. Um relatório da Interpol divulgado em março estima que a fraude aprimorada por IA é 4,5 vezes mais lucrativa que as táticas tradicionais. Já a Signifyd, empresa de proteção contra fraudes no comércio eletrônico, apontou alta de 33% na pressão de fraude nos primeiros quatro meses do ano.",
-   "Entre as práticas citadas estão a criação de clones de lojas virtuais promovidos em redes sociais com ofertas boas demais para ser verdade, em que os produtos podem não chegar ou ser falsificados; a replicação da voz de parentes e amigos para pedir compras ou dinheiro; cobranças de assinaturas falsas de academias e streaming; cartões-presente inexistentes; e mensagens falsas sobre entregas pendentes que induzem o clique em links com malwares. Segundo Fabara, os criminosos também usam agentes de IA para mapear vulnerabilidades e perfis de consumidores, buscando quem compartilha mais dados pessoais."
-  ],
-  "tags": [
-   "golpes",
-   "inteligência artificial",
-   "Black Friday",
-   "fraude digital"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "IA amplia golpes em compras de fim de ano nos EUA",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ia-amplia-golpes-em-compras-de-fim-de-ano-nos-eua.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Yd4ePxmnFYPlMcdKEhQ9Z0buNLk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/27/pint9633_0.jpg?itok=mZznZaWe",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T16:44:14+00:00"
- },
- {
-  "id": "46d3e78a4d",
-  "slug": "chuva-forte-derruba-arvores-e-interdita-br-482-em-guacui-no-es-46d3e7",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Chuva forte derruba árvores e interdita BR-482 em Guaçuí, no ES",
-  "linha_fina": "Queda de árvores fechou a rodovia por cerca de duas horas; não houve registro de feridos ou veículos atingidos.",
-  "corpo": [
-   "A chuva forte que atingiu Guaçuí, na região do Caparaó capixaba, na tarde e noite de sábado (12), derrubou pelo menos três árvores e bloqueou totalmente a BR-482, no sentido São José do Calçado. A via ficou fechada por cerca de duas horas. Não houve registro de feridos nem de veículos atingidos.",
-   "Segundo o coordenador da Defesa Civil de Guaçuí, Williams Ramos, as árvores caíram na Serra do Alípio, próximo ao distrito de Palmital. Equipes fizeram o corte e a retirada dos troncos para liberar a pista.",
-   "De acordo com o coordenador, o município registrou cerca de 54 milímetros de chuva em 24 horas. O volume também causou alagamento na Rua Gumercindo da Silva Glória, no bairro Lagoa.",
-   "Williams Ramos também informou a queda de um eucalipto de grande porte sobre a rede de alta tensão na rodovia Zinho de Paula, que liga Guaçuí ao distrito de São Miguel do Caparaó. Em nota, a EDP disse que foi acionada e que suas equipes concluíram a remoção da árvore na manhã deste domingo (13), sem interrupção no fornecimento de energia.",
-   "Para este domingo (13), a Coordenadoria Estadual de Proteção e Defesa Civil prevê tempo instável no Espírito Santo, com pancadas de chuva em diversas regiões, mais frequentes na metade Sul do estado. Nas regiões Sul, Caparaó e Serrana, a previsão indica 70% de chance de chuva entre 10 e 30 milímetros. No Norte capixaba, é pouco provável que chova."
-  ],
-  "tags": [
-   "Guaçuí",
-   "chuva",
-   "BR-482",
-   "Defesa Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Chuva forte derruba árvores e fecha rodovia no ES; veja vídeo",
-    "url": "https://www.folhavitoria.com.br/tempo/chuva-forte-derruba-arvores-e-fecha-rodovia-no-es-veja-video/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/WOt69Uakqs9aovato1Y7ER3t6Ls=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/22/pint2885.jpg?itok=YT_pD8TE",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T15:43:31+00:00"
- },
- {
-  "id": "3d414d87fd",
-  "slug": "papai-noel-chega-de-helicoptero-a-programacao-de-natal-em-vila-velha-3d414d",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Papai Noel chega de helicóptero à programação de Natal em Vila Velha",
-  "linha_fina": "Parque Cultural Casa do Governador, na Praia da Costa, terá atividades gratuitas para toda a família no domingo (20).",
-  "corpo": [
-   "A chegada do Papai Noel de helicóptero é uma das atrações da programação natalina do Parque Cultural Casa do Governador, na Praia da Costa, em Vila Velha. O bom velhinho desembarca no espaço no domingo (20), às 10h30, durante o Parque Aberto de Natal, que funciona das 8h às 15h com atividades para toda a família.",
-   "Além da chegada do Papai Noel, o evento reúne apresentações circenses, aula de mini yoga para crianças, visita mediada pelo acervo, oficinas de criação e um concerto da Orquestra e do Coral do Instituto Serenata d'Favela, previsto para as 11h30. Todas as atividades são gratuitas. Os visitantes são convidados a levar 1 kg de alimento não perecível, que será destinado a uma instituição beneficente.",
-   "As comemorações começam na quarta-feira (16), com o Concerto Especial de Natal da Orquestra Sinfônica do Estado do Espírito Santo (Oses), às 19h30, sob regência do maestro Helder Trefzger. A apresentação conta com a soprano Meire Norma e o clarinetista Cristiano Costa como solista, e integra a Série ES em parceria com a Companhia de Ópera do Espírito Santo (Coes). Na mesma noite, às 19h, será lançado o catálogo do Parque, que reúne as 30 obras do acervo da galeria de arte a céu aberto, com distribuição gratuita dos exemplares.",
-   "Os ingressos são gratuitos e podem ser retirados pelo site parqueculturalcasadogovernador.byinti.com ou na recepção do Parque, sujeitos à lotação. O Parque fica na Rua Santa Luzia, s/n, na Praia da Costa."
-  ],
-  "tags": [
-   "Papai Noel",
-   "Natal",
-   "Vila Velha",
-   "Parque Casa do Governador"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Papai Noel chegará de helicóptero em programação de Natal em Vila Velha",
-    "url": "https://www.agazeta.com.br/hz/cultura/papai-noel-chegara-de-helicoptero-em-programacao-de-natal-em-vila-velha-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/WhatsApp%20Image%202025-06-13%20at%2009.30.51.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T15:43:34+00:00"
- },
- {
-  "id": "1c7439c717",
-  "slug": "dia-nacional-da-pessoa-com-deficiencia-visual-destaca-acessibilidade-e-1c7439",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Dia Nacional da Pessoa com Deficiência Visual destaca acessibilidade e autonomia para inclusão",
-  "linha_fina": "Data celebrada em 13 de dezembro chama atenção para barreiras que ainda limitam a participação social de pessoas cegas ou com baixa visão.",
-  "corpo": [
-   "O Dia Nacional da Pessoa com Deficiência Visual, celebrado em 13 de dezembro, volta a colocar em pauta a acessibilidade e a inclusão de pessoas cegas ou com baixa visão. Circular pela cidade, usar o transporte público, estudar, trabalhar e participar de atividades culturais são direitos de todos, mas barreiras físicas e digitais ainda transformam tarefas cotidianas em desafios para esse público.",
-   "Neste ano, a data marca os 20 anos da adoção, pela Assembleia Geral das Nações Unidas, da Convenção sobre os Direitos das Pessoas com Deficiência. O documento passou a tratar a deficiência não apenas como limitação individual, mas também como consequência de barreiras físicas, comunicacionais e atitudinais impostas pela sociedade.",
-   "Segundo Beto Pereira, analista de relações institucionais e assessor de inclusão e acessibilidade da Laramara – Associação Brasileira de Assistência à Pessoa com Deficiência Visual, a autonomia pode ser desenvolvida por meio de orientação e mobilidade, reconhecimento de ambientes e atividades de vida autônoma, sempre respeitando as necessidades e o ritmo de cada pessoa. Cursos sobre cidadania, direitos, informática e projeto de vida, além de atividades culturais e apoio psicossocial, também ampliam oportunidades para jovens, adultos e idosos.",
-   "Ainda segundo o especialista, a falta de acessibilidade continua a limitar a participação social. Calçadas inadequadas, obstáculos nas vias, ausência de informações acessíveis e dificuldades no transporte coletivo estão entre os problemas citados. No ambiente digital, serviços com baixa compatibilidade com leitores de tela e o reconhecimento facial sem alternativa acessível em sites de bancos e órgãos públicos também são apontados como entraves, além de máquinas de cartão sem teclas físicas.",
-   "O capacitismo, definido como atitudes e práticas discriminatórias contra pessoas com deficiência, também aparece entre os desafios. Para Beto Pereira, enfrentá-lo exige reconhecer os direitos individuais e a participação das próprias pessoas na construção de políticas públicas. A Laramara, integrante da rede da Organização Nacional de Cegos do Brasil (ONCB), leva propostas a conselhos nacionais como o Conade, o Conanda, o CNAS e o CNS.",
-   "Entre as medidas defendidas estão a garantia de acessibilidade em espaços, serviços, tecnologias e informações, o planejamento de calçadas e sinalização acessíveis, a oferta de alternativas ao reconhecimento facial e a formação de profissionais. O diagnóstico precoce de alterações visuais e o acompanhamento oftalmológico também são apontados como importantes para orientar cuidados e o acesso a serviços especializados."
-  ],
-  "tags": [
-   "deficiência visual",
-   "acessibilidade",
-   "inclusão social",
-   "Laramara"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Dia Nacional da Pessoa com Deficiência Visual: acessibilidade e autonomia são essenciais para a inclusão",
-    "url": "https://www.agazeta.com.br/hz/cultura/dia-nacional-da-pessoa-com-deficiencia-visual-acessibilidade-e-autonomia-sao-essenciais-para-a-inclusao-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Galeria%20de%20fotos/SEDU%20-%20CAP.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Assessoria de Comunicação/Sedu / Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T15:43:39+00:00"
- },
- {
-  "id": "e2f775f895",
-  "slug": "nova-serie-de-orgulho-e-preconceito-divide-fas-com-releitura-de-person-e2f775",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Nova série de Orgulho e Preconceito divide fãs com releitura de personagens e cena feminista",
-  "linha_fina": "Adaptação da Netflix, com Olivia Colman e Emma Corrin, reacende debate sobre até onde reinventar um clássico de Jane Austen.",
-  "corpo": [
-   "A nova série de TV baseada em Orgulho e Preconceito, produzida pela Netflix e estreada há cerca de uma semana, dividiu o público e a crítica. A adaptação reúne um elenco de destaque, com Olivia Colman, Emma Corrin, Jack Lowden e Rufus Sewell, e gerou forte expectativa antes da estreia.",
-   "Parte dos críticos elogiou a produção como uma releitura necessária de um clássico querido. Já fãs mais puristas de Jane Austen se mostraram indignados, sobretudo com a reinvenção da Sra. Bennet, vivida por Colman. Uma cena que não existe no romance mostra a personagem fazendo um monólogo ao marido sobre a liberdade e a situação financeira precária das filhas solteiras. Para parte do público, a mudança transforma uma figura cômica em uma heroína feminista e descaracteriza a obra; para outros, acrescenta profundidade à trama.",
-   "A biógrafa Paula Byrne afirmou ter ficado decepcionada e disse considerar a fala da personagem grosseira e incompatível com um romance de Jane Austen. Já Gillian Dow, especialista em Austen da Universidade de Southampton, considerou a releitura fascinante e avaliou que ela explicita temores que o romance apenas insinua. Críticas também recaem sobre o Sr. Darcy, interpretado por Lowden, e sobre a química entre o casal protagonista. Parte dos comentaristas afirma que a dupla não convence romanticamente, enquanto outros apontam que a relação se desenvolve ao longo da série.",
-   "A polêmica não é inédita. A adaptação de 2005, com Keira Knightley, também recebeu críticas, especialmente de admiradores da versão da BBC de 1995. Especialistas avaliam que os fãs de Austen costumam ter forte senso de propriedade sobre os romances, o que intensifica as reações a qualquer alteração. A roteirista Dolly Alderton comentou que as pessoas não têm opiniões sobre a obra, mas sentimentos a respeito dela."
-  ],
-  "tags": [
-   "Orgulho e Preconceito",
-   "Jane Austen",
-   "Netflix",
-   "adaptação literária"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Fãs de 'Orgulho e Preconceito' se revoltam com cena 'feminista' em nova série: qual limite para reinventar um clássico?",
-    "url": "https://www.agazeta.com.br/mundo/fas-de-orgulho-e-preconceito-se-revoltam-com-cena-feminista-em-nova-serie-qual-limite-para-reinventar-um-classico-1226"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-13T15:43:43+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "47c3b08dc4",
-  "slug": "gravida-de-25-anos-e-presa-suspeita-de-matar-padrasto-esfaqueado-apos-47c3b0",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Grávida de 25 anos é presa suspeita de matar padrasto esfaqueado após briga em Silvianópolis",
-  "linha_fina": "Homem de 65 anos morreu após ser socorrido; a suspeita, que está grávida de cinco meses, foi presa em flagrante e conduzida à polícia.",
-  "corpo": [
-   "Uma mulher de 25 anos, grávida de cinco meses, foi presa em flagrante suspeita de matar o padrasto com uma facada no tórax na noite de sábado (12), em Silvianópolis, no Sul de Minas. Segundo a Polícia Militar, o crime ocorreu por volta das 21h, no bairro Campo do Morro.",
-   "De acordo com o registro policial, a vítima, Nirceu Maximiano, de 65 anos, foi encontrada caída e desacordada na Rua João Marcílio da Cruz. Uma ambulância municipal o levou à Unidade Básica de Saúde, mas ele morreu menos de uma hora após ser socorrido. Pouco depois, a suspeita foi localizada sentada na calçada da Rua José Benedito da Silva, muito nervosa, e disse ter se envolvido em uma briga com o padrasto.",
-   "Ao relatar o caso, a jovem afirmou que os dois participavam de um churrasco na casa da família quando começaram a discutir. Segundo a versão dela, o homem a xingou, o que levou a uma briga que chegou à rua. Ela disse ter voltado para casa, pegado uma faca e atingido o padrasto. A mãe da suspeita, companheira da vítima, confirmou à polícia que os dois discutiram e chegaram a se agredir, e que outras pessoas presentes separaram a briga inicialmente. Ainda segundo o relato, a jovem entrou na casa, pegou a faca e golpeou o homem.",
-   "A suspeita apresentava lesões leves nas pernas, no pescoço e no olho esquerdo, além de queixas de dores na barriga, que ela atribuiu à briga. Conforme a PM, ela disse ter reagido durante a discussão e temer pela saúde do bebê.",
-   "A Polícia Civil de Minas Gerais informou que investiga as circunstâncias e a motivação do crime. A perícia oficial esteve no local para coletar elementos, e a suspeita foi apresentada à autoridade policial para as providências legais. O velório de Nirceu Maximiano está previsto para este domingo (13), no Cemitério Municipal de Silvianópolis, com sepultamento às 17h."
-  ],
-  "tags": [
-   "Silvianópolis",
-   "homicídio",
-   "Polícia Civil MG",
-   "Sul de Minas"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Jovem grávida é suspeita de matar padrasto esfaqueado após discussão em MG",
-    "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/jovem-gravida-e-suspeita-de-matar-padrasto-esfaqueado-apos-discussao-em-silvianopolis-mg.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/guarapari%20%283%29-1.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T15:43:49+00:00"
- },
- {
-  "id": "7dcaf8a5bb",
-  "slug": "yumeka-oda-vence-o-sls-super-crown-2026-rayssa-leal-fica-em-quarto-7dcaf8",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Yumeka Oda vence o SLS Super Crown 2026; Rayssa Leal fica em quarto",
-  "linha_fina": "Japonesa conquistou o título com 33,7 pontos, enquanto a brasileira, lesionada na mão esquerda, terminou na quarta colocação com 25,4.",
-  "corpo": [
-   "A japonesa Yumeka Oda é a campeã do SLS Super Crown 2026, disputado no feminino no Ginásio do Ibirapuera, em São Paulo. Ela somou 33,7 pontos e garantiu o título antes mesmo de realizar sua última tentativa, após a australiana Chloe Covell cair ao tentar uma manobra saindo direto da escada. A brasileira Rayssa Leal terminou na quarta colocação, com 25,4 pontos.",
-   "Coco Yoshizawa ficou em segundo lugar, com 33,0 pontos, seguida por Chloe Covell, com 31,4. Aoi Uemura somou 14,2 e Momiji Nishiya, 4,8. Na classificação parcial, Rayssa chegou a voltar ao terceiro lugar após sua última manobra, mas perdeu a posição para Yoshizawa, que acertou uma manobra com nota 8,8.",
-   "Rayssa Leal sofreu uma queda forte em sua segunda manobra e recebeu atendimento médico na mão esquerda, que tem uma fissura e está imobilizada com tala. Na quarta tentativa, ela aterrissou sobre o skate, mas perdeu o equilíbrio e caiu, o que a eliminou das chances matemáticas de título. Antes disso, havia conseguido uma nota 8,5 logo na primeira manobra.",
-   "A disputa masculina, com a participação do brasileiro Giovanni Vianna, estava prevista para começar às 13h40, no horário de Brasília."
-  ],
-  "tags": [
-   "SLS Super Crown",
-   "Rayssa Leal",
-   "Yumeka Oda",
-   "skate"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Rayssa Leal fica em 4º na final do SLS Super Crown; Giovanni Vianna disputa no masculino",
-    "url": "https://ge.globo.com/skate/ao-vivo/assista-ao-vivo-rayssa-leal-em-busca-do-penta-na-final-do-sls-super-crown.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/yecbX5OC7bFw_COIjf-rYoOELrk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/04/gqdykh6xwaamhnh.jpeg?itok=JuEDKEEl",
-   "credito": "© SLS/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T15:43:53+00:00"
  }
 ]
