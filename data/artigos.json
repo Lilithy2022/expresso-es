@@ -1,5 +1,511 @@
 [
  {
+  "id": "8f41fcc43f",
+  "slug": "comissao-da-camara-vota-relatorio-com-recomendacoes-para-combater-a-tu-8f41fc",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara vota relatório com recomendações para combater a tuberculose",
+  "linha_fina": "Documento propõe mais investimentos, exames, tratamentos preventivos e acesso a benefícios sociais para pacientes; Brasil registrou 86.609 novos casos em 2025.",
+  "corpo": [
+   "A Comissão Externa de Enfrentamento à Tuberculose da Câmara dos Deputados discute e vota nesta quarta-feira (16), às 14h, no plenário 6, o relatório final elaborado pelo coordenador do colegiado, deputado Antonio Brito (PSD-BA). O documento, identificado como Relatório 1/26, traz um conjunto de recomendações para ampliar o combate à doença no país.",
+   "Entre as principais propostas está o aumento dos investimentos no enfrentamento à tuberculose, a ampliação da oferta de exames e de tratamentos preventivos e a melhoria do acesso dos pacientes aos benefícios sociais existentes, sobretudo os voltados à alimentação e ao transporte. As sugestões serão encaminhadas ao Ministério da Saúde por meio de uma indicação.",
+   "Segundo dados do Ministério da Saúde enviados à comissão, o Brasil registrou 86.609 novos casos de tuberculose e 6.593 mortes pela doença em 2025. Entre os pacientes diagnosticados em 2024, 67,1% foram curados e 16,8% abandonaram o tratamento. Entre as pessoas em situação de rua, a taxa de interrupção chegou a 42,8%.",
+   "O colegiado foi criado em setembro de 2023 com o objetivo de contribuir para que o país cumpra o compromisso internacional de eliminar a tuberculose como problema de saúde pública até 2030.",
+   "Além das medidas principais, o relatório recomenda reforçar as ações no Amazonas, estado em que a incidência da doença supera o dobro da média nacional; ampliar investimentos em pesquisas voltadas ao desenvolvimento de vacinas, exames e tratamentos; intensificar campanhas de prevenção e de combate ao preconceito; dar maior transparência aos gastos públicos destinados ao enfrentamento da doença; e encaminhar balanços periódicos à Comissão de Saúde da Câmara."
+  ],
+  "tags": [
+   "tuberculose",
+   "Câmara dos Deputados",
+   "saúde pública",
+   "Antonio Brito"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
+    "url": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/04/img20260325165305188-768x473.jpg",
+   "credito": "Vinicius Loures/Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T18:43:14+00:00"
+ },
+ {
+  "id": "8fc55c9dd5",
+  "slug": "lei-institui-semana-nacional-de-conscientizacao-sobre-residuos-eletroe-8fc55c",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Lei institui Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos",
+  "linha_fina": "Norma sancionada prevê campanhas anuais em junho para estimular o descarte correto e a reciclagem de eletroeletrônicos.",
+  "corpo": [
+   "Entrou em vigor a Lei 15.586/26, que cria a Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos. Pela norma, o evento será realizado todos os anos em junho, logo depois da Semana do Meio Ambiente.",
+   "A proposta prevê campanhas, debates e atividades educativas e culturais em todo o país. O objetivo é orientar a população sobre a redução do consumo de aparelhos eletroeletrônicos, o descarte adequado, a coleta seletiva e as formas de reaproveitamento, reutilização e reciclagem desses materiais.",
+   "A lei nasceu do Projeto de Lei 2238/21, apresentado pelo deputado Carlos Henrique Gaguim (União-TO). A proposta foi aprovada pela Câmara dos Deputados em junho de 2024 e pelo Senado em novembro do mesmo ano.",
+   "Ao justificar a iniciativa, o autor afirmou que a geração de resíduos eletroeletrônicos cresce continuamente, devido ao lançamento constante de novos equipamentos no mercado e à prática da obsolescência programada, que ele classificou como deplorável. Segundo ele, por isso é urgente esclarecer a população sobre o tema."
+  ],
+  "tags": [
+   "resíduos eletroeletrônicos",
+   "reciclagem",
+   "meio ambiente",
+   "coleta seletiva"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Lei cria Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos",
+    "url": "https://www.camara.leg.br/noticias/1329649-lei-cria-semana-nacional-de-conscientizacao-sobre-residuos-eletroeletronicos"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261203092118455-768x474.jpg",
+   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T18:43:17+00:00"
+ },
+ {
+  "id": "d10f844054",
+  "slug": "comissao-da-camara-aprova-regras-para-autorizacao-e-cancelamento-de-de-d10f84",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara aprova regras para autorização e cancelamento de débitos automáticos",
+  "linha_fina": "Texto permite autorizações genéricas com condições e garante ao consumidor o direito de revogá-las a qualquer momento, por meios gratuitos.",
+  "corpo": [
+   "A Comissão de Defesa do Consumidor da Câmara dos Deputados aprovou projeto de lei que estabelece regras para a autorização e o cancelamento de débitos automáticos em contas bancárias e contas-salário. A proposta ainda precisa passar por outras etapas antes de se tornar lei.",
+   "Pelo texto aprovado, o consumidor poderá autorizar os descontos de forma individual ou genérica, desde que receba informações claras sobre as operações. Ele também poderá revogar essas autorizações a qualquer momento, total ou parcialmente, por meios simples, acessíveis e gratuitos, inclusive eletrônicos. Se a instituição financeira realizar descontos após a revogação ou fora das condições autorizadas, ficará sujeita às sanções previstas em lei e à devolução dos valores.",
+   "O cancelamento da autorização, porém, não extingue a dívida. Nesse caso, a instituição poderá continuar a cobrança do valor devido por outros meios.",
+   "A versão aprovada é um substitutivo do relator, deputado Gilson Marques (Novo-SC), ao Projeto de Lei 4119/21, de autoria do ex-deputado Nereu Crispim (RS). Diferentemente da proposta original, que proibia autorizações genéricas aos bancos, o novo texto mantém essa possibilidade e fixa condições para evitar cobranças abusivas. Segundo o relator, a autorização genérica, quando expressa e devidamente informada, é um instrumento legítimo da autonomia contratual, amplamente usado em operações de crédito, financiamentos e parcelamentos.",
+   "Gilson Marques afirmou que o Código de Defesa do Consumidor e as normas do Banco Central já oferecem mecanismos contra cobranças indevidas, e que a solução proposta é reforçar a transparência dos contratos e facilitar o cancelamento, sem comprometer o funcionamento do sistema financeiro.",
+   "O projeto será analisado, em caráter conclusivo, pela Comissão de Constituição e Justiça e de Cidadania. Para virar lei, o texto ainda terá de ser aprovado pela Câmara e pelo Senado."
+  ],
+  "tags": [
+   "débito automático",
+   "Câmara dos Deputados",
+   "defesa do consumidor",
+   "contas bancárias"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova regras para autorização e cancelamento de débitos automáticos",
+    "url": "https://www.camara.leg.br/noticias/1329543-comissao-aprova-regras-para-autorizacao-e-cancelamento-de-debitos-automaticos"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261202205819932-768x473.jpg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T18:43:21+00:00"
+ },
+ {
+  "id": "a70ab928dd",
+  "slug": "nova-lei-institui-plano-nacional-de-cultura-com-vigencia-de-dez-anos-a70ab9",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Nova lei institui Plano Nacional de Cultura com vigência de dez anos",
+  "linha_fina": "Norma publicada no Diário Oficial da União define diretrizes, oito eixos estratégicos e um comitê de governança para a política cultural do país.",
+  "corpo": [
+   "A Lei 15.584/26, que institui o Plano Nacional de Cultura (PNC) com vigência de dez anos, foi publicada nesta terça-feira (15) no Diário Oficial da União. A norma estabelece diretrizes para a política cultural do país e prevê a integração das ações do poder público na área.",
+   "Entre os princípios do plano estão a valorização da diversidade e das identidades culturais, o reconhecimento da cultura como elemento essencial para um desenvolvimento democrático, inclusivo e sustentável, e a valorização dos trabalhadores do setor. O texto também garante direitos culturais como o acesso à produção e à fruição artística, a liberdade de expressão, a preservação da memória e do patrimônio e a proteção dos direitos autorais.",
+   "O PNC está organizado em oito eixos estratégicos: gestão e participação social; fomento à cultura; patrimônio e memória; formação; infraestrutura, equipamentos e espaços culturais; economia criativa, economia solidária, trabalho, emprego, renda e proteção social; cultura, bem viver e ação climática; e cultura digital e direitos digitais. Entre os objetivos estão uma distribuição mais equilibrada dos recursos públicos, a ampliação do acesso a espaços culturais, o fortalecimento da cultura nas escolas e a proteção de autores e artistas no ambiente digital e no uso da inteligência artificial.",
+   "As metas serão elaboradas pelo Ministério da Cultura, com participação do Conselho Nacional de Política Cultural (CNPC), dos estados, do Distrito Federal, dos municípios e da sociedade civil. O governo federal terá até 90 dias, contados da publicação, para divulgar as metas por meio de ato do Poder Executivo.",
+   "A norma cria o Comitê de Governança do Plano Nacional de Cultura (CG-PNC), responsável pela coordenação estratégica da implementação, com representantes do Ministério da Cultura, do CNPC e dos órgãos gestores de cultura dos entes federativos. Cabe ao ministério coordenar o monitoramento, a avaliação e a revisão periódica das metas. Estados, Distrito Federal e municípios deverão elaborar ou atualizar seus próprios planos de cultura, e a lei prevê pelo menos duas conferências nacionais de cultura ao longo da vigência.",
+   "A lei também altera a Política Nacional Aldir Blanc de Fomento à Cultura. A partir de 2028, só receberão recursos previstos nessa política os estados, o Distrito Federal e os municípios que tiverem aderido ao Sistema Nacional de Cultura (SNC), conforme regulamentação. A norma teve origem no Projeto de Lei 5894/25, de iniciativa do Poder Executivo, aprovado pela Câmara em setembro e pelo Senado em novembro. Os relatores foram o deputado Pedro Uczai (PT-SC), na Câmara, e o senador Humberto Costa (PT-PE), no Senado. A nova lei entrou em vigor na data de sua publicação."
+  ],
+  "tags": [
+   "Plano Nacional de Cultura",
+   "políticas culturais",
+   "Lei Aldir Blanc",
+   "Ministério da Cultura"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Lei institui Plano Nacional de Cultura com vigência de dez anos",
+    "url": "https://www.camara.leg.br/noticias/1329566-lei-institui-plano-nacional-de-cultura-com-vigencia-de-dez-anos"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/LcdT09HP-OnxDese_WB6pRBfQN0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ffraz_museu_131119abr_2688.jpg?itok=gHScRiT1",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T18:43:26+00:00"
+ },
+ {
+  "id": "b342e154f8",
+  "slug": "comissao-da-camara-aprova-incentivo-a-agricultura-urbana-e-comunitaria-b342e1",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara aprova incentivo à agricultura urbana e comunitária",
+  "linha_fina": "Texto altera a Política Nacional de Agricultura Urbana e Periurbana e prevê crédito especial e capacitação para produtores em espaços urbanos.",
+  "corpo": [
+   "A Comissão de Desenvolvimento Urbano da Câmara dos Deputados aprovou um projeto de lei que cria estímulos à produção de alimentos em áreas urbanas e em iniciativas comunitárias. A medida prevê o uso de terrenos ociosos e de espaços da cidade para o cultivo, com apoio do poder público por meio de subsídios, benefícios fiscais, capacitação e assistência técnica.",
+   "Pelo texto, a capacitação deverá cobrir práticas de cultivo sustentável, manejo do solo, irrigação, compostagem e controle de pragas e doenças. A proposta também prevê orientações sobre as etapas de produção, beneficiamento, transformação, embalagem e comercialização dos alimentos.",
+   "O projeto também autoriza apoio técnico e financeiro às prefeituras, para que possam oferecer orientação e treinamento a agricultores urbanos. Outra previsão é a criação de linhas de crédito especiais voltadas a produtores urbanos e periurbanos e às suas organizações, com recursos que podem ser usados em produção, processamento, estrutura de comercialização e cooperativas comunitárias.",
+   "A versão aprovada é um substitutivo do relator, deputado Ícaro de Valmir (Republicanos-SE), ao Projeto de Lei 3503/24, de autoria do deputado Marcos Tavares (PDT-RJ). Em vez de criar um programa independente, como previa a proposta original, o texto altera a Política Nacional de Agricultura Urbana e Periurbana já em vigor.",
+   "Segundo o relator, parte dos objetivos da proposta original já está contemplada na legislação atual. Ele afirmou que a aprovação integral do texto original geraria sobreposição de normas e duplicidade de instrumentos, e que por isso considerou mais adequado aproveitar apenas os dispositivos que aperfeiçoam a lei vigente.",
+   "O projeto tramita em caráter conclusivo e ainda será analisado pelas comissões de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural; de Finanças e Tributação; e de Constituição e Justiça e de Cidadania. Para se tornar lei, precisa ser aprovado pela Câmara e pelo Senado."
+  ],
+  "tags": [
+   "agricultura urbana",
+   "Câmara dos Deputados",
+   "política agrícola",
+   "projeto de lei"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova incentivo à agricultura urbana e comunitária",
+    "url": "https://www.camara.leg.br/noticias/1329065-comissao-aprova-incentivo-a-agricultura-urbana-e-comunitaria"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261125145319084-768x473.jpg",
+   "credito": "Thiago Cristino / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-15T18:43:30+00:00"
+ },
+ {
+  "id": "b8f42f4c76",
+  "slug": "homem-investigado-por-violencia-sexual-contra-crianca-de-3-anos-e-pres-b8f42f",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Homem investigado por violência sexual contra criança de 3 anos é preso no interior do ES",
+  "linha_fina": "Suspeito de 33 anos foi localizado em área rural de Dores do Rio Preto após ordem de prisão preventiva expedida pela Justiça.",
+  "corpo": [
+   "A Polícia Civil prendeu, na manhã desta terça-feira (15), um homem de 33 anos suspeito de cometer violência sexual contra uma criança de 3 anos. A prisão ocorreu em uma área rural do distrito de Pedra Menina, em Dores do Rio Preto, na região do Caparaó capixaba.",
+   "De acordo com a corporação, o crime investigado aconteceu em 2 de novembro, em Piúma, no Sul do Espírito Santo. A criança é filha de uma mulher com quem o suspeito mantinha um relacionamento.",
+   "O caso chegou às autoridades depois que uma unidade de saúde de Piúma identificou indícios de possível violência sexual durante o atendimento médico à criança. Com a comunicação, a Delegacia de Polícia de Piúma iniciou diligências e reuniu elementos que embasaram o pedido de prisão preventiva, que foi aceito pela Justiça.",
+   "Após a expedição da ordem, o suspeito deixou Piúma. As equipes das delegacias de Piúma, Guaçuí e Dores do Rio Preto mantiveram o trabalho de inteligência e monitoramento até localizá-lo na zona rural de Dores do Rio Preto.",
+   "Depois da captura, o homem foi levado à Delegacia de Polícia de Guaçuí, onde foram realizados os procedimentos legais. Em seguida, foi encaminhado ao Centro de Detenção Provisória, onde permanece à disposição da Justiça."
+  ],
+  "tags": [
+   "violência sexual",
+   "Polícia Civil",
+   "Piúma",
+   "Dores do Rio Preto"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Homem investigado por violência sexual contra menina de 3 anos é preso no ES",
+    "url": "https://www.folhavitoria.com.br/policia/homem-investigado-por-violencia-sexual-contra-menina-de-3-anos-e-preso-no-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/4%C2%AA%20Delegacia%20Regional%20cariacica.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T18:43:38+00:00"
+ },
+ {
+  "id": "e359b2d96d",
+  "slug": "suspeito-de-matar-padre-no-es-deixa-hospital-e-vai-para-presidio-em-gu-e359b2",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Suspeito de matar padre no ES deixa hospital e vai para presídio em Guarapari",
+  "linha_fina": "Rômulo Teixeira Pinto, principal suspeito do assassinato do padre Paulo Régis Silvestre, foi transferido para o Centro de Detenção Provisória de Guarapari.",
+  "corpo": [
+   "O suspeito Rômulo Teixeira Pinto, de 26 anos, principal investigado pelo assassinato do padre Paulo Régis Silvestre, de 62 anos, foi encaminhado nesta segunda-feira (14) ao Centro de Detenção Provisória de Guarapari, na Grande Vitória. Ele estava internado após ser baleado durante uma abordagem policial, na qual já se encontrava preso desde quinta-feira (10).",
+   "Segundo a Polícia Civil, Rômulo foi localizado por um policial civil às margens da Rodovia do Sol, na entrada do bairro Paturá, em Guarapari. De acordo com o registro policial, ele avançou contra o agente e tentou tirar sua arma. O policial efetuou dois disparos, e um deles atingiu a perna do investigado.",
+   "Ainda conforme o registro, após ser internado, Rômulo confessou espontaneamente o crime e indicou o local onde o corpo estava. Por meio de chamada de vídeo, orientou as equipes até uma cova rasa, a poucos metros do carro usado pelo religioso, que havia sido encontrado incendiado. O corpo do padre foi localizado na manhã de quinta-feira (10).",
+   "O padre foi visto pela última vez na segunda-feira (7), dirigindo um veículo da Mitra Arquidiocesana de Vitória, em imagens do cerco eletrônico que o mostram acompanhado de Rômulo. Familiares e representantes da paróquia registraram o desaparecimento após não conseguirem contato com ele. Na terça-feira (8), o veículo foi encontrado carbonizado no loteamento Setiba Ville, em Guarapari, e, entre os pertences do religioso, foram encontrados seus óculos quebrados.",
+   "Segundo a Secretaria de Estado da Justiça (Sejus), Rômulo já esteve preso por furto, tráfico de drogas e porte ilegal de arma de fogo entre setembro de 2023 e agosto de 2025, quando recebeu alvará de soltura.",
+   "Preliminarmente, as investigações apontam que o religioso foi agredido com um objeto de madeira. A Polícia Civil aguarda os exames periciais para confirmar a causa da morte, investiga a motivação do crime e não descarta a participação de outras pessoas."
+  ],
+  "tags": [
+   "padre Paulo Régis",
+   "Guarapari",
+   "homicídio",
+   "Polícia Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Suspeito de matar padre no ES deixa hospital e é encaminhado a presídio",
+    "url": "https://www.agazeta.com.br/es/policia/suspeito-de-matar-padre-no-es-deixa-hospital-e-e-encaminhado-a-presidio-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/Regional%20de%20Colatina%20II.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T18:43:42+00:00"
+ },
+ {
+  "id": "4b6a38bcfd",
+  "slug": "eventos-climaticos-extremos-podem-afetar-ate-20-do-pib-capixaba-alerta-4b6a38",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Eventos climáticos extremos podem afetar até 20% do PIB capixaba, alerta professor da Ufes",
+  "linha_fina": "Neyval Costa Reis cita estudo da Moody's e diz que o Espírito Santo já sente os efeitos das mudanças do clima com mais intensidade a cada ano.",
+  "corpo": [
+   "Os eventos climáticos extremos podem provocar impactos de até 20% no Produto Interno Bruto (PIB) do Espírito Santo, segundo o professor de Engenharia Ambiental da Universidade Federal do Espírito Santo (Ufes) Neyval Costa Reis. A avaliação foi feita durante o Diálogos.ag, debate realizado nesta terça-feira (15), no auditório da Rede Gazeta, em Vitória, sobre o fenômeno El Niño e as mudanças climáticas.",
+   "Ao relacionar o tema a uma projeção da agência de classificação de risco Moody's, o professor lembrou que o órgão estima que as mudanças climáticas podem reduzir em até 20% o PIB brasileiro até 2050. Para Neyval, as perdas econômicas são mais evidentes em períodos de seca prolongada, chuvas intensas, enchentes, alagamentos e deslizamentos, como o ocorrido em novembro deste ano em Mimoso do Sul, na Região Sul do estado.",
+   "Segundo o professor, a população capixaba tem convivido com alterações no clima como se fossem parte da rotina. \"Aqui no Espírito Santo, temos observado a mudança gradual do clima, mas interiorizamos isso como normal. Mas, se vocês prestarem atenção, elas estão ficando cada vez mais intensas\", afirmou. Ele também ressaltou que há consenso científico sobre a influência humana no clima, citando a elevação das temperaturas globais e a ultrapassagem temporária de 1,5°C acima dos níveis pré-industriais.",
+   "Neyval explicou que o estado está em uma faixa de transição, em que o El Niño pode provocar tanto mais seca quanto mais chuva. Ainda de acordo com ele, neste ano o fenômeno se mostrou um pouco mais forte que o normal, efeito que, na avaliação dele, está associado às mudanças climáticas.",
+   "O subsecretário de Estado do Meio Ambiente e Recursos Hídricos (Seama), Robson Monteiro, também participou do debate e afirmou que o El Niño deve ser entendido dentro de um contexto mais amplo de mudanças do clima, que intensifica seus efeitos. Ele citou impactos na infraestrutura, com chuvas que podem comprometer estruturas e serviços, na saúde, com o aumento das ondas de calor, e na educação, afetada por eventos extremos. Monteiro disse que boletins recentes apontam anomalias de temperatura em cerca de 75% do território capixaba, com registros acima da média.",
+   "Pelo lado da indústria, o presidente da Federação das Indústrias do Espírito Santo (Findes), Paulo Baraona, afirmou que o setor já desenvolve ações para reduzir impactos ambientais, como o reúso de água, e que práticas sustentáveis se tornaram exigência comercial, sobretudo no mercado europeu. Ele citou a indústria de rochas naturais e um projeto de água de reúso entre a Companhia Espírito-Santense de Saneamento (Cesan) e a ArcelorMittal. Dados da Agência Nacional de Águas (ANA) apresentados por ele indicam que a indústria responde por 9,9% do consumo de água no país e por 5,2% no Espírito Santo."
+  ],
+  "tags": [
+   "El Niño",
+   "mudanças climáticas",
+   "PIB capixaba",
+   "Ufes"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "'Eventos climáticos podem afetar até 20% do PIB do ES', afirma professor da Ufes",
+    "url": "https://www.agazeta.com.br/es/economia/eventos-climaticos-podem-afetar-ate-20-do-pib-do-es-afirma-professor-da-ufes-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-15T18:43:48+00:00",
+  "_aviso": 129,
+  "_aviso_em": "2026-12-15T18:48:15+00:00"
+ },
+ {
+  "id": "f30abd6bc2",
+  "slug": "professor-agredido-apos-intervir-em-briga-no-rio-sai-do-coma-e-se-recu-f30abd",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Professor agredido após intervir em briga no Rio sai do coma e se recupera",
+  "linha_fina": "André Aires, de 42 anos, foi espancado por um grupo no centro do Rio e segue em recuperação no Hospital Miguel Couto; três pessoas foram presas.",
+  "corpo": [
+   "O professor, ator e diretor de teatro André Aires, de 42 anos, foi espancado por um grupo de homens no domingo, 15 de novembro, nas proximidades da praça da Cruz Vermelha, no centro do Rio de Janeiro. Ele havia saído para passear com o namorado e os dois cães, ambos vira-latas com deficiência, quando presenciou uma mulher sendo agredida em frente a um bar e acionou uma viatura da Polícia Militar que passava pelo local.",
+   "Segundo a investigação da Polícia Civil, reconstituída a partir de imagens de câmeras de segurança, o grupo voltou a atacar André menos de um minuto após a saída dos policiais, que deixaram o local sem deter ninguém. Ele tentou se abrigar em dois bares, mas foi alcançado e agredido novamente. A Polícia Civil informou que três pessoas foram presas e que a investigação segue em andamento.",
+   "André ficou 18 dias em estado grave, parte deles em coma induzido, no Hospital Municipal Miguel Couto. Teve traumatismo craniano, fratura de costela, perfuração no pulmão e múltiplas fraturas na face, além de convulsões e traqueostomia. Agora consciente e fora da UTI, ele deve receber alta em breve, mas ainda não anda sozinho e está reaprendendo movimentos básicos.",
+   "A defesa de um dos acusados afirmou que ele agrediu a primeira mulher por suspeitar de furto na região e atacou o professor por acreditar que ele a estivesse acobertando, negando intenção de matar. Amigos abriram uma vaquinha com meta inicial de R$ 40 mil para custear a reabilitação e a mudança de endereço, decidida por orientação jurídica por receio de retaliação na vizinhança."
+  ],
+  "tags": [
+   "André Aires",
+   "agressão Rio de Janeiro",
+   "Polícia Civil",
+   "Hospital Miguel Couto"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Professor espancado após defender mulher no Rio acorda de coma",
+    "url": "https://www.agazeta.com.br/brasil/professor-espancado-apos-defender-mulher-no-rio-acorda-de-coma-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/WxcT0dHV9ZnQ9foeIx75n9iX0EQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/1000013945.jpg?itok=Wmd0e4lb",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T18:43:51+00:00"
+ },
+ {
+  "id": "a27c602520",
+  "slug": "valeria-morgado-e-escolhida-por-pazolini-para-comandar-a-secom-do-es-a27c60",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Valéria Morgado é escolhida por Pazolini para comandar a Secom do ES",
+  "linha_fina": "Jornalista com 37 anos de atuação na comunicação assumirá a Superintendência Estadual de Comunicação Social no novo governo.",
+  "corpo": [
+   "O governador eleito do Espírito Santo, Lorenzo Pazolini (Republicanos), escolheu a jornalista Valéria Morgado para comandar a Superintendência Estadual de Comunicação Social (Secom). Atualmente subsecretária de Comunicação da Prefeitura de Vitória, ela é profissional com 37 anos de atuação na área. A escolha foi anunciada pelo próprio Pazolini.",
+   "Segundo o governador eleito, a futura superintendente reúne experiência técnica e executiva para conduzir a comunicação estadual. Ao anunciar o nome, ele afirmou que é preciso uma comunicação que acompanhe as mudanças, transparente, acessível, ágil e capaz de manter diálogo permanente com a sociedade.",
+   "Valéria trabalhou na comunicação das três campanhas eleitorais de Pazolini, incluindo as duas disputas pela Prefeitura de Vitória e a eleição para o governo estadual. Na administração pública, atuou como assessora de Comunicação e superintendente adjunta de Imprensa do Governo do Estado e foi secretária de Comunicação dos municípios de Aracruz e Vila Velha.",
+   "Na trajetória profissional, a jornalista atuou como repórter, chefe de reportagem e editora de televisão, além de coordenar a comunicação da Sociedade Brasileira de Angiologia e de Cirurgia Vascular. Ela é especializada em gestão de crises e tem MBA em Políticas Públicas de Gestão pela Fundação Getulio Vargas (FGV).",
+   "À frente da Secom, Valéria deverá atuar na modernização da estrutura, dos processos e da linguagem da comunicação pública. Entre os desafios apontados estão a integração das estratégias dos órgãos estaduais, a incorporação de inteligência artificial e outras ferramentas tecnológicas e a qualificação dos fluxos de informação e do relacionamento com a imprensa e a sociedade."
+  ],
+  "tags": [
+   "Secom ES",
+   "Valéria Morgado",
+   "Lorenzo Pazolini",
+   "comunicação pública"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Quem é Valéria Morgado, escolhida por Pazolini para comandar a comunicação do ES",
+    "url": "https://www.folhavitoria.com.br/politica/quem-e-valeria-morgado-escolhida-por-pazolini-para-comandar-a-comunicacao-do-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2021/01/05/89513/normal@2x.jpg",
+   "credito": "Jansen Lube / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T18:43:54+00:00"
+ },
+ {
+  "id": "2c80bb81c8",
+  "slug": "video-mostra-chuva-atingindo-so-metade-de-avenida-em-palmas-2c80bb",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Vídeo mostra chuva atingindo só metade de avenida em Palmas",
+  "linha_fina": "Imagens registradas na Avenida NS-02, na região central da capital, chamaram atenção nas redes sociais; meteorologista explica o fenômeno.",
+  "corpo": [
+   "Um vídeo que circula nas redes sociais mostra uma divisão nítida entre um trecho de chuva e outro completamente seco em uma avenida de Palmas. Nas imagens, duas mulheres em uma motocicleta aparecem paradas a poucos metros da área atingida pela precipitação, aparentemente aguardando a chuva passar para seguir viagem.",
+   "O registro foi feito na Avenida NS-02, nas proximidades da Praça dos Girassóis, na região central da capital, e publicado na segunda-feira (14). A cena provocou reações bem-humoradas de internautas, que comentaram a aparente delimitação da chuva entre as quadras, como o comentário de um usuário que brincou com a ideia de uma 'chuva por agendamento'.",
+   "Segundo o meteorologista José Luiz Cabral, do Núcleo Estadual de Meteorologia e Recursos Hídricos da Universidade Estadual do Tocantins (Unitins), o deslocamento das nuvens depende sobretudo da direção e da velocidade do vento. Ele avalia que, no caso de Palmas, a massa de nuvens se movia lentamente, o que pode ter contribuído para formar o limite visível entre a área chuvosa e a área seca.",
+   "De acordo com o especialista, a extensão horizontal dessas nuvens também influencia o efeito visual, já que a chuva fica concentrada em um espaço delimitado enquanto locais próximos permanecem sem precipitação. Ele lembrou ainda a expressão popular de que a chuva 'corre atrás' das pessoas e atinge uma quadra, mas não a seguinte, percepção ligada à movimentação dos núcleos de chuva e à atuação de fatores físicos na atmosfera."
+  ],
+  "tags": [
+   "Palmas",
+   "chuva",
+   "meteorologia",
+   "Tocantins"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Vídeo mostra chuva em metade de avenida em Palmas; entenda o fenômeno",
+    "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/15/video-mostra-chuva-em-metade-de-avenida-em-palmas-entenda-o-fenomeno.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-15T18:43:59+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "8ab99ac960",
+  "slug": "cnmp-restabelece-acao-afirmativa-de-promocao-de-mulheres-no-mp-paulist-8ab99a",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "CNMP restabelece ação afirmativa de promoção de mulheres no MP paulista",
+  "linha_fina": "Decisão do Conselho Nacional do Ministério Público reserva vagas femininas em promoções por merecimento; mulheres são pouco menos de 30% da Procuradoria de Justiça.",
+  "corpo": [
+   "O Conselho Nacional do Ministério Público (CNMP) decidiu, em julgamento realizado nesta terça-feira (15), restabelecer a ação afirmativa que reserva vagas para mulheres nas promoções por merecimento à Procuradoria de Justiça do Ministério Público de São Paulo (MPSP). A decisão seguiu o voto divergente da conselheira Karen Luise Vilanova Batista de Souza, acompanhado pela maioria do colegiado.",
+   "A medida havia sido aprovada em setembro de 2025 pelo Conselho Superior do MPSP e estava suspensa desde outubro daquele ano, por força de uma liminar do CNMP concedida a um grupo de 16 promotores paulistas, todos homens, que contestaram a regra. Pela norma, a cada quatro listas de promoção por merecimento, uma será exclusiva para mulheres, até que elas representem ao menos 40% dos integrantes do segundo grau da carreira. Segundo o MPSP, atualmente as mulheres são pouco menos de 30% dos procuradores de Justiça.",
+   "O julgamento ocorre em meio à mobilização de organizações e movimentos de mulheres pela ampliação da representação feminina em espaços de poder, em um momento em que o tema também está em pauta na indicação para o Supremo Tribunal Federal (STF). A Corte tem dez ministros em exercício, dos 11 previstos, e apenas uma mulher, Cármen Lúcia. A vaga aberta com a aposentadoria de Luís Roberto Barroso segue em disputa.",
+   "Para a procuradora da República Nathalie Malveiro, integrante do coletivo Diadorim, que reúne mais de 150 mulheres do MPSP, o resultado sinaliza ao sistema de Justiça a importância de mulheres em postos de comando. Ela ressalta que a baixa presença feminina nas instâncias superiores afeta também a composição de cargos da administração, como corregedorias e o Conselho, e lembra que o MPSP nunca teve uma procuradora-geral de Justiça mulher. Malveiro afirma que a decisão se apoiou na simetria entre as carreiras da magistratura e do Ministério Público, e que, sem ação afirmativa, o estado só alcançaria 40% de mulheres na Procuradoria em 2040.",
+   "A conselheira Karen Luise, oriunda da magistratura, havia integrado o Conselho Nacional de Justiça quando foi aprovada, em 2023, política semelhante para a promoção de juízas aos tribunais de segunda instância. Em seu voto, divergiu do relator, Clementino Augusto Ruffeil Rodrigues, que propôs a anulação da resolução. Para Luciana Zaffalon, diretora-executiva da ONG Justa, o CNMP deve agora criar uma resolução nacional sobre o tema, cuja proposta foi apresentada em 2025 pelo presidente do conselho e Procurador-Geral da República, Paulo Gonet, mas ainda não foi votada."
+  ],
+  "tags": [
+   "Ministério Público",
+   "CNMP",
+   "ação afirmativa",
+   "igualdade de gênero"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Ministério Público decide retomar ação afirmativa para promoção de mulheres em SP",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/ministerio-publico-decide-retomar-acao-afirmativa-para-promocao-de-mulheres-em-sp.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-15T18:44:06+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "f87e0eda17",
+  "slug": "comissao-aprova-relatorio-do-desenrola-3-0-com-trechos-sobre-gas-do-po-f87e0e",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Comissão aprova relatório do Desenrola 3.0 com trechos sobre Gás do Povo até 2031",
+  "linha_fina": "Texto segue para os plenários da Câmara e do Senado e inclui dispositivos alheios ao tema original, além de multas ao setor de combustíveis.",
+  "corpo": [
+   "Uma comissão especial do Congresso Nacional aprovou nesta terça-feira (15) o relatório da terceira edição do programa Desenrola. O parecer, de autoria do senador Cid Gomes (PDT-CE), prevê também a prorrogação do programa Gás do Povo até 2031, medida que estava em outra medida provisória e foi incorporada ao texto a pedido do governo federal. O relatório agora segue para análise dos plenários da Câmara e do Senado.",
+   "Segundo o texto, o governo se propõe a comprar, com desconto mínimo de 90%, um estoque de dívidas de até R$ 10 mil que constam nos balanços dos bancos, com teto de R$ 15 bilhões. A ideia é negociar com os endividados, repassar os descontos obtidos no atacado às instituições financeiras e liberar os bancos para voltar a emprestar. O relator manteve integralmente a proposta do Executivo sobre esse ponto, além da alteração no Código de Defesa do Consumidor que estabelece multas de R$ 20 mil a R$ 500 milhões.",
+   "A votação foi atrasada por pressão do setor de combustíveis, que se opôs à multa para casos de alta abusiva de preços em toda a cadeia, atingindo importadores, distribuidoras, transportadores-revendedores e varejistas. Representantes das entidades acompanharam a sessão e tentaram, por meio de emendas, retirar o dispositivo. Após negociação, Cid Gomes alterou o texto para fixar multas entre R$ 5 mil e R$ 1 milhão para revendedores varejistas de combustíveis. Ao defender o trecho, o senador afirmou que as multas maiores miram grandes grupos econômicos.",
+   "O relatório também incluiu dispositivos considerados alheios ao tema central, chamados de jabutis. Entre eles estão a criação de um programa semelhante para microempreendedores individuais (MEIs), a prorrogação de prazos do FCVS (Fundo de Compensação de Variações Salariais), que passa a aceitar novos contratos até 30 de junho de 2027 a pedido da Caixa Econômica Federal, e um aporte de R$ 750 milhões no Fundo Garantidor da Habitação Popular, com prorrogação de 24 meses para obras paradas ou atrasadas. Também foi incluída uma mudança nas regras de portabilidade de benefícios do INSS, que veda a transferência automática e restringe a troca de banco aos que tenham contrato com a Previdência por meio dos leilões de folha. O presidente da comissão, Jonas Donizete (PSD-SP), defendeu a medida como forma de proteger o modelo de licitação da folha.",
+   "A deputada Bia Kicis (PL-DF) afirmou que o artigo sobre multas ao setor de combustíveis não deveria estar no texto por tratar de assunto alheio ao projeto, mas não se manifestou sobre os demais dispositivos. Vale lembrar que um trecho semelhante, do relatório da medida provisória das dívidas rurais, foi derrubado no plenário por ter sido incluído sem a leitura de artigos que tratavam de temas estranhos ao objeto da proposta."
+  ],
+  "tags": [
+   "Desenrola",
+   "Gás do Povo",
+   "Congresso Nacional",
+   "combustíveis"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Comissão aprova relatório do Desenrola 3.0 com jabuti para prorrogar Gás do Povo até 2031",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/comissao-aprova-relatorio-do-desenrola-30-com-jabuti-para-prorrogar-gas-do-povo-ate-2031.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261202154123298-768x473.jpg",
+   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T18:44:12+00:00"
+ },
+ {
+  "id": "a2ac7e8096",
+  "slug": "olivia-rodrigo-billie-eilish-e-outros-artistas-pedem-regras-para-venda-a2ac7e",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Olivia Rodrigo, Billie Eilish e outros artistas pedem regras para venda de ingressos",
+  "linha_fina": "Carta com mais de 200 assinaturas quer limitar revenda de ingressos a 110% do valor original e combater o cambismo.",
+  "corpo": [
+   "Um grupo com mais de 200 artistas da música, entre eles as cantoras Olivia Rodrigo, Chappell Roan e Billie Eilish, assinou uma carta pedindo que plataformas de venda de ingressos, como a Ticketmaster, sejam impedidas de revender bilhetes por mais de 110% de seus valores originais. A iniciativa foi divulgada pela revista Billboard.",
+   "De acordo com o documento, a proposta busca acabar com a cobrança de valores especulativos e com campanhas consideradas enganosas, além de desestimular o cambismo, prática que consiste em comprar ingressos para revendê-los por preços mais altos.",
+   "A mobilização é chamada de \"The Great Divide Act\" e leva o nome do disco mais recente de Noah Kahan, também signatário da carta. O projeto de lei já tramita na Justiça do estado de Massachusetts. Segundo a reportagem, uma legislação semelhante já foi aprovada em Vermont e em Washington D.C."
+  ],
+  "tags": [
+   "Ticketmaster",
+   "ingressos",
+   "cambismo",
+   "Olivia Rodrigo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Olivia Rodrigo e Billie Eilish pedem a regulamentação de plataformas de ingressos",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/olivia-rodrigo-e-billie-eilish-pedem-a-regulamentacao-de-plataformas-de-ingressos.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-15T18:44:17+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "cc69b1548b",
+  "slug": "lula-nao-vai-a-jantar-de-trump-em-mar-a-lago-durante-cupula-do-g20-cc69b1",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Lula não vai a jantar de Trump em Mar-a-Lago durante cúpula do G20",
+  "linha_fina": "Presidente brasileiro foi o único líder de país do G20 presente nos EUA a faltar ao evento; aliados negam motivação política.",
+  "corpo": [
+   "O presidente Luiz Inácio Lula da Silva (PT) foi o único líder de um país-membro do G20 presente nos Estados Unidos que não compareceu ao jantar oferecido por Donald Trump na noite desta segunda-feira (14), na residência de Mar-a-Lago, na Flórida.",
+   "O presidente russo, Vladimir Putin, também não esteve no jantar, pois participou da cúpula por videoconferência e foi representado pelo chanceler Serguei Lavrov. A África do Sul, por sua vez, foi desconvidada pelos Estados Unidos para a cúpula do G20.",
+   "Segundo aliados de Lula, a ausência não teve significado político. Eles afirmam que o presidente já deixou de comparecer a jantares em outras cúpulas internacionais, como as do próprio G20, e atribuem a falta à distância: Mar-a-Lago fica a mais de 115 quilômetros do empreendimento em Doral, onde ocorreram as discussões do grupo. Havia ainda a preocupação de poupar a voz do presidente diante de uma agenda intensa na manhã seguinte, incluindo uma reunião trilateral com os líderes do Canadá e do México.",
+   "Lula também não foi ao almoço realizado em Doral na segunda-feira. Um outro almoço de trabalho estava previsto para esta terça-feira (15), mas não havia confirmação de sua presença. A delegação brasileira está hospedada no hotel Ritz-Carlton, no bairro de Coconut Grove, em Miami, e optou por não ficar no resort de Trump onde a cúpula é sediada.",
+   "No jantar, além dos chefes de Estado, estiveram presentes executivos e aliados de Trump, como Sam Altman (OpenAI), Elon Musk (Tesla), Sundar Pichai (Google), Lisa Su (AMD), Alex Karp (Palantir) e Dario Amodei (Anthropic). Durante o evento, Trump afirmou: \"De alguns eu não gosto, preciso ser honesto com vocês. Há alguns que eu não respeito nem um pouco\"."
+  ],
+  "tags": [
+   "Lula",
+   "G20",
+   "Donald Trump",
+   "Mar-a-Lago"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Lula foi o único líder de país do G20 a não comparecer ao jantar de Trump em Mar-a-Lago",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-foi-o-unico-lider-de-pais-do-g20-a-nao-comparecer-ao-jantar-de-trump-em-mar-a-lago.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/DA0g3DR0GPJAalE6UxG-fpp-rvY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/23/54807403399_cdd733fbc5_o.jpg?itok=462x0Hiq",
+   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T18:44:22+00:00"
+ },
+ {
   "id": "d83f5b4d1f",
   "slug": "comissao-aprova-projeto-que-facilita-retomada-de-telecomunicacoes-apos-d83f5b",
   "editoria": "politica",
@@ -1929,10 +2435,16 @@
     "url": "https://www.agazeta.com.br/hz/cultura/cantora-capixaba-lanca-musica-inspirada-em-shakira-e-homenageia-diva-pop-1226"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-15T14:43:59+00:00",
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/fV163L4hCQRQmRcPVVwO6wU0qDM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/923108-artistas%20_enceramento_maracana-8919.jpg?itok=wv9jUH-2",
+   "credito": "© Marcello Casal jr/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-15T18:48:13+00:00",
   "_aviso": 128,
-  "_aviso_em": "2026-12-15T14:48:23+00:00"
+  "_aviso_em": "2026-12-15T14:48:23+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "1706b7670d",
@@ -20564,522 +21076,5 @@
   },
   "publicado_em": "2026-12-13T20:25:40+00:00",
   "sem_foto_ok": true
- },
- {
-  "id": "35b1230ef2",
-  "slug": "buscas-por-15-pescadores-desaparecidos-apos-naufragio-no-rs-seguem-nes-35b123",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Buscas por 15 pescadores desaparecidos após naufrágio no RS seguem neste domingo",
-  "linha_fina": "Marinha e Força Aérea mantêm operação em área de cerca de 6 mil km² no litoral norte gaúcho; dez tripulantes foram resgatados e um morreu no hospital.",
-  "corpo": [
-   "As equipes de busca continuam neste domingo (13) a procura por 15 pescadores desaparecidos após o naufrágio do barco pesqueiro Alalunga V, no litoral norte do Rio Grande do Sul. A operação é coordenada pela Marinha do Brasil, com apoio da Força Aérea Brasileira, e abrange cerca de 6 mil quilômetros quadrados em alto-mar, nas proximidades de Tramandaí.",
-   "A embarcação afundou na quarta-feira (9), durante a formação de um ciclone extratropical que provocou temporais e ondas elevadas na região. Dos 25 tripulantes a bordo, dez foram resgatados na quinta-feira (10). Um deles, Ednilson Paulo da Silva, de 53 anos, morreu no sábado (12), após complicações de saúde. Os demais seguem desaparecidos.",
-   "Segundo a Marinha, cerca de 70 militares atuam na operação, com o navio rebocador de alto-mar Tritão e um helicóptero UH-15. A Força Aérea emprega aeronaves de patrulha marítima P-95 Bandeirante e SC-105 Amazonas, além de outros aviões a partir da Base Aérea de Canoas. Um helicóptero H-60 Black Hawk permanece de prontidão para eventuais resgates. Na sexta-feira (11), equipes aéreas avistaram pequenos objetos que podem ser destroços da embarcação; por causa do tamanho reduzido, não foram recolhidos, e o material está sendo fotografado para a investigação.",
-   "O Alalunga V partiu do Porto de Itajaí, em Santa Catarina, em 12 de novembro, com 25 pessoas a bordo, em viagem de pesca de atum. O contato foi perdido às 6h54 de quarta-feira, quando a embarcação já retornava. Os sobreviventes ficaram mais de 30 horas à deriva e improvisaram uma estrutura com cilindros de gás vazios, pedaços de madeira e cordas para continuar flutuando. Foram localizados por volta das 16h30 de quinta-feira pela tripulação do pesqueiro Eduarda II. Cinco receberam alta na sexta-feira e retornaram a Santa Catarina; quatro seguem internados sob acompanhamento médico.",
-   "Ednilson Paulo da Silva estava na UTI do Hospital Tramandaí, com quadro de rabdomiólise grave, insuficiência renal aguda, infarto agudo do miocárdio e síndrome compartimental nos membros inferiores. Ele passou por cirurgia de emergência e sessões de hemodiálise, mas não resistiu. A rabdomiólise é a destruição de fibras musculares, que pode causar danos aos rins e ao coração, e pode estar associada ao esforço físico extremo e à exposição prolongada a condições adversas.",
-   "A Marinha informou que a documentação e as vistorias do Alalunga V estavam em dia antes do acidente, com inspeção de Certificado de Segurança da Navegação realizada em 20 de outubro de 2026, com resultado satisfatório. O barco tinha equipamentos de salvatagem para 25 pessoas. O sobrevivente Luiz Gustavo Crescêncio Antunes, de 26 anos, relatou, porém, dificuldades para acessar os equipamentos. Segundo ele, a rápida entrada de água impediu a retirada dos botes. A embarcação já havia se envolvido em um naufrágio em julho de 2009, no canal do Rio Itajaí-Açu, em Itajaí (SC), caso julgado pelo Tribunal Marítimo, que apontou erro de manobra, deficiência de equipagem, adernamento e forte nevoeiro como fatores determinantes.",
-   "A Marinha instaurou um Inquérito Administrativo sobre Acidentes e Fatos da Navegação para apurar causas, circunstâncias e eventuais responsabilidades. O proprietário da embarcação, Giovanni Perciavalle, manifestou solidariedade aos familiares dos desaparecidos e afirmou estar colaborando com as autoridades. Ele disse que a notícia do resgate de dez tripulantes trouxe alívio e renovou a esperança de que os demais sejam encontrados. As buscas seguem sem previsão de encerramento."
-  ],
-  "tags": [
-   "naufrágio",
-   "Alalunga V",
-   "Marinha",
-   "Rio Grande do Sul"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/7hXCqouom_ziYQLcXEl0TvogPPg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/navio_naufraga_no_rio_paraguai.jpg?itok=ZMjUX1TH",
-   "credito": "© 6 Distrito Naval/ Marinha do Brasil / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:43:25+00:00"
- },
- {
-  "id": "fe996a3eb6",
-  "slug": "trecho-da-avenida-joao-mendes-em-vila-velha-sera-interditado-para-obra-fe996a",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Trecho da Avenida João Mendes, em Vila Velha, será interditado para obras a partir desta segunda",
-  "linha_fina": "Intervenção de requalificação faz parte do Corredor Verde de Mobilidade Urbana, que liga o Terminal de Vila Velha à Praia de Itaparica.",
-  "corpo": [
-   "Um trecho da Avenida João Mendes, no bairro Santa Mônica, em Vila Velha, será interditado a partir desta segunda-feira (14) para a realização de obras. A interdição afeta motoristas que seguem no sentido Santa Inês ou em direção à Avenida Carlos Lindenberg, que deverão utilizar a Rua Dezoito e, em seguida, a Rua Olgamitho Rodrigues como alternativa. O fluxo de veículos com destino a Coqueiral de Itaparica seguirá normalmente durante a interdição.",
-   "Segundo a Prefeitura de Vila Velha, os trabalhos têm como objetivo requalificar cerca de um quilômetro da via. Estão previstos novo pavimento, ciclovia, calçadas cidadãs, sinalização e a implantação de duas rotatórias. No ponto onde as obras começam, o semáforo também será adequado para operar em três tempos, permitindo a conversão à esquerda no sentido Santa Inês.",
-   "A intervenção integra o Corredor Verde de Mobilidade Urbana, projeto com cerca de 11 quilômetros de extensão que conecta o Terminal de Vila Velha à Praia de Itaparica. De acordo com a prefeitura, o corredor prevê rotas alternativas e melhorias na circulação de veículos, ciclistas e pedestres, além de ampliar a ligação entre os bairros Glória, Soteco, Divino Espírito Santo, Cocal, Santa Mônica e Praia das Gaivotas."
-  ],
-  "tags": [
-   "Vila Velha",
-   "mobilidade urbana",
-   "obras",
-   "Avenida João Mendes"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Prefeitura de Vila Velha vai interditar avenida para obras nesta segunda (14)",
-    "url": "https://www.agazeta.com.br/es/cotidiano/prefeitura-de-vila-velha-vai-interditar-avenida-para-obras-nesta-segunda-14-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/JUNGLE%20FIGHT%2020%20ANOS%20ARENA%20TARTARUG%C3%83O-264.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Alessandro Reis/Prefeitura de Vila Velha / Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:43:28+00:00"
- },
- {
-  "id": "cf63897f40",
-  "slug": "concursos-e-selecoes-abrem-25-mil-vagas-no-pais-es-tem-destaques-em-mu-cf6389",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Concursos e seleções abrem 25 mil vagas no país; ES tem destaques em Muqui, Santa Teresa e TCE-ES",
-  "linha_fina": "Levantamento aponta ao menos 191 processos seletivos abertos, com salários de até R$ 25 mil e vagas para todos os níveis de escolaridade.",
-  "corpo": [
-   "Ao menos 191 concursos públicos e processos seletivos estão com inscrições abertas em diferentes regiões do país nesta semana, reunindo mais de 25 mil vagas em cargos efetivos e temporários. As oportunidades atendem profissionais de todos os níveis de escolaridade e incluem também formação de cadastro de reserva, com salários que chegam a R$ 25 mil.",
-   "Segundo o levantamento, os certames buscam preencher postos em governos estaduais e municipais, instituições de ensino, câmaras municipais, órgãos do Judiciário e polícias militares, entre outros órgãos públicos.",
-   "No Espírito Santo, o Tribunal de Contas do Estado (TCE-ES) recebe inscrições para processo seletivo simplificado de nível superior, com 16 vagas e remuneração de R$ 17.645,21, além de auxílio-alimentação de R$ 2.217,82, para jornada de 40 horas semanais. O prazo vai até 18 de dezembro.",
-   "A Prefeitura de Muqui retomou o concurso para 157 vagas de servidores efetivos, com inscrições até 21 de dezembro e ganhos entre R$ 1.631,00 e R$ 4.554,00. Já a Prefeitura de Santa Teresa abriu 356 vagas para cargos de todos os níveis de escolaridade, com salário de até R$ 7.280,00 mensais mais auxílio-alimentação de R$ 800,00; as inscrições seguem até 14 de janeiro de 2027.",
-   "Outras seleções capixabas incluem João Neiva, com vagas para auxiliar de educação infantil, auxiliar de serviços gerais, merendeira e porteiro, com salário de até R$ 1.959,65 e inscrições até 17 de dezembro; Fundão, com processo seletivo para níveis médio e superior, com remuneração de até R$ 3.030,50 e inscrições de 4 a 8 de janeiro de 2027; Santa Leopoldina, com vagas temporárias para professores de até R$ 4.791,00 mensais, com inscrições de 15 a 30 de dezembro; e Vitória, com editais para bibliotecário, assistente social, psicólogo e técnico educacional, com salário de até R$ 4,1 mil e inscrições até 18 de dezembro.",
-   "No cenário nacional, a Defensoria Pública do Distrito Federal oferece sete vagas de analista de apoio à assistência judiciária, com salário de R$ 11 mil e inscrições até 7 de janeiro de 2027. O Conselho Federal de Enfermagem (Cofen) abriu seis vagas de nível superior em Brasília, com remuneração de R$ 18.950,00 e prazo até 11 de janeiro de 2027. A Polícia Penal de Pernambuco oferece 700 vagas para policial penal, com salário mensal de R$ 5,6 mil e inscrições até 4 de janeiro de 2027."
-  ],
-  "tags": [
-   "concursos públicos",
-   "processo seletivo",
-   "vagas de emprego",
-   "Espírito Santo"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Muqui, Santa Teresa e Tribunal de Contas: 25 mil vagas em concursos e seleções",
-    "url": "https://www.agazeta.com.br/concursos/muqui-santa-teresa-e-tribunal-de-contas-25-mil-vagas-em-concursos-e-selecoes-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/hHN47HJ70OvnajBc6eZ5bWQHuL0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/brasilia.jpg?itok=5tNirUGe",
-   "credito": "© Arquivo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:43:33+00:00"
- },
- {
-  "id": "33185e8830",
-  "slug": "nutrien-confirma-fim-das-operacoes-de-varejo-no-brasil-33185e",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Nutrien confirma fim das operações de varejo no Brasil",
-  "linha_fina": "Multinacional canadense encerra redes Agroessence e Casa do Adubo; subsidiária Agrichem segue no País.",
-  "corpo": [
-   "A multinacional canadense Nutrien confirmou na quarta-feira (9) a decisão de encerrar suas operações de varejo no Brasil, após uma revisão estratégica. A informação foi divulgada pela própria companhia em comunicado e havia sido antecipada na véspera pelo Broadcast Agro, sistema de notícias em tempo real do Grupo Estado.",
-   "Segundo a empresa, a medida não atinge a Agrichem, especializada em nutrição de plantas e fertilizantes líquidos de alta concentração, adquirida pela Nutrien em 2018, que seguirá operando no País. A companhia também afirmou que as mudanças no varejo não afetam sua capacidade de fornecer potássio canadense ao mercado brasileiro.",
-   "De acordo com o comunicado, a prioridade agora é concluir o encerramento das operações, dar apoio aos colaboradores afetados e cumprir os compromissos com clientes e fornecedores. A Nutrien afirmou que o Brasil segue sendo um mercado agrícola importante e que continuará atendendo seus clientes por meio de outros negócios e canais de fornecimento já estabelecidos.",
-   "Segundo fontes ouvidas pelo Broadcast Agro, mensagens de equipes comerciais já circulavam entre clientes e parceiros informando o fechamento das lojas das redes Agroessence e Casa do Adubo a partir desta quarta-feira, com 9 de dezembro como última data de faturamento e manutenção das entregas dos pedidos feitos na semana.",
-   "O anúncio faz parte de uma sequência de desinvestimentos da multinacional no país. Em 1º de dezembro, a companhia confirmou a venda da Sementes Goiás à Vega Asset Management. Em setembro, já havia encerrado o varejo em São Paulo e Mato Grosso do Sul, incluindo unidades da marca própria e da rede Casa do Adubo, adquirida em outubro de 2022.",
-   "No balanço do terceiro trimestre, divulgado em novembro, a Nutrien registrou queda de 39% no lucro líquido global, para US$ 288 milhões, e atribuiu parte do impacto nas compras de insumos no Brasil à restrição de crédito e à deterioração financeira dos produtores rurais. Dados institucionais citados anteriormente pelo Broadcast Agro indicam que a estrutura da Nutrien Soluções Agrícolas no país chegou a reunir cerca de 3 mil colaboradores, 700 consultores de negócios e 130 unidades comerciais em 12 estados."
-  ],
-  "tags": [
-   "Nutrien",
-   "agronegócio",
-   "fertilizantes",
-   "Casa do Adubo"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Nutrien confirma encerramento de operações de varejo no Brasil",
-    "url": "https://www.agazeta.com.br/economia/nutrien-confirma-encerramento-de-operacoes-de-varejo-no-brasil-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://incaper.es.gov.br/media/imagens/ac0a8971-808d-4c6c-959f-01ba42ac0072.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=S34L2%2FBhiH3pW0kamHunBX9Qab%2BKop%2FHpV2wzrXjOFw%3D",
-   "credito": "INCAPER-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:43:37+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "1cd480a833",
-  "slug": "aposta-de-cariacica-acerta-cinco-dezenas-da-mega-sena-e-leva-quase-r-2-1cd480",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Aposta de Cariacica acerta cinco dezenas da Mega-Sena e leva quase R$ 27 mil",
-  "linha_fina": "Bilhete simples, de seis números e custo de R$ 6, foi registrado em loteria física no concurso 3098.",
-  "corpo": [
-   "Uma aposta registrada em Cariacica, na Grande Vitória, acertou cinco dezenas do concurso 3098 da Mega-Sena, realizado neste domingo (13). O bilhete garante ao apostador o valor de R$ 26.984,27.",
-   "As dezenas sorteadas foram 14, 16, 25, 33, 34 e 35. O jogo vencedor era uma aposta simples, com seis números, cujo custo foi de R$ 6, feita em uma loteria física.",
-   "Além do bilhete de Cariacica, outros 64 apostadores capixabas acertaram quatro dezenas e têm direito a pelo menos R$ 646,58 cada um.",
-   "O prêmio principal da Mega-Sena acumulou e está estimado em R$ 16 milhões para o próximo sorteio. As apostas podem ser feitas até as 20h de terça-feira (15) em qualquer lotérica do país ou pelo site ou aplicativo da Caixa."
-  ],
-  "tags": [
-   "Mega-Sena",
-   "Cariacica",
-   "loterias",
-   "concurso 3098"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Aposta do ES acerta a quina da Mega-Sena e leva R$ 26,9 mil",
-    "url": "https://www.agazeta.com.br/es/cotidiano/apostas-do-es-acerta-a-quina-da-mega-sena-e-leva-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/NI0hmU2ObG3i_RPjHekxclU6KSE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mega_sena-111220202168.jpg?itok=h3fJuH0H",
-   "credito": "© Marcello Casal Jr/Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:43:39+00:00"
- },
- {
-  "id": "b9a52623f2",
-  "slug": "guerra-contra-o-narcotrafico-no-mexico-deixa-centenas-de-milhares-de-m-b9a526",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Guerra contra o narcotráfico no México deixa centenas de milhares de mortos em 20 anos",
-  "linha_fina": "Estimativas apontam entre 460 mil e 500 mil homicídios desde 2006, além de 130 mil desaparecidos, em meio à militarização do país.",
-  "corpo": [
-   "Duas décadas após o início da guerra contra o narcotráfico no México, estimativas de pesquisadores da Universidade A&M do Texas indicam cerca de 460 mil homicídios desde 2006, enquanto outras projeções falam em mais de 500 mil mortes no período. Os dados se somam a um número de 130 mil desaparecidos no país.",
-   "O marco inicial mencionado na reportagem é a Operação Conjunta Michoacán, iniciada em 11 de dezembro de 2006, quando cerca de 6,5 mil soldados e policiais foram enviados ao estado de Michoacán, a pedido do governador local, dez dias após Felipe Calderón assumir a Presidência. Para o ex-diretor da agência de inteligência Cisen, Guillermo Valdés Castellanos, a operação representa um divisor de águas na política de segurança mexicana, embora ele avalie que a questão não é simples. Críticos acusam Calderón de ter militarizado o país sem dimensionar as consequências, enquanto o ex-presidente defende a medida como obrigação de qualquer governo.",
-   "Segundo o escritório nacional de estatísticas, o número de assassinatos subiu de cerca de 10 mil em 2006 para mais de 36 mil em 2018. A fragmentação dos grupos criminosos, desde a queda do antigo Cartel de Guadalajara, após a morte do agente da DEA Enrique Camarena em 1985, transformou o mercado ilegal em uma disputa entre diversas facções.",
-   "O drama dos desaparecidos é retratado pelo caso de Ana Amelí García, de 20 anos, que sumiu em julho do ano passado no Parque Nacional Ajusco, nos arredores da Cidade do México. A mãe, Vanessa Gámez, afirma que as buscas não tiveram êxito e acusa autoridades locais, estaduais e a Promotoria-Geral de inação. A presidente Claudia Sheinbaum, por sua vez, diz que sua estratégia baseada em inteligência tem produzido melhora nos índices, enquanto críticos avaliam que o governo age sob pressão dos Estados Unidos, que chegaram a cogitar ações unilaterais contra líderes de cartéis, o que Sheinbaum classificou como uma linha vermelha."
-  ],
-  "tags": [
-   "narcotráfico",
-   "México",
-   "violência",
-   "desaparecidos"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "O alto custo da guerra contra o narcotráfico no México, que deixou meio milhão de mortos e 130 mil desaparecidos em 20 anos",
-    "url": "https://www.agazeta.com.br/mundo/o-alto-custo-da-guerra-contra-o-narcotrafico-no-mexico-que-deixou-meio-milhao-de-mortos-e-130-mil-desaparecidos-em-20-anos-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/C2uxPGwV-Ley28WP4jG2UKWgezk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/937667-mexico_leandra%20felipe-18.jpg?itok=qFD1gHDG",
-   "credito": "© \u0001 / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:43:44+00:00"
- },
- {
-  "id": "82ced2641c",
-  "slug": "rayssa-leal-compete-lesionada-e-termina-em-quarto-lugar-no-sls-super-c-82ced2",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Rayssa Leal compete lesionada e termina em quarto lugar no SLS Super Crown",
-  "linha_fina": "Skatista brasileira disputou a final com a mão imobilizada, sofreu quatro quedas e ficou fora do pódio; japonesa Yumeka Oda venceu.",
-  "corpo": [
-   "A skatista brasileira Rayssa Leal ficou fora do pódio do SLS Super Crown, competição que encerra a temporada da Liga Internacional de Skate Street (SLS). Disputada neste domingo, no Ginásio do Ibirapuera, em São Paulo, a final teve a maranhense na quarta colocação, com 25,4 pontos. O título ficou com a japonesa Yumeka Oda, com 33,7 pontos.",
-   "Rayssa se machucou em um treino na sexta-feira e precisou imobilizar parte da mão. Mesmo lesionada, disputou as eliminatórias e garantiu vaga na decisão. Na final, caiu nas duas primeiras voltas e teve como melhor nota um 3,0, o que a deixou na última posição entre as seis finalistas antes das manobras individuais.",
-   "A reação começou com uma nota 8,5 na primeira tentativa de manobra. Na segunda, a skatista caiu sobre a mão lesionada, chorou e recebeu atendimento médico, mas voltou à pista para continuar a competição. Uma nova queda, na quarta tentativa, encerrou as chances de título. Na última apresentação, optou por uma execução mais segura e agradeceu à torcida que lotou as arquibancadas.",
-   "A japonesa Coco Yoshizawa, campeã olímpica nos Jogos de Paris-2024, ficou com a segunda colocação, com 33 pontos, e a australiana Chloe Covell terminou em terceiro, com 31,4. A vitória de Oda é a primeira conquista japonesa na categoria feminina do Super Crown desde Aori Nishimura, em 2017. Oda afirmou que, embora já tivesse estado no Brasil, ainda não havia vencido no país e comemorou a conquista.",
-   "Tetracampeã do Super Crown, Rayssa pediu para entregar o troféu à japonesa na cerimônia de premiação. O resultado interrompe uma sequência de quatro títulos consecutivos da brasileira na competição, conquistados entre 2022 e 2025. Na temporada, ela venceu duas etapas do circuito mundial de skate street, em Sydney, na Austrália, e no Rio de Janeiro."
-  ],
-  "tags": [
-   "Rayssa Leal",
-   "SLS Super Crown",
-   "skate street",
-   "Yumeka Oda"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Rayssa Leal compete lesionada e termina em quarto lugar no SLS Super Crown",
-    "url": "https://www.agazeta.com.br/esportes/rayssa-leal-compete-lesionada-e-termina-em-quarto-lugar-no-sls-super-crown-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/yecbX5OC7bFw_COIjf-rYoOELrk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/04/gqdykh6xwaamhnh.jpeg?itok=JuEDKEEl",
-   "credito": "© SLS/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:43:47+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "db03e0a639",
-  "slug": "piloto-sofre-acidente-em-treino-de-motociclismo-no-autodromo-de-goiani-db03e0",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Piloto sofre acidente em treino de motociclismo no Autódromo de Goiânia e é resgatado de helicóptero",
-  "linha_fina": "Competidor da FIM Intercontinental Games 2026 foi levado ao Hugol após queda durante a prova de sábado; estado de saúde não foi divulgado.",
-  "corpo": [
-   "Um piloto sofreu um acidente durante um treinamento da prova de motociclismo FIM Intercontinental Games 2026, realizado no Autódromo Internacional de Goiânia Ayrton Senna. Segundo o Corpo de Bombeiros, ele recebeu socorro com o apoio de um helicóptero e foi encaminhado ao Hospital Estadual de Urgências Governador Otávio Lage de Siqueira (Hugol).",
-   "De acordo com os militares, o competidor foi atendido logo após a queda. Como a gravidade da ocasião exigiu, ele precisou ser transportado por via aeromédica. O acidente ocorreu durante a prova realizada no sábado (12).",
-   "O nome do piloto não foi divulgado, e por isso não há informações atualizadas sobre seu estado de saúde. A reportagem tentou contato com a administração do Autódromo Internacional de Goiânia e com o Governo de Goiás, organizador do evento, mas não obteve retorno até a última atualização.",
-   "A FIM Intercontinental Games 2026 é um evento preparatório para a MotoGP, que retorna ao Autódromo de Goiânia em abril de 2027. A competição reúne 72 pilotos de 25 países, e as corridas oficiais estão previstas para este domingo (13)."
-  ],
-  "tags": [
-   "motociclismo",
-   "Autódromo de Goiânia",
-   "acidente",
-   "MotoGP"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Piloto sofre acidente durante competição internacional de motociclismo em Goiânia; veja resgate",
-    "url": "https://g1.globo.com/go/goias/noticia/2026/12/13/piloto-sofre-acidente-durante-competicao-internacional-de-motociclismo-em-goiania-veja-resgate.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-13T19:43:53+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "cb97d5146a",
-  "slug": "ondas-de-calor-afetam-idosos-de-forma-desigual-entre-regioes-paulistas-cb97d5",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Ondas de calor afetam idosos de forma desigual entre regiões paulistas, aponta estudo da Unesp",
-  "linha_fina": "Pesquisa de Botucatu cria índice que classifica os 17 departamentos regionais de saúde do estado conforme a vulnerabilidade de pessoas acima de 65 anos ao calor.",
-  "corpo": [
-   "Um estudo coordenado por pesquisadores da Faculdade de Medicina de Botucatu, da Unesp, mostrou que o impacto das ondas de calor sobre a saúde de pessoas idosas varia de forma significativa entre as regiões do estado de São Paulo. A análise cruzou dados de internações e mortes por causas cardiorrespiratórias no período de 2010 a 2024, excluindo os anos de 2020 a 2022, marcados pela pandemia de Covid-19. O trabalho foi publicado no Journal of Ageing and Longevity.",
-   "Como resultado, os autores criaram o Índice de Vulnerabilidade Climática para Idosos em São Paulo, que classifica os 17 Departamentos Regionais de Saúde (DRS) do estado em baixa, moderada ou alta vulnerabilidade. A coordenadora da pesquisa, a médica Adriana Polachini do Valle, explicou que a proposta é oferecer subsídios para que políticas públicas de prevenção e de qualificação do sistema de saúde possam ser direcionadas a cada região.",
-   "Segundo o levantamento, as ondas de calor ocorreram em todas as regiões paulistas ao mesmo tempo, com diferença apenas nas temperaturas máximas, que acompanham o clima local. Entre 2010 e 2024, foram registrados de cinco a 13 episódios por ano, e a maior temperatura máxima observada foi de 42,6°C, em 2012. Os pesquisadores verificaram que o risco relativo de morte por causas cardiorrespiratórias é maior do que o de internação, o que indica que o calor extremo pode provocar quadros clínicos mais graves em idosos.",
-   "Os pesquisadores destacaram que fatores demográficos, socioeconômicos e a estrutura do sistema de saúde influenciam o risco. Regiões classificadas como de alta vulnerabilidade apresentaram maior proporção de idosos e capacidade mais limitada de atendimento. Adriana Polachini do Valle citou como exemplo a regional de São José do Rio Preto, que tem clima muito quente, mas boa cobertura de saúde, e a de Bauru, com temperaturas mais amenas e pior cobertura, o que resulta em maior vulnerabilidade da população idosa na região.",
-   "De acordo com a pesquisadora, a intenção não é criar novos serviços exclusivos para as ondas de calor, já que a estrutura existente do SUS teria capacidade de atender a demanda. Ela defendeu que as informações cheguem a profissionais de saúde e à população, e que as unidades básicas, por meio dos agentes comunitários, possam mapear idosos que moram sozinhos ou são acamados e realizar visitas domiciliares antes e durante os períodos de calor intenso."
-  ],
-  "tags": [
-   "ondas de calor",
-   "idosos",
-   "saúde pública",
-   "São Paulo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Impacto das ondas de calor sobre a saúde dos idosos varia entre regiões paulistas",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/impacto-das-ondas-de-calor-sobre-a-saude-dos-idosos-varia-entre-regioes-paulistas.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/snv5UgGDpgO4hVEZN70iMD6o3eg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/17/_rbr5294.jpg?itok=m6c8Z64Y",
-   "credito": "© Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:44:06+00:00"
- },
- {
-  "id": "4b2f484894",
-  "slug": "milei-reduz-o-estado-argentino-e-divide-opinioes-sobre-o-rumo-da-econo-4b2f48",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Milei reduz o Estado argentino e divide opiniões sobre o rumo da economia",
-  "linha_fina": "Corte de gastos e abertura comercial equilibraram as contas, mas tiraram empregos e encolheram o consumo às vésperas da eleição de outubro.",
-  "corpo": [
-   "O presidente argentino Javier Milei promoveu um amplo esvaziamento do Estado desde que assumiu, há três anos, com o objetivo de conter o colapso financeiro do país. Um dos símbolos mais visíveis dessa política é a Casa da Moeda, a gráfica estatal que por anos imprimiu cédulas em volume elevado para acompanhar a inflação. Segundo funcionários e líderes sindicais, a unidade opera hoje em ritmo muito reduzido, com mais da metade dos trabalhadores dispensada, e passou a imprimir cédulas para a Nigéria para se manter em atividade.",
-   "Segundo o material, o governo fechou programas estatais, cortou despesas e conseguiu superávit fiscal pela primeira vez em mais de uma década. A inflação anual caiu de cerca de 160% para aproximadamente 30%. Os resultados atraíram elogios de organismos e investidores internacionais: agências de classificação de risco elevaram a nota de crédito do país, e a diretora-gerente do FMI, Kristalina Georgieva, afirmou que a Argentina está em uma posição mais sólida do que em 2019.",
-   "Os efeitos sociais, porém, são desiguais. Dezenas de milhares de empresas fecharam e centenas de milhares de empregos foram perdidos. A taxa de pobreza, que caiu no início do governo, voltou a subir. A abertura comercial trouxe produtos importados aos supermercados, mas também dificultou a vida de fabricantes locais, que demitiram trabalhadores. O consumo de carne bovina caiu cerca de 15%, e reajustes nas mensalidades de planos de saúde privados pesaram no orçamento das famílias, enquanto os salários nem sempre acompanharam os aumentos.",
-   "Do lado da produção, setores como petróleo, mineração e agronegócio apresentaram crescimento, com exportações recordes de energia e safras abundantes. O governo reduziu impostos sobre exportações e flexibilizou regras para remessas de lucros ao exterior. Por outro lado, o corte de mais de 80 mil postos no setor público e a interrupção de obras públicas deixaram rodovias e redes de esgoto inacabadas, além de provocarem falhas em serviços como o de meteorologia.",
-   "Diante desse quadro, cresce a dúvida sobre se o período representa a fase de ajuste necessária para um novo modelo econômico ou um erro custoso. A questão ganha peso antes da eleição presidencial de outubro. Milei pede paciência aos eleitores e afirma que dias melhores virão caso seja reeleito. Muitos reconhecem que ele afastou o país de uma crise financeira aguda, mas avaliam que a Argentina ainda está longe de ser um país próspero."
-  ],
-  "tags": [
-   "Javier Milei",
-   "Argentina",
-   "economia",
-   "eleição"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Javier Milei está transformando a economia da Argentina?",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/javier-milei-esta-transformando-a-economia-da-argentina.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/GanNj6dLowyxOv_yFF2eDlprqdE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/18/_rbr8307.jpg?itok=fN6UdGbo",
-   "credito": "© Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T19:44:12+00:00"
- },
- {
-  "id": "e26d8f7ab2",
-  "slug": "meta-exige-alvara-judicial-de-influenciadores-que-exibem-criancas-em-p-e26d8f",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Meta exige alvará judicial de influenciadores que exibem crianças em perfis monetizados",
-  "linha_fina": "Notificações dão 20 dias para apresentação de autorização da Justiça; contas podem ser bloqueadas no Brasil caso o documento não seja entregue.",
-  "corpo": [
-   "A Meta começou a notificar influenciadores que publicam imagens de crianças e adolescentes nas redes sociais e exige que apresentem, em até 20 dias, um alvará judicial que autorize a exibição dos menores. Quem não entregar o documento poderá ter a conta bloqueada no Brasil. A cobrança segue o decreto nº 12.880, publicado em março deste ano para regulamentar o ECA Digital, que determina que as plataformas exijam a autorização quando houver conteúdo monetizado ou impulsionado que explore de forma habitual a imagem ou a rotina de crianças e adolescentes.",
-   "Segundo a reportagem, a empresa firmou acordo com o Ministério Público do Trabalho e com o Ministério Público de São Paulo para fazer essa verificação. Os critérios incluem a presença de menores como protagonistas, um mínimo de 29 mil seguidores e atividade recente do perfil. Em junho, o Conselho Nacional de Justiça aprovou a regulamentação do trabalho artístico infantil em redes sociais. A promotora Gabriela Lusquiños, da Infância e Juventude do Rio de Janeiro, afirma que a regra vale para o perfil da própria criança, dos pais ou responsáveis e também de terceiros.",
-   "A exigência tem gerado dúvidas entre criadores de conteúdo. A atriz Titi Müller afirmou, em vídeo, temer não conseguir o alvará no prazo, por causa do volume de pedidos e da proximidade do recesso do Judiciário. A criadora Tamires Mendel, grávida, também recebeu notificação, mas a promotora ouvida pela reportagem entende que a gestação não exige alvará, já que o ECA não considera criança o bebê que ainda não nasceu. A recomendação é responder à Meta dentro do prazo, pelo canal indicado, explicando o tipo de conteúdo.",
-   "Para obter a autorização, o pedido deve ser feito por advogado ou pela Defensoria Pública na Vara da Infância e Juventude da cidade onde a criança mora, com documentos sobre a rotina e os contratos de publicidade, e o Ministério Público emite parecer antes da decisão do juiz. Não há prazo legal nem média oficial, mas a advogada Lidiane Leles relata casos concluídos entre três e nove meses. O alvará vale por até 12 meses para crianças com menos de 12 anos e até 18 meses para adolescentes. Especialistas não têm consenso sobre situações como conteúdos com crianças de costas ou em contas que também têm publicidade sem imagem infantil."
-  ],
-  "tags": [
-   "Meta",
-   "ECA Digital",
-   "influenciadores",
-   "alvará judicial"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Meta cobra alvará judicial de pais para exibir crianças e adolescentes em perfis; entenda",
-    "url": "https://www.agazeta.com.br/brasil/meta-cobra-alvara-judicial-de-pais-para-exibir-criancas-e-adolescentes-em-perfis-entenda-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/mRSnC5qkhp5bX5kBfm8iPYyDfdg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/monumentos_brasilia_cupula_plenario_da_camara_dos_deputados3103201339.jpg?itok=nwL3EVVG",
-   "credito": "© Marcello Casal JrAgência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T18:50:00+00:00"
- },
- {
-  "id": "09026811be",
-  "slug": "bolsa-familia-inss-e-bpc-exigirao-biometria-a-partir-de-2027-090268",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Bolsa Família, INSS e BPC exigirão biometria a partir de 2027",
-  "linha_fina": "Beneficiários precisam ter impressões digitais e foto cadastradas até 31 de dezembro; saiba como verificar e regularizar o registro.",
-  "corpo": [
-   "Beneficiários do Bolsa Família, do Benefício de Prestação Continuada (BPC) e de outros auxílios do Instituto Nacional do Seguro Social (INSS) deverão ter cadastro biométrico para receber os pagamentos a partir de 2027. O prazo para verificar ou regularizar o registro termina em 31 de dezembro.",
-   "Segundo o governo federal, o cadastro reúne impressões digitais e foto do rosto em uma base nacional, com a finalidade de confirmar a identidade dos beneficiários, assegurar que os recursos cheguem à pessoa certa e prevenir fraudes. Antes de buscar atendimento, o beneficiário deve checar se já possui biometria registrada em um documento oficial, como a Carteira de Identidade Nacional (CIN), o título de eleitor, a Carteira Nacional de Habilitação (CNH) ou o passaporte.",
-   "Quem ainda não tem os dados biométricos deve agendar a emissão da CIN, cuja primeira via em papel é gratuita. Em geral, é preciso levar CPF e certidão de nascimento ou de casamento. O atendimento é feito nos institutos de identificação dos estados e do Distrito Federal, com agendamento pelos canais oficiais de cada unidade da federação, cujos links estão reunidos no portal gov.br. Não é necessário procurar uma agência do INSS, pois o órgão não realiza coleta biométrica.",
-   "De acordo com o governo federal, os benefícios ativos não serão bloqueados automaticamente após 31 de dezembro. As pessoas que precisarem regularizar a situação serão notificadas pelos canais oficiais ao longo de 2027. Algumas categorias foram temporariamente dispensadas do cadastro para concessão, manutenção e renovação de benefícios, entre elas pessoas com mais de 80 anos, migrantes, refugiados e apátridas, residentes no exterior, pessoas sem condição de deslocamento por motivo de saúde ou deficiência e moradores de localidades de difícil acesso previstas em lista oficial."
-  ],
-  "tags": [
-   "Bolsa Família",
-   "biometria",
-   "INSS",
-   "BPC"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Bolsa Família, INSS e BPC vão exigir biometria em 2027; veja como cadastrar",
-    "url": "https://www.folhavitoria.com.br/economia/bolsa-familia-inss-e-bpc-vao-exigir-biometria-em-2027-veja-como-cadastrar/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/nw3sK1D66WmN53t6gF9Q-mHYXDI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/09/09052025-pzzb8615.jpg?itok=22VMy7T-",
-   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T18:50:03+00:00"
- },
- {
-  "id": "6c172b4a1a",
-  "slug": "giovanni-vianna-fica-em-3o-no-sls-super-crown-2026-e-pega-podio-6c172b",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Giovanni Vianna fica em 3º no SLS Super Crown 2026 e pega pódio",
-  "linha_fina": "Skatista brasileiro conquistou o terceiro lugar na final masculina, disputada no Ginásio do Ibirapuera, em São Paulo.",
-  "corpo": [
-   "O skatista brasileiro Giovanni Vianna terminou em terceiro lugar na final masculina do SLS Super Crown 2026, disputada no Ginásio do Ibirapuera, em São Paulo. A conquista garantiu ao Brasil uma posição no pódio da etapa.",
-   "Na classificação final, o japonês Sora Shirai ficou com o título, com 37,3 pontos. O sul-coreano Juni Kang foi o vice, somando 35,7, e Giovanni Vianna fechou o pódio com 34,8. Completaram a disputa o peruano Angelo Caro, com 26,5, o japonês Ginwoo Onodera, com 18,6, e o norte-americano Nyjah Huston, com 18,3.",
-   "Durante as rodadas de manobras, Giovanni recebeu três notas no chamado \"9 Club\", reservado às avaliações mais altas da competição. Na última tentativa, o brasileiro tentou subir à segunda colocação, mas caiu e não conseguiu alterar a posição. Ao final, ele comemorou o resultado e falou em descansar: \"ir pra praia dar uma curtida\".",
-   "No feminino, Rayssa Leal competiu lesionada, sofreu quedas ao longo da disputa e terminou em quarto lugar."
-  ],
-  "tags": [
-   "Giovanni Vianna",
-   "SLS Super Crown",
-   "skate",
-   "Ibirapuera"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Giovanni Vianna pega pódio e é 3º colocado na final do SLS Super Crown 2026",
-    "url": "https://ge.globo.com/skate/ao-vivo/assista-ao-vivo-giovanni-vianna-na-final-do-sls-super-crown-2026.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/eIzm6iv3NTn-HduZ8XZM6P4YG20=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/15/rayssa_leal_vence_primeira_etapa_do_circuito_mundial_de_skate.jpg?itok=ucGY6Am8",
-   "credito": "© SLS/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T18:50:07+00:00"
- },
- {
-  "id": "42f45e13bb",
-  "slug": "dois-karts-furtados-na-orla-da-atalaia-sao-recuperados-em-aracaju-42f45e",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Dois karts furtados na Orla da Atalaia são recuperados em Aracaju",
-  "linha_fina": "Um veículo foi interceptado pela PM e outro foi encontrado abandonado pela SMTT no bairro Santos Dumont, na Zona Norte da capital.",
-  "corpo": [
-   "Dois karts furtados durante a madrugada deste domingo (13) na Orla da Atalaia, na Zona Sul de Aracaju, foram recuperados pelas forças de segurança ao longo do dia. O primeiro veículo foi interceptado pela Polícia Militar, e o segundo foi localizado pela Superintendência Municipal de Transportes e Trânsito (SMTT) abandonado na Avenida Santos Dumont, no bairro Santos Dumont, na Zona Norte da capital.",
-   "Segundo a PM, a guarnição foi acionada por volta das 4h40, após denúncias de que um kart circulava irregularmente pela Avenida Santos Dumont. Ao chegar ao local, os policiais encontraram o veículo nas proximidades do parque Mundo da Criança. De acordo com as informações levantadas na ocorrência, o kart havia sido pego por um homem que o empurrava em um posto de combustíveis na Praia Formosa, no bairro Treze de Julho. Em seguida, o veículo foi abastecido e circulou com três pessoas, entre elas um adolescente, pelas proximidades do Farol da Coroa do Meio, antes de seguir pela orla. O kart e os três envolvidos foram encaminhados à Delegacia Plantonista.",
-   "Já por volta das 9h, agentes do Grupo de Apoio ao Trânsito (GART), da SMTT, foram acionados para verificar um veículo abandonado na via, no bairro Santos Dumont. No local, a equipe constatou tratar-se do segundo kart furtado na Orla da Atalaia. O veículo foi removido pela SMTT, encaminhado à delegacia e, em seguida, restituído ao proprietário pela autoridade policial.",
-   "Ainda segundo a polícia, não há detalhes sobre as circunstâncias dos furtos nem sobre quem conduzia o kart abandonado. A Polícia Civil vai investigar o caso, e quem tiver informações pode ligar para o 181. Até a publicação desta matéria, não foi localizada a empresa proprietária dos veículos. Em nota, a Associação Sergipana de Karts (ASK) manifestou repúdio à retirada não autorizada dos dois veículos, prestou solidariedade à empresa proprietária e à sua equipe e reafirmou o compromisso com a segurança, a responsabilidade e a prática consciente do esporte."
-  ],
-  "tags": [
-   "Aracaju",
-   "furto",
-   "karts",
-   "Orla da Atalaia"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Karts furtados na Orla da Atalaia são recuperados em Aracaju",
-    "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/karts-orla-da-atalaia-aracaju.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/yiQg8yR9laNoaB87-LoDPqK15u4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2023-02-06_at_18.59.05.jpeg?itok=3KgSfs1x",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T18:50:12+00:00"
- },
- {
-  "id": "e44986d8a5",
-  "slug": "filme-brasileiro-feito-pipa-leva-cinco-premios-no-festival-de-havana-e44986",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Filme brasileiro 'Feito Pipa' leva cinco prêmios no Festival de Havana",
-  "linha_fina": "Longa dirigido por Allan Deberton foi o brasileiro mais premiado da 47ª edição, com o troféu de melhor filme e o de melhor atriz para Teca Pereira.",
-  "corpo": [
-   "O longa brasileiro \"Feito Pipa\" foi o filme nacional mais premiado do 47º Festival de Havana, realizado em Cuba, ao conquistar cinco troféus. A produção, dirigida por Allan Deberton, recebeu o Coral de melhor filme e o de melhor atriz para Teca Pereira, além de três prêmios paralelos: o Prêmio José Luis Estrada Betancourt, do jornal Juventud Rebelde, o Don Quixote, da Federação Internacional de Cineclubes, e o Corazón Feliz, dedicado a obras sobre infância e artes.",
-   "No elenco estão também Yuri Gomes, que interpreta o protagonista, e Lázaro Ramos. A trama se passa no sertão cearense e acompanha Gugu, um menino que sonha em ser jogador de futebol e vive com a avó, Dilma. Quando surgem os primeiros sinais de Alzheimer na avó, o garoto tenta impedir que ela se mude para a casa do pai, com quem mantém uma relação difícil.",
-   "O filme também é o representante do Brasil na disputa por uma vaga na categoria de melhor filme internacional do Oscar de 2027, cuja shortlist será divulgada na terça-feira (15). Em cartaz há seis semanas, a produção ultrapassou 200 mil espectadores e disputará a mostra Awards Buzz do Festival de Palm Springs, em janeiro de 2027.",
-   "Antes de Havana, o longa ganhou o Urso de Cristal e o Grande Prêmio do Júri Internacional na mostra Generation Kplus, no Festival de Berlim, onde estreou. Em Gramado, recebeu quatro Kikitos, entre eles os de direção e atuação feminina. Também foi o preferido do público na categoria de ficção brasileira da Mostra de São Paulo."
-  ],
-  "tags": [
-   "Feito Pipa",
-   "Festival de Havana",
-   "cinema brasileiro",
-   "Oscar 2027"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "'Feito Pipa' conquista cinco prêmios no Festival de Havana, entre eles o de melhor filme",
-    "url": "https://g1.globo.com/pop-arte/noticia/2026/12/13/feito-pipa-conquista-cinco-premios-no-festival-de-havana.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/MjsMvAcIVVSKqo2P9YXXbRHsk2o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/22/feito-pipa.jpg?itok=Zj2Tdq7Q",
-   "credito": "© Paris Filmes/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-13T18:50:21+00:00"
  }
 ]
