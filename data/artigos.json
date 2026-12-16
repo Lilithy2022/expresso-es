@@ -1,5 +1,441 @@
 [
  {
+  "id": "0c11bed9d5",
+  "slug": "incendio-atinge-dez-barcos-em-marina-de-caraguatatuba-e-deixa-um-ferid-0c11be",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Incêndio atinge dez barcos em marina de Caraguatatuba e deixa um ferido grave",
+  "linha_fina": "Fogo começou por volta das 19h de terça-feira (15) na Marina Terra Mar, no litoral norte paulista; vítima foi levada ao Hospital Regional.",
+  "corpo": [
+   "Um incêndio em uma marina do município de Caraguatatuba, no litoral norte de São Paulo, deixou uma pessoa ferida em estado grave na noite de terça-feira (15). Segundo o Corpo de Bombeiros, as chamas atingiram dez embarcações.",
+   "O fogo começou por volta das 19h, na Marina Terra Mar, estrutura que funciona como uma garagem para barcos guardados em terra. O local fica a cerca de 800 metros da Praia de Tabatinga.",
+   "Ainda de acordo com os bombeiros, a vítima foi atendida pelo Serviço de Atendimento Móvel de Urgência (Samu), que a encaminhou em estado grave ao pronto-socorro do Hospital Regional de Caraguatatuba.",
+   "A reportagem não teve acesso, até o momento, a informações sobre a causa do incêndio nem sobre a extensão exata dos danos às embarcações."
+  ],
+  "tags": [
+   "Caraguatatuba",
+   "incêndio",
+   "marina",
+   "Corpo de Bombeiros"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Incêndio em marina atinge dez barcos e deixa ferido em Caraguatatuba",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Jq0z1g1LV9Bs7pnV9EJUVq6kK6M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/16/whatsapp-image-2026-12-16-at-01.28.22_copy.jpg?itok=4VyuDCNp",
+   "credito": "© Divulgação/Corpo de Bombeiros / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T11:42:56+00:00"
+ },
+ {
+  "id": "7b69bd0520",
+  "slug": "incendio-no-centro-de-sao-paulo-dura-cerca-de-44-horas-e-atinge-predio-7b69bd",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Incêndio no centro de São Paulo dura cerca de 44 horas e atinge prédios na região da 25 de Março",
+  "linha_fina": "Fogo começou em uma loja na Rua Comendador Afonso Kherlakian, se espalhou para imóveis vizinhos e foi considerado extinto na noite de terça-feira (15).",
+  "corpo": [
+   "Um incêndio que atingiu um conjunto de prédios no centro de São Paulo, na região da Rua 25 de Março, durou cerca de 44 horas e só foi considerado extinto pelo Corpo de Bombeiros por volta das 20h desta terça-feira (15). Segundo a corporação, a equipe segue de prontidão para a possibilidade de o fogo voltar a atingir os edifícios afetados.",
+   "O foco começou pouco antes da meia-noite de domingo (13), em uma loja localizada na Rua Comendador Afonso Kherlakian. A partir dali, as chamas se espalharam para imóveis vizinhos.",
+   "O caso que mais exigiu dos bombeiros foi o de um prédio comercial de cerca de dez andares, na Rua Abdo Schahin. Por causa do risco de colapso da estrutura, o combate às chamas precisou ser feito pelo lado de fora da edificação.",
+   "A Defesa Civil Municipal interditou nove imóveis nas duas ruas, já que pelo menos alguns deles sofreram desabamentos de estruturas. Na madrugada de segunda-feira (14), a fachada de uma loja de dois andares, na esquina dessas vias, desabou na direção da rua.",
+   "Ainda de acordo com o Corpo de Bombeiros, a expectativa é que a prefeitura comece nesta quarta-feira (16) a retirada dos entulhos das vias. A Polícia Civil, por sua vez, deve iniciar os trabalhos de perícia para tentar identificar a causa do incêndio."
+  ],
+  "tags": [
+   "incêndio",
+   "centro de São Paulo",
+   "25 de Março",
+   "Corpo de Bombeiros"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Incêndio em prédios no centro de São Paulo durou cerca de 44 horas",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-predios-no-centro-de-sao-paulo-durou-cerca-de-44-horas"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/EHq3yIyASbWDCMzuP-NRvPQb17w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/_int2525.jpg.jpg?itok=MtQplhnI",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T11:42:59+00:00"
+ },
+ {
+  "id": "7a0db68c92",
+  "slug": "marco-da-ia-pode-obrigar-empresas-a-informar-quando-o-atendimento-e-fe-7a0db6",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Marco da IA pode obrigar empresas a informar quando o atendimento é feito por robôs",
+  "linha_fina": "Proposta em análise na Câmara também prevê direito à explicação e à revisão humana de decisões automatizadas.",
+  "corpo": [
+   "Consumidores que conversam com canais de atendimento poderão passar a saber, com clareza, quando estão falando com um sistema de inteligência artificial. É o que prevê o Marco Regulatório da Inteligência Artificial, aprovado pelo Senado Federal em dezembro de 2024 e atualmente em análise na Câmara dos Deputados.",
+   "Pelo texto, a informação deverá ser oferecida de forma gratuita, em linguagem acessível e compreensível, podendo usar ícones ou símbolos padronizados. A medida alcançaria assistentes virtuais usados por bancos, operadoras de telefonia, companhias aéreas, lojas e órgãos públicos. A proposta não pretende proibir robôs nem dificultar a automação, mas garantir que o usuário saiba quem conduz a conversa.",
+   "O projeto também cria direitos para pessoas afetadas por decisões tomadas com apoio de inteligência artificial, especialmente em situações classificadas como de alto risco. Nesses casos, o cidadão poderá pedir explicações sobre como o sistema chegou a determinado resultado, contestá-lo e solicitar revisão humana, observadas as condições previstas no texto.",
+   "Entre as aplicações que podem ser enquadradas como de alto risco estão sistemas de recrutamento e seleção, educação, saúde, serviços públicos, atendimento de emergências e segurança pública. A classificação não implica proibição, mas exigências adicionais de documentação, avaliação de riscos e acompanhamento.",
+   "A Lei Geral de Proteção de Dados já prevê a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais. A proposta amplia essa proteção para o uso de inteligência artificial de forma mais específica."
+  ],
+  "tags": [
+   "inteligência artificial",
+   "marco da IA",
+   "consumidor",
+   "proteção de dados"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Marco da IA pode obrigar empresas a identificar atendimentos feitos por robôs",
+    "url": "https://www.folhavitoria.com.br/tecnologia/marco-da-ia-pode-obrigar-empresas-a-identificar-atendimentos-feitos-por-robos/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20260819124124096-768x473.jpg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:02+00:00"
+ },
+ {
+  "id": "5d5009d244",
+  "slug": "educacao-crista-classica-ganha-forca-entre-escolas-brasileiras-5d5009",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Educação cristã clássica ganha força entre escolas brasileiras",
+  "linha_fina": "Movimento que retoma as artes liberais com orientação cristã reúne escolas pioneiras, cria entidade nacional e chega a trabalhos acadêmicos.",
+  "corpo": [
+   "A chamada educação cristã clássica reúne propostas pedagógicas que buscam retomar a tradição das artes liberais dentro de uma formação de orientação cristã, sobretudo protestante e evangélica. No Brasil, o movimento vem ganhando espaço entre escolas particulares e grupos de ensino domiciliar.",
+   "Segundo Lucas Evangelista, da Escola Cristã Mercês Alencar, no Piauí, escolas brasileiras ligadas ao movimento criaram em julho de 2025 uma organização nacional, que ele denomina Associação de Escolas Clássicas do Brasil. Em texto publicado em abril de 2026 na revista The Classical Difference, da Association of Classical Christian Schools, entidade norte-americana, ele cita como integrantes, além da própria escola, o Instituto Trinitas e o Colégio William Carey, em São Paulo, e o Colégio Virtus, em Brasília. Um encontro da ACCS em Brasília, previsto para junho de 2026, é apresentado como a inauguração oficial da associação nacional. As fontes consultadas não esclarecem como as duas datas se relacionam.",
+   "A proposta se apoia nas sete artes liberais, divididas em trivium (gramática, lógica e retórica) e quadrivium (aritmética, geometria, astronomia e música). A releitura contemporânea de origem anglo-saxã foi formulada pela escritora britânica Dorothy L. Sayers, em palestra de 1947, e difundida nos Estados Unidos pelo pastor Douglas Wilson, em livro de 1991.",
+   "Segundo publicação de opinião no Blog do Ari Cunha, do Correio Braziliense, escolas e grupos domiciliares adaptam o trivium à realidade brasileira, com aulas de latim, debate e leitura de obras originais. O sentido do termo \"clássico\" varia entre os teóricos da área, ora ligado a um cânone de autores antigos, ora a uma abordagem pedagógica.",
+   "O tema também chegou à universidade, em trabalhos de conclusão de curso da Universidade Federal da Paraíba e da Universidade de Brasília, e em artigo apresentado em evento da Universidade Federal do Rio Grande do Norte. Esses estudos indicam interesse acadêmico, mas não há levantamentos independentes sobre o número de instituições, de alunos ou sobre os resultados obtidos."
+  ],
+  "tags": [
+   "educação cristã clássica",
+   "artes liberais",
+   "trivium",
+   "escolas evangélicas"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "O que é a educação cristã clássica? Por que tem atraído brasileiros?",
+    "url": "https://www.folhavitoria.com.br/educacao/o-que-e-a-educacao-crista-classica-por-que-tem-atraido-brasileiros/"
+   }
+  ],
+  "imagem": {
+   "url": "https://sedu.es.gov.br/media/Imagens/WhatsApp%20Image%202025-11-04%20at%2020.04.24.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=eKTsKAanKY6L8ED2UwP5OUy8qqdP17TJd5mObYm82EQ%3D",
+   "credito": "Sedu-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:06+00:00"
+ },
+ {
+  "id": "b2fc625e4c",
+  "slug": "russia-vincula-libertacao-de-brasileiros-presos-a-caso-de-espiao-b2fc62",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Russia vincula libertação de brasileiros presos a caso de espião",
+  "linha_fina": "Autoridades russas teriam ligado a soltura de quatro brasileiros condenados por drogas à entrega de Sergey Cherkasov ao país.",
+  "corpo": [
+   "Além da jogadora de futebol de areia Letícia Villar, cujo apelo ao presidente Luiz Inácio Lula da Silva ganhou repercussão no fim de novembro, ao menos outros três brasileiros estão presos na Rússia, condenados por crimes ligados a drogas com penas que chegam a 12 anos de prisão. Os casos estão no centro de uma disputa diplomática entre Brasília e Moscou relacionada à entrega de Sergey Cherkasov, cidadão russo condenado no Brasil por falsidade ideológica e apontado por autoridades como agente da inteligência russa, acusação que ele nega.",
+   "Segundo apuração da BBC News Brasil, autoridades russas vinham vinculando a liberação desses brasileiros à entrega de Cherkasov há pelo menos cinco meses, em pelo menos duas reuniões privadas entre diplomatas russos e oficiais brasileiros em Brasília. Uma fonte do governo brasileiro, ouvida sob reserva, suspeita que a repercussão recente do caso de Letícia Villar seja uma forma de pressão de Moscou para acelerar a entrega do russo. No processo de extradição de Cherkasov no Supremo Tribunal Federal, a defesa do russo citou os quatro brasileiros e afirmou que a demora na entrega do cidadão russo implica demora na transferência dos brasileiros.",
+   "Isabella Dias Costa de Alcântara recebeu a pena mais severa entre os quatro: em 19 de junho de 2026, o Tribunal Regional de Moscou a condenou a 12 anos de prisão por contrabando de drogas e tentativa de tráfico via internet. Ela foi presa em 25 de setembro de 2025 no Aeroporto de Domodedovo, ao desembarcar de voo vindo de São Paulo com escala em Dubai, com 248,54 gramas de cocaína. Segundo a sentença, ela recebeu mensagem pelo aplicativo Signal oferecendo recompensa para transportar a droga. A reportagem não conseguiu contato com sua defesa.",
+   "Carlos Daniel Barbosa Moura e Guilherme Bomediano Caratenuto, estudantes da Universidade Médica Estatal de Kursk, foram presos em agosto de 2022 sob acusação de tentar distribuir drogas sintéticas pela internet. Em 9 de setembro de 2024, o Tribunal Distrital Leninski de Kursk os condenou, com penas entre três e nove anos, junto com outros réus. Segundo a mãe de Carlos Daniel, Wélika Moura, o governo brasileiro já autorizou a transferência do filho, mas o retorno depende de resposta de Moscou. O Ministério da Justiça disse não comentar casos individuais em andamento, e o governo russo não respondeu.",
+   "O Ministério das Relações Exteriores informou que a Embaixada do Brasil em Moscou tem conhecimento de sete brasileiros detidos na Rússia, entre eles os quatro citados, e presta assistência consular a todos. A Embaixada da Rússia no Brasil não respondeu até a publicação."
+  ],
+  "tags": [
+   "Rússia",
+   "Brasileiros presos",
+   "Sergey Cherkasov",
+   "Diplomacia"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
+    "url": "https://www.agazeta.com.br/mundo/o-que-a-russia-alega-contra-os-brasileiros-presos-envolvidos-em-disputa-diplomatica-por-suposto-espiao-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/NYzsDF0KW_dEeuJL0OTfUOuvj6Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/jair_bolsonaro_robson_nascimento_de_oliveira_ffraz_abr_050520211125.jpg?itok=jA83xr26",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:11+00:00"
+ },
+ {
+  "id": "709f239df7",
+  "slug": "cinco-djs-comandam-festa-eletronica-na-praia-de-camburi-neste-sabado-709f23",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Cinco DJs comandam festa eletrônica na Praia de Camburi neste sábado",
+  "linha_fina": "Evento no Oásis Beach Club terá ingressos solidários com doação de alimentos não perecíveis ao Banco de Alimentos de Vitória.",
+  "corpo": [
+   "A Praia de Camburi, em Vitória, recebe neste sábado (19) uma festa de música eletrônica. A AURA Ascension realiza no Oásis Beach Club a última edição de 2026 do evento, com início previsto para as 16h e apresentações de Antdot, Camila Jun, Unfazed, Ayro e Lorelai.",
+   "O line-up reúne vertentes como afro house, melodic house, house e techno. A proposta é acompanhar a passagem do pôr do sol para a noite em uma estrutura montada à beira-mar, com pista na areia, lounges e áreas exclusivas.",
+   "Os ingressos custam a partir de R$ 80 e são vendidos pela plataforma Sympla. Há setores com diferentes formas de acompanhar as apresentações: a pista da Arena Oásis, próxima aos DJs, com os pés na areia; o backstage, que dá acesso à área próxima ao palco, entrada preferencial, bar e banheiros exclusivos; e os lounges, voltados a grupos que buscam mais privacidade e comodidade, com consumo, atendimento de garçons e bar próprio. Informações sobre reservas de lounges podem ser solicitadas pelo WhatsApp oficial da AURA, no número (27) 99286-7482.",
+   "A festa também terá ingresso solidário: a arrecadação de alimentos não perecíveis será destinada integralmente ao Banco de Alimentos da Prefeitura de Vitória.",
+   "Serviço: a festa acontece no sábado, 19 de dezembro, a partir das 16h, no Oásis Beach Club, na Avenida Dante Michelini, 3810, no Jardim Camburi, em Vitória."
+  ],
+  "tags": [
+   "Praia de Camburi",
+   "música eletrônica",
+   "AURA Ascension",
+   "Vitória"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Cinco DJs comandam festa eletrônica na Praia de Camburi neste sábado",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/cinco-djs-comandam-festa-eletronica-na-praia-de-camburi-neste-sabado/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/14/150945/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:14+00:00"
+ },
+ {
+  "id": "bb2b402fdf",
+  "slug": "autorizacoes-de-viagem-para-menores-batem-recorde-no-espirito-santo-em-bb2b40",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Autorizações de viagem para menores batem recorde no Espírito Santo em 2026",
+  "linha_fina": "Foram 689 documentos emitidos de janeiro a novembro, alta de 26% em relação ao mesmo período de 2025, segundo o Colégio Notarial do Brasil.",
+  "corpo": [
+   "O Espírito Santo registrou recorde na emissão de Autorizações Eletrônicas de Viagem (AEVs) para crianças e adolescentes em 2026. Entre janeiro e novembro, foram emitidos 689 documentos, um crescimento de 26% em relação aos 546 registrados no mesmo período do ano passado, segundo levantamento do Colégio Notarial do Brasil – Conselho Federal (CNB/CF).",
+   "O volume já superou em 8% o total emitido ao longo de 2025, quando foram expedidas 636 autorizações. Entre dezembro de 2025 e janeiro de 2026, foram 193 documentos no estado, média de 3,1 por dia e alta de 32% na comparação com o mesmo intervalo do ano anterior. O recorde mensal ocorreu em julho deste ano, durante as férias escolares, com 128 autorizações, período em que a procura costuma crescer, já que muitos menores viajam sem os pais ou com parentes e amigos.",
+   "Desde que o serviço foi disponibilizado, em junho de 2021, foram emitidas 2.136 autorizações eletrônicas no estado. A evolução anual é de 12 documentos em 2021, 43 em 2022, 281 em 2023, 475 em 2024, 636 em 2025 e 689 até novembro de 2026. No ranking nacional de 2026, o Espírito Santo ocupa a 13ª posição; São Paulo lidera, com 7.825 documentos, seguido por Minas Gerais, com 2.674, e Paraná, com 1.882.",
+   "Segundo as regras previstas no Estatuto da Criança e do Adolescente e em resoluções do Conselho Nacional de Justiça, a autorização é exigida, em viagens nacionais, para menores de 16 anos que viajem sozinhos ou com terceiros que não sejam pais, responsáveis legais ou parentes maiores de idade até o terceiro grau, caso em que é preciso comprovar o parentesco. Em viagens internacionais, a exigência vale para menores de 18 anos, e, quando o menor viaja sozinho ou com terceiros, é necessária a autorização de ambos os pais; se viaja com apenas um deles, é preciso a autorização do outro, ressalvadas as exceções previstas na legislação.",
+   "A emissão pode ser feita pela internet, na plataforma e-Notariado, na área do cidadão, com atendimento por videoconferência com um tabelião de notas. É necessário ter certificado digital ICP-Brasil ou Certificado Digital Notarizado, que pode ser obtido gratuitamente nos Cartórios de Notas. O documento pode ser apresentado no celular no embarque e tem autenticidade verificada por QR Code. Quem preferir a versão impressa pode solicitá-la presencialmente nos Cartórios de Notas."
+  ],
+  "tags": [
+   "autorização de viagem",
+   "ECA",
+   "menores",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Autorizações de viagem para menores batem recorde no ES; veja como emitir",
+    "url": "https://www.folhavitoria.com.br/cotidiano/autorizacoes-de-viagem-para-menores-batem-recorde-no-es-veja-como-emitir/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/k2KfKs_B2K4VgG93wskEtbgHqoI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/movimentacao-aeroporto-bsb_mcamgo_abr_211220211818-6.jpg?itok=ioPBTzjW",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:18+00:00"
+ },
+ {
+  "id": "dbc4fc6fcc",
+  "slug": "projeto-preve-isencao-do-ir-para-idosos-que-cresce-com-a-idade-ate-r-1-dbc4fc",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Projeto prevê isenção do IR para idosos que cresce com a idade até R$ 15,2 mil",
+  "linha_fina": "Proposta aprovada em comissão da Câmara cria faixas de isenção a cada cinco anos a partir dos 70 anos e ainda depende de outras etapas para virar lei.",
+  "corpo": [
+   "A isenção do Imposto de Renda para aposentados e pensionistas poderá aumentar de acordo com a idade do contribuinte e chegar a R$ 15.231,84 por mês para pessoas com 100 anos ou mais. A previsão consta do Projeto de Lei 1.819/26, aprovado pela Comissão de Defesa dos Direitos da Pessoa Idosa da Câmara dos Deputados.",
+   "Pelo texto, os limites de rendimentos isentos passam a ser revistos a cada cinco anos, a partir dos 70 anos. A proposta mantém a parcela adicional de isenção de R$ 1.903,98 mensais, hoje concedida a contribuintes com 65 anos ou mais. As faixas são de R$ 3.807,96 para 70 a 74 anos, R$ 5.711,94 para 75 a 79 anos, R$ 7.615,92 para 80 a 84 anos, R$ 9.519,90 para 85 a 89 anos, R$ 11.493,88 para 90 a 94 anos e R$ 13.327,86 para 95 a 99 anos. A isenção abrange rendimentos pagos pela Previdência Social, por órgãos públicos ou por entidades de previdência privada.",
+   "O parecer favorável foi apresentado pelo relator, deputado Weliton Prado (PSD-MG), ao texto do deputado Zé Vitor (PL-MG). Segundo o relator, a ampliação pode permitir que pessoas idosas tenham mais recursos para o autocuidado e para cobrir despesas ligadas ao envelhecimento. Ao apresentar a proposta, Zé Vitor afirmou que a manutenção de um único limite, independentemente da idade, é insuficiente para dar tratamento tributário adequado às diferentes realidades da velhice.",
+   "Para avançar, o projeto será analisado em caráter conclusivo pelas comissões de Finanças e Tributação e de Constituição e Justiça e de Cidadania. Depois, ainda precisará ser aprovado pela Câmara dos Deputados e pelo Senado para se tornar lei."
+  ],
+  "tags": [
+   "Imposto de Renda",
+   "isenção",
+   "pessoa idosa",
+   "aposentadoria"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Isenção do IR para idosos pode chegar a R$ 15,2 mil por mês; veja quanto por idade",
+    "url": "https://www.folhavitoria.com.br/economia/isencao-do-ir-para-idosos-pode-chegar-a-r-152-mil-por-mes-veja-quanto-por-idade/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20260527164246386-768x473.jpg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:22+00:00"
+ },
+ {
+  "id": "4b46e61a00",
+  "slug": "fifa-altera-repescagem-e-america-do-sul-pode-ter-ate-oito-selecoes-na-4b46e6",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Fifa altera repescagem e América do Sul pode ter até oito seleções na Copa de 2030",
+  "linha_fina": "Conselho da entidade se reuniu no Catar e definiu novo formato de vagas para o Mundial, que terá 48 seleções.",
+  "corpo": [
+   "A América do Sul poderá ter até oito seleções classificadas para a Copa do Mundo de 2030. A definição partiu do Conselho da Fifa, que se reuniu nesta quarta-feira, no Catar, para discutir a distribuição de vagas do torneio.",
+   "Pelo novo desenho, a Conmebol terá seis lugares diretos e duas vagas disputadas em repescagem internacional. Até o Mundial deste ano, o continente tinha direito a apenas uma vaga nessa etapa. Argentina, Paraguai e Uruguai já estão garantidos, por serem sedes dos primeiros jogos da competição, em celebração ao centenário do torneio. Outras três seleções se classificarão diretamente pelas eliminatórias, e a quarta e a quinta melhores disputarão a repescagem.",
+   "A Copa de 2030 será disputada por 48 seleções, assim como a de 2026. Três partidas acontecerão na América do Sul, em Buenos Aires, Assunção e Montevidéu, para marcar os 100 anos do torneio, cuja primeira edição foi disputada no Uruguai. Depois, a competição seguirá para Espanha, Marrocos e Portugal.",
+   "As eliminatórias sul-americanas ainda não foram anunciadas, mas a expectativa é que tenham início em setembro do próximo ano. O formato em discussão lembra o das últimas disputas, com as dez seleções da região em um torneio de pontos corridos em dois turnos. Para estimular a participação de Argentina, Paraguai e Uruguai, que já estão classificados, a Conmebol estuda pagar prêmios em dinheiro e entregar uma taça ao campeão."
+  ],
+  "tags": [
+   "Copa do Mundo 2030",
+   "Fifa",
+   "Conmebol",
+   "eliminatórias"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Fifa muda repescagem, e América do Sul pode ter oito seleções na Copa do Mundo de 2030",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/noticia/2026/12/16/fifa-amplia-vagas-e-america-do-sul-pode-ter-oito-selecoes-na-copa-do-mundo-de-2030.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/tl985pkyzKZ1NWnm802-sClHNDA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/25/selecao_cabo_verde_copa_do_mundo_eliminatorias_africanas_9e3979e9da.jpg?itok=qKUxSRV5",
+   "credito": "© Federação Cabo-Verdiana de Futebol/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:28+00:00"
+ },
+ {
+  "id": "789ea85572",
+  "slug": "dispositivo-de-ia-da-openai-teria-especificacoes-e-preco-vazados-789ea8",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Dispositivo de IA da OpenAI teria especificações e preço vazados",
+  "linha_fina": "Aparelho em formato de anel, sem tela, deve chegar em 2027 e custar entre US$ 300 e US$ 400, segundo informações não confirmadas.",
+  "corpo": [
+   "Vazamentos atribuídos à cadeia de suprimentos da China, divulgados pelo informante identificado como Jukan na rede social X no último domingo (13), indicam como deverá ser o primeiro dispositivo de inteligência artificial da OpenAI. Segundo o material, o aparelho terá corpo em formato de anel, feito em metal, e uma câmera integrada, mas não contará com tela. A OpenAI não confirmou as informações.",
+   "Internamente conhecido pelo codinome Donut, o projeto estaria sendo desenvolvido com a participação de Jony Ive, designer britânico que trabalhou na Apple. A proposta seria funcionar como um assistente pessoal de inteligência artificial, em concorrência com o Muse Charm, produto da Meta. Segundo o relatório vazado, o gadget possui câmera para observar o ambiente e identificar objetos e situações, microfones para captar comandos de voz, sensores ambientais, alto-falantes na parte superior, bateria recarregável e base de carregamento removível. Peças mecânicas móveis também são mencionadas, mas sua função não foi esclarecida.",
+   "De acordo com o analista da indústria Ming-Chi Kuo, a produção do aparelho deve começar no segundo trimestre de 2027. Ele afirma que a empresa pretende fabricar entre 6 e 7 milhões de unidades no próximo ano e ampliar a remessa para pelo menos 10 milhões em 2028. A OpenAI confirmou à revista Fortune que a apresentação do dispositivo foi adiada, após a expectativa inicial de que ocorresse antes.",
+   "Quanto ao preço, o vazamento mais recente aponta valores entre US$ 300 e US$ 400, o equivalente a cerca de R$ 1.732 a R$ 2.309 pela cotação do dia, sem impostos e taxas. Há rumores de que recursos mais avançados possam ser oferecidos apenas por assinatura, o que elevaria o custo final. O Muse Charm, da Meta, que custa US$ 299 nos Estados Unidos, serviria de referência para a comparação de preços."
+  ],
+  "tags": [
+   "OpenAI",
+   "inteligência artificial",
+   "Jony Ive",
+   "wearables"
+  ],
+  "fontes": [
+   {
+    "nome": "Tecmundo",
+    "titulo": "Dispositivo de IA da OpenAI tem possíveis especificações e preços vazados",
+    "url": "https://www.estadao.com.br/tecmundo/produto-e-review/dispositivo-de-ia-da-openai-tem-possiveis-especificacoes-e-precos-vazados/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Gl9Ov0FfwddiMXhMzLIBHgNqlKM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/banner-radioagencia-educao-midiatica-3.png?itok=qjpvkAQc",
+   "credito": "© Arte EBC / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:32+00:00"
+ },
+ {
+  "id": "b8464f7686",
+  "slug": "netflix-estreia-os-crentes-comedia-crista-com-gabriela-saadi-e-gil-coe-b8464f",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Netflix estreia 'Os Crentes', comédia cristã com Gabriela Saadi e Gil Coelho",
+  "linha_fina": "Especial de humor, com roteiro escrito por uma equipe evangélica, chega à plataforma buscando retratar fiéis sem estereótipos.",
+  "corpo": [
+   "A Netflix estreia nesta quarta-feira (16) 'Os Crentes', seu primeiro especial de comédia cristã. A produção tem como protagonistas Gabriela Saadi, que interpreta Rebeca, e Gil Coelho, no papel de Beto. A trama parte de um casal que tenta ter um filho, mas vê a noite íntima tomada por um encontro de célula da igreja marcado por engano para justamente o dia fértil da mulher.",
+   "O roteiro foi desenvolvido por uma equipe formada por evangélicos, liderada pela roteirista Vivian de Oliveira, que já assinou obras bíblicas da Record, entre elas 'Os Dez Mandamentos'. Saadi também participou da escrita. Segundo ela, a proximidade com a fé dos personagens serve para preservar a linguagem e os costumes retratados, evitando caricaturas. Coelho afirma que, até então, encontrava com frequência roteiros que, em sua visão, riam dos evangélicos mais do que com eles.",
+   "Entre as participações, a série conta com a presença de Jottapê, que anunciou em 2025 que deixaria o funk para se dedicar ao cancioneiro cristão, e de Supla, que aparece como vizinho surpreendido pela célula. O especial foi gravado em teatro, diante de cerca de 200 fiéis, segundo a produção.",
+   "A estreia ocorre em um momento de maior atenção das emissoras ao público evangélico, segmento numeroso e pouco contemplado por ficções brasileiras feitas especificamente para ele. Como exemplo, o texto cita a novela 'Vai na Fé', exibida pela Globo em 2023, com uma mocinha evangélica. A produção também se insere após a repercussão, em 2019, do especial de Natal do Porta dos Fundos 'A Primeira Tentação de Cristo', exibido na mesma plataforma e criticado por parte dos cristãos.",
+   "Os protagonistas afirmam que a intenção não é pregar nem julgar outras crenças, mas fazer o público rir e se identificar com situações do cotidiano, algo que, segundo eles, também pode atingir espectadores que não frequentam igrejas. Saadi resume a proposta como uma 'comédia que edifica'."
+  ],
+  "tags": [
+   "Os Crentes",
+   "Netflix",
+   "comédia cristã",
+   "Gabriela Saadi"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "'Os Crentes', comédia cristã da Netflix, emula 'Friends' gospel e tem Supla e Jottapê no elenco",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/os-crentes-comedia-crista-da-netflix-emula-friends-gospel-e-tem-supla-no-elenco.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://mapa.cultura.es.gov.br/files/agent/3984/file/1052235/sem-nome-post-para-instagram-34-1-3274445e1edea89fff3558dd35e539a0.png",
+   "credito": "Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:43:38+00:00"
+ },
+ {
+  "id": "3c665dea9f",
+  "slug": "sarna-humana-e-mpox-avancam-no-brasil-veja-sintomas-e-como-evitar-o-co-3c665d",
+  "editoria": "ciencia-saude",
+  "modo": "original",
+  "titulo": "Sarna humana e mpox avançam no Brasil; veja sintomas e como evitar o contágio",
+  "linha_fina": "Surtos de escabiose se espalham por escolas em três estados, e o país tem o maior número de casos de mpox desde 2022. Entenda os dois cenários.",
+  "corpo": [
+   "Duas doenças de pele e de transmissão por contato próximo preocupam as autoridades de saúde no Brasil. A sarna humana, ou escabiose, provoca surtos em escolas, creches e outros locais coletivos em Minas Gerais, Mato Grosso do Sul e São Paulo. Já a mpox chegou, segundo o painel do Ministério da Saúde, a 2.932 casos confirmados em 2026, o maior número desde 2022.",
+   "A escabiose é causada por um ácaro microscópico, o Sarcoptes scabiei, que atinge apenas pessoas. O parasita cava pequenos túneis na camada superficial da pele, onde a fêmea põe os ovos. A reação do corpo ao ácaro e aos seus resíduos causa coceira intensa, mais forte à noite, além de vermelhidão e pequenas lesões. Segundo a dermatologista Bhertha Tamura, as áreas mais afetadas são entre os dedos, punhos, axilas, cintura, nádegas e região genital. A transmissão se dá sobretudo pelo contato direto e prolongado entre pele e pele, o que favorece casos em série na mesma casa, em creches, escolas e locais fechados como presídios e instituições de longa permanência.",
+   "Os números mostram a dimensão dos surtos. A Secretaria de Estado de Saúde de Minas Gerais contabiliza ocorrências em ao menos 80 municípios em 2026. Em Divinópolis foram 624 casos, 424 deles em crianças, e a prefeitura pediu ao Ministério da Educação que antecipe o fim do ano letivo. Em Mato Grosso do Sul, a Secretaria Estadual de Saúde registrou 114 surtos em 42 municípios entre 20 de outubro e 30 de novembro, 96 deles em escolas e creches. O conselho de secretários municipais de saúde do estado já apontava ao menos mil casos no fim de novembro, e o Instituto Penal de Campo Grande somou cem registros neste ano.",
+   "No interior paulista, Atibaia suspendeu aulas em uma escola municipal em outubro, depois de 71 casos entre alunos e professores. Em dezembro, Porto Ferreira passou a investigar cerca de 380 notificações suspeitas, e Casa Branca contabilizou 118 atendimentos em uma semana. Descalvado confirmou 22 diagnósticos, mas a vigilância local afirma que os casos não configuram surto.",
+   "O que ainda está em aberto é o tamanho real do problema. A escabiose não consta na lista nacional de doenças de notificação compulsória, então os serviços de saúde não precisam comunicar cada caso ao Ministério da Saúde. Os estados acompanham apenas surtos, definidos pela ocorrência de dois ou três casos ou mais ligados entre si em um mesmo ambiente. Por isso, os totais podem estar subestimados.",
+   "No caso da mpox, o painel do Ministério da Saúde indicava na terça-feira (15) 2.932 casos confirmados e 97 prováveis, o que pode já colocar o total acima de 3 mil. Outros 2.534 casos seguem em investigação. O número de confirmações é quase o triplo das 1.081 registradas em 2025 e fica abaixo apenas do ano de 2022, quando a doença chegou ao país e somou mais de 10 mil ocorrências. As quatro mortes deste ano superam as duas de 2025: três no Rio de Janeiro, a mais recente confirmada no domingo (13) em Magé, e a primeira de São Paulo, confirmada na segunda-feira (14). São Paulo lidera em casos confirmados e prováveis, com 954, seguido pelo Rio, com 861. No estado fluminense, a capital concentra 556 confirmações, e Macaé tem a maior incidência proporcional, de 12 casos por 100 mil habitantes.",
+   "Sobre a mpox, o Ministério da Saúde lista como sintomas lesões na pele, ínguas, febre, dor de cabeça, dores no corpo, calafrio e fraqueza. Imunossuprimidos ou pessoas com HIV, gestantes, transplantados, pacientes oncológicos, crianças e idosos têm maior risco de complicações. A principal forma de prevenção é evitar contato direto com quem está infectado, principalmente com lesões, além de manter a higiene, não dividir objetos pessoais e desinfetar superfícies. Na vacinação, a Secretaria Municipal de Saúde do Rio informou que a campanha na capital foi interrompida em novembro por falta de estoque. Na quinta-feira (10), o ministério recebeu 25 mil doses, que serão distribuídas pelo SUS, com a maior parte prevista para grupos prioritários."
+  ],
+  "tags": [
+   "sarna",
+   "escabiose",
+   "mpox",
+   "saúde"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Sarna humana: o que explica a disseminação da doença no Brasil",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/sarna-humana-o-que-explica-a-disseminacao-da-doenca-no-brasil.shtml"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "'Morreu de quê?': por que a morte desperta curiosidade nas redes",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/morreu-de-que-por-que-a-morte-desperta-curiosidade-nas-redes.shtml"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "Entenda por que suamos e quando o suor excessivo merece atenção",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/o-que-e-o-suor-de-onde-vem-o-mau-cheiro-e-o-que-fazer.shtml"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "Trabalhar à noite tem relação com risco de câncer de próstata e intestino",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/trabalhar-a-noite-tem-relacao-com-risco-de-cancer-de-prostata-e-intestino.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/C1cBqpjEZdrUgGQi31G6jhqs-WU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/720eb490-12a0-4b4a-b430-bb4eeffd379f.jpg?itok=jueeJbxj",
+   "credito": "© Agência Brasília / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:44:07+00:00"
+ },
+ {
   "id": "341383b5d5",
   "slug": "mp-rj-e-policia-civil-deflagram-operacao-contra-trafico-de-animais-sil-341383",
   "editoria": "brasil",
@@ -95,10 +531,16 @@
     "url": "https://www.folhavitoria.com.br/cotidiano/idosa-morre-apos-mais-de-tres-meses-internada-por-acidente-com-onibus-em-cariacica/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-16T10:43:33+00:00",
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/-1jgANbyDOs69svdt78MS5RGrHA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/08/fachada_hjxxiii_corte_2_-_acs-rede_fhemig.jpg?itok=hELIhmBU",
+   "credito": "© Fhemig / Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T11:48:07+00:00",
   "_aviso": 135,
-  "_aviso_em": "2026-12-16T10:49:05+00:00"
+  "_aviso_em": "2026-12-16T10:49:05+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "9369eabef4",
@@ -20725,424 +21167,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-14T14:43:50+00:00"
- },
- {
-  "id": "b579d86edd",
-  "slug": "agencias-do-sine-e-do-trabalhador-do-es-tem-5-787-vagas-nesta-segunda-b579d8",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Agências do Sine e do Trabalhador do ES têm 5.787 vagas nesta segunda-feira",
-  "linha_fina": "Candidatos podem procurar as unidades de Cariacica, Vila Velha, Serra, Vitória e outras cidades capixabas com documentos pessoais.",
-  "corpo": [
-   "As agências do Sine e do Trabalhador do Espírito Santo oferecem, nesta segunda-feira (14), 5.787 vagas de emprego e estágio. Os interessados devem procurar as unidades pessoalmente e levar os documentos pessoais.",
-   "As oportunidades são atualizadas diariamente e podem sair do sistema conforme forem preenchidas. Há postos na indústria, em supermercados, no comércio, na construção civil e em outros setores.",
-   "Na Agência do Trabalhador de Cariacica, são 1.521 vagas, sendo 113 destinadas a pessoas com deficiência. O atendimento não exige agendamento e a unidade funciona das 8h às 18h, no Centro Administrativo, em Vera Cruz. O WhatsApp da agência também permite acesso às listas de vagas e esclarecimento de dúvidas sobre as candidaturas. Em Cariacica, o Sine tem outras 1.069 oportunidades.",
-   "Em Vila Velha, são 452 vagas, em Serra, 1.315, em Vitória, 138, e em Guarapari, 63. Já em Anchieta, há 107 oportunidades, e em Cachoeiro de Itapemirim, 59. Em Aracruz, são 184 vagas, em Linhares, 147, e em São Mateus, 194. As unidades de Barra de São Francisco, Colatina e Nova Venécia também divulgaram postos, com 68, 106 e 319 vagas, respectivamente. Os currículos da unidade de Barra de São Francisco devem ser enviados por e-mail, com o número do CPF."
-  ],
-  "tags": [
-   "Sine",
-   "vagas de emprego",
-   "Espírito Santo",
-   "empregos"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Mais de 5.780 vagas de emprego abertas nesta segunda-feira (14) no ES",
-    "url": "https://www.agazeta.com.br/concursos-e-empregos/empregos/mais-de-5780-vagas-de-emprego-abertas-nesta-segunda-feira-14-no-es-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2021/05/26/92169/normal@2x.jpg",
-   "credito": "Leonardo Silveira / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T14:43:54+00:00"
- },
- {
-  "id": "558966e800",
-  "slug": "esposas-de-suspeitos-de-matar-quatro-cobradores-de-dividas-sao-presas-558966",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Esposas de suspeitos de matar quatro cobradores de dívidas são presas no Paraná",
-  "linha_fina": "Operação da Polícia Civil em Icaraíma prendeu dez pessoas, incluindo as mulheres de dois investigados pelas mortes ocorridas em agosto de 2025.",
-  "corpo": [
-   "A Polícia Civil do Paraná prendeu, nesta segunda-feira (14), as esposas de Antônio Buscariollo e de Carlos Henrique Buscariollo, suspeitos de participação na morte de quatro homens em Icaraíma, no Noroeste do estado. Outras oito pessoas também foram presas durante a nova fase da operação, totalizando dez detidos. Os nomes dos presos não foram divulgados, e a corporação não informou qual é a suspeita contra cada um nem detalhou a relação deles com os homicídios.",
-   "Os quatro mortos eram Alencar Gonçalves de Souza Giron, Diego Henrique Afonso, Rafael Juliano Marascalchi e Robishley Hirnani de Oliveira. Segundo a investigação, Robishley, Rafael e Diego saíram de São José do Rio Preto (SP) em 4 de agosto de 2025 para cobrar de Alencar uma dívida de R$ 255 mil ligada à venda de um terreno à família Buscariollo. Os quatro foram vistos pela última vez no dia seguinte, e os corpos só foram encontrados mais de um mês depois, enterrados em um bunker. A polícia afirma que o crime ocorreu em uma emboscada, logo após o grupo voltar à propriedade rural dos suspeitos.",
-   "Ao todo, a Justiça expediu 12 mandados de prisão temporária e 18 de busca domiciliar, dos quais dez prisões foram cumpridas. As ações ocorreram em Icaraíma, Ivaté, Alto Paraíso e Querência do Norte, no Paraná, além de Itaquiraí (MS) e Santa Bárbara d'Oeste (SP). Armas de fogo e aparelhos celulares foram apreendidos, e os presos foram levados à Cadeia Pública de Umuarama.",
-   "O caso já havia avançado em novembro, quando o Ministério Público do Paraná denunciou Antônio Buscariollo e os filhos Paulo Ricardo, Carlos Henrique e Carlos Eduardo por homicídio qualificado, ocultação de cadáver, fraude processual e associação criminosa armada. Segundo o órgão, os acusados teriam atuado de forma coordenada para apagar dados e alterar sistemas de celulares apreendidos. A polícia aponta Carlos Henrique como o mandante, por administrar a dívida, e não descarta a participação de outras pessoas.",
-   "Pai e filho foram encontrados em agosto em um sítio em Rio das Pedras (SP), após mais de um ano foragidos e com nomes na lista vermelha da Interpol. Carlos Henrique foi preso em Santa Bárbara d'Oeste (SP), e Carlos Eduardo já estava detido por tráfico de drogas em São Bernardo do Campo (SP). De acordo com o Ministério Público, a família é investigada desde 2023 por fraudes patrimoniais imobiliárias, adulteração de sinais identificadores de veículos e construção de bunkers em áreas rurais."
-  ],
-  "tags": [
-   "Icaraíma",
-   "Polícia Civil do Paraná",
-   "cobradores de dívidas",
-   "homicídio"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Caso Icaraíma: esposas de suspeitos de matar quatro cobradores de dívidas são presas no Paraná; outras oito pessoas também foram detidas",
-    "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/14/caso-icaraima-esposas-de-suspeitos-sao-presas-no-parana.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2021/20210914081312_IMG_0095.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T14:44:00+00:00"
- },
- {
-  "id": "d392028d33",
-  "slug": "wall-street-preve-alta-de-cerca-de-20-para-acoes-dos-eua-em-2027-d39202",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Wall Street prevê alta de cerca de 20% para ações dos EUA em 2027",
-  "linha_fina": "Projeção média de nove grandes bancos aponta o S&P 500 acima de 8.500 pontos ao fim de 2027, apesar de riscos com juros e investimentos em IA.",
-  "corpo": [
-   "As ações americanas devem registrar ganhos de dois dígitos em 2027, segundo a média das projeções de nove grandes bancos de investimento, entre eles Goldman Sachs, Morgan Stanley e JPMorgan Chase. Pelas estimativas, o S&P 500 chegaria a pouco mais de 8.500 pontos até o fim do próximo ano, o que representaria uma alta de 20% em relação ao nível atual. Seria o maior avanço anual desde 2024.",
-   "O otimismo contrasta com o desempenho recente do índice. As ações de tecnologia, que puxaram os mercados no início de 2026, sofreram fortes quedas desde outubro, levando o S&P 500 temporariamente ao território de correção, depois que o Partido Democrata conquistou a maioria nas eleições legislativas de meio de mandato com promessas de frear a expansão dos data centers de inteligência artificial. No ano, o índice acumula alta de apenas 3,2%, seu pior desempenho desde 2022.",
-   "Analistas como Manish Kabra, do Société Générale, afirmam que o gatilho para uma recuperação sustentada seria o fim dos aumentos de juros pelo Fed, que ele espera para março. Já os mercados futuros projetam o pico das taxas para julho. Os analistas do Morgan Stanley avaliam que a correção está em sua fase final. Ben Snider, do Goldman Sachs, sustenta que os lucros seguirão como principal motor dos retornos, apoiados em uma economia sólida e na continuidade dos investimentos em IA.",
-   "Mislav Matejka, do JPMorgan, avalia que a vitória democrata deve ser positiva para os mercados, pois limita a expansão da IA e reduz o risco de um ciclo abrupto de expansão e retração. Ele ressalta, porém, a concentração de ganhos: Nvidia e Micron devem responder por quase metade do crescimento dos lucros do S&P 500 em 2027, sendo a Nvidia sozinha responsável por 29%. Venu Krishna, do Barclays, resume que o desempenho do próximo ano depende dos lucros, que por sua vez dependem dos chips.",
-   "Apenas o Bank of America projeta ganhos abaixo da média, de 7,5%. Os bancos, em geral, apontam uma política monetária mais restritiva que o esperado como principal risco. O Fed elevou os juros pela segunda vez neste ano para conter a inflação, e investidores preveem dois aumentos adicionais de 0,25 ponto percentual até o fim de 2027. A média de alta projetada supera o retorno médio anual de cerca de 14% registrado nos últimos dez anos."
-  ],
-  "tags": [
-   "Wall Street",
-   "S&P 500",
-   "ações",
-   "Federal Reserve"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Wall Street prevê alta de 20% para ações dos EUA em 2027",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-alta-de-20-para-acoes-dos-eua-em-2027.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1761233138997-44d9b002a08f?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8c3RvY2slMjBleGNoYW5nZSUyMHRyYWRpbmclMjBmbG9vcnxlbnwxfDB8fHwxNzk3MjU5NjM2fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1761233138997-44d9b002a08f?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8c3RvY2slMjBleGNoYW5nZSUyMHRyYWRpbmclMjBmbG9vcnxlbnwxfDB8fHwxNzk3MjU5NjM2fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Maxim Klimashin / Unsplash",
-   "autor": "Maxim Klimashin",
-   "autor_url": "https://unsplash.com/@maxim_klimashin?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "New york stock exchange building with american flags",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-14T14:44:07+00:00"
- },
- {
-  "id": "03e9b01f24",
-  "slug": "sao-paulo-inicia-transicao-de-gestao-com-marcelo-portugal-gouvea-eleit-03e9b0",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "São Paulo inicia transição de gestão com Marcelo Portugal Gouvêa eleito",
-  "linha_fina": "Chapa São Paulo de Volta contrata consultorias para o período de transição e prepara a posse marcada para 1º de janeiro.",
-  "corpo": [
-   "O São Paulo iniciou nesta segunda-feira o período de transição oficial entre as gestões. Com Marcelo Portugal Gouvêa eleito para o próximo triênio, o atual presidente Harry Massis assinou um ofício para dar início aos trabalhos da nova diretoria.",
-   "Em comunicado divulgado nas redes sociais, a chapa São Paulo de Volta, vencedora da eleição, informou a contratação da Triarii, empresa de consultoria em gestão, para atuar durante a transição. Fazem parte do processo, pela nova gestão, o vice-presidente Eduardo Alfano, os conselheiros Caio Forjaz, Kaue Lombardi e Paulo Faria Neto e o head interino operacional de transformação Marcus Morelli.",
-   "Na última sexta-feira, a diretoria eleita também contratou uma empresa de consultoria de recursos humanos para diagnosticar a estrutura atual e fazer recrutamentos. Segundo apuração do ge, trata-se de uma espécie de headhunter, incumbida de buscar um CEO, diretores para as principais áreas e três membros para o Conselho de Administração, composto por nove pessoas.",
-   "A posse de Marcelo Portugal Gouvêa está marcada para 1º de janeiro."
-  ],
-  "tags": [
-   "São Paulo",
-   "Marcelo Portugal Gouvêa",
-   "Harry Massis",
-   "transição"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "São Paulo inicia transição entre as gestões de Massis e Marcelo Portugal Gouvêa",
-    "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/14/sao-paulo-inicia-transicao-entre-as-gestoes-de-massis-e-marcelo-portugal-gouvea.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/ZM2YR7bKXnF6pHfH_dH9qYIWd7U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/eleicoes-tse_mcamgo_abr_021020221818-5.jpg?itok=xOWeaq1i",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T14:44:11+00:00"
- },
- {
-  "id": "7a456517a3",
-  "slug": "pgr-deve-concluir-analise-sobre-relatorios-da-pf-contra-ministros-do-s-7a4565",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "PGR deve concluir análise sobre relatórios da PF contra ministros do STF só após o recesso",
-  "linha_fina": "Procuradoria avalia quatro relatórios que citam Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli; resposta deve sair depois de fevereiro.",
-  "corpo": [
-   "A Procuradoria-Geral da República (PGR) só deve concluir a análise dos quatro relatórios da Polícia Federal que apontam relações de ministros do Supremo Tribunal Federal (STF) com o ex-banqueiro Daniel Vorcaro somente depois de fevereiro, quando a Corte retoma os trabalhos após o recesso. Os documentos foram encaminhados à PGR pelo presidente do STF, ministro Edson Fachin, na quinta-feira (10).",
-   "Segundo a reportagem apurou, o procurador-geral da República, Paulo Gonet, e a equipe que atua no caso Master já iniciaram a avaliação do material reunido pelos delegados. Nos relatórios, a PF aponta indícios envolvendo os ministros Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli. Em relação ao ministro André Mendonça, a corporação afirma não ter encontrado elementos com relevância penal. Todos os citados negam irregularidades.",
-   "Ao analisar o caso, a PGR deve decidir entre três caminhos: se é necessário complementar os dados, se há elementos para abrir uma investigação formal contra os ministros ou se o caso deve ser arquivado por falta de indícios de crime. Um interlocutor da equipe de Gonet afirmou que os dados precisam ser considerados em um contexto amplo, e não apenas de forma recortada, já que nem todo fato socialmente reprovável se enquadra em tipo penal.",
-   "Caso a PGR indique a abertura de investigação formal, caberá ao plenário do STF a palavra final sobre a situação dos ministros."
-  ],
-  "tags": [
-   "PGR",
-   "STF",
-   "Daniel Vorcaro",
-   "Polícia Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Resposta da PGR para relatórios da PF sobre ministros do STF deve ficar para fevereiro, após o recesso",
-    "url": "https://g1.globo.com/politica/noticia/2026/12/14/resposta-da-pgr-sobre-relaorios-da-pf-sobre-ministros-do-stf-deve-ficar-para-fevereiro-apos-o-recesso.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/PlhDsW3Fve_Nm185HxHeg0HB0Mg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1103272-1084696-jfcrz_abr_25.07.2017_a81t5606271217.jpg?itok=g5oKiOBv",
-   "credito": "© José Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T14:44:15+00:00"
- },
- {
-  "id": "cc57bc3f93",
-  "slug": "lideres-do-g20-comecam-a-chegar-a-miami-para-cupula-sob-presidencia-do-cc57bc",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Líderes do G20 começam a chegar a Miami para cúpula sob presidência dos EUA",
-  "linha_fina": "Encontro reúne chefes de governo de potências mundiais com agenda enxuta, focada em crescimento econômico, regulação, energia e tecnologia.",
-  "corpo": [
-   "A cúpula do G20 teve início nesta segunda-feira (14), em Miami, na Flórida, nos Estados Unidos. Desde as 11h, horário de Brasília, a embaixadora Monica Crowley, chefe do Protocolo norte-americano, passou a recepcionar os líderes que chegavam ao evento. O primeiro a desembarcar foi o primeiro-ministro do Catar, xeque Mohammed bin Abdulrahman bin Jassim Al-Thani. Também já haviam chegado o príncipe herdeiro de Abu Dhabi, Sheikh Khaled bin Mohamed bin Zayed Al Nahyan; o premiê britânico Andy Burhman; o presidente francês, Emmanuel Macron; o primeiro-ministro holandês, Rob Jetten; a presidente da Comissão Europeia, Úrsula Von der Leyen; o premiê canadense, Mark Carney; a premiê japonesa, Sanae Takaichi; o primeiro-ministro norueguês, Jonas Gahr Store; o presidente do Conselho Europeu, António Costa; e o premiê irlandês, Micheál Martin.",
-   "Após a recepção inicial, os participantes serão recebidos pelo presidente dos Estados Unidos, Donald Trump, e posarão para a tradicional foto de família do encontro. O G20 reúne 19 países desenvolvidos e emergentes, além da União Europeia e da União Africana, e costuma discutir acordos e temas de interesse comum. Segundo a reportagem, o presidente russo, Vladimir Putin, e o sul-africano, Cyril Ramaphosa, não devem comparecer; o governo sul-africano sequer foi convidado por Trump.",
-   "Como país que ocupa a presidência rotativa do grupo, os Estados Unidos definiram uma agenda restrita, concentrada em crescimento econômico, redução de barreiras regulatórias, energia e novas tecnologias, incluindo inteligência artificial. A pauta contrasta com edições anteriores, que também trataram de mudanças climáticas e combate à pobreza. Para o especialista em relações internacionais Harsh V. Pant, ouvido pela Deutsche Welle, a relevância do G20 hoje está menos na produção de acordos e mais no diálogo entre potências diante do avanço do protecionismo, de sanções e da competição estratégica. John Kirton, da Universidade de Toronto, afirmou à mesma emissora que o fórum é indispensável para a estabilidade financeira global.",
-   "Com baixa expectativa de consenso, o encontro deve ser marcado por reuniões bilaterais. Especialistas ouvidos pela reportagem avaliam que o Brasil pode liderar a oposição a algumas ambições norte-americanas e que o presidente Lula estaria disposto a não assinar a declaração conjunta, mesmo que isso gere atrito com Washington. Há a possibilidade de Lula se reunir com Mark Carney, em meio a uma eventual negociação comercial, e também são esperados encontros com o presidente chinês, Xi Jinping, e com a presidente mexicana, Claudia Sheinbaum. Não há informações sobre uma reunião bilateral entre Lula e Trump."
-  ],
-  "tags": [
-   "G20",
-   "Miami",
-   "Donald Trump",
-   "Lula"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Cúpula do G20: Trump, Lula e outros líderes se reúnem em Miami",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/14/cupula-do-g20-trump-lula-e-outros-lideres-se-reunem-em-miami.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/LoQAFEp63mVoDZC-eU9LRf4yxQI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/05057728.jpg?itok=cUKtlUAu",
-   "credito": "© Saul Loeb/Pool/Agência Lusa / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T14:44:21+00:00"
- },
- {
-  "id": "4ab9e2f489",
-  "slug": "morre-aos-74-anos-o-ator-al-leong-de-duro-de-matar-e-maquina-mortifera-4ab9e2",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Morre aos 74 anos o ator Al Leong, de Duro de Matar e Máquina Mortífera",
-  "linha_fina": "Conhecido por interpretar vilões em filmes de ação, ele morreu em Burbank, na Califórnia, em decorrência de complicações de um AVC.",
-  "corpo": [
-   "O ator e artista marcial Al Leong morreu na última quinta-feira, aos 74 anos, em Burbank, na Califórnia. Segundo o Hollywood Reporter, a causa da morte foram complicações decorrentes de um AVC.",
-   "Leong ficou conhecido no cinema de ação por interpretar vilões e criminosos. Ao longo da carreira, acumulou dezenas de papéis desse tipo, o que lhe rendeu fama como um dos atores que mais morriam em cena em Hollywood.",
-   "Entre seus trabalhos mais lembrados está o filme Duro de Matar, de 1988, em que interpretou um dos homens a serviço de Hans Gruber, papel de Alan Rickman. Uma das cenas mais citadas mostra seu personagem pegando uma barra de chocolate durante a invasão do prédio.",
-   "Ele também integrou o elenco de Máquina Mortífera, de 1987, no papel de Endo, criminoso que tortura o personagem Martin Riggs, vivido por Mel Gibson. Além de ator, Leong atuou como dublê e artista marcial em produções do gênero."
-  ],
-  "tags": [
-   "Al Leong",
-   "Duro de Matar",
-   "Máquina Mortífera",
-   "Hollywood"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Morre Al Leong, ator de 'Duro de Matar' e 'Máquina Mortífera', aos 74 anos",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/morre-al-leong-ator-de-duro-de-matar-e-maquina-mortifera-aos-74-anos.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/eQsutjbpDQNfy-7Snb3aoCR4gkk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/10_09_2013_arquivo_fernando_frazao_agencia_brasil20150902_0007.jpg?itok=xwX0AkkO",
-   "credito": "© 10/09/2013/Arquivo Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T14:44:24+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "c6b32f9ad1",
-  "slug": "relatorio-da-receita-do-orcamento-de-2027-eleva-previsao-em-r-52-2-bil-c6b32f",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Relatório da Receita do Orçamento de 2027 eleva previsão em R$ 52,2 bilhões",
-  "linha_fina": "Revisão do relator Neto Carletto decorre do novo ajuste fiscal, com a criação da Cide-Digital e o aumento da CSLL dos bancos.",
-  "corpo": [
-   "A Comissão Mista de Orçamento analisa nesta segunda-feira (14) a revisão do relatório da Receita do Orçamento de 2027, referente ao PLN 24/26. Com o novo parecer, a receita orçamentária prevista no projeto cresce mais R$ 15,1 bilhões e alcança R$ 52,2 bilhões, somando-se aos R$ 37,1 bilhões acrescidos no primeiro relatório. Após as transferências obrigatórias a estados e municípios, a receita líquida será de R$ 31,5 bilhões.",
-   "Segundo o relator, deputado Neto Carletto (Avante-BA), a atualização foi necessária por causa da aprovação do projeto do novo ajuste fiscal (PL 6155/26). Ele afirmou que, por causa do curto intervalo entre os dois relatórios, não foi preciso reavaliar a conjuntura, a evolução recente da arrecadação nem as hipóteses macroeconômicas, pois a mudança decorre exclusivamente de alteração na legislação tributária.",
-   "No primeiro parecer, o aumento foi explicado sobretudo pela revisão das participações da União na exploração de petróleo. Agora, a principal mudança é a criação da Contribuição sobre a Intervenção do Domínio Econômico sobre Serviços Digitais (Cide-Digital), de 5%, que deve render R$ 7 bilhões.",
-   "Entre as demais medidas estão o aumento da CSLL devida pelos bancos, de 20% para 25%, estimado em R$ 4 bilhões, e a tributação, a partir de 2027, dos rendimentos de pessoas físicas em títulos e fundos imobiliários e do agronegócio, como LCI, CRI, LCA, CRA, LIG, FII e Fiagro, com impacto de R$ 2,5 bilhões. Também está prevista a elevação de 3,5% para 7% do montante devido à União pelos serviços de recolhimento de contribuições de parte do Sistema S, que deve gerar R$ 1,5 bilhão.",
-   "O relator lembrou que a nova Cide-Digital e o aumento da CSLL dos bancos só passam a valer noventa dias após a publicação da lei."
-  ],
-  "tags": [
-   "Orçamento 2027",
-   "receita federal",
-   "Cide-Digital",
-   "ajuste fiscal"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões",
-    "url": "https://www.camara.leg.br/noticias/1329027-novo-relatorio-da-receita-do-orcamento-de-2027-preve-acrescimo-total-de-r-522-bilhoes"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261111200606179-768x473.jpg",
-   "credito": "Thiago Cristino / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-14T13:43:21+00:00"
- },
- {
-  "id": "22e64b9e2e",
-  "slug": "comissao-da-camara-sobre-pirataria-pode-votar-relatorio-final-nesta-te-22e64b",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Câmara sobre pirataria pode votar relatório final nesta terça",
-  "linha_fina": "Colegiado se reúne às 15h, no plenário 3, para analisar o parecer do deputado Julio Lopes, que estima prejuízo anual de R$ 500 bilhões com o mercado ilegal.",
-  "corpo": [
-   "A comissão externa da Câmara dos Deputados que trata de pirataria se reúne nesta terça-feira (15) para discutir e votar o parecer final do relator, deputado Julio Lopes (PP-RJ), que também coordena o colegiado. A reunião está marcada para as 15 horas, no plenário 3.",
-   "Em setembro, o colegiado já havia aprovado um relatório parcial do deputado, que traz três propostas prioritárias: a criação da Autoridade Nacional de Enfrentamento às Organizações Criminosas, a instituição do Sistema Nacional de Enfrentamento às Organizações Criminosas e um combate mais rigoroso à pirataria digital.",
-   "Ao defender as medidas, Julio Lopes afirma que a pirataria, o contrabando e a falsificação prejudicam os setores econômicos formais, já que tiram renda de quem produz e empreende na legalidade e reduzem postos de trabalho nessas áreas. Segundo ele, o mercado ilegal causa prejuízo anual de cerca de R$ 500 bilhões ao país, somando perdas da indústria e sonegação de impostos.",
-   "A comissão foi criada em fevereiro deste ano com o objetivo de mapear ações governamentais em andamento e propor medidas legislativas e institucionais para fortalecer o combate à pirataria. Para isso, o colegiado realizou audiências públicas que discutiram os efeitos dessas atividades ilícitas sobre a economia, a livre concorrência, a arrecadação tributária, a geração de empregos formais e a proteção do consumidor."
-  ],
-  "tags": [
-   "pirataria",
-   "Câmara dos Deputados",
-   "crime organizado",
-   "Julio Lopes"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão externa sobre pirataria pode votar relatório final nesta terça-feira",
-    "url": "https://www.camara.leg.br/noticias/1328242-comissao-externa-sobre-pirataria-pode-votar-relatorio-final-nesta-terca-feira"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261208160444637-768x473.jpeg",
-   "credito": "Vinicius Loures / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-14T13:43:24+00:00"
- },
- {
-  "id": "4ee1fb7fce",
-  "slug": "comissao-mista-vota-nesta-terca-parecer-sobre-a-mp-do-desenrola-brasil-4ee1fb",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão mista vota nesta terça parecer sobre a MP do Desenrola Brasil 3.0",
-  "linha_fina": "Relator Cid Gomes apresentou parecer favorável com mudanças; votação havia sido adiada por divergências sobre multas no setor de combustíveis.",
-  "corpo": [
-   "A comissão mista que analisa a Medida Provisória 1393/26 se reúne nesta terça-feira (15), às 14h30, no plenário 3 da ala Alexandre Costa, no Senado, para votar o parecer do relator, senador Cid Gomes (PSB-CE). A proposta cria o Desenrola Brasil 3.0, programa de renegociação de dívidas de pessoas físicas, que, segundo o governo, poderá alcançar até R$ 150 bilhões em débitos.",
-   "No dia 2 de dezembro, Cid Gomes apresentou parecer favorável à MP na forma de projeto de lei de conversão, com alterações em relação ao texto original. A votação, no entanto, foi adiada após divergências sobre um dispositivo que estabelece multas de R$ 20 mil a R$ 500 milhões para práticas abusivas no mercado de combustíveis, como aumentos de preços considerados injustificados e recusa injustificada em atender à demanda dos consumidores.",
-   "Entre os pontos do parecer, o texto autoriza a União a adquirir carteiras de dívidas bancárias e não bancárias com valor original de até R$ 10 mil, com atraso superior a 720 dias e inferior a 1.645 dias. O Ministério da Fazenda poderá permitir que os credores incluam dívidas de valor superior.",
-   "O relatório também retira os benefícios previdenciários e assistenciais da portabilidade automática de salários, mantendo as regras de pagamento. Pelo texto, o beneficiário do INSS poderá escolher, sem custo, entre os bancos contratados pelo instituto.",
-   "Na área habitacional, a proposta autoriza um aporte adicional de R$ 750 milhões ao Fundo Garantidor da Habitação Popular (FGHab) e altera regras de cobertura e financiamento. Há ainda a prorrogação do Auxílio Gás do Povo por cinco anos, até novembro de 2031, e a ampliação do prazo para pedidos de habilitação de contratos na Caixa Econômica Federal e para inclusão de créditos já auditados em renegociações do Fundo de Compensação de Variações Salariais (FCVS).",
-   "Se aprovado na comissão mista, o texto seguirá para análise dos plenários da Câmara dos Deputados e do Senado."
-  ],
-  "tags": [
-   "Desenrola Brasil",
-   "medida provisória",
-   "renegociação de dívidas",
-   "Cid Gomes"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão pode votar nesta terça-feira a medida provisória do Desenrola Brasil 3.0",
-    "url": "https://www.camara.leg.br/noticias/1328994-comissao-pode-votar-nesta-terca-feira-a-medida-provisoria-do-desenrola-brasil-3-0"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261202154123298-768x473.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-14T13:43:28+00:00"
- },
- {
-  "id": "36ca392249",
-  "slug": "camara-pode-votar-nesta-segunda-propostas-de-combate-a-violencia-contr-36ca39",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara pode votar nesta segunda propostas de combate à violência contra a mulher",
-  "linha_fina": "Sessão do Plenário está marcada para as 18h e tem 30 itens na pauta, incluindo projetos sobre misoginia, educação especial e saúde.",
-  "corpo": [
-   "O Plenário da Câmara dos Deputados tem sessão marcada para esta segunda-feira (14), a partir das 18 horas, com 30 itens na pauta. Entre eles estão propostas voltadas à proteção de mulheres, que podem ser analisadas pelos parlamentares.",
-   "O destaque é o PL 896/23, de origem no Senado, que equipara a misoginia ao crime de racismo e torna a prática inafiançável e imprescritível. A proposta já foi aprovada pelos senadores e, caso seja aprovada pela Câmara sem alterações, seguirá para sanção presidencial.",
-   "Também pode ser votado o PL 2493/26, de autoria da deputada Maria do Rosário (PT-RS). O texto torna crime incentivar o suicídio em casos de violência doméstica e altera o Código Penal para punir agressores que usam a violência psicológica para levar a vítima a tirar a própria vida.",
-   "Entre os demais itens de segurança e justiça estão o PL 3492/19, que trata de crimes contra crianças e adolescentes no Código Penal e na Lei dos Crimes Hediondos, e o PL 2500/25, do deputado Capitão Alden (PL-BA), que endurece as regras de progressão de regime e de livramento condicional para reincidentes em crimes patrimoniais cometidos com violência ou grave ameaça.",
-   "Na área da educação, a pauta inclui o PL 657/25, do deputado Benes Leocádio (União-RN), que dispensa a exigência de diagnóstico clínico ou laudo médico para acesso à educação especial, e o PL 2374/23, do deputado Duarte Jr. (Avante-MA), que reforça o direito das escolas comunitárias a recursos do Programa Nacional de Alimentação Escolar (PNAE) e do Programa Dinheiro Direto na Escola (PDDE).",
-   "Na saúde, está previsto o PL 565/20, sobre ações de educação em saúde executadas por profissionais do Sistema Único de Saúde (SUS), e o PL 5538/26, do deputado Aureo Ribeiro (Solidariedade-RJ), que amplia a proteção a pessoas com autismo na adolescência e na vida adulta. Os deputados também podem concluir a votação do PL 6461/19, que institui o Estatuto do Aprendiz; o texto volta à Câmara para análise de uma emenda do Senado que altera as regras de cálculo das cotas de contratação de aprendizes.",
-   "Completam a pauta projetos como o PL 1922/22, que prevê o acesso à água potável e ao esgotamento sanitário como direitos humanos, e o PRC 71/25, que cria a Bancada Cristã na Câmara. A íntegra da pauta está disponível no site da Câmara dos Deputados."
-  ],
-  "tags": [
-   "Câmara dos Deputados",
-   "violência contra a mulher",
-   "misoginia",
-   "Plenário"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara pode votar nesta segunda-feira propostas de combate à violência contra a mulher",
-    "url": "https://www.camara.leg.br/noticias/1329012-camara-pode-votar-nesta-segunda-feira-propostas-de-combate-a-violencia-contra-a-mulher"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261211110128924-768x512.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-14T13:43:33+00:00"
- },
- {
-  "id": "3f314c97e4",
-  "slug": "inmet-emite-alerta-de-tempestade-e-granizo-para-66-cidades-do-espirito-3f314c",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Inmet emite alerta de tempestade e granizo para 66 cidades do Espírito Santo",
-  "linha_fina": "Aviso de perigo potencial está em vigor e vale até as 23h59 desta segunda-feira (14), com chuva de até 50 milímetros por dia.",
-  "corpo": [
-   "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de tempestade para 66 cidades do Espírito Santo nesta segunda-feira (14). O aviso, classificado como de perigo potencial e identificado pela cor amarela, já está em vigor e segue válido até as 23h59 desta segunda.",
-   "Segundo a previsão divulgada pelo órgão, o estado pode registrar chuva de até 50 milímetros por dia, ventos entre 40 e 60 km/h e possibilidade de queda de granizo. Ainda de acordo com o Inmet, o risco de alagamentos é considerado baixo.",
-   "Entre os municípios incluídos no alerta estão Vitória, Vila Velha, Serra, Cariacica, Colatina, Linhares, São Mateus e Cachoeiro de Itapemirim, além de dezenas de cidades do interior capixaba.",
-   "Diante das condições previstas, o Inmet recomenda evitar abrigo debaixo de árvores durante rajadas de vento, por causa do risco de queda de galhos e de descargas elétricas. O órgão também orienta a não estacionar veículos próximos a torres de transmissão e placas de propaganda e a evitar o uso de aparelhos eletrônicos ligados à tomada durante a tempestade."
-  ],
-  "tags": [
-   "alerta Inmet",
-   "tempestade ES",
-   "granizo",
-   "previsão do tempo"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "ES tem alerta de tempestade e granizo para 66 cidades nesta segunda (14)",
-    "url": "https://www.agazeta.com.br/agora/es-tem-alerta-de-tempestade-e-granizo-para-66-cidades-nesta-segunda-14-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/wysgtf3OPQgUR4ADOTBDz2aAgxY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/49351621203_91d6989e93_c.jpg?itok=7gsWcSbv",
-   "credito": "© Julio Cavalheiro/Arquivo Secom / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T13:43:40+00:00"
  }
 ]
