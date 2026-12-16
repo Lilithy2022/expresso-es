@@ -1,5 +1,711 @@
 [
  {
+  "id": "451660e694",
+  "slug": "biblioteca-nacional-vai-ceder-acervo-para-criacao-de-ia-brasileira-451660",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "Biblioteca Nacional vai ceder acervo para criação de IA brasileira",
+  "linha_fina": "Protocolo firmado entre a FBN, a ABIN e o LNCC prevê uso de milhões de documentos de livre acesso para desenvolver modelos de linguagem nacionais.",
+  "corpo": [
+   "A Fundação Biblioteca Nacional (FBN) vai disponibilizar parte de seu acervo para o desenvolvimento de uma inteligência artificial (IA) de origem brasileira. A iniciativa foi formalizada por meio de um protocolo de intenções assinado em Brasília, nesta semana, reunindo a própria FBN, a Agência Brasileira de Inteligência (ABIN) e o Laboratório Nacional de Computação Científica (LNCC).",
+   "O projeto prevê a utilização de mais de 3 milhões de documentos de livre acesso, entre eles mais de 8 mil títulos de periódicos digitalizados, o que equivale a milhões de páginas de informação. O conjunto total do acervo da instituição supera 10 milhões de itens.",
+   "Pelo protocolo, cabe ao LNCC e à ABIN desenvolver, em conjunto, soluções de software e hardware voltadas às necessidades mais avançadas dos modelos de linguagem, segundo o documento assinado pelas instituições.",
+   "Vinculada ao Ministério da Cultura (MinC), a FBN afirma que a ferramenta deverá ampliar as possibilidades de consulta e acesso ao patrimônio da memória nacional. A ministra da Cultura, Margareth Menezes, afirmou que o primeiro passo representa um reforço à soberania digital do país e que a tecnologia pode tornar a República mais democrática ao alcançar todos os brasileiros.",
+   "O acordo foi assinado com a participação do diretor-geral da ABIN, Luiz Fernando Corrêa, e do presidente da FBN, Marco Americo Lucchesi."
+  ],
+  "tags": [
+   "Biblioteca Nacional",
+   "inteligência artificial",
+   "ABIN",
+   "soberania digital"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/tarA72f1qMx3-SRCbNMVxkOV-1M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_82t3959_1.jpg?itok=hjWSPrGI",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T20:42:59+00:00"
+ },
+ {
+  "id": "d054ca7c22",
+  "slug": "governo-pede-ajustes-no-orcamento-de-2027-apos-aprovacao-de-medidas-fi-d054ca",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Governo pede ajustes no Orçamento de 2027 após aprovação de medidas fiscais",
+  "linha_fina": "Ministério do Planejamento propõe realocar bilhões em benefícios, compensações e programas, e Comissão Mista vota o relatório nesta quinta-feira",
+  "corpo": [
+   "O Ministério do Planejamento e Orçamento enviou ofícios à Comissão Mista de Orçamento pedindo alterações no projeto do Orçamento de 2027 (PLN 24/26), após o Congresso aprovar medidas de ajuste fiscal. Uma das propostas é destinar R$ 1,8 bilhão a ações de gestão e fiscalização de benefícios previdenciários e assistenciais.",
+   "Ao anunciar o segundo pacote de ajuste fiscal, o governo previu economizar R$ 16 bilhões com o combate a fraudes e pagamentos indevidos em benefícios previdenciários e no Benefício de Prestação Continuada (BPC). Agora, em um dos ofícios, a estimativa de economia sobe para R$ 17,8 bilhões, e a diferença seria direcionada às ações de gestão e fiscalização. O governo também reavaliou as despesas com pessoal e reduziu em R$ 2,2 bilhões a estimativa de gastos para 2027.",
+   "Entre os ajustes sugeridos estão a retirada de recursos de compensações e programas para respeitar os tetos definidos pelo ajuste. Nas compensações previdenciárias a estados e municípios, cujo teto foi fixado em R$ 3 bilhões, o governo propõe tirar R$ 5,3 bilhões do projeto. Nas compensações da Lei Kandir, limitadas a R$ 2 bilhões, a proposta é retirar outros R$ 2 bilhões. No Proex, com teto de R$ 1 bilhão, o corte sugerido é de R$ 499 milhões.",
+   "Por outro lado, o governo pede a inclusão e a ampliação de programas. Para o Bolsa Família, estima que serão necessários R$ 16,7 bilhões em 2027 para pagar o reajuste de 15% concedido em 2026. Também solicita R$ 5 bilhões para o Desenrola 3 e uma reserva de R$ 3,75 bilhões para o Pé de Meia Universitário, com corte inicial de R$ 2 bilhões. Para o Pix MEI, prevê reserva de R$ 1,25 bilhão, e pede dotação de R$ 3 bilhões para o Fundo de Investimentos Estruturantes.",
+   "No conjunto das despesas, o governo sugere um corte de R$ 10,3 bilhões. Na área da saúde, a proposta é reduzir R$ 5,4 bilhões, sendo R$ 1 bilhão do Farmácia Popular. Segundo o ofício, o governo deverá remanejar outros recursos para não afetar os gastos do setor.",
+   "A Comissão Mista de Orçamento deve votar nesta quinta-feira (17) o relatório final do Orçamento de 2027. Em seguida, o Plenário do Congresso votará o texto."
+  ],
+  "tags": [
+   "Orçamento 2027",
+   "ajuste fiscal",
+   "Ministério do Planejamento",
+   "Congresso"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Governo pede mudanças no Orçamento de 2027 após aprovação de medidas de ajuste fiscal",
+    "url": "https://www.camara.leg.br/noticias/1330486-governo-pede-mudancas-no-orcamento-de-2027-apos-aprovacao-de-medidas-de-ajuste-fiscal"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/55708941960-f405e8e01f-b-768x512.jpg",
+   "credito": "Ton Molina/Agência Senado / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T20:43:05+00:00"
+ },
+ {
+  "id": "fa9c4fda4c",
+  "slug": "ccj-da-camara-aprova-regra-para-definir-juizo-em-casos-de-criancas-com-fa9c4f",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "CCJ da Câmara aprova regra para definir juízo em casos de crianças com pais em cidades diferentes",
+  "linha_fina": "Projeto altera o ECA e fixa critérios de competência conforme a guarda e a residência principal do jovem, seguindo para o Senado.",
+  "corpo": [
+   "A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou o Projeto de Lei 139/26, que altera o Estatuto da Criança e do Adolescente (ECA) para determinar qual juízo deve julgar processos de interesse de menores de 18 anos quando os pais residem em cidades diferentes. A proposta segue agora para o Senado Federal, a menos que haja pedido para votação também no Plenário da Câmara.",
+   "De autoria da deputada Laura Carneiro (PSD-RJ), o texto estabelece que a competência será definida pelo domicílio de quem detém a guarda unilateral. Já nos casos de guarda compartilhada, prevalecerá o local da residência principal da criança ou do adolescente. Quando não houver residência principal, a ação poderá tramitar em qualquer um dos locais onde o jovem vive com os pais ou responsáveis. As regras não se aplicam a processos relativos a atos infracionais.",
+   "A relatora, deputada Maria do Rosário (PT-RS), recomendou a aprovação da matéria. Ela afirmou que a regra atual do ECA foi elaborada em um contexto social diferente, com base em situações nas quais ambos os pais tinham domicílio na mesma comarca. Segundo a parlamentar, a mudança nas dinâmicas familiares e a consolidação da guarda compartilhada tornaram comum que os genitores tenham domicílios distintos, o que revela uma lacuna na legislação.",
+   "Pela regra vigente, o foro competente é o domicílio dos pais ou do representante legal ou, na falta deles, o local onde se encontra a criança. Para a relatora, essa omissão provoca conflitos de competência entre juízos, o que atrasa a solução das demandas. Ela também argumentou que a nova norma faz com que o processo tramite no foro mais próximo da realidade escolar, social e comunitária do jovem.",
+   "Maria do Rosário destacou ainda que o projeto apenas incorpora ao texto legal um entendimento já consolidado pelo Superior Tribunal de Justiça (STJ). A proposta também foi aprovada pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família."
+  ],
+  "tags": [
+   "ECA",
+   "guarda compartilhada",
+   "Câmara dos Deputados",
+   "competência judicial"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova projeto com regras sobre local de ações envolvendo crianças e adolescentes",
+    "url": "https://www.camara.leg.br/noticias/1330446-comissao-aprova-projeto-com-regras-sobre-local-de-acoes-envolvendo-criancas-e-adolescentes"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216133205726-768x473.jpg",
+   "credito": "Vinicius Loures / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T20:43:09+00:00"
+ },
+ {
+  "id": "743c805db6",
+  "slug": "via-mobilidade-tem-sete-dias-para-se-manifestar-sobre-processos-da-art-743c80",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "Via Mobilidade tem sete dias para se manifestar sobre processos da Artesp",
+  "linha_fina": "Agência reguladora abriu prazo para alegações finais da concessionária, que opera as linhas 8-Diamante e 9-Esmeralda da CPTM, um dia após intervenção anunciada pelo governo paulista.",
+  "corpo": [
+   "A Agência Reguladora de Serviços Públicos Delegados de Transporte do Estado de São Paulo (Artesp) concedeu à Via Mobilidade um prazo de sete dias para apresentar alegações finais em quatro processos administrativos sancionadores. As notificações foram publicadas nesta quarta-feira (16) no Diário Oficial do estado. Somente após essa etapa a agência decidirá se aplicará ou não penalidades à concessionária.",
+   "A decisão da Artesp ocorre um dia depois de o governador Tarcísio de Freitas anunciar a intervenção na concessão das linhas 8-Diamante e 9-Esmeralda, que operam trens metropolitanos. O decreto que formaliza a medida também foi publicado no Diário Oficial. Segundo o texto, a intervenção terá duração de 180 dias, sem possibilidade de prorrogação.",
+   "Pelo decreto, o responsável pela intervenção será Michael Sotelo Cerqueira, atual presidente da Companhia Paulista de Trens Metropolitanos (CPTM). Ele ficará encarregado dos atos de gestão e administração da concessionária durante o período.",
+   "A Linha 8-Diamante faz o trajeto entre a estação Júlio Prestes, na capital paulista, e a estação Amador Bueno, em Itapevi. Já a Linha 9-Esmeralda liga a estação Osasco, no município de mesmo nome, à estação Varginha, no extremo sul da capital.",
+   "Procurada, a Via Mobilidade afirmou que tomou conhecimento das notificações e que apresentará suas manifestações dentro do prazo legal de sete dias. Em nota, a empresa declarou reiterar seu compromisso com a transparência, a conformidade regulatória e a qualidade dos serviços, e se colocou à disposição das autoridades para esclarecimentos."
+  ],
+  "tags": [
+   "Via Mobilidade",
+   "Artesp",
+   "linhas 8 e 9",
+   "CPTM"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "ViaMobilidade tem sete dias para se pronunciar sobre processos",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Jfc3WsYm667sRYquLwZnGWil3PE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8379.jpg?itok=lARhVhwm",
+   "credito": "© Rovena Rosa/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T20:43:13+00:00"
+ },
+ {
+  "id": "325530eb0e",
+  "slug": "comissao-da-camara-aprova-projeto-que-inclui-principio-da-insignifican-325530",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara aprova projeto que inclui princípio da insignificância no Código Penal",
+  "linha_fina": "Texto prevê que não haverá crime quando a conduta for de mínima ofensividade e a lesão jurídica, inexpressiva; a proposta segue agora para o Senado, salvo recurso.",
+  "corpo": [
+   "A Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados aprovou um projeto de lei que inclui de forma expressa no Código Penal o princípio da insignificância, mecanismo já aplicado pela Justiça para afastar a caracterização de crime quando a lesão ao bem jurídico protegido é irrelevante.",
+   "Pelo parecer aprovado, relatado pelo deputado Ricardo Ayres (Republicanos-TO), não haverá crime quando forem verificadas, ao mesmo tempo, quatro condições: mínima ofensividade da conduta, reduzidíssimo grau de reprovabilidade, ausência de periculosidade social da ação e inexpressividade da lesão jurídica provocada. O texto é um substitutivo ao Projeto de Lei 205/26, de autoria da deputada Laura Carneiro (PSD-RJ).",
+   "Atualmente, o princípio não consta do Código Penal, mas é reconhecido pela jurisprudência. Segundo o relator, a inclusão na legislação consolida uma prática que já é adotada pelos tribunais.",
+   "A versão original da proposta vedava a aplicação do princípio a crimes contra a administração pública, em linha com o entendimento do Superior Tribunal de Justiça (STJ). O relator, porém, retirou essa proibição. Para ele, uma norma que afastasse o princípio de modo absoluto para esses delitos poderia gerar incongruência, injustiça, desproporcionalidade ou perplexidade jurídica. Com o substitutivo, caberá ao juiz avaliar, caso a caso, a aplicação do princípio a esses crimes.",
+   "Por ter tramitado em caráter conclusivo, a proposta poderá seguir diretamente para o Senado, a menos que haja recurso para análise no Plenário da Câmara. Para se tornar lei, o texto precisa ser aprovado pelas duas Casas do Congresso."
+  ],
+  "tags": [
+   "princípio da insignificância",
+   "Código Penal",
+   "Câmara dos Deputados",
+   "Justiça"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova inclusão do princípio da insignificância no Código Penal",
+    "url": "https://www.camara.leg.br/noticias/1330417-comissao-aprova-inclusao-do-principio-da-insignificancia-no-codigo-penal"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20251014145020314-1-768x473.jpg",
+   "credito": "Vinicius Loures / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T20:43:17+00:00"
+ },
+ {
+  "id": "64fc989eb5",
+  "slug": "camara-aprova-estatuto-do-aprendiz-com-novas-regras-para-contratacao-d-64fc98",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara aprova Estatuto do Aprendiz com novas regras para contratação de jovens e pessoas com deficiência",
+  "linha_fina": "Texto reformula o contrato de aprendizagem, amplia direitos de aprendizes e segue agora para sanção presidencial.",
+  "corpo": [
+   "A Câmara dos Deputados aprovou o projeto que cria o Estatuto do Aprendiz, que reformula as regras do contrato de aprendizagem e amplia direitos de jovens de 14 a 24 anos e de pessoas com deficiência. Com a aprovação em Plenário da emenda do Senado, a proposta segue agora para sanção presidencial.",
+   "O Projeto de Lei 6461/19 tem origem em proposta do ex-deputado André de Paula (PE) e outros parlamentares. A versão aprovada incorpora um substitutivo apresentado pela relatora, deputada Flávia Morais (MDB-GO).",
+   "Entre os direitos garantidos, o texto explicita benefícios já previstos na CLT para empregados, como o vale-transporte. Para aprendizes gestantes, a proposta assegura estabilidade desde a confirmação da gravidez até cinco meses após o parto, com retorno ao mesmo programa de aprendizagem. Em caso de acidente de trabalho, o emprego fica garantido por 12 meses após o fim do pagamento do auxílio.",
+   "O projeto também trata de férias, serviço militar e do acesso ao Bolsa Família. As férias devem coincidir, sempre que possível, com as férias escolares dos aprendizes menores de 18 anos e podem ser parceladas, a critério do jovem. Já o rendimento recebido como aprendiz deixa de entrar no cálculo da renda familiar média mensal para o programa. Para o serviço militar obrigatório ou outro encargo público, a não contagem desse período no contrato depende de acordo entre as partes e reposição das atividades teóricas.",
+   "Na parte de formação, a empresa pode contratar o aprendiz para a ocupação que considerar adequada, mas deve matriculá-lo em curso correspondente, preferencialmente em serviços nacionais de aprendizagem do Sistema S. Se as vagas não forem suficientes, a matrícula pode ocorrer em instituições públicas de ensino profissional técnico, entidades de prática desportiva ou entidades sem fins lucrativos registradas no Conselho Municipal dos Direitos da Criança e do Adolescente. A prioridade é para jovens de 14 a 18 anos incompletos.",
+   "O texto torna facultativa a contratação de aprendizes por estabelecimentos com menos de sete empregados, microempresas e empresas de pequeno porte, entidades sem fins lucrativos de educação profissional, empresas de teleatendimento ou telemarketing em que ao menos 40% dos empregados tenham até 24 anos, órgãos públicos com regime estatutário e empregadores rurais pessoa física.",
+   "Na questão da cota, a emenda do Senado, acatada pelo Plenário, reduziu de R$ 3 mil para R$ 1,5 mil o valor da multa por aprendiz não contratado, e acabou com a dobra do valor em caso de reincidência. A relatora havia recomendado a rejeição da emenda, argumentando que ela reduz a base de cálculo da cota e provocaria a perda imediata de 400 mil vagas de aprendizagem. O deputado Kim Kataguiri (Missão-SP) defendeu a mudança, sustentando que atividades incompatíveis com menores de 18 anos não deveriam integrar a base de cálculo, e o deputado Luiz Gastão (PSD-CE) afirmou que o texto do Senado faz correções sem minimizar os efeitos benéficos do projeto."
+  ],
+  "tags": [
+   "Estatuto do Aprendiz",
+   "Câmara dos Deputados",
+   "aprendizagem",
+   "jovens trabalhadores"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Câmara aprova projeto que cria o Estatuto do Aprendiz",
+    "url": "https://www.camara.leg.br/noticias/1330505-camara-aprova-projeto-que-cria-o-estatuto-do-aprendiz"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216155400261-768x473.jpg",
+   "credito": "Kayo Magalhães/Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T20:43:23+00:00"
+ },
+ {
+  "id": "ae027f58b6",
+  "slug": "receita-federal-promete-apoio-a-contribuintes-despreparados-para-a-cbs-ae027f",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Receita Federal promete apoio a contribuintes despreparados para a CBS em 2027",
+  "linha_fina": "Robinson Barreirinhas afirmou na Câmara que o órgão levará em conta a boa-fé das empresas e prevê lentidão no sistema durante a transição.",
+  "corpo": [
+   "O secretário da Receita Federal, Robinson Barreirinhas, afirmou nesta quarta-feira (16), em audiência pública na Comissão de Finanças e Tributação da Câmara dos Deputados, que o órgão pretende apoiar os contribuintes que não conseguirem se preparar a tempo para a entrada em vigor da Contribuição sobre Bens e Serviços (CBS), prevista para janeiro.",
+   "Segundo Barreirinhas, a CBS, com alíquota de 10,5%, começa a valer em janeiro, mas a Receita pretende considerar a boa-fé dos contribuintes e já trabalha com planos de apoio para quem não estiver pronto. A preocupação foi levantada em audiência anterior da comissão, quando empresários reclamaram do atraso na publicação de regulamentações necessárias para que as companhias se organizassem.",
+   "O secretário também alertou para possíveis instabilidades no sistema da Receita. Ele disse que lentidões podem ocorrer no período de transição, entre janeiro e o início de fevereiro, até que a plataforma se estabilize, e afirmou que o sistema processa hoje cerca de 40 bilhões de documentos por ano, mas foi preparado para lidar com algo próximo de 100 bilhões.",
+   "Para evitar problemas de fluxo de caixa, a Receita publicou uma norma que permite às empresas que comprarem em janeiro e não conseguirem verificar o imposto pago pelos fornecedores fazer o pagamento definitivo em março, e não em fevereiro. A verificação é necessária para que o valor possa ser deduzido do próprio recolhimento.",
+   "A CBS faz parte da reforma tributária e substituirá PIS, Cofins e parte do IPI. A mudança também elimina a cobrança de imposto sobre imposto, o que, segundo a exposição feita na audiência, tende a reduzir a evasão fiscal e o custo de produtos com cadeias de produção mais longas. O Tribunal de Contas da União estimou que a evasão deve cair R$ 40 bilhões.",
+   "Barreirinhas reconheceu que a transição será difícil, mas afirmou que o resultado compensará. Ele informou que produtos da cesta básica não pagarão CBS e que pessoas físicas inscritas no CadÚnico receberão devolução de 100% do imposto cobrado nas contas de água e luz e de 20% no botijão de gás e em outros bens, desde que informem o CPF na nota fiscal. A primeira restituição, referente às compras de janeiro a março, deve cair na conta bancária em abril.",
+   "O deputado Luiz Carlos Hauly (Pode-PR) defendeu que toda a sociedade será beneficiada. Ele argumentou que a base tributária será ampliada, já que o imposto incide sobre mais de 3 milhões de itens, e que a arrecadação será neutra, pois bens e serviços estão presentes em todas as cadeias produtivas. Em 2029, o ICMS e o ISS serão substituídos pelo Imposto sobre Bens e Serviços (IBS), que terá características semelhantes às da CBS e completará a reforma."
+  ],
+  "tags": [
+   "reforma tributária",
+   "Receita Federal",
+   "CBS",
+   "Robinson Barreirinhas"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+    "url": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216101050760-768x473.jpg",
+   "credito": "Vinicius Loures / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T20:43:29+00:00"
+ },
+ {
+  "id": "befe784e60",
+  "slug": "baile-charme-itinerante-do-mucane-anima-a-praca-regina-frigeri-furno-e-befe78",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Baile Charme itinerante do Mucane anima a Praça Regina Frigeri Furno, em Jardim da Penha",
+  "linha_fina": "Evento gratuito na sexta-feira (18) reúne música, dança e oficina para iniciantes, sem necessidade de experiência prévia.",
+  "corpo": [
+   "A black music vai ocupar a Praça Regina Frigeri Furno, em Jardim da Penha, na sexta-feira (18). O Museu Capixaba do Negro Verônica da Pas (Mucane) realiza uma edição itinerante do Baile Charme, com concentração a partir das 18 horas. A atividade é gratuita e aberta ao público.",
+   "A programação será conduzida na pista a céu aberto. A discotecagem fica a cargo do DJ Sandro Bass. Antes das atividades principais, uma oficina para iniciantes acontece das 19 às 20 horas, com o professor Lalau Martins. Em seguida, das 20 às 23 horas, as professoras Carol Cabral, Rafaella Conceição e Chalita Matos conduzem coreografias coletivas.",
+   "Segundo a organização, não é preciso ter experiência ou saber dançar para participar. A proposta é reunir pessoas de diferentes idades e aproximar o público dessa manifestação cultural, em um ambiente de convivência e troca.",
+   "A iniciativa também amplia a presença do Mucane nos bairros da capital, levando parte de sua programação para além do museu e fortalecendo a relação com as comunidades.",
+   "Para o coordenador do Mucane, Luiz Claudio dos Santos Pereira, a intenção é que o público se identifique com a manifestação. \"Queremos que as pessoas se reconheçam nessa manifestação cultural, dancem, compartilhem experiências e vivenciem a potência da música e da dança como instrumentos de identidade e valorização da cultura afro-brasileira\", afirmou.",
+   "A atividade tem classificação indicativa livre e não exige inscrição prévia. O evento acontece na Praça Regina Frigeri Furno, no número 150, em Jardim da Penha, Vitória."
+  ],
+  "tags": [
+   "Baile Charme",
+   "Mucane",
+   "Jardim da Penha",
+   "black music"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Baile Charme do Mucane leva música e dança à Praça Regina Frigeri Furno, em Jardim da Penha",
+    "url": "https://www.vitoria.es.gov.br/noticia/baile-charme-do-mucane-leva-musica-e-danca-a-praca-regina-frigeri-furno-em-jardim-da-penha-57998"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/16/151003/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-16T20:43:33+00:00"
+ },
+ {
+  "id": "d2d6f9d884",
+  "slug": "assembleia-do-es-recorre-ao-stf-para-restabelecer-isencao-da-agua-a-ag-d2d6f9",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Assembleia do ES recorre ao STF para restabelecer isenção da água a agricultores familiares",
+  "linha_fina": "Decisão do TJES derrubou benefício previsto em lei de 2019; deputado Marcelo Santos defende a manutenção da medida.",
+  "corpo": [
+   "A Assembleia Legislativa do Espírito Santo (Ales) apresentou um recurso ao Supremo Tribunal Federal (STF) com o objetivo de reverter decisão da Justiça capixaba que retirou a isenção da cobrança pelo uso da água concedida a agricultores familiares no estado. O benefício poderia voltar a valer caso o recurso seja acolhido.",
+   "A isenção estava prevista na Lei Estadual 11.009/2019, que foi declarada inconstitucional pelo Tribunal de Justiça do Espírito Santo (TJES) em junho deste ano, após ação apresentada pelo Ministério Público do Espírito Santo (MPES). A norma beneficiava agricultores e empreendedores rurais com propriedades de até quatro módulos fiscais e que utilizassem predominantemente mão de obra da própria família.",
+   "Durante a sessão plenária realizada nesta quarta-feira (16), o presidente da Assembleia, deputado Marcelo Santos (União), defendeu a manutenção do benefício e afirmou que apenas o Legislativo recorreu da decisão. Segundo ele, a medida busca proteger o pequeno produtor rural, que, na sua avaliação, produz alimentos e contribui para a preservação da água. Ele também questionou o que considera um tratamento desigual entre pequenos produtores e responsáveis pela degradação ambiental, citando o lançamento de esgoto em rios e córregos.",
+   "O mesmo parlamentar é autor de outra proposta aprovada pela Assembleia, que resultou na Lei Estadual 12.639/2025. A nova lei amplia a previsão de isenção da cobrança pelo uso da água para atividades agropecuárias e silvipastoris. Com o recurso, a Ales tenta levar a discussão ao STF e restabelecer o benefício previsto na legislação de 2019."
+  ],
+  "tags": [
+   "cobrança pela água",
+   "agricultura familiar",
+   "Ales",
+   "STF"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Agricultores familiares do ES podem ficar livres da cobrança pelo uso da água",
+    "url": "https://www.agazeta.com.br/es/agro/agricultores-familiares-do-es-podem-ficar-livres-da-cobranca-pelo-uso-da-agua-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://agerh.es.gov.br/media/Noticias/WhatsApp%20Image%202021-09-08%20at%2017.11.38.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=hDFdyrNdwGVo6jPIvBJ%2Fj01SfKuJHoopKDNHpEhUkwk%3D",
+   "credito": "AGERH-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:43:36+00:00"
+ },
+ {
+  "id": "05b2361ee4",
+  "slug": "pelo-menos-dez-pessoas-em-situacao-de-rua-sao-atingidas-por-rojoes-em-05b236",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Pelo menos dez pessoas em situação de rua são atingidas por rojões em Vitória",
+  "linha_fina": "Ataques noturnos no bairro Jardim da Penha deixam feridos e medo; dois suspeitos foram levados à delegacia e liberados após depoimento.",
+  "corpo": [
+   "Pelo menos dez pessoas em situação de rua foram atingidas por rojões nos últimos 15 dias no bairro Jardim da Penha, em Vitória. As informações foram repassadas pela Pastoral do Povo da Rua, que recebeu os relatos das vítimas. Segundo a entidade, os ataques ocorrem geralmente de madrugada, enquanto as pessoas dormem nas calçadas.",
+   "Após as denúncias, a Pastoral procurou o Ministério Público do Espírito Santo (MPES) e a Defensoria Pública, pedindo medidas de proteção às vítimas e a apuração das agressões. Em entrevista, a coordenadora da entidade, Siqueli Pimentel da Silva, afirmou que não é possível confirmar o número exato de atingidos, mas que a estimativa é de cerca de dez pessoas. Ela relatou que as explosões causam ferimentos em braços, pernas e costas, e que os agressores costumam deixar o local antes que as vítimas consigam identificá-los.",
+   "O episódio mais recente ocorreu na madrugada de segunda-feira (14), quando câmeras de segurança registraram a ação de uma dupla que chegou de motocicleta e lançou um rojão contra um homem que dormia sobre um papelão. As imagens ganharam repercussão na terça-feira (15). Segundo a Pastoral, muitas vítimas não se sentem seguras para registrar boletim de ocorrência, e a entidade teme que os ataques se repitam com consequências mais graves.",
+   "A Polícia Militar informou que foi acionada logo após o ataque e, com a placa da motocicleta obtida a partir de imagens do cerco eletrônico da Guarda Municipal de Vitória, identificou o proprietário do veículo. Os dois homens suspeitos foram levados à Delegacia Regional de Vitória. Um deles, de 23 anos, confessou participação no crime e indicou o outro envolvido. Ainda segundo a corporação, o suspeito de 23 anos já havia sido indiciado por dois crimes semelhantes registrados em novembro. Após prestarem depoimento, os dois foram liberados.",
+   "A reportagem procurou o Ministério Público e a Defensoria Pública para saber quais providências foram adotadas. A Defensoria informou à Pastoral, na segunda-feira (14), que tinha ciência dos episódios e que adotaria as medidas cabíveis. Os órgãos ainda não haviam se manifestado publicamente até a publicação, e a matéria será atualizada caso haja resposta."
+  ],
+  "tags": [
+   "situação de rua",
+   "Jardim da Penha",
+   "Vitória",
+   "rojões"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Em 15 dias, Vitória registra pelo menos 10 ataques a pessoas em situação de rua",
+    "url": "https://www.folhavitoria.com.br/policia/em-15-dias-vitoria-registra-pelo-menos-10-ataques-a-pessoas-em-situacao-de-rua/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/08/13/141274/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:43:41+00:00"
+ },
+ {
+  "id": "5cebe330c0",
+  "slug": "delegado-federal-arcelino-damasceno-sera-o-novo-secretario-de-estado-d-5cebe3",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Delegado federal Arcelino Damasceno será o novo secretário de Estado da Justiça do ES",
+  "linha_fina": "Escolha foi anunciada pelo governador eleito Lorenzo Pazolini; ele assume a pasta a partir de janeiro de 2027.",
+  "corpo": [
+   "O delegado da Polícia Federal Arcelino Vieira Damasceno foi anunciado pelo governador eleito do Espírito Santo, Lorenzo Pazolini (Republicanos), como o novo titular da Secretaria de Estado da Justiça (Sejus). O anúncio foi feito na tarde desta quarta-feira (16). Damasceno assumirá a gestão das unidades prisionais capixabas a partir de janeiro de 2027.",
+   "Segundo informações da equipe do futuro governador, Damasceno atua há mais de duas décadas na Polícia Federal e tem experiência na gestão do sistema penitenciário, no combate ao crime organizado e em inteligência policial. Ele atuou na direção das penitenciárias federais de Campo Grande (MS) e Mossoró (RN), unidades do Sistema Penitenciário Federal, hoje denominado Polícia Penal Federal, e também na Corregedoria desse sistema.",
+   "Ao comentar a escolha, Pazolini afirmou que a experiência do delegado será fundamental para enfrentar os desafios do sistema penitenciário capixaba. Para o governador eleito, a administração prisional integra a estratégia de segurança pública do Estado e exige trabalho integrado no combate às organizações criminosas, no cumprimento da legislação e no fortalecimento das políticas de ressocialização.",
+   "Natural de Brasília (DF), Damasceno tem 50 anos e é graduado em Direito pelo Centro Universitário de Brasília (UniCEUB). Possui pós-graduações em Ordem Jurídica e Ministério Público e em Direito Público, formação em Política e Estratégia pela Escola Superior de Guerra e cursa mestrado em Direito Penal e Criminologia na Universidad Mayor de San Andrés, na Bolívia. É delegado da Polícia Federal desde 2002.",
+   "Em sua trajetória na instituição, foi superintendente regional no Tocantins, chefe do Serviço de Polícia Marítima e chefe do Serviço de Análise de Dados e Inteligência Policial da Diretoria Executiva. Atuou também como adido da Polícia Federal na Bolívia por cerca de três anos e meio, coordenando operações conjuntas entre as polícias brasileira e boliviana contra o tráfico internacional de drogas. Desde abril de 2022, exerce a função de delegado regional de Polícia Judiciária no Espírito Santo e é professor da Academia Nacional de Polícia."
+  ],
+  "tags": [
+   "Sejus",
+   "Arcelino Damasceno",
+   "Lorenzo Pazolini",
+   "sistema penitenciário"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Delegado federal vai assumir a Secretaria de Estado da Justiça",
+    "url": "https://www.agazeta.com.br/colunas/vilmara-fernandes/delegado-federal-vai-assumir-a-secretaria-de-estado-da-justica-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/TCNLEBTmcjUayAno4a-1sv9-z74=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/raf05219_0.jpg?itok=sNgIARGh",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:43:45+00:00"
+ },
+ {
+  "id": "5d787d9859",
+  "slug": "pecas-de-televisores-viram-obras-de-arte-em-exposicao-gratuita-em-vito-5d787d",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Peças de televisores viram obras de arte em exposição gratuita em Vitória",
+  "linha_fina": "Mostra no Instituto Marlin Azul, em Jardim da Penha, reúne trabalhos do artista Paulo Socó e homenageia Lando Faria; entrada é gratuita.",
+  "corpo": [
+   "Materiais descartados da estrutura de televisores ganham nova função nas artes visuais em uma exposição que será aberta nesta quinta-feira (17), às 19h, no Instituto Marlin Azul, em Jardim da Penha, Vitória. A mostra \"Desembolando\" reúne parte da pesquisa \"Plasticagem\", desenvolvida pelo artista capixaba Paulo Sergio de Souza, conhecido como Paulo Socó, que investiga as possibilidades estéticas de materiais reutilizáveis. A entrada é gratuita.",
+   "Há dois anos, Socó utiliza como suporte para suas criações lâminas de polímeros sintéticos retiradas de televisores de LED e LCD. Segundo o artista, o trabalho combina acaso e intenção, além de experimentar elementos estáticos e móveis. A proposta, de acordo com ele, é mostrar como objetos que poderiam ser descartados podem adquirir novos significados e possibilidades visuais, além de ampliar o debate sobre prevenção ambiental e reutilização de materiais. As obras são de natureza não figurativa.",
+   "A exposição também homenageia o artista plástico capixaba Orlando da Rosa Faria, o Lando Faria. Professor da Universidade Federal do Espírito Santo por 25 anos, ele é mestre em História Social da Cultura pela PUC-Rio e doutor pela Universidade de Lisboa. Desde a década de 1980, desenvolve trabalhos em pintura, vídeo, fotografia, instalação e escultura, apresentados no Brasil e em cidades como Santiago, Berlim, Paris e Lisboa.",
+   "A abertura integra também a programação de lançamento do curta-metragem \"Lua de Mel na Kombi\", dirigido por Adriana Jacobsen. O documentário recupera imagens feitas em 1963 pelo engenheiro e cineasta amador alemão Ernst Bergmann e pela professora e escritora capixaba Marilena Soneghet Bergmann durante uma viagem de cinco meses, a bordo de uma Kombi, que percorreu cerca de 15 mil quilômetros pelo Brasil. As imagens, feitas em filme de 8 mm, ganham agora nova narrativa, com a narração de Marilena. O curta encerra uma trilogia que também inclui \"Guarapari Revisitada\" (2024) e \"Vitória Revisitada\" (2025).",
+   "Serviço: exposição \"Desembolando\" e lançamento do curta \"Lua de Mel na Kombi\", nesta quinta-feira (17), às 19h, no Cine Animazul – Instituto Marlin Azul, na Rua Oscar Rodrigues de Oliveira, 570, Jardim da Penha, Vitória. Entrada gratuita."
+  ],
+  "tags": [
+   "Paulo Socó",
+   "Desembolando",
+   "Lando Faria",
+   "Lua de Mel na Kombi"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Peças de televisores viram obras de arte em exposição gratuita em Vitória",
+    "url": "https://www.agazeta.com.br/hz/cultura/pecas-de-televisores-viram-obras-de-arte-em-exposicao-gratuita-em-vitoria-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/14/150936/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:43:49+00:00"
+ },
+ {
+  "id": "0ab4c65b22",
+  "slug": "prazo-para-pagar-a-segunda-parcela-do-13o-salario-termina-na-sexta-fei-0ab4c6",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "Prazo para pagar a segunda parcela do 13º salário termina na sexta-feira (18)",
+  "linha_fina": "Em 2026, a data foi antecipada porque o prazo legal de 20 de dezembro cai em um domingo.",
+  "corpo": [
+   "O prazo para o pagamento da segunda parcela do 13º salário dos trabalhadores com carteira assinada termina na próxima sexta-feira (18). Em 2026, a data foi antecipada, já que o limite previsto em lei, 20 de dezembro, cai em um domingo.",
+   "O benefício, conhecido como gratificação natalina, é garantido pela legislação aos trabalhadores contratados sob o regime da Consolidação das Leis do Trabalho (CLT), incluindo empregados domésticos, rurais, urbanos e avulsos. Aposentados e pensionistas do Instituto Nacional do Seguro Social (INSS) também têm direito, mas seguem calendário próprio de pagamento.",
+   "A primeira parcela deveria ter sido quitada até 30 de novembro e, em regra, corresponde à metade do salário do mês anterior, considerando o tempo trabalhado no ano. O trabalhador também pode optar por receber essa parte junto com as férias, desde que tenha feito a solicitação ao empregador em janeiro do mesmo ano.",
+   "A segunda parcela é o valor restante, já com os descontos do INSS e do Imposto de Renda, quando aplicáveis. O montante final depende da remuneração e do período trabalhado. Quem ficou empregado os 12 meses recebe o valor integral; quem trabalhou menos tem direito ao pagamento proporcional, desde que tenha atuado pelo menos 15 dias no mês.",
+   "Trabalhadores demitidos sem justa causa ou que pediram demissão têm direito ao 13º proporcional. Já quem foi dispensado por justa causa perde o benefício referente ao ano da rescisão. Estagiários, autônomos e prestadores de serviço como pessoa jurídica não têm direito ao benefício, enquanto temporários recebem de forma proporcional.",
+   "Em caso de atraso, o trabalhador pode registrar denúncia na Superintendência Regional do Trabalho. No Espírito Santo, a queixa pode ser feita pela internet, pelo Canal de Denúncias Trabalhistas do Ministério do Trabalho, com acesso pela conta Gov.br."
+  ],
+  "tags": [
+   "13º salário",
+   "trabalhadores CLT",
+   "segunda parcela",
+   "direitos trabalhistas"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "13º salário: segunda parcela tem que ser paga até sexta-feira (18)",
+    "url": "https://www.agazeta.com.br/ta-no-lucro/13-salario-segunda-parcela-tem-que-ser-paga-ate-sexta-feira-18-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/7cvxs2kI1CcP6y0PACFGHCHXCzk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/09/09052025-pzzb8532.jpg?itok=1aHtI1ga",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:43:53+00:00"
+ },
+ {
+  "id": "bc73b08e8f",
+  "slug": "bicicletas-eletricas-em-vitoria-geram-mais-de-mil-acidentes-desde-2024-bc73b0",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Bicicletas elétricas em Vitória geram mais de mil acidentes desde 2024, aponta levantamento",
+  "linha_fina": "Dados do Observatório da Segurança Pública do ES registram 91 feridos graves e 11 mortes; decreto municipal de abril de 2026 regulamenta o uso dos veículos.",
+  "corpo": [
+   "O uso crescente de bicicletas elétricas em Vitória tem sido associado a um aumento de acidentes na capital capixaba. Segundo dados atribuídos ao Observatório da Segurança Pública do Espírito Santo, divulgados pela imprensa local, foram contabilizados, desde 2024, mais de mil acidentes envolvendo esses veículos, com 91 feridos graves e 11 mortos.",
+   "A preocupação com a chamada febre das bicicletas elétricas foi levada à Prefeitura de Vitória por meio de um documento encaminhado pelo ex-vereador e ex-presidente da Associação de Moradores da Praia do Canto José Carlos Lyrio Rocha, que pediu providências diante do cenário observado na orla. Em artigo publicado recentemente, o urbanista e colunista que assina o texto também manifestou inquietação com o comportamento de condutores nas ciclovias, citando a circulação em calçadões, o desrespeito a semáforos e placas de parada e a presença de adolescentes pilotando os equipamentos.",
+   "Um dos pontos destacados é a idade dos condutores. Pelo decreto municipal nº 26.456, de 10 de abril de 2026, a bicicleta elétrica é proibida para menores de 16 anos. Ainda segundo o texto, a norma estabelece regras de velocidade, uso obrigatório de capacete e de circulação, além de determinar que ciclomotores não podem trafegar nas ciclovias e exigem habilitação e emplacamento.",
+   "Os relatos de descumprimento, no entanto, são recorrentes. O articulista cita o uso sem capacete, a condução de mais de um passageiro e a circulação em alta velocidade entre carros como situações frequentes na orla, e afirma que a fiscalização não acompanha a regra. Um acidente recente envolvendo uma mãe e duas crianças também é mencionado como exemplo dos riscos.",
+   "O debate reúne a defesa do modal como alternativa de mobilidade urbana, pela extensão de cerca de 70 quilômetros de ciclovias em Vitória, e a cobrança por educação, fiscalização e punição. O texto defende que a regra seja efetivamente aplicada e que pais avaliem com mais cuidado a compra de veículos motorizados para os filhos."
+  ],
+  "tags": [
+   "bicicletas elétricas",
+   "Vitória",
+   "trânsito",
+   "segurança viária"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "O que o Pateta tem a ver com as ciclovias de Vitória?",
+    "url": "https://www.agazeta.com.br/colunas/renato-avelar/o-que-o-pateta-tem-a-ver-com-as-ciclovias-de-vitoria-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://detran.es.gov.br/media/Galeria%20de%20Fotos/video_motocicilista_abril2023.png?width=600&height=600&rmode=max&format=jpg&quality=50&token=evw6mTPrbISYP4f%2BFEgUgRHhkBRkWXSMycjF5GiNMNg%3D",
+   "credito": "Detran-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:43:59+00:00"
+ },
+ {
+  "id": "d267909dba",
+  "slug": "alepa-aprova-por-unanimidade-orcamento-de-r-56-1-bilhoes-para-o-para-e-d26790",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Alepa aprova por unanimidade orçamento de R$ 56,1 bilhões para o Pará em 2027",
+  "linha_fina": "Proposta prevê crescimento de 3,49% em relação a 2026 e segue para sanção; pessoal responde por mais da metade das despesas.",
+  "corpo": [
+   "A Assembleia Legislativa do Estado do Pará (Alepa) aprovou por unanimidade, nesta quarta-feira (16), o projeto de Lei Orçamentária Anual (LOA) para 2027, que estima a receita e fixa as despesas do estado em R$ 56,14 bilhões. O texto agora segue para sanção governamental.",
+   "O valor representa alta de cerca de 3,49% em relação ao orçamento de 2026, de R$ 54,249 bilhões, um acréscimo de R$ 1,89 bilhão. A proposta foi elaborada e enviada ao Legislativo pela governadora Hana Ghassan (MDB). Segundo a Alepa, o planejamento define os recursos que estarão sob a gestão do governador eleito, Daniel Santos (Podemos), no primeiro ano de mandato.",
+   "Pela divisão, R$ 37,97 bilhões (67,63%) compõem o orçamento fiscal, R$ 17,40 bilhões (31,01%) o da seguridade social e R$ 764,33 milhões os investimentos de estatais não dependentes. Como a arrecadação própria da seguridade é estimada em R$ 8,13 bilhões, o caixa estadual precisará complementar R$ 9,27 bilhões com recursos do orçamento fiscal.",
+   "A maior despesa será com pessoal e encargos sociais, de R$ 29,96 bilhões, equivalentes a 54,1% dos orçamentos fiscal e de seguridade. Também estão previstos R$ 17,25 bilhões para custeio, R$ 3,92 bilhões para investimentos diretos e R$ 2,89 bilhões para dívida pública.",
+   "Na educação, a Secretaria de Estado de Educação (Seduc) receberá R$ 8,49 bilhões, dos quais R$ 6,25 bilhões destinados a salários e encargos. Na saúde, a verba total é de R$ 6,74 bilhões, equivalente a 12,54% da base de cálculo constitucional. Na segurança pública, os seis principais órgãos somam R$ 6,03 bilhões, com R$ 2,54 bilhões para a Polícia Militar e R$ 1,68 bilhão para a Polícia Civil.",
+   "Os deputados apresentaram 642 emendas, sendo 578 impositivas, todas validadas após ajustes técnicos. O texto também mantém a autorização para o Executivo abrir créditos suplementares por meio de anulação de dotações, até o limite de 50% do Orçamento Geral do Estado."
+  ],
+  "tags": [
+   "Alepa",
+   "orçamento 2027",
+   "Pará",
+   "Lei Orçamentária"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Alepa aprova orçamento de R$ 56,1 bilhões para o Pará em 2027",
+    "url": "https://g1.globo.com/pa/para/noticia/2026/12/16/alepa-aprova-orcamento-de-r-561-bilhoes-para-o-para-em-2027.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/zewqfpZrI1GgsajH_HJ0rJ5qKNI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/0d9a6664.jpg?itok=zR2mDbBV",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:44:04+00:00"
+ },
+ {
+  "id": "a53e8eb08e",
+  "slug": "como-a-uniao-europeia-deve-reagir-ao-mercantilismo-da-china-a53e8e",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Como a União Europeia deve reagir ao mercantilismo da China",
+  "linha_fina": "Colunista defende que o bloco vá além da defesa e formule uma estratégia ofensiva para proteger sua segurança econômica frente a Pequim.",
+  "corpo": [
+   "A União Europeia enfrenta o desafio de como responder ao avanço econômico da China, país que, segundo a análise publicada, adota políticas de caráter mercantilista. O argumento central é que Pequim busca poder e segurança por meio do comércio, o que pode afetar a independência de outras economias, inclusive as de alta renda.",
+   "Para descrever o modelo chinês, a análise aponta quatro traços. O primeiro é a poupança elevada, estimada pelo Fundo Monetário Internacional em cerca de 43% do PIB entre 2021 e 2026, resultado, segundo o texto, de políticas que restringem a renda das famílias e o consumo. O segundo é a ênfase na indústria, expressa na estratégia Made in China 2025, lançada em 2015 para tornar o país uma potência em setores de alta tecnologia.",
+   "O terceiro traço é o uso de instrumentos de apoio à indústria, como subsídios em dinheiro, benefícios fiscais, crédito subsidiado e terrenos a preços reduzidos. De acordo com o FMI, citado no texto, esses incentivos equivalem a algo entre 4% e 5% do PIB. A OCDE também avalia que os subsídios chineses superam os concedidos por outros países. O quarto traço é o domínio na produção de terras raras e minerais críticos, que, segundo a análise, Pequim já utilizou como instrumento de influência sobre outros países.",
+   "Diante desse quadro, o texto apresenta duas alternativas para a União Europeia. A primeira é defensiva, representada pelo instrumento ReadyEU proposto pela Comissão Europeia, que permitiria ao bloco reagir rapidamente a interferências externas em suas escolhas de política ou a ameaças a infraestruturas críticas, à saúde pública e ao abastecimento de bens essenciais. A segunda é ofensiva e exigiria definir de onde vêm as maiores ameaças à segurança econômica europeia e quais atividades são essenciais para sua prosperidade, como tecnologia digital, equipamentos militares, insumos industriais, produtos de saúde, painéis solares e baterias.",
+   "O autor ressalva que a União Europeia não deve imitar a China em tudo, já que o modelo chinês seria mais saudável com mais consumo interno e menos excesso de capacidade produtiva. Ainda assim, defende que o bloco formule uma visão de futuro seguro e próspero, o que, em sua avaliação, poderia permitir uma relação mais equilibrada com Pequim e uma parceria menos desigual com os Estados Unidos. O colunista afirma esperar que o bloco consiga isso, mas diz não acreditar que ele seja capaz de fazê-lo."
+  ],
+  "tags": [
+   "União Europeia",
+   "China",
+   "mercantilismo",
+   "economia"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "O que a Europa deve fazer em relação à China?",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/martinwolf/2026/12/o-que-a-europa-deve-fazer-em-relacao-a-china.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/hSP_Blk1V3kdH-15XkQ05o56of8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/lulag20.jpg?itok=9UqRnCMs",
+   "credito": "© Canal Gov / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:44:11+00:00"
+ },
+ {
+  "id": "5de9830865",
+  "slug": "pouso-alegre-empata-em-1-a-1-com-o-capivariano-em-amistoso-de-preparac-5de983",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Pouso Alegre empata em 1 a 1 com o Capivariano em amistoso de preparação",
+  "linha_fina": "Gol de Lailton garantiu o empate fora de casa, em mais um teste para a temporada de 2027 e o Campeonato Mineiro.",
+  "corpo": [
+   "O Pouso Alegre empatou por 1 a 1 com o Capivariano em amistoso disputado no Oscar Inn, em Águas Lindóia (SP). A partida foi dividida em três tempos de 40 minutos e fez parte da preparação da equipe para a temporada de 2027. O gol do Pousão foi marcado pelo zagueiro Lailton.",
+   "O adversário disputa a elite do futebol paulista e encerrou a primeira fase do Campeonato Paulista de 2026 em sétimo lugar.",
+   "Este foi o segundo amistoso do Pouso Alegre na preparação para o Campeonato Mineiro. No primeiro teste, a equipe venceu o Itapirense por 3 a 0, em Borda da Mata (MG).",
+   "Com o elenco montado, o clube contratou 24 jogadores para disputar três competições em 2027: o Campeonato Mineiro, a Copa do Brasil e a Série D do Campeonato Brasileiro. A estreia oficial será contra o América, no dia 6 de janeiro, às 19h, no estádio Manduzão, em Pouso Alegre (MG), pelo Campeonato Mineiro."
+  ],
+  "tags": [
+   "Pouso Alegre",
+   "Capivariano",
+   "amistoso",
+   "Campeonato Mineiro"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Pouso Alegre empata com Capivariano em amistoso de preparação para o Campeonato Mineiro de 2027",
+    "url": "https://ge.globo.com/mg/sul-de-minas/futebol/noticia/2026/12/16/pouso-alegre-empata-com-capivariano-em-amistoso-de-preparacao-para-o-campeonato-mineiro-de-2027.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Hed1AUJf3SFKHUZd2uimYM0Hy30=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51010540632_b66349fe91_k.jpg?itok=UChHA4s2",
+   "credito": "© Estevão Germano / América / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:44:16+00:00"
+ },
+ {
+  "id": "4bbb45438d",
+  "slug": "alerj-aprova-reajuste-de-salario-do-governador-do-rj-e-de-secretarios-4bbb45",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Alerj aprova reajuste de salário do governador do RJ e de secretários",
+  "linha_fina": "Projeto eleva vencimento do chefe do Executivo de R$ 21 mil para R$ 36 mil; governador eleito diz que abrirá mão do novo valor.",
+  "corpo": [
+   "A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou nesta quarta-feira (16) o reajuste dos salários do governador, do vice-governador e dos secretários estaduais. Pelo texto, o chefe do Executivo passará a receber R$ 36 mil, ante os atuais R$ 21 mil.",
+   "O projeto também eleva o salário do vice-governador de R$ 18,4 mil para R$ 34 mil, um aumento de 84%, e o dos secretários, de R$ 18,4 mil para R$ 30 mil, alta de 63%.",
+   "O governador eleito, Douglas Ruas (PL), afirmou que abrirá mão do novo vencimento e continuará recebendo o subsídio pago aos policiais civis, carreira de origem dele, que gira em torno de R$ 14 mil. Ruas é também presidente da Alerj, mas não presidiu a sessão em que a proposta foi votada.",
+   "Os defensores da medida argumentam que a remuneração da cúpula do Executivo está congelada desde 2015 e que os reajustes acumulados ficaram abaixo da inflação do período, de 89,56%. Um estudo da comissão responsável também aponta que os subsídios desses cargos são os menores da região Sudeste.",
+   "Durante a sessão, o deputado Guilherme Delaroli (PL), que presidiu a votação, disse que é difícil atrair técnicos qualificados para pastas sensíveis com a remuneração atual, que acaba perdendo profissionais para a iniciativa privada. O debate começou na semana anterior, na reunião do colégio de líderes, quando Ruas afirmou a deputados que os salários têm sido um entrave na escolha de novos secretários.",
+   "Como exemplo, o governador eleito citou o futuro secretário de Educação, Anderfábio Oliveira dos Santos, ex-diretor de Educação do Paraná, e disse que a remuneração também impediu a vinda de Roni Miranda Vieira, ex-secretário estadual, para o governo."
+  ],
+  "tags": [
+   "Alerj",
+   "Douglas Ruas",
+   "salário governador",
+   "Rio de Janeiro"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Alerj aprova aumento de salário de governador do RJ e secretários",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alerj-aprova-aumento-de-salario-de-governador-do-rj-e-secretarios.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/fcOEpwyy1z1yRcejfbvsHFUmU5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1052401-1%20-%20ebc_01.11.2016-3842.jpg?itok=Buj-u365",
+   "credito": "© Tomaz Silva/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:44:21+00:00"
+ },
+ {
+  "id": "fc29678a3c",
+  "slug": "ministerio-da-saude-e-anvisa-negociam-com-laboratorio-japones-nova-vac-fc2967",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Ministério da Saúde e Anvisa negociam com laboratório japonês nova vacina contra mpox",
+  "linha_fina": "Pasta busca ampliar doses diante da escassez global do imunizante, enquanto a Opas não recomenda vacinação em massa da população geral.",
+  "corpo": [
+   "O Ministério da Saúde e a Anvisa iniciaram conversas com o laboratório japonês KM Biologics, responsável pela vacina LC16m8 contra a mpox. A informação foi confirmada à Folha por Eder Gatti, diretor do Programa Nacional de Imunizações (PNI) da pasta.",
+   "Segundo Gatti, a LC16m8, produzida com vírus vivo atenuado, foi incluída pela Organização Mundial da Saúde (OMS) na lista de uso emergencial em novembro de 2024, para aplicação em dose única em pessoas a partir de um ano, na República Democrática do Congo. O imunizante ainda não possui pré-qualificação da OMS, mas conta com estudo de eficácia. \"Nosso esforço para conseguir mais vacinas é intenso\", afirmou o diretor, ao explicar que a pasta também esgota as possibilidades de oferta com o laboratório dinamarquês. Ele disse que já houve reuniões com representantes do laboratório japonês e que a Anvisa definiu as etapas necessárias.",
+   "O cenário de alta de casos, sobretudo em São Paulo e no Rio de Janeiro, reacendeu o debate sobre a vacinação em massa. Gatti afirmou que há escassez global de doses e que existe apenas um produtor pré-qualificado pela OMS. Atualmente, o SUS utiliza a MVA-BN, da farmacêutica dinamarquesa Bavarian Nordic, que tem pré-qualificação da OMS, mas, segundo o diretor, a oferta do fornecedor é restrita. Ele disse que, caso a negociação tenha êxito, será possível trazer mais doses e ampliar a imunização.",
+   "Pelos critérios do PNI, a vacina é direcionada a pessoas de 18 anos ou mais com maior risco de exposição ou de desenvolver formas graves da doença, como profissionais de laboratório que manipulam amostras, pessoas com imunodeficiência, pessoas vivendo com HIV ou Aids, usuários de PrEP e contatos de médio ou alto risco de casos suspeitos ou confirmados. O imunizante não está disponível na rede privada.",
+   "A Opas (Organização Pan-Americana da Saúde) orienta que, fora das regiões onde a doença é endêmica, a vacinação não é indicada para a população em geral, mas para grupos de risco e contatos próximos. Gatti também reforçou que a vacina não dispensa cuidados individuais, como higiene, atenção à pele e observação de lesões, além de prudência nos contatos íntimos, pois a mpox é transmissível."
+  ],
+  "tags": [
+   "mpox",
+   "vacina",
+   "Ministério da Saúde",
+   "Anvisa"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Ministério da Saúde e Anvisa conversam com laboratório japonês para adquirir mais uma vacina contra mpox",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ministerio-da-saude-e-anvisa-conversam-com-laboratorio-japones-para-adquirir-vacina-contra-mpox.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/HfF5ucxnEMfC7MEj1_N73T-aK20=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/02/vue-face-du-controle-medical-pour-concept-covid19_23-2148777437.jpg?itok=Tb97uamj",
+   "credito": "© AfricaCDC/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:44:26+00:00"
+ },
+ {
+  "id": "e4d73617a8",
+  "slug": "escala-5x2-o-que-muda-em-vale-transporte-vale-refeicao-e-ferias-e4d736",
+  "editoria": "brasil",
+  "modo": "original",
+  "titulo": "Escala 5x2: o que muda em vale-transporte, vale-refeição e férias",
+  "linha_fina": "Nova jornada vale desde quarta-feira (16). Redução de benefícios depende de contrato ou convenção, e o início das férias fica mais restrito.",
+  "corpo": [
+   "A mudança da escala 6x1 para a 5x2 passou a valer na quarta-feira (16) e altera a rotina de trabalhadores de vários setores. Entre as principais dúvidas estão o que acontece com os benefícios pagos hoje, como vale-transporte e vale-refeição, e como ficam as datas de início das férias.",
+   "No caso do vale-transporte, a advogada trabalhista e professora Aline Simonelli Moreira explica que o benefício se destina ao deslocamento entre casa e trabalho. Por isso, a empresa pode ajustar o número de passagens à nova rotina. Se o empregado passa a ir menos vezes ao local de trabalho, a quantidade fornecida pode cair na mesma proporção. A empresa, porém, deve cobrir todos os deslocamentos necessários, inclusive quando o funcionário for chamado em dias extras.",
+   "O desconto de até 6% do salário-base continua permitido, segundo a especialista. O valor descontado, no entanto, não pode superar o custo real do vale-transporte entregue e precisa respeitar condições mais vantajosas que existam em normas coletivas.",
+   "Já o vale-refeição e o vale-alimentação não são obrigatórios por uma regra geral. Eles dependem de convenção ou acordo coletivo, contrato de trabalho ou regulamento interno da empresa. Segundo Aline Moreira, se o benefício estiver expressamente ligado aos dias efetivamente trabalhados, a redução proporcional é possível. Se for um valor fixo por mês, independentemente dos dias trabalhados, um corte unilateral pode ser considerado alteração contratual lesiva. A advogada ressalta que a periodicidade dos depósitos, sozinha, não define a questão: é preciso olhar as regras que criaram o benefício.",
+   "Pela mesma lógica, a empresa não pode trocar um pagamento mensal fixo por um valor diário se isso causar prejuízo financeiro ao empregado. Quem recebe, por exemplo, R$ 30 por dia trabalhado pode ter o total mensal reduzido ao trabalhar menos dias, desde que esse seja o critério da concessão.",
+   "Nas férias, o direito a até 30 dias remunerados após cada 12 meses de trabalho não muda, e o descanso deve ser concedido nos 12 meses seguintes. O que muda é o calendário. O artigo 134 da CLT, incluído pela reforma trabalhista de 2017, proíbe que as férias comecem nos dois dias anteriores a um feriado ou a um repouso semanal remunerado. Com dois dias de folga por semana, mais datas ficam bloqueadas. O Ministério do Trabalho e Emprego divulgou exemplos: quem folga aos sábados e domingos não pode começar as férias na quinta nem na sexta e tem como opção de segunda a quarta. Para quem descansa às quartas e aos domingos, segunda, terça, sexta e sábado ficam fora.",
+   "Há pontos ainda em aberto. A advogada Andrea Sucupira avalia que, no caso de quem folga às quartas e aos domingos, só a quinta-feira restaria como opção na semana. Essa leitura leva em conta também um precedente normativo do TST. Advogadas ouvidas pela reportagem apontam que empresas pequenas e operações que exigem cobertura contínua podem ter mais dificuldade para organizar as férias, sobretudo em meses com feriado e em férias coletivas. Quanto aos próximos passos, o material disponível informa apenas que a nova escala já está em vigor e não detalha regras de transição. Na prática, a redução ou não dos benefícios dependerá do que cada contrato ou norma coletiva prevê."
+  ],
+  "tags": [
+   "escala 5x2",
+   "vale-transporte",
+   "férias",
+   "direito do trabalho"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Vale-refeição e vale-transporte podem aumentar ou diminuir com escala 5×2?",
+    "url": "https://www.folhavitoria.com.br/economia/vale-refeicao-e-vale-transporte-podem-aumentar-ou-diminuir-com-escala-5x2/"
+   },
+   {
+    "nome": "A Gazeta",
+    "titulo": "Escala 5x2 pode mudar início das férias dos trabalhadores; entenda",
+    "url": "https://www.agazeta.com.br/brasil/escala-5x2-pode-mudar-inicio-das-ferias-dos-trabalhadores-entenda-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/RGDzMHo4ZMxYc85lhs7GTva-YGY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb4108.jpg?itok=N65C5QHK",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:44:43+00:00"
+ },
+ {
   "id": "0efe926a15",
   "slug": "camara-aprova-reajuste-e-reestruturacao-das-carreiras-da-defensoria-pu-0efe92",
   "editoria": "politica",
@@ -407,10 +1113,16 @@
     "url": "https://www.folhavitoria.com.br/economia/alto-padrao-em-aracruz-empresa-apresenta-lotes-com-precos-a-partir-de-r-450-mil-ao-mercado/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-16T19:44:04+00:00",
+  "imagem": {
+   "url": "https://aracruz.es.gov.br/storage/portal-antigo/7402.jpg",
+   "credito": "SECOM / ARACRUZ-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:47:32+00:00",
   "_aviso": 139,
-  "_aviso_em": "2026-12-16T19:48:26+00:00"
+  "_aviso_em": "2026-12-16T19:48:26+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "79f1ea11cd",
@@ -1990,10 +2702,16 @@
     "url": "https://www.folhavitoria.com.br/cultura/alianca-francesa-fecha-em-vitoria-apos-67-anos/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-16T16:43:37+00:00",
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/XfFCDVBMQ0aGnxAX2pjrjTNRXGU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_5040x.jpg?itok=Texweg1W",
+   "credito": "© Divulgação 10ª edição do Prix Photo Aliança Francesa / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-16T20:47:33+00:00",
   "_aviso": 138,
-  "_aviso_em": "2026-12-16T16:48:52+00:00"
+  "_aviso_em": "2026-12-16T16:48:52+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "40d2ace1a0",
@@ -20405,702 +21123,5 @@
    "conferida": true
   },
   "publicado_em": "2026-12-15T00:43:25+00:00"
- },
- {
-  "id": "53b4873fd4",
-  "slug": "pgr-adia-para-o-proximo-ano-parecer-sobre-relatorios-da-pf-envolvendo-53b487",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "PGR adia para o próximo ano parecer sobre relatórios da PF envolvendo ministros do STF",
-  "linha_fina": "Procuradoria só deve concluir a análise dos casos de Moraes, Toffoli e Kassio Nunes Marques após o fim do recesso do Judiciário, em fevereiro.",
-  "corpo": [
-   "A Procuradoria-Geral da República pretende concluir, somente em fevereiro, a análise dos relatórios da Polícia Federal que apontam indícios de crimes cometidos pelos ministros do Supremo Tribunal Federal Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques. O prazo considera o fim do recesso das cortes superiores, que começa na sexta-feira (18).",
-   "Segundo a avaliação interna do órgão, há tempo suficiente para examinar os casos com calma durante a pausa do Judiciário, e não haveria vantagem em apressar a conclusão antes da retomada dos julgamentos. A análise está sob responsabilidade de uma equipe coordenada pelo procurador-geral Paulo Gonet, e a PGR também avalia se vai cruzar essas informações com outras investigações em curso no STF sobre suspeitas semelhantes.",
-   "Os relatórios foram enviados ao presidente do Supremo, Edson Fachin, no dia 9, pelos delegados da Operação Compliance Zero, que trata do Banco Master, de Daniel Vorcaro. Os documentos reapresentam menções aos ministros que haviam sido anteriormente rejeitadas pelo diretor-geral da corporação, Andrei Rodrigues. Um quarto relatório, sobre André Mendonça, aponta a ausência de fatos criminalmente relevantes. A PF não indica quais seriam os possíveis delitos nem recomenda a abertura de inquérito, mas afirma que os fatos se enquadram no dispositivo da Lei Orgânica da Magistratura que prevê o encaminhamento ao tribunal quando surgem indícios de crime.",
-   "Entre os pontos citados estão mensagens enviadas por Vorcaro a Moraes, incluindo perguntas sobre se deveria deixar o país diante de uma possível operação, além da atuação do ministro em um julgamento sobre cursos de medicina. Os relatórios também mencionam suspeita de pagamentos de ao menos R$ 35 milhões a Toffoli por meio do resort Tayayá e o custeio de festas e outros benefícios para Kassio Nunes Marques. Os três magistrados não se manifestaram publicamente sobre as suspeitas.",
-   "Ao analisar os relatórios, a PGR poderá pedir abertura de inquéritos, solicitar complementação de informações à PF ou pedir o arquivamento dos casos. Já quanto ao Banco Master, a expectativa é que denúncias também não sejam apresentadas até fevereiro, porque investigações ainda em andamento podem trazer informações essenciais. Há dois relatórios da PF que indiciam Vorcaro e outras pessoas por irregularidades relacionadas à instituição financeira."
-  ],
-  "tags": [
-   "PGR",
-   "STF",
-   "Banco Master",
-   "Polícia Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "PGR deixa para ano que vem entrega de parecer sobre relatórios envolvendo ministros do STF",
-    "url": "https://www.agazeta.com.br/brasil/pgr-deixa-para-ano-que-vem-entrega-de-parecer-sobre-relatorios-envolvendo-ministros-do-stf-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/_AZRB9OSXjc6FnvkK1dR60mJ-ck=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb0243.jpg?itok=uJHZYDHP",
-   "credito": "© Antônio Cruz/ Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T00:43:30+00:00"
- },
- {
-  "id": "e57e6f8f33",
-  "slug": "marcos-pereira-deputado-capixaba-e-cotado-por-lula-para-ministerio-e57e6f",
-  "editoria": "politica-es",
-  "modo": "resumo",
-  "titulo": "Marcos Pereira, deputado capixaba, é cotado por Lula para ministério",
-  "linha_fina": "Presidente nacional do Republicanos teria sinalizado a aliados que não aceitaria o cargo por causa do comando do partido.",
-  "corpo": [
-   "O deputado federal Marcos Pereira, presidente nacional do Republicanos, é cotado pelo presidente Luiz Inácio Lula da Silva (PT) para assumir o Ministério de Portos e Aeroportos. Segundo a apuração da Folha de S. Paulo, o convite foi formalizado pelo próprio petista em uma conversa no último fim de semana.",
-   "Ainda de acordo com a publicação, Pereira teria sinalizado a aliados que não aceitaria o cargo por causa de sua condição de presidente do Republicanos. O partido abriga o governador de São Paulo, Tarcísio de Freitas, apontado como um dos principais nomes da direita no país. Lula teria recusado o nome do advogado Anderson Pomini, indicado por Pereira, e perguntado se o próprio capixaba não gostaria de ocupar o posto.",
-   "Nascido em Linhares, no Norte do Espírito Santo, Pereira tem 54 anos e construiu a carreira política em São Paulo. Foi ministro da Indústria, Comércio Exterior e Serviços no governo de Michel Temer, entre maio de 2016 e janeiro de 2018. Elegeu-se deputado federal pela primeira vez em 2018 e, nas eleições de 2026, conquistou o terceiro mandato consecutivo por São Paulo. Também já exerceu o posto de 1º vice-presidente da Câmara dos Deputados em dois períodos e presidiu a Comissão de Constituição e Justiça.",
-   "Pereira também foi alvo de um inquérito aberto no Supremo Tribunal Federal relacionado às delações da construtora Odebrecht, que afirmaram ter feito repasses de R$ 7 milhões ao PRB, atual Republicanos, em 2014, supostamente em troca do apoio do partido à candidatura de Dilma Rousseff. Ele sempre negou as acusações. Em 2023, uma decisão do ministro Dias Toffoli considerou imprestáveis as provas obtidas a partir do acordo de leniência entre a Odebrecht e o Ministério Público Federal.",
-   "A reportagem também registra que Lula sondou outras duas capixabas para cargos no futuro governo: a deputada federal reeleita Jack Rocha (PT), para o Ministério da Igualdade Racial, e a economista Ana Paula Vescovi, para a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco."
-  ],
-  "tags": [
-   "Marcos Pereira",
-   "Lula",
-   "Republicanos",
-   "Ministério de Portos e Aeroportos"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Quem é Marcos Pereira, político capixaba cotado para ministério de Lula",
-    "url": "https://www.agazeta.com.br/es/politica/quem-e-marcos-pereira-politico-capixaba-cotado-para-ministerio-de-lula-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/WNohLEeM0J0xTlV0O9diWm-n_cs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548439_7685e3bd6c_o.jpg?itok=1c77-sVV",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T00:43:34+00:00"
- },
- {
-  "id": "3c15bc7ca7",
-  "slug": "diretoria-executiva-do-ceara-decide-renuncia-coletiva-em-ate-30-dias-3c15bc",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Diretoria executiva do Ceará decide renúncia coletiva em até 30 dias",
-  "linha_fina": "Decisão foi tomada após reunião com o comitê administrativo do Conselho Deliberativo, em meio a salários atrasados e risco de queda à Série C.",
-  "corpo": [
-   "A diretoria executiva do Ceará Sporting Club decidiu pela renúncia coletiva em até 30 dias. A definição foi tomada nesta segunda-feira (14), após reunião com o comitê administrativo do Conselho Deliberativo, e, segundo o clube, foi acordada em comum entendimento entre as partes.",
-   "Pelo comunicado publicado na noite desta segunda-feira pelo comitê administrativo, será iniciado um processo de transição administrativa. Durante esse período, o comitê fará o levantamento completo dos procedimentos financeiros e administrativos, incluindo a situação do departamento de futebol e dos passivos do clube. Todas as decisões referentes ao clube passarão a contar com a participação do comitê, que também assumirá o controle da receita do Sócio Torcedor e do Sócio Proprietário.",
-   "Ao fim do prazo, o presidente João Paulo Silva e os vice-presidentes Francisco Sampaio e Celso Henrique Martins Rodrigues deixarão seus cargos até o fim de janeiro de 2027. O restante do corpo funcional da diretoria permanece em suas funções. Após a saída, a presidente do Conselho Deliberativo, Christianny Diógenes Maia, deverá convocar novas eleições no clube em até 90 dias.",
-   "O comitê é formado por Christianny Diógenes Maia, Antônio José dos Santos Maia, Matheus Pereira Mendes, Nilo Saraiva Filho e Jorge Cambraia Filho. A decisão ocorre em um momento de dificuldades na gestão do clube em 2026, marcado por salários atrasados e pela proximidade de uma queda à Série C do Campeonato Brasileiro.",
-   "O ge entrou em contato com João Paulo Silva, mas não obteve resposta até a publicação desta matéria."
-  ],
-  "tags": [
-   "Ceará",
-   "diretoria executiva",
-   "renúncia",
-   "Conselho Deliberativo"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Diretoria Executiva do Ceará deve renunciar coletivamente em até 30 dias",
-    "url": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/14/diretoria-executiva-do-ceara-deve-renunciar-coletivamente-em-ate-30-dias.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-15T00:43:39+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "4d77fc31fa",
-  "slug": "regime-venezuelano-anuncia-anistia-a-cerca-de-1-200-pessoas-incluindo-4d77fc",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Regime venezuelano anuncia anistia a cerca de 1.200 pessoas, incluindo mais de 300 presos",
-  "linha_fina": "Medida foi anunciada por Delcy Rodríguez na televisão estatal e atinge pessoas processadas por episódios de conflito político nas últimas duas décadas.",
-  "corpo": [
-   "A líder do governo da Venezuela, Delcy Rodríguez, anunciou nesta segunda-feira (14) um indulto que deve beneficiar cerca de 1.200 pessoas processadas ou condenadas por aquilo que o regime chama de atos de violência política e desestabilização do país. O anúncio foi feito na televisão estatal. Segundo Delcy, mais de 300 dos beneficiados estão presos, enquanto os demais respondem a medidas cautelares ou cumprem penas alternativas.",
-   "De acordo com a dirigente, um conjunto adicional de medidas, concedido por meio de uma comissão de reforma judicial, alcançará mais de 200 pessoas. Ela afirmou que, somadas, as duas frentes abrangem aproximadamente 1.200 indivíduos ligados a conflitos políticos ocorridos nas últimas duas décadas. \"Estamos testemunhando o maior perdão da história\", declarou.",
-   "O indulto já havia sido prometido por Delcy no início do mês, durante a apresentação de um plano econômico para os próximos anos, que conta com apoio dos Estados Unidos. Na ocasião, ela não detalhou quantas pessoas seriam contempladas nem os critérios para a concessão.",
-   "A medida se insere em uma sequência de gestos do governo desde a captura de Nicolás Maduro pelos Estados Unidos, em janeiro. Sob pressão de Washington, a Assembleia Nacional aprovou em fevereiro uma lei de anistia que, segundo dados oficiais, beneficiou mais de 9.000 pessoas, a maioria já em liberdade condicional. Delcy afirmou que pelo menos 1.500 pessoas recuperaram a liberdade e que outras 9.000 tiveram seus processos encerrados com base nessa lei.",
-   "Organizações de direitos humanos avaliam que a legislação tem alcance limitado: ela excluiu episódios de repressão política ocorridos ao longo do chavismo e não revogou impedimentos que proíbem opositores de ocupar cargos públicos. Na semana passada, a Anistia Internacional afirmou que mais de 300 pessoas seguem detidas arbitrariamente por motivos políticos e alertou para a continuidade dessas prisões mesmo após a saída de Maduro do poder. A oposição e grupos de direitos humanos há anos afirmam que as detenções servem para reprimir a dissidência, versão que o regime nega, sustentando que os detidos cometeram crimes.",
-   "A libertação de todos os presos políticos é uma das principais reivindicações da opositora María Corina Machado, que retornou ao país em outubro, após quase um ano no exílio. No mês passado, ela leu, durante visita a familiares de detidos em Caracas, uma lista com mais de 400 nomes e as penas impostas a cada um."
-  ],
-  "tags": [
-   "Venezuela",
-   "Delcy Rodríguez",
-   "anistia",
-   "presos políticos"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Regime da Venezuela anuncia anistia a cerca de 1.200 pessoas, incluindo ao menos 300 presos políticos",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/regime-da-venezuela-anuncia-anistia-a-cerca-de-1200-pessoas-incluindo-ao-menos-300-presos-politicos.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T00:43:47+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "6da0f5c6a3",
-  "slug": "operacao-internacional-derruba-mais-de-300-servidores-do-grupo-de-rans-6da0f5",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Operação internacional derruba mais de 300 servidores do grupo de ransomware Akira",
-  "linha_fina": "Ação coordenada pela Europol e Eurojust prendeu um suspeito na Romênia e apreendeu mais de 3 milhões de euros em criptomoedas.",
-  "corpo": [
-   "Uma operação policial internacional atingiu o grupo de ransomware Akira em 9 de dezembro, com a prisão de um suspeito, a desativação de mais de 300 servidores e domínios e a apreensão de mais de 3 milhões de euros, cerca de R$ 18 milhões, em criptomoedas. A ação, batizada de Operação Distopia, mobilizou autoridades de 13 países e foi coordenada pela Europol e pela Eurojust.",
-   "O suspeito preso é um ucraniano de 25 anos, capturado em Chiajna, na Romênia, em cumprimento a um mandado de prisão emitido pela Suíça. Segundo promotores romenos, ele passou a integrar o grupo em agosto de 2025 como responsável pela infraestrutura técnica da gangue, configurando servidores e criando identidades falsas em troca de um salário mensal de US$ 15 mil, pago em criptomoedas. Na residência, a polícia apreendeu computadores, carteiras físicas de criptoativos e dinheiro em diversas moedas.",
-   "Além da derrubada dos servidores, a ofensiva resultou na cópia de dados de mais de 750 máquinas e na recuperação de registros de comunicações e de carteiras digitais. As autoridades estimam que o Akira, em atividade desde março de 2023, tenha afetado mais de 12 mil organizações e extorquido mais de 350 milhões de euros, cerca de R$ 2 bilhões, em resgates.",
-   "Investigações apontam que o grupo operava com divisões formais para desenvolvimento de malware, invasão de redes corporativas e negociação de resgates. Suspeita-se que tenha base na Rússia e que compartilhe integrantes com outros coletivos, como Conti e Wizard Spider. O Akira se especializou em dupla extorsão, roubando arquivos sensíveis antes de criptografar os sistemas, e costuma explorar falhas em VPNs corporativas e em equipamentos de fabricantes como Cisco, SonicWall e Veeam. Entre as vítimas citadas estão a Universidade de Stanford, a Nissan Oceania e o Zoológico de Toronto.",
-   "Como parte da estratégia, os policiais criaram um site informando que os dados interceptados estão sendo rastreados e publicaram um vídeo em tom de sátira sobre a cultura organizacional do grupo."
-  ],
-  "tags": [
-   "Akira",
-   "ransomware",
-   "Europol",
-   "cibersegurança"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "Operação derruba mais de 300 servers do grupo de ransomware Akira",
-    "url": "https://www.estadao.com.br/tecmundo/ciberseguranca/operacao-derruba-mais-de-300-servers-do-grupo-de-ransomware-akira/"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8Y3liZXIlMjBzZWN1cml0eSUyMGhhY2tlcnxlbnwxfDB8fHwxNzk3Mjk1NjQ1fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8Y3liZXIlMjBzZWN1cml0eSUyMGhhY2tlcnxlbnwxfDB8fHwxNzk3Mjk1NjQ1fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "FlyD / Unsplash",
-   "autor": "FlyD",
-   "autor_url": "https://unsplash.com/@flyd2069?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "red padlock on black computer keyboard",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-15T00:43:51+00:00"
- },
- {
-  "id": "bbf0f17963",
-  "slug": "dionne-warwick-anuncia-aposentadoria-dos-palcos-aos-86-anos-bbf0f1",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Dionne Warwick anuncia aposentadoria dos palcos aos 86 anos",
-  "linha_fina": "Cantora americana, que fazia uma turnê de despedida, comunicou pelas redes sociais que deixará de se apresentar ao vivo.",
-  "corpo": [
-   "A cantora americana Dionne Warwick anunciou, por meio de suas redes sociais, que vai se aposentar dos palcos. Aos 86 anos, ela comunicou a decisão aos fãs durante uma turnê de despedida.",
-   "Segundo a própria artista, sua última apresentação estava prevista para setembro, no estado de Nova York. Ela, no entanto, realizou ainda alguns shows no Brasil no mês seguinte, o que indica que a agenda de despedida foi estendida além do inicialmente planejado.",
-   "Em mensagem direcionada aos seus admiradores, Warwick afirmou que caminha sobre os palcos há quase 66 anos e que seus pés estão ficando um pouco cansados. Ela disse que só deve voltar a se apresentar em um contexto de homenagem a alguém.",
-   "Entre os trabalhos recentes da cantora está o disco \"DWets\", lançado em agosto deste ano. O álbum reúne composições de Diane Warren, gravadas em duetos com outros artistas. Warwick tem mais de 40 álbuns de estúdio.",
-   "Ao longo da carreira, Warwick conquistou seis prêmios Grammy e integra o Hall da Fama do Rock and Roll. Ela é conhecida por sucessos como \"Walk on By\", \"I Say a Little Prayer\", \"This Girl's in Love With You\" e \"That's What Friends Are For\", esta última em colaboração coletiva."
-  ],
-  "tags": [
-   "Dionne Warwick",
-   "aposentadoria",
-   "música",
-   "turnê de despedida"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Cantora americana Dionne Warwick anuncia sua aposentadoria aos 86 anos",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/cantora-americana-dionne-warwick-anuncia-sua-aposentadoria-aos-86-anos.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-15T00:43:55+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "4bbdaffa62",
-  "slug": "agu-pede-ao-stf-que-afastamento-de-andrei-rodrigues-seja-julgado-pelo-4bbdaf",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "AGU pede ao STF que afastamento de Andrei Rodrigues seja julgado pelo plenário",
-  "linha_fina": "Pedido ocorre um dia antes do julgamento na Segunda Turma marcado por Fux sobre o afastamento do diretor-geral da PF e do diretor de Inteligência.",
-  "corpo": [
-   "A Advocacia-Geral da União (AGU) pediu nesta segunda-feira (14) ao presidente do Supremo Tribunal Federal, Edson Fachin, que o caso do afastamento do diretor-geral da Polícia Federal, Andrei Rodrigues, e do diretor de Inteligência, Leandro Almada, seja julgado pelo plenário da corte, e não pela Segunda Turma. O julgamento na turma foi marcado para terça-feira (15) pelo presidente do colegiado, Luiz Fux.",
-   "O caso tem origem em decisão liminar do ministro André Mendonça, que, em 8 de setembro, afastou os dois dirigentes de seus cargos e submeteu a medida à Segunda Turma. Segundo o despacho, Andrei teria produzido um relatório interno da PF que foi usado pelo ministro Alexandre de Moraes para pedir uma investigação contra o próprio Mendonça, por suspeitas de abuso de autoridade, improbidade administrativa e crime de responsabilidade na condução de casos ligados ao Banco Master e ao INSS. Mendonça afirmou haver \"superlativa gravidade e ilicitude\" na produção dos relatórios.",
-   "Na sequência, o julgamento na turma foi interrompido por pedido de vista do ministro Gilmar Mendes. No dia seguinte, o ministro Flávio Dino derrubou a ordem de Mendonça e determinou a reintegração de Andrei, atendendo a pedido do próprio chefe da PF, que alegou risco à continuidade dos trabalhos da instituição. Diante das duas decisões monocráticas em sentidos opostos, Fachin suspendeu ambas, o que manteve os dois dirigentes nos cargos. Ao justificar a medida, ele afirmou ser \"grave o quadro em que decisões de ministros passam a ser desafiadas horizontalmente\".",
-   "Caso o plenário não seja acionado, a AGU pediu também que Fachin mantenha sua suspensão mesmo que a Segunda Turma confirme o afastamento. Gilmar Mendes comunicou aos colegas que não comparecerá à sessão, o que, em tese, impede a conclusão do julgamento, já que o caso aguarda seu voto. A inclusão do tema na pauta foi interpretada nos bastidores do Supremo como sinal de que as divergências sobre a condução da PF continuam."
-  ],
-  "tags": [
-   "Andrei Rodrigues",
-   "Polícia Federal",
-   "STF",
-   "Segunda Turma"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "AGU pede a Fachin que afastamento de Andrei da PF seja julgado pelo plenário do STF",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-pelo-plenario-do-stf.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/t3swfXJEWuFfDDq-HOe7zRjjq5M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/15/55530621830_84763f5195_o.jpg?itok=4yHsOhHd",
-   "credito": "© Alejandro Zambrana/STF / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T00:44:01+00:00"
- },
- {
-  "id": "9b8ea6aa6e",
-  "slug": "camara-aprova-acordo-de-seguranca-com-a-franca-para-troca-de-informaco-9b8ea6",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova acordo de segurança com a França para troca de informações sigilosas",
-  "linha_fina": "Texto, que substitui um acordo de 1974, segue agora para análise do Senado e define regras de proteção mútua de dados classificados.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou o Projeto de Decreto Legislativo 1029/25, que ratifica o acordo de segurança para a troca de informações classificadas e protegidas entre Brasil e França. Com a aprovação, a proposta segue para o Senado.",
-   "O acordo foi assinado em 2024 para substituir um entendimento semelhante firmado em 1974. Ele estabelece medidas de proteção mútua para as informações geradas ou trocadas entre os dois países, inclusive quando envolvem órgãos públicos ou entidades privadas regidas pelas leis nacionais de cada parte.",
-   "Pelo texto, as informações poderão ser classificadas como ultrassecretas, secretas ou reservadas. Quando o país de origem exigir que o acesso seja restrito a cidadãos de uma das duas nações, o material deverá receber a menção adicional “Especial Brasil-França”, em português, ou “Special France-Bresil”, em francês.",
-   "Segundo o acordo, o compartilhamento pode abranger programas de cooperação em defesa e em projetos navais, como o Programa de Desenvolvimento de Submarinos (Prosub), que prevê transferência de tecnologia e capacitação técnica. Também pode incluir temas de segurança pública, fronteiras e inteligência, como dados operacionais sobre segurança institucional, defesa cibernética e ações transfronteiriças com a Guiana Francesa.",
-   "O documento distingue informações classificadas de informações protegidas. As primeiras exigem proteção contra violação, destruição, desvio, perda ou acesso não autorizado, e só podem ser acessadas por pessoas com habilitação de segurança e necessidade justificada. As protegidas têm divulgação restrita a quem precisa conhecê-las, mas não exigem habilitação de segurança.",
-   "Quando não estão em uso, documentos e mídias classificados devem ser guardados em cofres ou armários com combinação múltipla, em áreas protegidas por barreiras físicas, organizacionais e humanas que impeçam o acesso de pessoas não autorizadas. O relator da proposta, deputado Rubens Pereira Júnior (PT-MA), manifestou parecer favorável à aprovação."
-  ],
-  "tags": [
-   "Câmara dos Deputados",
-   "acordo Brasil França",
-   "informações classificadas",
-   "Prosub"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara aprova acordo entre Brasil e França sobre segurança na troca de informações protegidas",
-    "url": "https://www.camara.leg.br/noticias/1329428-camara-aprova-acordo-entre-brasil-e-franca-sobre-seguranca-na-troca-de-informacoes-protegidas"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261214184135918-768x473.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-14T23:43:07+00:00"
- },
- {
-  "id": "935b732960",
-  "slug": "camara-aprova-tres-acordos-internacionais-sobre-troca-de-informacoes-c-935b73",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova três acordos internacionais sobre troca de informações classificadas",
-  "linha_fina": "Os textos com França, Finlândia e Mauritânia foram aprovados em sessão do Plenário nesta segunda-feira, que foi encerrada em seguida.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou, na sessão do Plenário desta segunda-feira (14), três acordos internacionais que tratam da proteção e da troca de informações classificadas entre o Brasil e outros países. Após a votação, a Ordem do Dia foi encerrada.",
-   "Os textos aprovados são o PDL 1029/25, que submete à Câmara o acordo firmado entre Brasil e França sobre troca de informações classificadas e protegidas; o PDL 157/26, que trata do acordo entre Brasil e Finlândia sobre a mesma matéria; e o PDL 244/26, que trata do acordo entre Brasil e Mauritânia com o mesmo objetivo.",
-   "Os três projetos são decretos legislativos (PDLs), instrumento pelo qual o Congresso Nacional analisa acordos internacionais celebrados pelo Executivo antes de eles passarem a produzir efeitos no país.",
-   "Com a aprovação, as propostas seguem o rito previsto para esse tipo de matéria no Legislativo. O material disponível não informa votação nominal, placar ou eventuais destaques apresentados pelos parlamentares."
-  ],
-  "tags": [
-   "Câmara dos Deputados",
-   "acordos internacionais",
-   "informações classificadas",
-   "Plenário"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Deputados aprovam três acordos internacionais e encerram votações de hoje",
-    "url": "https://www.camara.leg.br/noticias/1329422-deputados-aprovam-tres-acordos-internacionais-e-encerram-votacoes-de-hoje"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261214184135918-768x473.jpg",
-   "credito": "Bruno Spada/Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-14T23:43:10+00:00"
- },
- {
-  "id": "f3209a6aa6",
-  "slug": "hugo-calderano-conquista-inedito-titulo-de-simples-masculino-para-o-br-f3209a",
-  "editoria": "esportes",
-  "modo": "oficial",
-  "titulo": "Hugo Calderano conquista inédito título de simples masculino para o Brasil no WTT Finals",
-  "linha_fina": "Mesatenista carioca venceu o japonês Shunsuke Togami por 4 sets a 3 em Hong Kong e fechou a temporada 2026 com a taça.",
-  "corpo": [
-   "O mesatenista brasileiro Hugo Calderano fechou a temporada de 2026 com um feito inédito para o país: o título da disputa de simples masculina do WTT Finals, torneio que reúne os 16 melhores atletas do ano. Na final, disputada no último domingo (14), em Hong Kong, o carioca de 30 anos derrotou o japonês Shunsuke Togami, sexto colocado no ranking mundial, por 4 sets a 3, com parciais de 9/11, 11/8, 7/11, 11/9, 11/5, 9/11 e 11/2.",
-   "Ao comentar a estratégia usada na decisão, Calderano afirmou que o duelo foi marcado pelo saque, pela recepção e por detalhes técnicos, mais do que pelos pontos longos e espetaculares. Segundo ele, quando dois jogadores de grande potência se enfrentam, o objetivo central é impedir que o adversário tome a iniciativa do ataque. O brasileiro avaliou a decisão como altamente tática e destacou que o nível da partida cresceu do início ao fim. As declarações foram publicadas no site da Confederação Brasileira de Tênis de Mesa (CBTM).",
-   "No caminho até a final, Calderano partiu da sétima posição do ranking do torneio. Nas quartas de final, venceu o japonês Sora Matsushima, número 1 do mundo, por 4 sets a 0. Na semifinal, superou o chinês Chuquin Wang por 4 sets a 1. Wang é atual vice-líder do ranking mundial e campeão da edição anterior do WTT Finals.",
-   "Após a conquista, o brasileiro subiu para a quinta posição no ranking da Federação Internacional de Tênis de Mesa (ITTF). A temporada também havia incluído um marco em fevereiro, quando Calderano alcançou pela primeira vez na carreira a vice-liderança do ranking mundial, tornando-se o primeiro atleta das Américas a ocupar a segunda colocação. Na ocasião, a subida veio após o bronze no WTT Star Contender de Doha, no Catar.",
-   "Ao longo do ano, o atleta também venceu o simples da ITTF Americas Cup, o WTT Star Contender de São José dos Campos e o Campeonato Pan-Americano, além de conquistar pela primeira vez o título de duplas mistas ao lado da paulista Bruna Takahashi. Em meio a oscilações de desempenho, Calderano relatou ter enfrentado problemas de saúde e questões pessoais, que não costuma detalhar publicamente. Ele afirmou ter mantido o foco e a resiliência para seguir evoluindo, e definiu o título como especial justamente por causa das dificuldades do período."
-  ],
-  "tags": [
-   "Hugo Calderano",
-   "tênis de mesa",
-   "WTT Finals",
-   "Hong Kong"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Calderano encerra 2026 com título inédito para o país no WTT Finals",
-    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/lrdqiwCrgYUAU2XLMKHcLy7tqwc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/hugo_calderano_wtt_finals_2026.jpg?itok=5VuSpPPB",
-   "credito": "© Divulgação/WTT / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T23:43:15+00:00"
- },
- {
-  "id": "c7901d0c6c",
-  "slug": "dolar-sobe-0-40-e-fecha-a-r-5-77-com-pressao-do-mercado-externo-c7901d",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão do mercado externo",
-  "linha_fina": "Moeda americana se valoriza no exterior, Ibovespa renova mínima desde janeiro e petróleo fecha praticamente estável após ataques no Oriente Médio.",
-  "corpo": [
-   "O dólar comercial encerrou a sessão desta segunda-feira (14) em alta de 0,40%, cotado a R$ 5,7733. Na mesma data, a bolsa brasileira também terminou no vermelho, pressionada sobretudo pelas ações de mineradoras, e o petróleo fechou com variações discretas.",
-   "Durante o pregão, a moeda americana oscilou entre R$ 5,761 e R$ 5,79, em um dia de variações estreitas e sem indicadores econômicos relevantes no Brasil ou no exterior. No acumulado, o dólar soma alta de 3,70% em dezembro e de 5,18% no ano. O movimento acompanhou a valorização global da moeda americana, em meio à expectativa por decisões de juros de bancos centrais de economias desenvolvidas, como o Banco Central Europeu, o Banco do Japão e o Banco da Inglaterra, que devem se manifestar ao longo da semana.",
-   "O Ibovespa recuou 0,98%, para 163.550,43 pontos, no terceiro pregão seguido de perdas e no menor fechamento desde 13 de janeiro. O índice chegou a tocar 163.294,22 pontos na mínima do dia. Os principais pesos negativos foram as mineradoras, afetadas pela queda de 3,05% nos contratos futuros de minério de ferro negociados na Bolsa de Commodities de Dalian, na China. Papéis de bancos e da Petrobras também pressionaram o índice. No mês, a bolsa acumula desvalorização de 8,30%, e o ganho no ano caiu para 1,51%. O volume financeiro somou R$ 24,41 bilhões, abaixo da média diária de dezembro.",
-   "No cenário internacional, investidores acompanham a perspectiva de juros elevados nos Estados Unidos, após o Federal Reserve sinalizar a possibilidade de novas altas das taxas em 2027. No Brasil, o boletim Focus, do Banco Central, manteve em R$ 5,60 a mediana das projeções para o dólar ao fim de 2026 e em R$ 5,50 para o fim de 2027. O relatório também manteve o déficit primário de 0,50% do PIB em 2026 e reduziu a estimativa para 2027, de 0,40% para 0,31% do PIB.",
-   "No mercado de petróleo, os contratos futuros fecharam em alta ou estáveis, recuperando parte das perdas da sessão anterior. O barril do Brent para janeiro ficou praticamente estável, a US$ 84,78, enquanto o WTI, referência nos Estados Unidos, subiu 0,41%, para US$ 77,52. As cotações foram influenciadas por novas tensões no Oriente Médio e por riscos à navegação no Estreito de Ormuz. Os houthis reivindicaram ataques contra a Arábia Saudita no fim de semana, incluindo instalações de petróleo e gás, e o Irã atacou nesta segunda-feira uma base aérea no Kuwait usada por forças dos Estados Unidos.",
-   "Em relação à oferta e à demanda, a Organização dos Países Exportadores de Petróleo (Opep) reduziu sua projeção de crescimento da demanda global pela commodity em 2026, de 200 mil para 100 mil barris por dia."
-  ],
-  "tags": [
-   "dólar",
-   "Ibovespa",
-   "petróleo",
-   "câmbio"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/mrDjTR2zqhBRdsHsB9DYyyoKlEs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dolar_moeda_0803221206.jpg?itok=Lfnkvs7j",
-   "credito": "© Valter Campanato/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-14T23:43:20+00:00"
- },
- {
-  "id": "14b51d729e",
-  "slug": "brasil-reconhece-responsabilidade-por-chacina-da-candelaria-e-preve-in-14b51d",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Brasil reconhece responsabilidade por chacina da Candelária e prevê indenizações",
-  "linha_fina": "Acordo assinado no Rio de Janeiro prevê reparação a sobreviventes e familiares das vítimas do crime de 1993.",
-  "corpo": [
-   "O Estado brasileiro reconheceu formalmente, nesta segunda-feira (14), sua responsabilidade pela chacina da Candelária, ocorrida no Rio de Janeiro em julho de 1993. Na ocasião, oito crianças e adolescentes em situação de rua foram mortos enquanto dormiam na calçada, em crime que contou com a participação de policiais.",
-   "O acordo, assinado no Rio em cerimônia com a presença do desembargador Ricardo Couto, governador em exercício do estado, e da ministra Janine Mello, dos Direitos Humanos, prevê indenização a cada pessoa que comprovar ser sobrevivente. O valor não foi divulgado. Familiares de vítimas mortas ou sobreviventes também serão contemplados, e podem receber mães e pais, filhos, irmãos e cônjuges da época.",
-   "Wagner dos Santos, reconhecido como sobrevivente e testemunha fundamental no processo, receberá o maior valor. Três de seus familiares também serão indenizados. Segundo a reportagem, ele vive há anos fora do país.",
-   "Para ser habilitado, o interessado tem prazo de quatro anos e deve reunir documentos médicos, reportagens jornalísticas e outros meios de prova.",
-   "Durante o evento, a ministra afirmou que o pacto reúne instituições, sobreviventes, familiares e movimentos sociais em um compromisso para que crimes como aquele não se repitam. Também participou um debate com uma sobrevivente, Érica Nunes, que relatou a rotina de fuga e medo após o massacre e a trajetória que seguiu depois, como estagiária e, posteriormente, como fundadora da Batalha dos Barbeiros, competição de cortes de cabelo realizada no Rio.",
-   "No caso original, três policiais militares de folga e um ex-PM mataram os jovens a tiros. Os três foram condenados. Seis das vítimas eram menores de idade, com idades entre 11 e 17 anos."
-  ],
-  "tags": [
-   "chacina da Candelária",
-   "indenização",
-   "direitos humanos",
-   "Rio de Janeiro"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Brasil reconhece responsabilidade pela chacina da Candelária, com indenização a sobreviventes e familiares",
-    "url": "https://www.agazeta.com.br/brasil/brasil-reconhece-responsabilidade-pela-chacina-da-candelaria-com-indenizacao-a-sobreviventes-e-familiares-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/HwUShGuraZx5i8MZuv4BHDoLJkg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_tng2750.jpg?itok=C6jaHsdb",
-   "credito": "© Fernando Frazão/Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T23:43:24+00:00"
- },
- {
-  "id": "e8239a3f53",
-  "slug": "dupla-lanca-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penh-e8239a",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Dupla lança rojão contra homem que dormia na calçada em Jardim da Penha",
-  "linha_fina": "Ataque foi registrado por câmera de segurança; vítima teve parte da roupa incendiada e não há informações sobre seu estado de saúde.",
-  "corpo": [
-   "Um homem em situação de rua foi atingido por um rojão enquanto dormia na calçada de um prédio no bairro Jardim da Penha, em Vitória, na madrugada desta segunda-feira (14). Por volta das 2h40, uma dupla que estava em uma motocicleta arremessou o artefato contra a vítima. A explosão fez parte da roupa do homem pegar fogo.",
-   "Imagens de uma câmera de segurança mostram a vítima deitada junto à fachada do edifício, com alguns pertences ao lado, quando a motocicleta parou na rua. Um dos ocupantes desceu, lançou o rojão em direção ao homem e voltou correndo para o veículo, que deixou o local em seguida. Com a explosão, uma nuvem de fumaça se espalhou pela calçada. O homem se levantou e tirou a camiseta para apagar o fogo.",
-   "Moradores do prédio relataram ao jornal A Gazeta que, após o ataque, foram encontrados vestígios de sangue na calçada. Segundo eles, o trecho é usado com frequência por pessoas em situação de rua para dormir e se abrigar da chuva, por causa da cobertura da fachada.",
-   "Até a publicação desta nota, não há informações sobre a identidade da vítima, se ela ficou ferida ou se recebeu atendimento médico.",
-   "O jornal também recebeu relatos de episódios semelhantes envolvendo pessoas em situação de rua em outros pontos da Capital. Um deles teria ocorrido na Rua Cleto Nunes, em frente ao antigo prédio da Justiça do Trabalho, por volta das 23h30 de domingo (13), quando foi ouvido o estrondo de um rojão e uma pessoa em situação de rua foi vista se queixando de dores antes de deixar o local. Não há confirmação de que os casos estejam relacionados ou tenham sido praticados pelas mesmas pessoas.",
-   "A Polícia Militar e a Guarda Civil Municipal de Vitória foram procuradas para esclarecer as circunstâncias, informar se houve registro das ocorrências e se há identificação dos suspeitos, mas não se manifestaram até a publicação. A reportagem será atualizada assim que houver resposta."
-  ],
-  "tags": [
-   "Jardim da Penha",
-   "situação de rua",
-   "rojão",
-   "Vitória"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Dupla joga rojão contra homem que dormia na calçada em Jardim da Penha",
-    "url": "https://www.agazeta.com.br/es/cotidiano/dupla-joga-rojao-contra-homem-que-dormia-na-calcada-em-jardim-da-penha-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/11/150913/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T23:43:28+00:00"
- },
- {
-  "id": "223b108f62",
-  "slug": "marca-dabelle-beauty-lanca-kits-de-batom-de-edicao-limitada-para-o-fim-223b10",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Marca DaBelle Beauty lança kits de batom de edição limitada para o fim de ano",
-  "linha_fina": "Os conjuntos Lip Trio Gloss e Lip Trio Matte reúnem três tonalidades cada e custam R$ 95,90 por unidade.",
-  "corpo": [
-   "A DaBelle Beauty apresentou dois kits de edição limitada de produtos para os lábios voltados às festas de fim de ano: o Lip Trio Gloss e o Lip Trio Matte. Cada conjunto reúne três itens da marca e tem preço sugerido de R$ 95,90, o equivalente a cerca de R$ 31,97 por produto.",
-   "O Lip Trio Gloss traz as tonalidades Chuva de Estrelas, Aurora Austral e Sol de Verão, do Gloss Bomb da marca. Segundo a descrição do fabricante, os produtos têm acabamento luminoso e efeito espelhado, com brilho intenso e textura leve, além de vitamina E na composição, ingrediente associado pela empresa à hidratação. Já o Lip Trio Matte reúne Nude Chocolate, Nude Caramelo e Rosa Delicado, do Matte Mix Bifásico, com cores terrosas e rosadas e acabamento sem brilho.",
-   "Na apresentação, a marca destaca que os kits podem ser usados para variar a maquiagem sem a compra de vários produtos avulsos. O material também sugere combinações, como aplicar gloss sobre um batom matte ou nude, e recomenda cuidados como manter os lábios hidratados e evitar o acúmulo de produto nos cantos da boca.",
-   "As embalagens especiais dos conjuntos são produzidas em edição limitada, segundo o fabricante. Os kits podem ser adquiridos como sugestão de presente ou para renovar a nécessaire."
-  ],
-  "tags": [
-   "DaBelle Beauty",
-   "batom",
-   "maquiagem",
-   "fim de ano"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Kits de batom: conheça opções para presentear no fim de ano",
-    "url": "https://www.folhavitoria.com.br/beleza/kits-de-batom-conheca-opcoes-para-presentear-no-fim-de-ano/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/lcuMsV9BYNel18PfD6hnsB5i-RU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/29/mah-biocosmticos_55280823353_o.jpg?itok=tSYfaq7E",
-   "credito": "© Rafa Neddermeyer/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T23:43:31+00:00"
- },
- {
-  "id": "91e8696678",
-  "slug": "operacao-contra-pesca-ilegal-apreende-mais-de-460-kg-de-pescado-no-es-91e869",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Operação contra pesca ilegal apreende mais de 460 kg de pescado no ES",
-  "linha_fina": "Ação de órgãos ambientais recolheu sete exemplares de budião-azul, espécie ameaçada, e aplicou R$ 55 mil em multas.",
-  "corpo": [
-   "Uma operação de combate à pesca ilegal e à comercialização irregular de pescados no Espírito Santo resultou na apreensão de mais de 462,5 quilos de peixes e frutos do mar. Entre os animais recolhidos estavam sete exemplares de budião-azul, espécie ameaçada de extinção. A ação também gerou a aplicação de R$ 55.740 em multas por infrações ambientais.",
-   "Os sete exemplares de budião-azul somaram cerca de 20 quilos. A captura dessa espécie é proibida no Brasil, com exceções pontuais em unidades de conservação que possuem planos de gestão específicos. Todo o pescado apreendido foi doado a instituições sociais.",
-   "No dia 8 de dezembro, equipes fiscalizaram 14 estabelecimentos comerciais na Grande Vitória, e quatro estabelecimentos especializados na venda de peixes e frutos do mar foram autuados por irregularidades. Nos dias 9 e 10, foram realizadas seis abordagens marítimas, que levaram à apreensão de duas embarcações e de equipamentos de pesca.",
-   "As irregularidades constatadas incluíram a comercialização de pescado sem comprovação de origem, a manutenção em estoque de exemplares de espécie ameaçada, a pesca durante o período de defeso e o exercício da atividade pesqueira sem autorização ou registro no órgão competente.",
-   "A ação contou com a participação do Ibama, do ICMBio, do Batalhão de Polícia Militar Ambiental, do Iema e com apoio do Ministério Público do Estado do Espírito Santo, por meio do Centro de Apoio Operacional de Defesa do Meio Ambiente. Em nota, o MPES destacou que a fiscalização durante o período de defeso é fundamental para proteger os ciclos reprodutivos dos animais, contribuir para a recuperação dos estoques pesqueiros e preservar o equilíbrio dos ecossistemas marinhos."
-  ],
-  "tags": [
-   "pesca ilegal",
-   "budião-azul",
-   "Espírito Santo",
-   "fiscalização ambiental"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Operação contra pesca ilegal apreende mais de 460 kg de pescado no ES",
-    "url": "https://www.agazeta.com.br/es/cotidiano/operacao-contra-pesca-ilegal-apreende-mais-de-460-kg-de-pescado-no-es-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2026/WhatsApp%20Image%202026-05-21%20at%2014.37.48.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T23:43:34+00:00"
- },
- {
-  "id": "3f2845affe",
-  "slug": "avon-lanca-colecao-de-perfumes-sem-genero-com-tres-fragrancias-unissex-3f2845",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Avon lança coleção de perfumes sem gênero com três fragrâncias unissex",
-  "linha_fina": "Perfect Nonsense reúne Bamboo Gin, Choco Blossom e Peach Pepper, a R$ 129,90 cada, com chegada prevista para 22 de dezembro de 2026.",
-  "corpo": [
-   "A Avon apresenta a coleção Perfect Nonsense, formada por três Deo Parfums voltados a homens e mulheres. Os produtos chegam ao mercado brasileiro em 22 de dezembro de 2026 e combinam ingredientes de diferentes famílias olfativas, como chocolate e tuberosa, pêssego e pimenta-rosa, além de bambu e gin tônica.",
-   "A proposta da marca se apoia na chamada perfumaria sem gênero, em que a escolha do perfume considera as notas olfativas e as preferências individuais, e não rótulos tradicionais de masculino ou feminino. Segundo pesquisa da Firmenich, citada pela Avon, 50% dos entrevistados consideram ultrapassadas as normas tradicionais de gênero, e 56% afirmam comprar produtos que não foram desenvolvidos especificamente para o seu gênero. A coleção segue o conceito Genderfull, da própria marca.",
-   "Entre os produtos, o Bamboo Gin aposta em bergamota, limão da Itália, seiva de bambu, acorde de gin tônica, chá branco e jasmim sambac, com perfil fresco e cítrico. O Choco Blossom combina chocolate, tuberosa, pimenta de Sichuan, gengibre, vetiver e cipriol, em uma composição floral e ambarada. Já o Peach Pepper reúne pêssego, pimenta-rosa, osmanthus, rosa, flores brancas, benjoim, baunilha e fava tonka, com perfil frutal e floral.",
-   "Cada frasco tem 50 ml e preço sugerido de R$ 129,90. Os perfumes serão vendidos pelas Consultoras de Beleza Avon e pelo comércio eletrônico oficial da marca. Segundo a empresa, a fórmula é cruelty free e tem proposta de longa duração."
-  ],
-  "tags": [
-   "Avon",
-   "perfumaria sem gênero",
-   "Perfect Nonsense",
-   "fragrâncias"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Perfumes unissex: 3 fragrâncias com aromas marcantes para homens e mulheres",
-    "url": "https://www.folhavitoria.com.br/beleza/perfumes-unissex-3-fragrancias-com-aromas-marcantes-para-homens-e-mulheres/"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1718466044521-d38654f3ba0a?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8cGVyZnVtZSUyMGJvdHRsZXN8ZW58MXwwfHx8MTc5NzI5MjA4MHww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1718466044521-d38654f3ba0a?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8cGVyZnVtZSUyMGJvdHRsZXN8ZW58MXwwfHx8MTc5NzI5MjA4MHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Lera Ginzburg / Unsplash",
-   "autor": "Lera Ginzburg",
-   "autor_url": "https://unsplash.com/@ginzburg_l?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "A group of perfume bottles sitting on top of a table",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-14T23:43:38+00:00"
- },
- {
-  "id": "25d1fc8ba1",
-  "slug": "obras-de-duplicacao-da-br-101-terao-interdicoes-totais-no-norte-e-no-s-25d1fc",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Obras de duplicação da BR-101 terão interdições totais no Norte e no Sul do ES",
-  "linha_fina": "Bloqueios para desmonte de rochas com explosivos ocorrem entre terça (15) e quinta-feira (17) em Rio Novo do Sul, Ibiraçu e Fundão.",
-  "corpo": [
-   "Motoristas que trafegam pela BR-101, no Espírito Santo, devem se planejar para uma semana com interrupções no trânsito. A concessionária Ecovias Capixaba informou que serão realizadas quatro interdições totais da rodovia, nos dois sentidos, em trechos dos municípios de Rio Novo do Sul, Ibiraçu e Fundão, entre terça-feira (15) e quinta-feira (17).",
-   "As paradas são necessárias para operações de desmonte e fragmentação de rochas com uso controlado de explosivos, etapa das obras de duplicação da rodovia. Segundo a concessionária, cada bloqueio deve durar de uma a duas horas, a depender do trecho.",
-   "No segmento Sul, em Rio Novo do Sul, estão previstas duas operações. A primeira será no dia 15 de dezembro, às 11h, no quilômetro 383,2, com o tráfego totalmente interrompido por cerca de duas horas, já que o desmonte ocorre às margens da pista. A segunda está marcada para 16 de dezembro, às 14h, no quilômetro 386,1, na nova pista em construção, chamada de variante rodoviária. Mesmo sem interferir diretamente no pavimento atual, parte da via existente também será bloqueada por segurança, por cerca de uma hora.",
-   "No trecho Norte, as interdições ocorrerão em Ibiraçu, no quilômetro 212, em 15 de dezembro, e em Fundão, no quilômetro 232, em 17 de dezembro. Em ambos os casos, o bloqueio está previsto para o período das 14h às 16h.",
-   "De acordo com a Ecovias Capixaba, o intervalo de interdição engloba os procedimentos de segurança, a fragmentação das rochas, a inspeção do local e a limpeza para a liberação da pista. Se necessário, poderá ser adotado o sistema de Pare e Siga até que o tráfego seja normalizado.",
-   "As intervenções integram as obras de duplicação da BR-101. No Norte, os trabalhos abrangem os subtrechos C e D, entre João Neiva, Ibiraçu, Fundão e Serra. No Sul, estão em andamento os trechos entre Anchieta e Iconha, do quilômetro 357,690 ao 373,700, e entre Iconha e Rio Novo do Sul, do quilômetro 379,8 ao 398,860."
-  ],
-  "tags": [
-   "BR-101",
-   "duplicação",
-   "interdição",
-   "Ecovias Capixaba"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Obras de duplicação geram interdição de Norte a Sul da BR-101 no ES",
-    "url": "https://www.folhavitoria.com.br/transito/obras-de-duplicacao-geram-interdicao-de-norte-a-sul-da-br-101-no-es/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Galeria%20de%20fotos/IMG_8284.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "DIvulgação / Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T23:43:42+00:00"
- },
- {
-  "id": "6a92da237c",
-  "slug": "reportagens-do-g1-sobre-exposicao-de-dados-de-criancas-na-justica-venc-6a92da",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Reportagens do g1 sobre exposição de dados de crianças na Justiça vencem Prêmio Mosca 2026",
-  "linha_fina": "Série da jornalista Cíntia Acayaba levou a mudanças em normas do TJ-SP e à remoção de conteúdos em plataformas jurídicas.",
-  "corpo": [
-   "A série de reportagens do g1 que revelou a exposição indevida de dados sigilosos de crianças e adolescentes em sites jurídicos venceu o Prêmio Livre.jor de Jornalismo-Mosca 2026, na categoria Profissional. O trabalho, assinado pela jornalista Cíntia Acayaba, ficou em primeiro lugar entre 108 trabalhos inscritos.",
-   "Segundo as reportagens, informações pessoais de menores envolvidos em processos que deveriam tramitar em segredo de Justiça estavam disponíveis na internet. Entre os casos identificados estavam vítimas de violência sexual, cujos dados íntimos foram expostos, e adolescentes que responderam a processos por atos infracionais, inclusive jovens posteriormente inocentados pela Justiça. Segundo a matéria, alguns sofreram constrangimentos, discriminação, perderam empregos e abandonaram os estudos.",
-   "Após a publicação, a Corregedoria-Geral da Justiça do Tribunal de Justiça de São Paulo (TJ-SP) alterou as Normas de Serviço para reforçar a proteção da identidade das partes em processos sigilosos. A nova redação proíbe a divulgação dos nomes completos não apenas nas publicações oficiais, mas também no conteúdo de decisões e sentenças, nas quais devem constar somente as iniciais. A mudança foi publicada no Diário Oficial da Justiça de São Paulo.",
-   "Também após a repercussão, as plataformas Jusbrasil e Escavador informaram ter removido conteúdos com dados sigilosos. O Jusbrasil identificou falha em seus mecanismos de controle e retirou centenas de processos. Segundo a organização do prêmio, a investigação revelou uma falha institucional grave e mostrou a importância de equilibrar transparência pública e proteção da privacidade.",
-   "Além da série do g1, o prêmio concedeu o segundo lugar a Luiz Fernando Toledo, da BBC News Brasil, por reportagens sobre vídeos enganosos criados com inteligência artificial, e o terceiro a Luís Adorno e Isabela Aleixo, do UOL, que confrontaram informações oficiais sobre uma operação policial nos complexos da Penha e do Alemão, no Rio de Janeiro, em outubro de 2025."
-  ],
-  "tags": [
-   "Prêmio Mosca",
-   "dados sigilosos",
-   "crianças e adolescentes",
-   "TJ-SP"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "g1 vence prêmio de jornalismo com série de reportagens sobre exposição de dados sigilosos de crianças e adolescentes",
-    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/g1-vence-premio-de-jornalismo-com-serie-de-reportagens-sobre-exposicao-de-dados-sigilosos-de-criancas-e-adolescentes.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/SQXePO_oAUKPlz-oZK9MWvLDW0I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/agenciabrasil161112wdo_7692.jpg?itok=_8ozOzmN",
-   "credito": "© Wilson Dias/Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T23:43:48+00:00"
- },
- {
-  "id": "8ade2e18af",
-  "slug": "larian-studios-confirma-primeiro-gameplay-oficial-de-divinity-para-22-8ade2e",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Larian Studios confirma primeiro gameplay oficial de Divinity para 22 de abril",
-  "linha_fina": "A demonstração de mais de uma hora será transmitida ao vivo durante a PAX East, em Boston.",
-  "corpo": [
-   "A Larian Studios anunciou que Divinity, seu próximo RPG, terá a primeira demonstração oficial de gameplay em 22 de abril de 2027, durante a PAX East, realizada em Boston, nos Estados Unidos. A apresentação será transmitida ao vivo e incluirá mais de uma hora de cenas inéditas do jogo, anunciado no The Game Awards do ano passado.",
-   "Em atualização sobre o projeto, o CEO e diretor de jogos Swen Vincke afirmou que Divinity pretende superar Baldur's Gate 3 em praticamente todos os aspectos. Segundo o executivo, o estúdio conta atualmente com mais de 600 desenvolvedores, além de um novo espaço de captura de movimentos e de uma engine inédita desenvolvida para o título."
-  ],
-  "tags": [
-   "Divinity",
-   "Larian Studios",
-   "PAX East",
-   "RPG"
-  ],
-  "fontes": [
-   {
-    "nome": "Tecmundo",
-    "titulo": "Primeiro gameplay oficial de Divinity será exibido em abril, confirma Larian Studios",
-    "url": "https://www.estadao.com.br/tecmundo/voxel/primeiro-gameplay-oficial-de-divinity-sera-exibido-em-abril-confirma-larian-studios/"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-14T23:43:50+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "0c745a4990",
-  "slug": "acionistas-aprovam-fusao-do-grupo-de-midia-de-trump-com-empresa-de-fus-0c745a",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Acionistas aprovam fusão do grupo de mídia de Trump com empresa de fusão nuclear",
-  "linha_fina": "Quase 99% dos acionistas votaram a favor do acordo, estruturado inteiramente em ações, que deve ser concluído até sexta-feira (18).",
-  "corpo": [
-   "Os acionistas do Trump Media & Technology Group (TMTG), controlador da rede social Truth Social, aprovaram a fusão com a TAE Technologies, empresa dedicada à fusão nuclear. A votação ocorreu em reunião online na manhã desta segunda-feira (14), segundo informou um porta-voz da companhia ao Financial Times. Uma fonte citada pelo jornal afirmou que quase 99% dos acionistas aprovaram o acordo, que foi estruturado inteiramente em ações.",
-   "Pelos termos do acordo, a empresa combinada seguirá operando a plataforma de mídia social do presidente Donald Trump e financiará a tentativa da TAE de comercializar a tecnologia de fusão nuclear, que busca reproduzir, em laboratório, a reação que alimenta o Sol, ao forçar núcleos atômicos a se unirem em um plasma superaquecido. Os atuais acionistas da TMTG e da TAE deterão, cada grupo, 49,5% da nova companhia em base totalmente diluída. O 1% restante ficará com o banco de investimentos Yorkville Ives, como remuneração por sua participação na operação. A companhia continuará com o nome TMTG, apesar de uma proposta anterior da TAE para retirar a referência a Trump.",
-   "Ambas as empresas acumulam prejuízos. A TAE, fundada em 1998, registrou perda líquida de US$ 201 milhões (cerca de R$ 1,1 bilhão) no ano encerrado em 31 de março de 2026. A TMTG informou prejuízo de US$ 234 milhões (cerca de R$ 1,3 bilhão) nos nove meses encerrados em 30 de setembro. O momento da operação também é difícil para a TMTG, cuja aposta de US$ 2,5 bilhões (cerca de R$ 14,4 bilhões) em bitcoins começou a se desfazer com a queda das criptomoedas para os menores níveis em vários anos. No mês passado, a empresa vendeu parte de seus ativos digitais e recorreu ao caixa e a US$ 450 milhões (cerca de R$ 2,5 bilhões) em recursos emprestados para quitar dívidas com detentores de títulos. Seu valor de mercado caiu de mais de US$ 5 bilhões para menos de US$ 900 milhões.",
-   "Após a conclusão, o presidente do conselho da empresa combinada será Michael B. Schwab, investidor da TAE e herdeiro do bilionário do setor de corretagem Charles Schwab. Donald Trump Jr. permanecerá como diretor. O grupo de mídia, cujo maior acionista é o presidente dos EUA, havia anunciado previamente gastos de até US$ 13 milhões (cerca de R$ 75 milhões) para convencer acionistas a aprovar o acordo, além de ter contratado uma empresa canadense de publicidade online que pagou influenciadores de redes sociais para promover a fusão.",
-   "A operação deve ser formalmente concluída até sexta-feira (18), conforme cronograma definido no ano passado. Segundo a reportagem, o acordo deverá ser alvo de escrutínio do novo Congresso, controlado por democratas. Na semana passada, Jamie Raskin, futuro presidente da Comissão de Justiça da Câmara dos Representantes, enviou carta às duas empresas exigindo a entrega de documentos relativos à união. Até o momento, nenhum grupo de fusão nuclear conseguiu chegar ao mercado comercial."
-  ],
-  "tags": [
-   "Trump Media",
-   "fusão nuclear",
-   "TAE Technologies",
-   "Truth Social"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Acionistas do grupo de mídia de Trump aprovam união com empresa de fusão nuclear",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/acionistas-do-grupo-de-midia-de-trump-aprovam-uniao-com-empresa-de-fusao-nuclear.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/CpdBnfaJ4E9PZPrZJlQ7-F4T82o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/05/_mg_9475.jpg?itok=jxH88nyG",
-   "credito": "© Bruno Peres/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-14T23:43:58+00:00"
  }
 ]
