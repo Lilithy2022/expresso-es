@@ -14,12 +14,13 @@
 <div class="com-lateral com-lateral-materia">
 <article class="materia" style="--cor:{{ ed.cor }}">
   <header class="materia-cab">
+    {% if a.patrocinado %}<p class="faixa-patrocinado">Publicidade · Conteúdo patrocinado{% if a.patrocinado.empresa %} por <strong>{{ a.patrocinado.empresa }}</strong>{% endif %}</p>{% endif %}
     <a class="tag" href="{{ raiz }}editoria/{{ a.editoria }}.html">{{ ed.nome }}</a>
     <h1>{{ a.titulo }}</h1>
     {% if a.linha_fina %}<p class="linha-fina">{{ a.linha_fina }}</p>{% endif %}
     <p class="materia-meta">
       <time datetime="{{ a.publicado_em }}">{{ a.publicado_em|data_longa }}</time><br>
-      {% if oculto %}Por {{ assinatura }}{% elif discreto %}Produzido com inteligência artificial{% else %}Escrito por IA {% if a.modo == 'original' %}a partir de {{ a.fontes|length }} veículos{% else %}com base em {{ a.fontes[0].nome }}{% endif %}{% endif %} · {{ ((a|palavras) / 200)|round(0, 'ceil')|int }} min de leitura
+      {% if a.patrocinado %}Informe publicitário{% if a.patrocinado.empresa %} de {{ a.patrocinado.empresa }}{% endif %}{% elif oculto %}Por {{ assinatura }}{% elif discreto %}Produzido com inteligência artificial{% else %}Escrito por IA {% if a.modo == 'original' %}a partir de {{ a.fontes|length }} veículos{% else %}com base em {{ a.fontes[0].nome }}{% endif %}{% endif %} · {{ ((a|palavras) / 200)|round(0, 'ceil')|int }} min de leitura
     </p>
   </header>
 

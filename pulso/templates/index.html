@@ -12,7 +12,7 @@
     <a href="materia/{{ destaque.slug }}.html" class="destaque-link">
       {{ capa(destaque) }}
       <div class="destaque-texto">
-        <p class="meta">{{ editorias[destaque.editoria].nome }} {{ modo(destaque) }}</p>
+        <p class="meta">{{ editorias[destaque.editoria].nome }}{% if destaque.patrocinado %} <span class="selo-patrocinado">Patrocinado</span>{% endif %} {{ modo(destaque) }}</p>
         <h1>{{ destaque.titulo }}</h1>
         <p class="linha-fina">{{ destaque.linha_fina }}</p>
       </div>
@@ -24,7 +24,7 @@
     <article class="sec" style="--cor:{{ editorias[a.editoria].cor }}">
       <a href="materia/{{ a.slug }}.html">
         {{ capa(a, False) }}
-        <p class="meta">{{ editorias[a.editoria].nome }}</p>
+        <p class="meta">{{ editorias[a.editoria].nome }}{% if a.patrocinado %} <span class="selo-patrocinado">Patrocinado</span>{% endif %}</p>
         <h2>{{ a.titulo }}</h2>
       </a>
     </article>
@@ -37,7 +37,7 @@
       {% for a in agora %}
       <li style="--cor:{{ editorias[a.editoria].cor }}">
         <time datetime="{{ a.publicado_em }}" data-rel>{{ a.publicado_em|hora }}</time>
-        <a href="materia/{{ a.slug }}.html"><span class="agora-ed">{{ editorias[a.editoria].nome }}</span>{{ a.titulo }}</a>
+        <a href="materia/{{ a.slug }}.html"><span class="agora-ed">{{ editorias[a.editoria].nome }}{% if a.patrocinado %} <span class="selo-patrocinado">Patrocinado</span>{% endif %}</span>{{ a.titulo }}</a>
       </li>
       {% endfor %}
     </ol>
@@ -55,13 +55,13 @@
     <article class="secao-abre">
       <a href="materia/{{ s.abre.slug }}.html">
         {{ capa(s.abre, False) }}
-        <h4>{{ s.abre.titulo }}</h4>
+        {% if s.abre.patrocinado %}<span class="selo-patrocinado" style="margin:0 0 6px">Patrocinado</span>{% endif %}<h4>{{ s.abre.titulo }}</h4>
         <p>{{ s.abre.linha_fina }}</p>
       </a>
     </article>
     {% if s.lista %}
     <ul>
-      {% for a in s.lista %}<li><a href="materia/{{ a.slug }}.html">{{ a.titulo }}</a></li>{% endfor %}
+      {% for a in s.lista %}<li><a href="materia/{{ a.slug }}.html">{% if a.patrocinado %}<span class="selo-patrocinado" style="margin:0 6px 0 0">Patrocinado</span>{% endif %}{{ a.titulo }}</a></li>{% endfor %}
     </ul>
     {% endif %}
     <a class="secao-mais" href="editoria/{{ s.slug }}.html">Mais de {{ s.ed.nome }}</a>
@@ -106,13 +106,13 @@
     <article class="secao-abre">
       <a href="materia/{{ s.abre.slug }}.html">
         {{ capa(s.abre, False) }}
-        <h4>{{ s.abre.titulo }}</h4>
+        {% if s.abre.patrocinado %}<span class="selo-patrocinado" style="margin:0 0 6px">Patrocinado</span>{% endif %}<h4>{{ s.abre.titulo }}</h4>
         <p>{{ s.abre.linha_fina }}</p>
       </a>
     </article>
     {% if s.lista %}
     <ul>
-      {% for a in s.lista %}<li><a href="materia/{{ a.slug }}.html">{{ a.titulo }}</a></li>{% endfor %}
+      {% for a in s.lista %}<li><a href="materia/{{ a.slug }}.html">{% if a.patrocinado %}<span class="selo-patrocinado" style="margin:0 6px 0 0">Patrocinado</span>{% endif %}{{ a.titulo }}</a></li>{% endfor %}
     </ul>
     {% endif %}
     <a class="secao-mais" href="editoria/{{ s.slug }}.html">Mais de {{ s.ed.nome }}</a>

@@ -1,5 +1,5 @@
 {% macro tag(a, editorias, raiz) -%}
-<a class="tag" href="{{ raiz }}editoria/{{ a.editoria }}.html" style="--cor:{{ editorias[a.editoria].cor }}">{{ editorias[a.editoria].nome }}</a>
+<a class="tag" href="{{ raiz }}editoria/{{ a.editoria }}.html" style="--cor:{{ editorias[a.editoria].cor }}">{{ editorias[a.editoria].nome }}</a>{% if a.patrocinado %} <span class="selo-patrocinado">Patrocinado</span>{% endif %}
 {%- endmacro %}
 
 {% macro modo(a) -%}

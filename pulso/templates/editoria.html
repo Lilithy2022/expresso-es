@@ -15,7 +15,7 @@
       <a href="../materia/{{ a.slug }}.html">
         {{ capa(a, False) }}
         <div>
-          <p class="meta"><time datetime="{{ a.publicado_em }}" data-rel>{{ a.publicado_em|hora }}</time> {{ editorias[a.editoria].nome }}</p>
+          <p class="meta"><time datetime="{{ a.publicado_em }}" data-rel>{{ a.publicado_em|hora }}</time> {{ editorias[a.editoria].nome }}{% if a.patrocinado %} <span class="selo-patrocinado">Patrocinado</span>{% endif %}</p>
           <h2>{{ a.titulo }}</h2>
           <p>{{ a.linha_fina }}</p>
         </div>
@@ -31,7 +31,7 @@
       <a href="../materia/{{ a.slug }}.html">
         {{ capa(a, False) }}
         <div>
-          <p class="meta"><time datetime="{{ a.publicado_em }}" data-rel>{{ a.publicado_em|hora }}</time> {{ modo(a) }}</p>
+          <p class="meta"><time datetime="{{ a.publicado_em }}" data-rel>{{ a.publicado_em|hora }}</time> {{ modo(a) }}{% if a.patrocinado %} <span class="selo-patrocinado">Patrocinado</span>{% endif %}</p>
           <h2>{{ a.titulo }}</h2>
           <p>{{ a.linha_fina }}</p>
         </div>

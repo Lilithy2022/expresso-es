@@ -348,7 +348,7 @@ async function carregarPublicadas(){
     const el=document.createElement("div"); el.className="pub-linha";
     el.innerHTML=`${a.imagem?`<img src="${esc(a.imagem.url_pequena||a.imagem.url)}" alt="" loading="lazy">`:'<span class="sem"></span>'}
       <span><strong><a href="${SITE}/materia/${a.slug}.html" target="_blank" rel="noopener">${esc(a.titulo)}</a></strong>
-      <span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})} · ${esc((EDITORIAS.find(e=>e.id===a.editoria)||{}).nome||a.editoria)}${a.imagem?` · Foto: ${esc(a.imagem.credito||a.imagem.autor||"")}`:""}</span></span>
+      <span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})} · ${esc((EDITORIAS.find(e=>e.id===a.editoria)||{}).nome||a.editoria)}${a.imagem?` · Foto: ${esc(a.imagem.credito||a.imagem.autor||"")}`:""}${a.patrocinado?" · <b>Patrocinado</b>":""}</span></span>
       <button class="btn fantasma">Editar</button>`;
     el.querySelector("button").addEventListener("click",()=>abrirEditor(a,el));
     lista.appendChild(el);
@@ -368,6 +368,8 @@ function abrirEditor(a,el){
       <div class="soltar" tabindex="0" role="button" aria-label="Trocar foto">${a.imagem?`<img src="${esc(a.imagem.url)}" alt="Foto atual">`:""}<span>Toque para trocar a foto</span><input type="file" accept="image/*"></div>
       <label class="campo">Crédito da foto<input type="text" data-c="credito" value="${esc(a.imagem?.credito||"")}" placeholder="Ex.: João Silva/Secom-ES"></label>
       ${a.imagem?'<label class="dica"><input type="checkbox" data-c="sem_foto"> Tirar a foto (fica a capa desenhada)</label>':""}
+      <label class="dica"><input type="checkbox" data-c="patrocinado" ${a.patrocinado?"checked":""}> Conteúdo patrocinado</label>
+      <label class="campo">Empresa que pagou<input type="text" data-c="patrocinador" value="${esc(a.patrocinado?.empresa||"")}"></label>
       <button class="btn" data-a="salvar">Salvar alterações</button>
       <button class="btn perigo" data-a="tirar">Tirar matéria do ar</button>
       <p class="erro-msg"></p>
@@ -381,7 +383,7 @@ function abrirEditor(a,el){
     if(soltar.arquivo && !v("credito").value.trim()){ erro.textContent="Escreva o crédito da nova foto."; return; }
     e.target.disabled=true; e.target.textContent="Salvando…";
     try{
-      const pedido={acao:"editar",id:a.id,titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value};
+      const pedido={acao:"editar",id:a.id,titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value,patrocinado:v("patrocinado").checked,patrocinador:v("patrocinador").value};
       if(soltar.arquivo) pedido.foto=await enviarImagem(soltar.arquivo,`edicao-${a.id}`);
       if(v("sem_foto")?.checked) pedido.sem_foto=true;
       await pedirEdicao(`Edição: ${a.titulo.slice(0,120)}`,pedido);
@@ -409,18 +411,23 @@ async function carregarNova(){
     <div class="col">
       <div class="soltar" tabindex="0" role="button" aria-label="Escolher foto"><span>Toque para escolher a foto<br><small>opcional</small></span><input type="file" accept="image/*"></div>
       <label class="campo">Crédito da foto<input type="text" data-c="credito" placeholder="Ex.: João Silva/Secom-ES"></label>
+      <label class="dica"><input type="checkbox" data-c="patrocinado"> Conteúdo patrocinado (publieditorial)</label>
+      <label class="campo" data-pat hidden>Empresa que pagou<input type="text" data-c="patrocinador" placeholder="Ex.: Clínica Bem-Estar"></label>
+      <p class="dica" data-pat hidden>A matéria sai com a faixa “Publicidade · Conteúdo patrocinado”, como exige o CONAR.</p>
       <button class="btn" data-a="publicar">Publicar matéria</button>
       <p class="erro-msg"></p>
     </div>`;
   const soltar=f.querySelector(".soltar"); areaSoltar(soltar);
   const v=c=>f.querySelector(`[data-c=${c}]`);
+  v("patrocinado").addEventListener("change",()=>f.querySelectorAll("[data-pat]").forEach(x=>x.hidden=!v("patrocinado").checked));
   f.querySelector("[data-a=publicar]").addEventListener("click",async e=>{
     const erro=f.querySelector(".erro-msg"); erro.textContent="";
     if(!v("titulo").value.trim()||!v("texto").value.trim()){ erro.textContent="Escreva pelo menos o título e o texto."; return; }
     if(soltar.arquivo && !v("credito").value.trim()){ erro.textContent="Escreva o crédito da foto."; return; }
+    if(v("patrocinado").checked && !v("patrocinador").value.trim()){ erro.textContent="Escreva o nome da empresa que pagou."; return; }
     e.target.disabled=true; e.target.textContent="Publicando…";
     try{
-      const pedido={acao:"nova",titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value};
+      const pedido={acao:"nova",titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value,patrocinado:v("patrocinado").checked,patrocinador:v("patrocinador").value};
       if(soltar.arquivo) pedido.foto=await enviarImagem(soltar.arquivo,"nova");
       await pedirEdicao(`Nova matéria: ${pedido.titulo.slice(0,120)}`,pedido);
       f.innerHTML='<div class="feito" style="grid-column:1/-1">Matéria enviada! Ela aparece no site em alguns minutos. <a href="#" id="outra">Escrever outra</a></div>';

@@ -383,6 +383,7 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
                 "titulo": titulo, "linha_fina": (pedido.get("linha_fina") or "").strip(), "corpo": corpo, "tags": [],
                 "fontes": [{"nome": cfg["portal"].get("assinatura") or "Redação", "titulo": titulo, "url": url_site}],
                 "imagem": foto, "sem_foto_ok": not foto, "publicado_em": agora_iso(), "manual": True,
+                "patrocinado": {"empresa": (pedido.get("patrocinador") or "").strip()[:80]} if pedido.get("patrocinado") else None,
             })
             _fechar(n, f"Matéria publicada: {url_site}/materia/{artigos[0]['slug']}.html (aparece em alguns minutos)")
             feitos += 1
@@ -403,6 +404,8 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
                 a["corpo"] = _paragrafos(pedido["texto"])
             if pedido.get("editoria") in cfg["editorias"]:
                 a["editoria"] = pedido["editoria"]
+            if "patrocinado" in pedido:
+                a["patrocinado"] = {"empresa": (pedido.get("patrocinador") or "").strip()[:80]} if pedido["patrocinado"] else None
             if foto:
                 a["imagem"] = foto
                 a["_aviso_fechado"] = True
