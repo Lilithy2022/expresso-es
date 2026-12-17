@@ -1,5 +1,457 @@
 [
  {
+  "id": "b8e317341e",
+  "slug": "camara-aprova-projeto-que-obriga-provedores-a-avisar-autoridades-sobre-b8e317",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara aprova projeto que obriga provedores a avisar autoridades sobre indícios de emergência",
+  "linha_fina": "Texto também cria unidades estaduais de resposta rápida, amplia crimes contra crianças e adolescentes e tipifica fraude em requisições de dados.",
+  "corpo": [
+   "A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto de lei que obriga os provedores de aplicações de internet a comunicar imediatamente às autoridades a existência de indícios concretos de emergência. Pelo texto, a comunicação deve descrever o incidente, informar a data e o horário em que ocorreu e trazer os dados cadastrais dos usuários envolvidos. A informação será restrita ao estritamente necessário para reduzir o risco identificado, e o provedor deverá registrar internamente a decisão e os fatos que justificaram a classificação da emergência. Além disso, poderá fornecer o conteúdo que caracteriza a situação.",
+   "A proposta é um substitutivo apresentado pela relatora, deputada Renata Abreu (Pode-SP), ao Projeto de Lei 2366/26, de autoria do deputado Guilherme Derrite (PP-SP). Pelas regras aprovadas, cada unidade ou órgão que receber esses dados terá 60 dias para elaborar relatório com a motivação, as autoridades envolvidas, os tipos de dados recebidos, as medidas adotadas e a avaliação de impacto sobre direitos fundamentais. O documento deve ser enviado ao órgão de controle interno, que usará as informações apenas para fins estatísticos, de fiscalização e de apuração de irregularidades. Indícios de irregularidade serão comunicados ao Ministério Público, e os relatórios deverão ser consolidados e publicados anualmente, de forma anonimizada.",
+   "O texto também prevê que estados e o Distrito Federal implementem, em até um ano após a publicação da lei, unidade de resposta rápida ou estrutura equivalente para atender emergências em ambiente digital. O Ministério da Segurança Pública definirá os critérios em regulamento, e, até sua edição, valerão os requisitos mínimos previstos no projeto. Entre eles estão equipe especializada em tecnologia da informação, forense digital e preservação de evidências, canal de atendimento ininterrupto, protocolos padronizados com o Ministério Público e o Judiciário, treinamento em proteção de dados e direitos humanos, e capacidade para analisar conteúdos relacionados a crimes contra adultos, crianças, adolescentes e animais. Os governos que criarem essas unidades poderão receber, como repasse obrigatório, metade dos recursos de loterias destinados ao Fundo Nacional de Segurança Pública.",
+   "Em relação às sanções, a responsabilização civil dos provedores dependerá de comprovação, em ação judicial, de dolo ou culpa no fornecimento dos dados, não bastando divergência de interpretação. Continuam valendo as penalidades previstas no ECA Digital, que vão de advertência a multa e, por decisão judicial, à suspensão ou proibição das atividades.",
+   "No campo penal, o projeto amplia a definição de material de violência sexual contra crianças e adolescentes no Estatuto da Criança e do Adolescente, passando a incluir representações de menores expostos a atividades sexuais explícitas, ainda que não participem delas. Também cria o crime de desenvolver, operar, publicar ou facilitar ferramentas tecnológicas voltadas principalmente à produção ou divulgação desse tipo de conteúdo, com pena de reclusão de 6 a 10 anos e multa, considerado hediondo. Crimes sexuais contra menores terão aumento de pena quando praticados em grupos digitais com mais de dois participantes ativos ou com emprego de violência. Quem deixar de comunicar às autoridades a transmissão em tempo real de violência sexual contra menor, sabendo tratar-se de situação em curso, poderá ser condenado a reclusão de 1 a 3 anos e multa, salvo se comprovada justa causa. O texto também revoga um atenuante aplicado à apreensão de pequena quantidade de material desse tipo.",
+   "O projeto ainda tipifica como crime a emissão, simulação ou alteração de requisição de dados dirigida a plataformas digitais atribuída falsamente a órgão público ou autoridade, com pena de reclusão de 3 a 6 anos. A mesma punição vale para o uso indevido de canais, sistemas ou credenciais oficiais com essa finalidade, com aumento de pena se a requisição resultar na exposição de dados sigilosos ou causar prejuízo a investigações ou risco à integridade de terceiros. Por fim, na Lei de Crimes Ambientais, passa a ser crime produzir ou divulgar, inclusive em meios digitais, conteúdo que retrate maus-tratos a animais para incentivar essa prática ou obter vantagem, com pena de reclusão de 2 a 5 anos e multa. O projeto segue para as próximas etapas de tramitação legislativa."
+  ],
+  "tags": [
+   "provedores de internet",
+   "emergência digital",
+   "ECA Digital",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Proposta aprovada obriga provedores a comunicar imediatamente às autoridades indícios de emergência",
+    "url": "https://www.camara.leg.br/noticias/1330885-proposta-aprovada-obriga-provedores-a-comunicar-imediatamente-as-autoridades-indicios-de-emergencia"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216175139206-768x473.jpg",
+   "credito": "Kayo Magalhães/Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T12:43:16+00:00"
+ },
+ {
+  "id": "e623864abe",
+  "slug": "tres-pesquisadoras-mulheres-vencem-as-categorias-do-premio-jovem-cient-e62386",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Três pesquisadoras mulheres vencem as categorias do Prêmio Jovem Cientista 2026",
+  "linha_fina": "Trabalhos sobre inteligência artificial aplicada ao bem comum foram premiados em Brasília, nas categorias de pós-graduação, ensino superior e ensino médio.",
+  "corpo": [
+   "Três mulheres conquistaram o primeiro lugar em suas respectivas categorias na 32ª edição do Prêmio Jovem Cientista, cerimônia realizada nesta quarta-feira (16), em Brasília. Todas apresentaram pesquisas que tratam do uso da inteligência artificial em favor da sociedade.",
+   "Na categoria de doutorado, a premiada é Amanda Ambriola, de 38 anos, doutoranda em engenharia da informação na Universidade Federal do ABC (UFABC), em São Paulo. Seu trabalho combinou modelos matemáticos e de inteligência artificial a uma técnica que mede a oxigenação do cérebro de duas ou mais pessoas, além do nível de interação entre elas durante uma aula. Segundo a pesquisadora, os resultados indicam mais conexões na região pré-frontal do cérebro do aluno, associada ao planejamento, em aulas mais interativas, o que sugere que metodologias ativas vão além da socialização.",
+   "No ensino superior, a vencedora é Manuela Antonelli, estudante de análise de sistemas no Instituto Federal de São Paulo (IFSP), campus Jacareí. Ela desenvolveu o Papuguinho, aplicativo gratuito que usa inteligência artificial brasileira e recursos visuais e sonoros para ajudar crianças com transtorno do espectro autista e outras pessoas com dificuldades de comunicação a expressar sentimentos, comunicar necessidades e formar frases. Segundo Manuela, o público da ferramenta se ampliou, e a equipe recebe mensagens de pessoas que a utilizam com familiares que sofreram AVC.",
+   "No ensino médio, a premiada é Eloá da Silva, de 17 anos, estudante da Escola Técnica Estadual Ariano Vilar Suassuna, em Garanhuns (PE). Seu projeto, chamado BrailleCode, é uma linguagem de programação acessível e tátil, voltada a pessoas cegas ou com baixa visão, que combina peças táteis com a escrita braille e recursos de inteligência artificial. Na validação pedagógica, a primeira versão foi testada com 49 jovens da rede pública de Garanhuns, e 93,9% deles afirmaram que o sistema facilitou o entendimento de algoritmos.",
+   "O prêmio é uma iniciativa do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), vinculado ao Ministério da Ciência, Tecnologia e Inovação, em parceria com a Fundação Roberto Marinho. A ministra Luciana Santos afirmou que a premiação cria condições para o avanço da ciência brasileira e para que talentos se desenvolvam.",
+   "Na edição de 2026, foram registradas 367 inscrições na categoria mestre e doutor, 273 no ensino superior e 367 no ensino médio. Os três primeiros colocados de cada categoria recebem computadores portáteis, bolsas de pesquisa do CNPq e valores que variam de R$ 5 mil a R$ 40 mil. A cerimônia também premiou instituições pelo desempenho de seus estudantes: na categoria mérito institucional, foram reconhecidas a Universidade Federal de Mato Grosso do Sul (UFMS) e o Colégio Paraíso, de Juazeiro do Norte (CE)."
+  ],
+  "tags": [
+   "Prêmio Jovem Cientista",
+   "inteligência artificial",
+   "CNPq",
+   "ciência"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Prêmio Jovem Cientista: mulheres vencem nas três categorias",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/V7SSUMoj5Zsi0DUp0lfY3y_h_b4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/premio_jovem_cientista_mulheres_conquistam_1o_lugar_nas_3_categorias01.jpg?itok=81hkZm9S",
+   "credito": "© MCTI/divulgação / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T12:43:22+00:00"
+ },
+ {
+  "id": "b43918f63d",
+  "slug": "homem-e-preso-suspeito-de-estuprar-menina-de-13-anos-em-pedro-canario-b43918",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Homem é preso suspeito de estuprar menina de 13 anos em Pedro Canário",
+  "linha_fina": "Mandado da 2ª Vara de Conceição da Barra foi cumprido na quarta-feira (16); suspeito é investigado por estupro de vulnerável, lesão corporal e perseguição.",
+  "corpo": [
+   "Um homem de 27 anos foi preso na quarta-feira (16), em Pedro Canário, no Norte do Espírito Santo, suspeito de estuprar uma adolescente de 13 anos. Contra ele havia um mandado de prisão expedido pela 2ª Vara da Comarca de Conceição da Barra.",
+   "Segundo a Polícia Civil, o suspeito responde pelos crimes de estupro de vulnerável, lesão corporal e perseguição contra a adolescente. De acordo com a investigação, os fatos teriam ocorrido em agosto deste ano.",
+   "Após a prisão, o homem foi encaminhado ao sistema prisional, onde permanece à disposição da Justiça. O nome dele e o bairro onde foi preso não foram divulgados, a fim de preservar a identidade e a integridade da vítima, conforme previsto no Estatuto da Criança e do Adolescente (ECA)."
+  ],
+  "tags": [
+   "Pedro Canário",
+   "estupro de vulnerável",
+   "Polícia Civil",
+   "Norte do ES"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Homem é preso suspeito de estuprar menina de 13 anos em Pedro Canário",
+    "url": "https://www.agazeta.com.br/agora/homem-e-preso-suspeito-de-estuprar-menina-de-13-anos-em-pedro-canario-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/WhatsApp%20Image%202024-04-03%20at%204.48.59%20PM.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:43:24+00:00"
+ },
+ {
+  "id": "5504c44911",
+  "slug": "medicos-do-sus-poderao-usar-receitas-com-desenhos-e-videos-a-partir-de-5504c4",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Médicos do SUS poderão usar receitas com desenhos e vídeos a partir de janeiro",
+  "linha_fina": "Iniciativa do Ministério da Saúde busca facilitar a compreensão de prescrições por pacientes com baixo letramento ou deficiência visual.",
+  "corpo": [
+   "A partir de janeiro, profissionais do Sistema Único de Saúde (SUS) poderão incluir desenhos e vídeos nas receitas médicas para orientar pacientes com baixo letramento ou deficiência visual. A medida foi anunciada nesta quarta-feira (16) pelo Ministério da Saúde.",
+   "A novidade decorre de um acordo do governo federal com a plataforma Cuidado para Todos, desenvolvida em Petrolina (PE). Segundo a pasta, o acordo prevê a adoção de um modelo que torne as prescrições mais fáceis de entender. O responsável pela plataforma é o médico de família Lucas Cardim.",
+   "A secretária de Atenção Primária à Saúde, Ana Luíza Caldas, informou que a ferramenta estará disponível nas unidades de saúde a partir de janeiro, integrada ao prontuário eletrônico. Ela afirmou que, no consultório, o médico poderá disponibilizar aos pacientes, que já saem com as medicações, orientações sobre horários e cuidados.",
+   "Lucas Cardim avalia que a integração ao SUS permitirá que as pessoas tenham acesso a ferramentas de autocuidado sem depender de terceiros. O receituário ilustrado, segundo ele, busca reduzir dúvidas sobre o uso dos medicamentos e apoiar pacientes e cuidadores no cumprimento das orientações. O Ministério também considera que a solução pode ajudar a prevenir erros na administração de remédios.",
+   "A experiência com desenhos e vídeos nas receitas começou em 2020. Antes da adoção em larga escala, estão previstas etapas de validação, como o diagnóstico dos perfis das equipes e da população atendida, a padronização de ilustrações e a avaliação dos conteúdos com base em referenciais científicos. O acordo também prevê a produção de materiais educativos para capacitar os profissionais. O ministro da Saúde, Alexandre Padilha, afirmou que a implementação deve ser facilitada porque mais de 80% das equipes de Saúde da Família já usam prontuário eletrônico.",
+   "O governo justifica a iniciativa com dados de que cerca de 40 milhões de brasileiros com 15 anos ou mais são analfabetos ou analfabetos funcionais. Os resultados da avaliação poderão orientar aperfeiçoamentos e uma possível implantação progressiva na Atenção Primária."
+  ],
+  "tags": [
+   "SUS",
+   "receitas médicas",
+   "Ministério da Saúde",
+   "letramento"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
+    "url": "https://www.folhavitoria.com.br/saude/medicos-do-sus-poderao-usar-receitas-com-desenhos-a-partir-de-janeiro/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/3AqdyueG0EXRdkxNyN5ASx15IfM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcam20022020-2.jpg?itok=Ez1uyv94",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:43:28+00:00"
+ },
+ {
+  "id": "991690bd00",
+  "slug": "pm-apreende-mais-de-r-600-mil-drogas-e-arma-com-irmaos-em-vitoria-991690",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "PM apreende mais de R$ 600 mil, drogas e arma com irmãos em Vitória",
+  "linha_fina": "Dois homens foram presos após policiais encontrarem dinheiro em espécie, entorpecentes e uma pistola em uma casa do bairro Inhanguetá.",
+  "corpo": [
+   "Dois irmãos foram detidos na madrugada desta quinta-feira (17), em uma residência do bairro Inhanguetá, em Vitória, com mais de R$ 600 mil em espécie, drogas e uma arma de fogo. Segundo a Polícia Militar, a ação ocorreu após uma denúncia de que os homens estariam guardando entorpecentes e armamentos no imóvel. Os nomes dos suspeitos não foram informados.",
+   "De acordo com a PM, ao chegarem à casa, os policiais sentiram forte cheiro de maconha vindo do interior do imóvel. A esposa de um dos suspeitos autorizou a entrada dos militares. Durante a busca com um dos irmãos, de 38 anos, foi encontrada uma pistola calibre 9 milímetros carregada com 12 munições. Questionado sobre a origem da arma, ele teria afirmado que ela era de procedência ilícita. No mesmo cômodo, os policiais localizaram uma bolsa feminina com R$ 102 mil.",
+   "No primeiro andar, onde estava o irmão de 33 anos, foram achadas drogas guardadas em um armário da cozinha. Entre o material apreendido estavam 780 papelotes de maconha, 303 pinos de haxixe, quatro pinos de cocaína, quatro de crack, cerca de 1,06 quilo de cocaína e 85,3 gramas de maconha. Também foram encontradas duas balanças de precisão e materiais usados para embalar os entorpecentes. Uma mochila camuflada continha R$ 554.572 em espécie. Segundo a PM, os irmãos não souberam explicar a origem do dinheiro.",
+   "Ainda conforme a corporação, o homem de 38 anos disse aos policiais que deixou o sistema prisional há cerca de três meses e que continuava responsável pelo tráfico de drogas na região, informação registrada no boletim de ocorrência. Os dois foram encaminhados à 1ª Delegacia Regional de Vitória, junto com o material apreendido.",
+   "A Polícia Civil foi procurada para informar quais procedimentos serão adotados em relação aos suspeitos, mas até a publicação desta reportagem não havia retorno. O texto será atualizado quando houver manifestação."
+  ],
+  "tags": [
+   "Vitória",
+   "tráfico de drogas",
+   "Polícia Militar",
+   "Inhanguetá"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "PM apreende mais de R$ 600 mil em espécie e drogas com irmãos em Vitória",
+    "url": "https://www.agazeta.com.br/es/policia/pm-apreende-mais-de-r-600-mil-em-especie-e-drogas-com-irmaos-em-vitoria-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/WhatsApp%20Image%202026-01-13%20at%2017.59.06.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:43:32+00:00"
+ },
+ {
+  "id": "7ef8a0d3b2",
+  "slug": "ansiedade-social-nas-festas-de-fim-de-ano-como-especialistas-e-pessoas-7ef8a0",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Ansiedade social nas festas de fim de ano: como especialistas e pessoas afetadas lidam com o período",
+  "linha_fina": "Estimada em até 12% da população, a ansiedade social pode tornar o Natal um período especialmente tenso; entidades sugerem estratégias de autocuidado.",
+  "corpo": [
+   "A ansiedade social, caracterizada por medo intenso e contínuo de situações em que a pessoa possa ser julgada, observada, constrangida ou rejeitada, pode tornar as festas de fim de ano um desafio. Segundo a reportagem, a condição é uma das formas mais comuns de ansiedade e atinge até 12% da população, com maior frequência entre mulheres.",
+   "A jovem Ro Mitchell, de 24 anos, que mora perto de Winchester, na Inglaterra, afirma que a ansiedade a impede de socializar como gostaria nesse período. Ela diz que, se fosse a festas de Natal, sentiria pânico. Para ela, a quantidade de eventos aos quais se espera comparecimento é desanimadora.",
+   "Marjorie Wallace, que convive com a ansiedade social e fundou a instituição de caridade Sane, dedicada à saúde mental, relata que a linha de atendimento da entidade recebe centenas de ligações no dia de Natal e, sobretudo, nos dias que antecedem a data. Segundo ela, muitas pessoas se preocupam com a forma como passarão as festas, sozinhas, com a família ou em grupo. Wallace recomenda lembrar que o período é curto e concentrar-se nos outros, em vez de em si mesmo.",
+   "Olivia Drewery, de 28 anos, moradora de Hull, no nordeste inglês, recebeu diagnósticos de autismo e de TDAH, que afetam aspectos como memória de trabalho e planejamento de atividades sociais. Ela afirma que se sente sobrecarregada em locais barulhentos, como festas e restaurantes, e diz ter aceitado sua forma de ver o mundo, buscando participar dos eventos de maneira intermitente e com estratégias de saída.",
+   "Louise Storie, da instituição Donaldson Trust, que apoia pessoas neurodivergentes, sugere informar antecipadamente os detalhes dos eventos, incluindo horários de início e término, e, em casas, criar espaços mais tranquilos e reduzir iluminação e ruído. Rosie Weatherley, da instituição Mind, afirma que estabelecer limites ajuda, e que é possível recusar convites para priorizar o próprio bem-estar."
+  ],
+  "tags": [
+   "ansiedade social",
+   "saúde mental",
+   "Natal",
+   "neurodivergência"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Como lidar com a ansiedade social no Natal: 'Entro em pânico em festas'",
+    "url": "https://www.agazeta.com.br/mundo/como-lidar-com-a-ansiedade-social-no-natal-entro-em-panico-em-festas-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/-HBWoxhtdBo9jpY6X0pHcvIGFuU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rj_secom_abr_311220182467.jpg?itok=uCPHLvPo",
+   "credito": "© Alexandre Macieira/SECOM / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:43:38+00:00"
+ },
+ {
+  "id": "826037f1a6",
+  "slug": "federacao-belga-avalia-medidas-legais-apos-fifa-barrar-mudanca-de-regr-826037",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Federação belga avalia medidas legais após Fifa barrar mudança de regra no caso Balogun",
+  "linha_fina": "RBFA busca assessoria jurídica externa depois que o Conselho da Fifa não aprovou revisão do Artigo 27 do Código Disciplinar.",
+  "corpo": [
+   "A Federação Belga de Futebol (RBFA) informou que está avaliando medidas legais contra a Fifa após a entidade máxima do futebol mundial não aprovar uma mudança de regra que era aguardada. A alteração estava ligada ao cartão vermelho recebido pelo atacante norte-americano Folarin Balogun durante a Copa do Mundo deste ano.",
+   "Segundo a RBFA, em outubro a Fifa tinha se comprometido a revisar o Artigo 27 de seu Código Disciplinar, dispositivo que permite suspender a aplicação de uma sanção disciplinar em circunstâncias excepcionais. A proposta deveria ser submetida à aprovação na reunião do Conselho da Fifa realizada em Doha, na quarta-feira (16), mas a federação afirma que nenhuma decisão definitiva foi tomada.",
+   "A polêmica começou quando a Fifa decidiu suspender a punição automática de um jogo aplicada a Balogun, o que permitiu que o atacante atuasse contra a Bélgica no confronto das oitavas de final. O presidente dos Estados Unidos, Donald Trump, declarou ter pedido pessoalmente ao presidente da Fifa, Gianni Infantino, a revisão da sanção, fato que levantou questionamentos sobre a independência do processo disciplinar. O Comitê Disciplinar da Fifa afirmou possuir autoridade para suspender a punição e ter atuado de forma independente.",
+   "Em comunicado, a presidente da RBFA e membro do Conselho da Fifa, Pascale Van Damme, afirmou que, diante da falta de avanços concretos, a federação decidiu buscar assessoria jurídica externa para examinar as possíveis medidas cabíveis. Segundo ela, o objetivo é obter respostas e garantias, além de alterações regulamentares que assegurem o respeito aos princípios gerais do direito em futuras competições internacionais.",
+   "Um porta-voz da Fifa disse que a entidade foi surpreendida pelo comunicado da RBFA e que são necessárias análises e deliberações adicionais antes de qualquer decisão. Ele acrescentou que o Comitê Jurídico da Fifa dará continuidade às discussões e tomará uma decisão no momento oportuno."
+  ],
+  "tags": [
+   "Fifa",
+   "RBFA",
+   "Folarin Balogun",
+   "Copa do Mundo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Federação belga avalia medidas legais sobre o caso Balogun na Copa do Mundo",
+    "url": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/federacao-belga-avalia-medidas-legais-sobre-o-caso-balogun-na-copa-do-mundo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/oefy5CIrnN4yzscriLlyZobNzxY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/22/54602946080_6c5e881fb9_o.jpg?itok=8Px_Qdc3",
+   "credito": "© Gilvan de Souza/Flamengo / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:43:43+00:00"
+ },
+ {
+  "id": "d427d5d2ed",
+  "slug": "justica-afasta-presidente-e-tesoureira-de-asilo-em-caxambu-por-suspeit-d427d5",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Justiça afasta presidente e tesoureira de asilo em Caxambu por suspeita de violência patrimonial",
+  "linha_fina": "Decisão atende pedido de urgência do Ministério Público de Minas Gerais; prefeitura deverá assumir provisoriamente a gestão da instituição.",
+  "corpo": [
+   "A Justiça determinou o afastamento imediato do presidente e da tesoureira da Associação Vila dos Pobres Santo Antônio, conhecida como Asilo Santo Antônio, em Caxambu, no Sul de Minas. A decisão foi tomada na segunda-feira (14), após pedido de urgência do Ministério Público de Minas Gerais (MPMG), que apontou indícios de violência patrimonial, abusos financeiros e desvio de recursos de idosos acolhidos na instituição.",
+   "Segundo o MPMG, a Ação Civil Pública foi ajuizada em 9 de dezembro, depois de uma fiscalização do Centro de Apoio Operacional das Promotorias de Justiça de Promoção dos Direitos das Pessoas Idosas e das Pessoas com Deficiência (CAOIPCD). A inspeção identificou falhas na infraestrutura, falta de funcionários, restrições à autonomia dos moradores e problemas na gestão financeira.",
+   "De acordo com a apuração do órgão, há indícios de retenção integral de aposentadorias e benefícios assistenciais, apreensão de cartões bancários e senhas e contratação de empréstimos consignados sem autorização. Também há indícios de que recursos dos idosos tenham sido usados para pagar despesas da entidade. O MPMG afirmou que tentou resolver a situação por medidas extrajudiciais, mas considerou insuficientes as providências adotadas pela diretoria, razão pela qual recorreu à Justiça.",
+   "Além de perderem os cargos, os dois dirigentes foram proibidos de entrar no asilo ou exercer atividades ligadas à administração da entidade. A Prefeitura de Caxambu deverá assumir provisoriamente a gestão e indicar um servidor público qualificado para o cargo. A Justiça também determinou a realização, em até 120 dias, de uma Assembleia Geral Extraordinária para eleger nova diretoria.",
+   "O processo tramita em segredo de Justiça, pois há outras diligências em andamento. As investigações seguem para rastrear o destino dos valores supostamente desviados e verificar se outros moradores também foram vítimas. O asilo é a única instituição de acolhimento de longa permanência para idosos no município. Procurados, a entidade e a prefeitura não haviam se manifestado até a publicação, e a defesa dos funcionários afastados também não foi localizada."
+  ],
+  "tags": [
+   "Caxambu",
+   "asilo",
+   "idosos",
+   "Ministério Público"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Justiça determina afastamento de presidente e tesoureira de asilo de Caxambu por suspeita de violência patrimonial",
+    "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/17/justica-determina-afastamento-de-presidente-e-tesoureira-de-asilo-de-caxambu-por-suspeita-de-violencia-patrimonial.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-17T12:43:48+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "ed67a5d262",
+  "slug": "omc-aceita-pedido-do-brasil-e-cria-painel-para-analisar-tarifas-dos-eu-ed67a5",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "OMC aceita pedido do Brasil e cria painel para analisar tarifas dos EUA",
+  "linha_fina": "Órgão de solução de controvérsias da entidade atende segunda solicitação brasileira após bloqueio americano em novembro.",
+  "corpo": [
+   "O Órgão de Solução de Controvérsias da Organização Mundial do Comércio (OMC) decidiu, nesta quinta-feira (17), instalar um painel para examinar as tarifas adicionais que os Estados Unidos aplicam a determinados produtos brasileiros. A medida foi tomada com fundamento na Seção 301 da Lei de Comércio norte-americana.",
+   "A criação do painel ocorreu após um segundo pedido feito pelo Brasil. Uma primeira solicitação havia sido bloqueada pelos EUA em novembro, o que impediu sua aprovação naquele momento.",
+   "As sobretaxas foram introduzidas em julho, dentro de medidas do presidente norte-americano Donald Trump contra o que Washington classifica como práticas comerciais desleais. Entre os itens atingidos estão aeronaves fabricadas pela Embraer, cuja unidade em Gavião Peixoto (SP) aparece entre as referências do caso.",
+   "Segundo o governo brasileiro, as medidas americanas são incompatíveis com as regras da OMC. Para o Brasil, a disposição dos EUA de adotar tarifas unilaterais também gerou preocupação entre os demais membros da organização sobre o futuro do sistema multilateral de comércio."
+  ],
+  "tags": [
+   "OMC",
+   "tarifas",
+   "Estados Unidos",
+   "Embraer"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Órgão da OMC aceita pedido do Brasil e cria painel para avaliar tarifas de Trump",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/orgao-da-omc-aceita-pedido-do-brasil-e-cria-painel-para-avaliar-tarifas-de-trump.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/yjsGdJVIJPtoH57ojbqxHtqKh4A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/09/09072025-pzzb5182.jpg?itok=v1B0Jrcl",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:43:52+00:00"
+ },
+ {
+  "id": "75e59deb52",
+  "slug": "esquerda-e-direita-invertem-posicoes-na-disputa-presidencial-de-2030-75e59d",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Esquerda e direita invertem posições na disputa presidencial de 2030",
+  "linha_fina": "Enquanto a direita tende a convergir para Tarcísio de Freitas, a esquerda tem vários nomes citados para suceder Lula.",
+  "corpo": [
+   "Analistas políticos já começam a desenhar cenários para a eleição presidencial de 2030, ainda distante, mas que já movimenta os bastidores de Brasília. Segundo a avaliação, as eleições municipais servem como termômetro do equilíbrio de forças partidárias e influenciam a formação do Congresso Nacional dois anos depois. Em 2024, a oposição ao governo do presidente Luiz Inácio Lula da Silva (PT) teve bom desempenho, o que se refletiu no avanço legislativo em 2026.",
+   "Uma das movimentações mais chamativas é a inversão de posições entre esquerda e direita em relação à disputa deste ano. Na eleição presidencial atual, o campo governista se uniu em torno da candidatura única de Lula, enquanto a oposição se dividiu em diversas candidaturas. Para 2030, o quadro se inverte: no campo da esquerda, vários nomes são citados como possíveis sucessores do presidente, ao passo que, na direita, a tendência aponta para o governador de São Paulo, Tarcísio de Freitas (Republicanos).",
+   "A avaliação é de que Tarcísio ainda deverá enfrentar divergências e resistências dentro do campo mais radical. Ao mesmo tempo, o texto aponta que a família Bolsonaro e seus aliados têm dificuldade em preservar o capital político acumulado desde 2018, o que tende a reduzir sua relevância e seu poder de decisão.",
+   "No campo de Lula, o desafio será conciliar a grande quantidade de pretensões. Com exceção de Fernando Haddad (PT), todos os citados como possíveis candidatos estão previstos para compor a equipe ministerial do mandato que começa em janeiro. A situação pode gerar disputas internas entre os aspirantes por espaço e prestígio junto ao presidente."
+  ],
+  "tags": [
+   "eleições 2030",
+   "Tarcísio de Freitas",
+   "Lula",
+   "direita e esquerda"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Esquerda e direita trocam de lugar na largada para 2030",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/esquerda-e-direita-trocam-de-lugar-na-largada-para-2030.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jMOf_YBhacIz0Zj6KyR7ZD0ECK0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/12/20240607_182817.jpg?itok=V90FNsAQ",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:43:57+00:00"
+ },
+ {
+  "id": "8df5afd624",
+  "slug": "livro-sobre-belchior-tem-lancamento-em-sao-paulo-com-show-de-renato-br-8df5af",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Livro sobre Belchior tem lançamento em São Paulo com show de Renato Braz",
+  "linha_fina": "Antologia com 50 poemas inéditos sobre o álbum Alucinação será lançada na Livraria Espelho, em Higienópolis, nesta sexta-feira (18).",
+  "corpo": [
+   "O cinquentenário do disco Alucinação, de Belchior (1946-2017), será celebrado com poesia e música nesta sexta-feira (18), às 18h30, na Livraria Espelho, em Higienópolis, na capital paulista. O encontro marca o lançamento do livro Alucinação Belchior – 50 Poetas, 50 Poemas, 50 Anos, organizado por Alexandre Barbalho e Paulo Fraga-Queiroz e publicado pela editora Quelônio.",
+   "Na programação, os cantores Renato Braz, Celso Viáfora, Zé Alexandre, Zé Luiz Mazziotti e o cearense Eudes Fraga vão interpretar canções do repertório que inspirou a obra. Nove autores também leem poemas do volume: Alexandre Barbalho, Arismar do Espírito Santo, Celso Viáfora, Fabiano Calixto, Isabela Bosi, Julia Studart, Manoel Ricardo de Lima, Shirlene Holanda e Tarso de Melo.",
+   "A antologia reúne 50 poemas inéditos escritos por 25 mulheres e 25 homens de diferentes gerações e regiões do país. A estrutura faz referência aos dois lados de um disco de vinil: na seção \"Alucinação\", os textos dialogam com as faixas do álbum de 1976 ou com o conjunto da obra; em \"Belchior\", o foco está na vida e na trajetória artística do compositor. O volume tem 256 páginas e custa R$ 96, traz orelha de Lira Neto e posfácio de Davi Pessoa, além de uma crônica do poeta Murilo Antunes sobre a passagem de Belchior por Belo Horizonte em 1972, quando o hospedou.",
+   "O organizador Fraga-Queiroz afirma que a proposta é responder à poesia do compositor com novas vozes. \"Não é um livro de saudade, é um livro de inquietação\", disse. Barbalho destacou a permanência do disco: \"Poucos discos brasileiros atravessaram o tempo com tanta força\". O álbum, produzido por Marco Mazzola, inclui as faixas \"Apenas um Rapaz Latino-Americano\", \"Como Nossos Pais\", \"Velha Roupa Colorida\" e \"A Palo Seco\".",
+   "A publicação também assinala os 80 anos do nascimento de Belchior, em Sobral (CE), e os 300 anos de Fortaleza, completados em 2026. O lançamento paulistano sucede o de Fortaleza, realizado em 24 de outubro na praça do Museu da Imagem e do Som, com show de Vannick Belchior, filha do compositor. A próxima apresentação será no Rio de Janeiro, no dia 21, às 17h, na Livraria Folha Seca, no centro. A Livraria Espelho fica na rua Alagoas, 503, loja 1."
+  ],
+  "tags": [
+   "Belchior",
+   "Alucinação",
+   "lançamento de livro",
+   "Renato Braz"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Livro sobre Belchior chega a SP com show de Renato Braz",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/blogs/musica-em-letras/2026/12/livro-sobre-belchior-chega-a-sp-com-show-de-renato-braz.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://rtv.es.gov.br/Media/radio/Jornalismo/2019/05%20-%20Maio/TITÃS.jpg",
+   "credito": "RTV-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:44:02+00:00"
+ },
+ {
+  "id": "6599c27ada",
+  "slug": "deputado-da-tapa-em-rival-durante-briga-no-parlamento-de-kosovo-6599c2",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Deputado dá tapa em rival durante briga no Parlamento de Kosovo",
+  "linha_fina": "Episódio ocorreu em meio a sessões tensas sobre crise de energia elétrica no país, em Pristina.",
+  "corpo": [
+   "Um deputado deu um tapa no rosto de um colega rival durante uma discussão no Parlamento de Kosovo, em Pristina, nesta quinta-feira (17). Segundo o relato, o ex-premiê Ramush Haradinaj, do partido AAK, aproximou-se de Salih Zyba, deputado do partido governista LVV, enquanto diversos parlamentares estavam de pé na parte da frente da casa legislativa, e o agrediu. Os dois foram logo contidos por colegas. As imagens do momento estão disponíveis em vídeo publicado no canal do Parlamento de Kosovo no YouTube.",
+   "A sessão já vinha marcada por forte tensão. Momentos antes do incidente, a deputada da oposição Time Kadrijaj foi até a bancada da presidência e jogou água sobre o primeiro-ministro Albin Kurti. A parlamentar já havia sido protagonista de um episódio semelhante em agosto, quando atirou ovos contra o premiê durante outra sessão.",
+   "De acordo com a imprensa kosovar, Haradinaj e Zyba vinham se provocando ao longo de toda a sessão. Após o tapa, Haradinaj foi retirado do plenário, e deputados do AAK e de outras legendas deixaram a sala, alegando que não havia mais condições para prosseguir com os trabalhos.",
+   "O clima de hostilidade já vinha se estendendo desde a quarta-feira (16), em razão de sessões extraordinárias convocadas para discutir uma crise no fornecimento de energia elétrica no país. Governo e oposição trocaram acusações mútuas sobre a condução do tema, segundo a imprensa local.",
+   "Kosovo, no leste europeu, declarou independência da Sérvia em 2008. O país é um ex-integrante da Iugoslávia e, mais recentemente, fazia parte da Sérvia, que não o reconhece até hoje. Ao menos 110 países-membros da ONU reconhecem Kosovo como Estado independente."
+  ],
+  "tags": [
+   "Kosovo",
+   "Parlamento",
+   "Ramush Haradinaj",
+   "Albin Kurti"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "VÍDEO: deputado dá tapa no rosto de rival durante briga no Parlamento de Kosovo",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/17/video-deputado-tapa-rival-briga-parlamento-kosovo.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-17T12:44:07+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "1b2cd273f8",
+  "slug": "argentina-suspende-primarias-de-2027-entenda-o-que-muda-e-quem-ganha-1b2cd2",
+  "editoria": "mundo",
+  "modo": "original",
+  "titulo": "Argentina suspende primárias de 2027; entenda o que muda e quem ganha",
+  "linha_fina": "Reforma aprovada pelo Congresso tira das urnas um termômetro eleitoral e reacende o debate sobre as chances de Milei e da oposição peronista.",
+  "corpo": [
+   "A Câmara dos Deputados da Argentina aprovou na quarta-feira (16) a reforma eleitoral que suspende as primárias de 2027, conhecidas como Paso (Primárias, Abertas, Simultâneas e Obrigatórias). O texto passou por 139 votos a favor, 113 contra e uma abstenção. O Senado já havia dado seu aval, por 43 votos a 29, em 26 de novembro. Segundo um dos relatos, falta apenas a sanção do presidente Javier Milei para a lei entrar em vigor.",
+   "O governo defende a medida com o argumento financeiro. A deputada Giselle Castelnuovo, do partido de Milei, A Liberdade Avança, citou um custo de US$ 200 milhões a US$ 250 milhões para realizar as primárias, número atribuído ao governo. Karina Milei, irmã do presidente e secretária-geral da Presidência, classificou o mecanismo como um \"disparate\" e disse que a mudança vai simplificar o processo e dar mais transparência à eleição.",
+   "As Paso existem desde 2011. Todos os partidos deviam participar, e a votação era obrigatória para todos os eleitores, não apenas para filiados. Servem para definir candidatos e barrar legendas pequenas, já que siglas com menos de 1,5% dos votos ficam impedidas de concorrer. Como todo o eleitorado vota, o resultado funciona como uma prévia da eleição geral, prevista para outubro de 2027, e costuma influenciar as expectativas do mercado.",
+   "O pacote vai além das primárias. As informações reunidas indicam que a reforma também reduz o financiamento público dos partidos, torna os debates presidenciais não obrigatórios antes do pleito geral, flexibiliza regras de campanha e faz valer a Ficha Limpa. Há versões diferentes sobre o alcance da mudança nas primárias: parte dos relatos fala em fim do mecanismo, mas o trecho aprovado trata de uma suspensão apenas na eleição de 2027. Esse ponto teve a votação mais apertada, com 133 votos a favor, quatro acima dos 129 necessários. O governo precisou propor o caráter temporário para obter os votos.",
+   "O efeito político é o centro da disputa. Analistas ouvidos nos relatos afirmam que, sem as primárias, a oposição peronista, hoje dividida em ao menos quatro nomes, perde um instrumento que ajudaria a escolher um candidato único. Os partidos terão de resolver as disputas internas por outros meios. Milei, por sua vez, aparece praticamente sozinho no campo da direita. Uma pesquisa da consultoria Mide divulgada na quarta mostra rejeição superior a 50% ao presidente. Para críticos, a mudança é conveniente aos planos de reeleição dele.",
+   "O contexto econômico pesa nessa leitura. A maioria dos economistas estima que a Argentina entrou em recessão técnica, o desemprego sobe e a inflação segue alta em comparação com a dos vizinhos. A aprovação de Milei caiu de mais de 40% em janeiro para cerca de 35%, e algumas pesquisas apontam chance de volta do peronismo ao poder. Investidores, segundo as avaliações citadas, veem na suspensão uma melhora das perspectivas do presidente, já que não haveria um teste público antecipado de popularidade.",
+   "A oposição contesta a medida. Germán Martínez, chefe do bloco União pela Pátria, argumentou que o texto deixa os candidatos governistas nas mãos de Karina Milei. Críticos também afirmam que a reforma enfraquece uma garantia democrática. Analistas ponderam que a estratégia pode ter custo para o presidente, se os eleitores entenderem que ele tenta evitar o escrutínio das urnas.",
+   "Ainda está em aberto como a oposição escolherá seu candidato sem as primárias e se a percepção de evitar o voto popular terá peso eleitoral. A sanção presidencial, mencionada como etapa final em um dos relatos, e o detalhamento das novas regras de campanha também definirão o alcance prático da mudança. A aprovação mostra, ainda, que Milei conseguiu reunir apoio no Congresso mesmo sem maioria em nenhuma das duas Casas."
+  ],
+  "tags": [
+   "Argentina",
+   "Milei",
+   "eleições",
+   "primárias"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Argentina muda regras de eleições a menos de um ano do pleito, em vitória para Milei",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/argentina-muda-regras-de-eleicoes-a-menos-de-um-ano-do-pleito-em-vitoria-para-milei.shtml"
+   },
+   {
+    "nome": "g1",
+    "titulo": "Congresso da Argentina aprova suspensão das eleições primárias em vitória para Milei",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/16/congresso-da-argentina-aprova-suspensao-das-eleicoes-primarias-em-vitoria-para-milei.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T12:44:32+00:00"
+ },
+ {
   "id": "038c0de2a4",
   "slug": "pochmann-defende-criacao-de-big-tech-publica-para-reduzir-dependencia-038c0d",
   "editoria": "economia",
@@ -20556,452 +21008,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-15T19:43:54+00:00"
- },
- {
-  "id": "3148073695",
-  "slug": "futsal-pode-se-tornar-esporte-olimpico-nos-jogos-de-brisbane-2032-314807",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Futsal pode se tornar esporte olímpico nos Jogos de Brisbane-2032",
-  "linha_fina": "Modalidade está entre as nove que passarão pela fase final de avaliação do programa olímpico; decisão será tomada em 2027.",
-  "corpo": [
-   "O futsal está entre as nove modalidades que passarão pela fase final de avaliação para integrar o programa da Olimpíada de Brisbane-2032, na Austrália. A informação foi divulgada pelo Comitê Olímpico Internacional (COI), que definiu nesta terça-feira (15) as etapas do processo de seleção.",
-   "Além do futsal, seguem em avaliação surfe, beisebol/softbol, flag football, caratê, skate park, skate street, críquete T20 e escalada. A lista inclui, portanto, duas modalidades ligadas ao skate, que aparecem separadamente no processo.",
-   "Segundo o COI, o Conselho Executivo da entidade escolheu as primeiras 38 modalidades que serão recomendadas à Sessão do COI para inclusão no programa dos Jogos de 2032. Outras 18 passarão por um processo de avaliação antes da definição da lista final, que terá 47 esportes. Nove modalidades já presentes no programa e nove candidatas seguem para uma avaliação mais aprofundada na próxima etapa.",
-   "A decisão final sobre o programa esportivo será tomada na 147ª Sessão do COI, em abril de 2027, em Punta Cana, na República Dominicana."
-  ],
-  "tags": [
-   "futsal",
-   "Olimpíada",
-   "Brisbane-2032",
-   "COI"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Futsal pode virar esporte olímpico nos Jogos de Brisbane-2032; entenda",
-    "url": "https://www.folhavitoria.com.br/esportes/futsal-pode-virar-esporte-olimpico-nos-jogos-de-brisbane-2032-entenda/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/9iXS8GnmYomfE054ND8K3Jg0sM4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/09/05/0g0a2784.jpg?itok=rDUdBJ2k",
-   "credito": "© Rovena Rosa/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T19:43:57+00:00"
- },
- {
-  "id": "cd4cf74fbb",
-  "slug": "interdicao-noturna-da-segunda-ponte-deve-terminar-nesta-semana-cd4cf7",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Interdição noturna da Segunda Ponte deve terminar nesta semana",
-  "linha_fina": "Bloqueios das 21h às 5h para obras da quinta faixa devem ser encerrados na quinta-feira (17), mas novos fechamentos pontuais podem ocorrer",
-  "corpo": [
-   "Motoristas que precisam atravessar a Segunda Ponte durante a noite devem voltar a contar com a passagem liberada nesta semana. Segundo o subsecretário de Mobilidade Urbana, Léo Carlos Cruz, as interdições noturnas ligadas às obras de implantação da quinta faixa devem ser encerradas na quinta-feira (17).",
-   "Os bloqueios começaram em 2 de setembro, com fechamento total da ponte nos dois sentidos, das 21h às 5h, de segunda a sábado. Nesse período, os condutores precisam usar a Cinco Pontes como rota alternativa, situação que tem provocado congestionamentos.",
-   "Cruz afirmou que a liberação está prevista mesmo com o adiamento da conclusão das obras, que agora devem ser entregues entre o fim de fevereiro e o início de março de 2027. Ele ponderou, porém, que a fase final das intervenções pode exigir novos bloqueios pontuais. \"Pode ser que tenha alguma necessidade de intervenções na conclusão das obras de finalização. Mas isso é mais pra frente\", declarou.",
-   "Atualmente, as equipes trabalham no reforço estrutural do trecho que receberá a nova faixa, etapa que, segundo o subsecretário, deve ser concluída até o fim de dezembro. Também está em andamento a instalação de postes de iluminação nas laterais da ponte. As barreiras centrais de concreto já foram cortadas, mas a remoção definitiva depende da transferência do sistema de iluminação, previsto para o fim do ano.",
-   "A implantação da quinta faixa estava prevista para terminar em dezembro deste ano. O prazo foi prorrogado para o fim de janeiro de 2027 e, depois, adiado novamente por causa das condições climáticas, que prejudicaram o andamento dos serviços.",
-   "As obras de ampliação começaram em julho e abrangem um trecho de cerca de 1,2 quilômetro, a partir do acesso à ponte no Jardim América, em Cariacica. Ao final, o sentido Vitória terá três faixas, duas para veículos vindos de Cariacica e uma para os que vêm de Vila Velha, enquanto o sentido contrário manterá duas faixas. O projeto prevê ainda nova pavimentação, modernização da iluminação pública e melhorias na sinalização, com o objetivo de ampliar a capacidade da ponte e reduzir congestionamentos nos horários de maior movimento."
-  ],
-  "tags": [
-   "Segunda Ponte",
-   "interdição noturna",
-   "quinta faixa",
-   "mobilidade urbana"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Interdição noturna para obras na Segunda Ponte termina esta semana",
-    "url": "https://www.folhavitoria.com.br/transito/interdicao-noturna-para-obras-na-segunda-ponte-termina-esta-semana/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/IMG_8349.JPG.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Rodrigo Zaca/Governo-ES / Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T19:44:01+00:00"
- },
- {
-  "id": "1cd8060314",
-  "slug": "guarapari-proibe-bikes-e-patinetes-eletricos-em-ciclovias-e-calcadoes-1cd806",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Guarapari proíbe bikes e patinetes elétricos em ciclovias e calçadões da orla",
-  "linha_fina": "Decreto municipal nº 631/2026 restringe circulação de autopropelidos no litoral e entra em vigor em 15 dias, com campanhas educativas.",
-  "corpo": [
-   "A Prefeitura de Guarapari, no Espírito Santo, publicou um decreto que estabelece regras para a circulação de bicicletas elétricas e outros veículos com motor elétrico nas vias públicas, ciclovias e espaços de uso comum do município. Pelo texto, bicicletas, skates e patinetes elétricos passam a ser proibidos de circular na orla da cidade, onde poderão trafegar apenas pela rua, sob condições definidas na norma.",
-   "O Decreto Municipal nº 631/2026 fixa limites de velocidade e define os locais permitidos para esses equipamentos. Segundo a prefeitura, o objetivo é ampliar a segurança viária e proteger pedestres, ciclistas e condutores em áreas de grande movimentação de moradores e turistas. A proibição abrange ciclovias, ciclofaixas, ciclorrotas e calçadões de regiões como Praia do Morro, Centro, Castanheiras, Areia Preta, Meaípe, Enseada Azul e Setiba. Também ficam vedados o uso nas faixas de areia das praias, em calçadas não sinalizadas como compartilhadas e em vias com velocidade regulamentada acima de 40 km/h.",
-   "Entre os limites estabelecidos estão 20 km/h nas ciclovias, ciclofaixas e ciclorrotas fora das orlas marítimas, 6 km/h nas calçadas compartilhadas devidamente sinalizadas e circulação, nas vias locais com limite de até 40 km/h, pelo lado direito da pista e no mesmo sentido do tráfego. O decreto também diferencia bicicletas elétricas de ciclomotores: equipamentos que ultrapassem os limites técnicos podem ser enquadrados como ciclomotores e, nesse caso, sujeitos às exigências da legislação federal, como registro, emplacamento, licenciamento e habilitação do condutor.",
-   "Campainha sonora, sinalização noturna e dispositivos de indicação ou limitação de velocidade passam a ser obrigatórios. A norma recomenda o uso de capacete. A fiscalização caberá aos agentes de trânsito do município, vinculados à Secretaria Municipal de Segurança, Trânsito e Transporte.",
-   "O decreto entra em vigor em 15 dias após a publicação. Nesse período, a prefeitura promoverá campanhas educativas, ações de orientação e adequações na sinalização viária. Segundo a administração municipal, a aplicação das penalidades dependerá da implantação prévia da sinalização regulamentar nos trechos sujeitos às restrições."
-  ],
-  "tags": [
-   "Guarapari",
-   "bicicleta elétrica",
-   "trânsito",
-   "orla"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Prefeitura de Guarapari proíbe circulação de bikes elétricas nas ciclovias e calçadões da orla do município",
-    "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/prefeitura-de-guarapari-proibe-circulacao-de-bikes-eletricas-nas-ciclovias-e-calcadoes-da-orla-do-municipio.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/zqQy7xFFNCoRDPMPzwtHK57g4UQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/27_07_2012_motociclistas_motos1305200324.jpg?itok=uapyHMjq",
-   "credito": "© 27/07/2012/Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T19:44:07+00:00"
- },
- {
-  "id": "13f2615666",
-  "slug": "afegas-correm-risco-de-ficar-sem-medicas-para-atende-las-13f261",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Afegãs correm risco de ficar sem médicas para atendê-las",
-  "linha_fina": "Profissionais de saúde alertam que restrições do Talibã à presença e ao estudo de mulheres podem agravar a crise sanitária no país.",
-  "corpo": [
-   "Profissionais de saúde do Afeganistão alertam que a combinação entre a saída de médicas do país e a proibição de que meninas estudem além do ensino fundamental pode levar à falta de mulheres capacitadas para atender outras mulheres e crianças. Segundo as entrevistadas, cuja identidade foi preservada, as consequências tendem a ser graves, sobretudo em regiões rurais.",
-   "Uma especialista em controle de infecções relatou que uma parente perdeu uma perna após recusar tratamento para um ferimento, já que não havia profissionais mulheres na região. Ela afirma que, sem médicas, algumas pacientes só procuram o hospital quando o quadro já está muito crítico. Outra profissional, que atende crianças com desnutrição, avalia que, com a redução de médicas, enfermeiras e parteiras, chegará um momento em que essas funções não poderão ser exercidas por mulheres.",
-   "As restrições atingem diretamente o trabalho das médicas. Relatos colhidos pela reportagem apontam que muitas temem ser denunciadas à polícia da moral por não se cobrirem o suficiente, algumas foram detidas no trajeto ao trabalho e há casos de proibição de permanência em salas de cirurgia na presença de homens. Em muitos locais, as profissionais que permanecem acumulam jornadas extensas para suprir vagas deixadas por colegas que deixaram o país ou o emprego.",
-   "Segundo a ONU, o sistema de saúde afegão deve perder 5.400 trabalhadoras até 2030. Uma organização não governamental prevê que, em cerca de dez anos, as áreas rurais ficarão sem profissionais de saúde mulheres. Nas províncias menores, a situação é agravada por restrições de deslocamento: a lei exige acompanhante masculino para trajetos superiores a 78 quilômetros, mas, segundo as entrevistadas, mulheres também são detidas perto de casa. A ONU estima ainda que 40% dos centros de atenção primária fecharão até o fim do ano por falta de recursos.",
-   "O Ministério da Saúde nega que exista um problema de escassez de médicas e afirma que não há clínica ou centro de saúde sem profissionais mulheres. O Ministério para a Propagação da Virtude e a Prevenção do Vício diz que seus agentes não interferem na administração dos hospitais. Já o Ministério da Saúde declarou que equipes móveis atuam em regiões remotas e que não tem conhecimento de impedimentos a esses deslocamentos. Os profissionais ouvidos, porém, afirmam que o problema tende a se agravar e que a falta de mulheres qualificadas pode elevar o número de mortes evitáveis nos próximos anos."
-  ],
-  "tags": [
-   "Afeganistão",
-   "Talibã",
-   "saúde pública",
-   "médicas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Mulheres correm risco de ficar sem médicas para atendê-las no Afeganistão",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/mulheres-correm-risco-de-ficar-sem-medicas-para-atende-las-no-afeganistao.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/TjMfiOPYv2tYVypNUBe0VzlcbHA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/_d6a1653.jpg?itok=I70V7KBY",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T19:44:14+00:00"
- },
- {
-  "id": "87002ed4a2",
-  "slug": "amazonia-inicia-pre-temporada-sob-comando-de-walter-lima-de-olho-no-pa-87002e",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Amazônia inicia pré-temporada sob comando de Walter Lima de olho no Parazão 2027",
-  "linha_fina": "Elenco se apresentou ao técnico na segunda-feira e segue treinando; estreia no estadual será contra a Tuna Luso, em 10 de janeiro.",
-  "corpo": [
-   "O Amazônia começou a pré-temporada visando a disputa do Campeonato Paraense de 2027. Os jogadores se apresentaram ao técnico Walter Lima na última segunda-feira (14) e retomaram os trabalhos nesta terça-feira (15), no Estádio Dedé Cão.",
-   "A equipe fará sua estreia no estadual no dia 10 de janeiro, às 16h (horário de Santarém/Belém), contra a Tuna Luso.",
-   "Para a temporada de 2027, o clube confirmou a contratação do goleiro Jaílson Cardoso de Araújo. Com mais de 20 anos de carreira, o arqueiro já defendeu clubes como Santa Cruz, Botafogo-PB, Altos, Juazeirense e 4 de Julho, e tem dois títulos do Campeonato Piauiense no currículo.",
-   "A relação dos demais atletas que já participam das atividades e dos reforços que ainda devem chegar será divulgada pelo clube em suas redes sociais nas próximas horas."
-  ],
-  "tags": [
-   "Amazônia",
-   "Walter Lima",
-   "pré-temporada",
-   "Parazão 2027"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Sob comando de Walter Lima, Amazônia inicia pré-temporada de olho na estreia contra a Tuna Luso",
-    "url": "https://ge.globo.com/pa/santarem-regiao/futebol/times/amazonia-independente/noticia/2026/12/15/sob-comando-de-walter-lima-amazonia-inicia-pre-temporada-de-olho-na-estreia-contra-a-tuna-luso.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/kx0RPejVz85j5-J6SX6-YbWTPI8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/campinense.jpg?itok=d8u6Vvec",
-   "credito": "© Twitter/Campinense Clube / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T19:44:18+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "daa36cb450",
-  "slug": "fachin-sente-indisposicao-e-e-levado-a-hospital-para-exames-daa36c",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Fachin sente indisposição e é levado a hospital para exames",
-  "linha_fina": "Presidente do STF e do CNJ foi atendido à tarde após recomendação médica; ainda não há definição sobre sua permanência na unidade.",
-  "corpo": [
-   "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, sentiu uma indisposição na tarde desta terça-feira (15) e foi levado a um hospital para a realização de exames de saúde, por recomendação médica.",
-   "Fachin participou normalmente de uma sessão do Conselho Nacional de Justiça (CNJ), presidido por ele, pela manhã. O atendimento médico ocorreu à tarde. Até o momento, não há definição sobre o tempo de permanência do magistrado na unidade de saúde.",
-   "Segundo o material apurado, há cerca de duas semanas Fachin teve uma crise de diverticulite, inflamação dos divertículos na parede do intestino grosso. A informação não foi relacionada, nas fontes disponíveis, ao episódio desta terça-feira.",
-   "O caso ocorre na última semana de trabalhos do STF antes do recesso do Judiciário."
-  ],
-  "tags": [
-   "Edson Fachin",
-   "STF",
-   "saúde",
-   "CNJ"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Fachin tem indisposição e é levado a hospital para fazer exames",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-tem-indisposicao-e-e-internado-em-hospital-para-fazer-exames.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/nl9jDb3bl9d1fzcc44n-YPWqUh8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/09/pzzb4837.jpg?itok=uhPxn3S5",
-   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T19:44:21+00:00"
- },
- {
-  "id": "9e32f114f6",
-  "slug": "escala-5x2-comeca-a-valer-nesta-quarta-feira-veja-o-que-muda-para-trab-9e32f1",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Escala 5x2 começa a valer nesta quarta-feira; veja o que muda para trabalhadores",
-  "linha_fina": "Com aval do STF, primeira etapa da nova jornada entra em vigor e traz dúvidas sobre salários, folgas e benefícios.",
-  "corpo": [
-   "A primeira etapa da escala 5x2 entra em vigor nesta quarta-feira (16), após o Supremo Tribunal Federal (STF) formar maioria, na terça-feira (15), para manter as regras e os prazos aprovados pelo Congresso. A mudança substitui a escala 6x1 e deve atingir cerca de 15 milhões de brasileiros, além de reduzir a jornada de outros 21 milhões que já trabalham cinco dias por semana.",
-   "Segundo as orientações do Ministério do Trabalho e Emprego, o salário-base não poderá ser reduzido com a diminuição da jornada, que passa de 44 para 42 horas semanais agora e chegará a 40 horas em dezembro de 2027. Já a renda de quem fazia horas extras para complementar o orçamento pode cair, já que essas oportunidades tendem a ficar menos frequentes. Com a jornada de 42 horas distribuída em cinco dias, o expediente poderá chegar a 8 horas e 24 minutos diários até a próxima etapa.",
-   "A norma também não exige que as duas folgas semanais sejam consecutivas, e elas nem sempre cairão aos fins de semana. Em setores que funcionam todos os dias, como comércio, saúde, hotelaria e alimentação, as empresas poderão manter escalas aos sábados e domingos, com preferência pela concessão de um descanso aos domingos. Feriados e folgas semanais são direitos distintos, e a aplicação depende da escala adotada por cada empresa.",
-   "Benefícios como vale-transporte e vale-refeição podem ser ajustados conforme os dias efetivamente trabalhados. Quando houver valor fixo mensal garantido por acordo coletivo ou política interna, porém, a empresa não poderá reduzi-lo. Quanto às horas extras, a mudança tende a encarecê-las, já que o divisor usado para calcular a hora normal cairá de 220 para 210 e, depois, para 200.",
-   "Especialistas avaliam que ainda não há sinais de demissões em massa, mas o impacto deve variar conforme o porte e o setor das empresas. Micro e pequenos negócios são apontados como os mais vulneráveis, e o economista Bruno Imaizumi defende incentivos do governo, por considerar curto o prazo de 14 meses para a transição. A regra também não se aplica automaticamente a estagiários, que seguem legislação própria, nem a escalas especiais como a 12x36."
-  ],
-  "tags": [
-   "escala 5x2",
-   "jornada de trabalho",
-   "CLT",
-   "STF"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
-    "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/XxGfXAsrCOzcmbJ5z2Y5FjUB_g0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/01/toms9888.jpg?itok=kjOVRKui",
-   "credito": "© Tomaz Silva/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T19:44:27+00:00"
- },
- {
-  "id": "ea355ede19",
-  "slug": "andrea-bocelli-e-criticado-apos-cantar-para-lideres-do-g20-na-casa-de-ea355e",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Andrea Bocelli é criticado após cantar para líderes do G20 na casa de Trump",
-  "linha_fina": "Tenor italiano se apresentou para Donald Trump e outros líderes mundiais em Mar-a-Lago, na Flórida, e passou a receber críticas, inclusive de Joan Baez.",
-  "corpo": [
-   "O cantor italiano Andrea Bocelli passou a ser alvo de críticas depois de se apresentar para o presidente dos Estados Unidos, Donald Trump, e para outros líderes do G20, grupo intergovernamental que se reuniu na residência de Trump em Mar-a-Lago, na Flórida.",
-   "Segundo relatos, o tenor interpretou sucessos como \"Con te partirò\" e \"Can't Help Falling in Love\" diante de nomes como o presidente chinês Xi Jinping, o presidente francês Emmanuel Macron e a primeira-ministra italiana Giorgia Meloni. Também estiveram presentes empresários como Elon Musk e Sam Altman, presidente-executivo da OpenAI.",
-   "A reação mais dura partiu da cantora norte-americana Joan Baez, que, em entrevista ao jornal italiano Corriere della Sera, criticou as opiniões políticas de Bocelli. Ela afirmou que vê-lo no Salão Oval ao lado de Trump lhe causava enjoo, embora tenha dito que ainda aprecia a voz dele. A declaração, que estava em Roma para o concerto de Natal do Vaticano, se espalhou nas redes sociais.",
-   "Em resposta, Bocelli disse que Baez também deveria ser criticada por suas ligações com os ex-presidentes Bill Clinton e George W. Bush, e lembrou que o próprio Trump foi eleito pelo voto dos americanos. O tenor afirmou ainda ter sido próximo do ex-presidente Barack Obama. Nos últimos anos, Bocelli esteve na Casa Branca em duas ocasiões e já descreveu Trump como um amigo."
-  ],
-  "tags": [
-   "Andrea Bocelli",
-   "G20",
-   "Donald Trump",
-   "Joan Baez"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Andrea Bocelli é criticado após cantar para Trump durante cúpula do G20",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/andrea-bocelli-e-criticado-apos-cantar-para-trump-durante-cupula-do-g20.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-15T19:44:32+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "8f41fcc43f",
-  "slug": "comissao-da-camara-vota-relatorio-com-recomendacoes-para-combater-a-tu-8f41fc",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Câmara vota relatório com recomendações para combater a tuberculose",
-  "linha_fina": "Documento propõe mais investimentos, exames, tratamentos preventivos e acesso a benefícios sociais para pacientes; Brasil registrou 86.609 novos casos em 2025.",
-  "corpo": [
-   "A Comissão Externa de Enfrentamento à Tuberculose da Câmara dos Deputados discute e vota nesta quarta-feira (16), às 14h, no plenário 6, o relatório final elaborado pelo coordenador do colegiado, deputado Antonio Brito (PSD-BA). O documento, identificado como Relatório 1/26, traz um conjunto de recomendações para ampliar o combate à doença no país.",
-   "Entre as principais propostas está o aumento dos investimentos no enfrentamento à tuberculose, a ampliação da oferta de exames e de tratamentos preventivos e a melhoria do acesso dos pacientes aos benefícios sociais existentes, sobretudo os voltados à alimentação e ao transporte. As sugestões serão encaminhadas ao Ministério da Saúde por meio de uma indicação.",
-   "Segundo dados do Ministério da Saúde enviados à comissão, o Brasil registrou 86.609 novos casos de tuberculose e 6.593 mortes pela doença em 2025. Entre os pacientes diagnosticados em 2024, 67,1% foram curados e 16,8% abandonaram o tratamento. Entre as pessoas em situação de rua, a taxa de interrupção chegou a 42,8%.",
-   "O colegiado foi criado em setembro de 2023 com o objetivo de contribuir para que o país cumpra o compromisso internacional de eliminar a tuberculose como problema de saúde pública até 2030.",
-   "Além das medidas principais, o relatório recomenda reforçar as ações no Amazonas, estado em que a incidência da doença supera o dobro da média nacional; ampliar investimentos em pesquisas voltadas ao desenvolvimento de vacinas, exames e tratamentos; intensificar campanhas de prevenção e de combate ao preconceito; dar maior transparência aos gastos públicos destinados ao enfrentamento da doença; e encaminhar balanços periódicos à Comissão de Saúde da Câmara."
-  ],
-  "tags": [
-   "tuberculose",
-   "Câmara dos Deputados",
-   "saúde pública",
-   "Antonio Brito"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
-    "url": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/04/img20260325165305188-768x473.jpg",
-   "credito": "Vinicius Loures/Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T18:43:14+00:00"
- },
- {
-  "id": "8fc55c9dd5",
-  "slug": "lei-institui-semana-nacional-de-conscientizacao-sobre-residuos-eletroe-8fc55c",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Lei institui Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos",
-  "linha_fina": "Norma sancionada prevê campanhas anuais em junho para estimular o descarte correto e a reciclagem de eletroeletrônicos.",
-  "corpo": [
-   "Entrou em vigor a Lei 15.586/26, que cria a Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos. Pela norma, o evento será realizado todos os anos em junho, logo depois da Semana do Meio Ambiente.",
-   "A proposta prevê campanhas, debates e atividades educativas e culturais em todo o país. O objetivo é orientar a população sobre a redução do consumo de aparelhos eletroeletrônicos, o descarte adequado, a coleta seletiva e as formas de reaproveitamento, reutilização e reciclagem desses materiais.",
-   "A lei nasceu do Projeto de Lei 2238/21, apresentado pelo deputado Carlos Henrique Gaguim (União-TO). A proposta foi aprovada pela Câmara dos Deputados em junho de 2024 e pelo Senado em novembro do mesmo ano.",
-   "Ao justificar a iniciativa, o autor afirmou que a geração de resíduos eletroeletrônicos cresce continuamente, devido ao lançamento constante de novos equipamentos no mercado e à prática da obsolescência programada, que ele classificou como deplorável. Segundo ele, por isso é urgente esclarecer a população sobre o tema."
-  ],
-  "tags": [
-   "resíduos eletroeletrônicos",
-   "reciclagem",
-   "meio ambiente",
-   "coleta seletiva"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Lei cria Semana Nacional de Conscientização sobre Resíduos Eletroeletrônicos",
-    "url": "https://www.camara.leg.br/noticias/1329649-lei-cria-semana-nacional-de-conscientizacao-sobre-residuos-eletroeletronicos"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261203092118455-768x474.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T18:43:17+00:00"
- },
- {
-  "id": "d10f844054",
-  "slug": "comissao-da-camara-aprova-regras-para-autorizacao-e-cancelamento-de-de-d10f84",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Câmara aprova regras para autorização e cancelamento de débitos automáticos",
-  "linha_fina": "Texto permite autorizações genéricas com condições e garante ao consumidor o direito de revogá-las a qualquer momento, por meios gratuitos.",
-  "corpo": [
-   "A Comissão de Defesa do Consumidor da Câmara dos Deputados aprovou projeto de lei que estabelece regras para a autorização e o cancelamento de débitos automáticos em contas bancárias e contas-salário. A proposta ainda precisa passar por outras etapas antes de se tornar lei.",
-   "Pelo texto aprovado, o consumidor poderá autorizar os descontos de forma individual ou genérica, desde que receba informações claras sobre as operações. Ele também poderá revogar essas autorizações a qualquer momento, total ou parcialmente, por meios simples, acessíveis e gratuitos, inclusive eletrônicos. Se a instituição financeira realizar descontos após a revogação ou fora das condições autorizadas, ficará sujeita às sanções previstas em lei e à devolução dos valores.",
-   "O cancelamento da autorização, porém, não extingue a dívida. Nesse caso, a instituição poderá continuar a cobrança do valor devido por outros meios.",
-   "A versão aprovada é um substitutivo do relator, deputado Gilson Marques (Novo-SC), ao Projeto de Lei 4119/21, de autoria do ex-deputado Nereu Crispim (RS). Diferentemente da proposta original, que proibia autorizações genéricas aos bancos, o novo texto mantém essa possibilidade e fixa condições para evitar cobranças abusivas. Segundo o relator, a autorização genérica, quando expressa e devidamente informada, é um instrumento legítimo da autonomia contratual, amplamente usado em operações de crédito, financiamentos e parcelamentos.",
-   "Gilson Marques afirmou que o Código de Defesa do Consumidor e as normas do Banco Central já oferecem mecanismos contra cobranças indevidas, e que a solução proposta é reforçar a transparência dos contratos e facilitar o cancelamento, sem comprometer o funcionamento do sistema financeiro.",
-   "O projeto será analisado, em caráter conclusivo, pela Comissão de Constituição e Justiça e de Cidadania. Para virar lei, o texto ainda terá de ser aprovado pela Câmara e pelo Senado."
-  ],
-  "tags": [
-   "débito automático",
-   "Câmara dos Deputados",
-   "defesa do consumidor",
-   "contas bancárias"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão aprova regras para autorização e cancelamento de débitos automáticos",
-    "url": "https://www.camara.leg.br/noticias/1329543-comissao-aprova-regras-para-autorizacao-e-cancelamento-de-debitos-automaticos"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261202205819932-768x473.jpg",
-   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T18:43:21+00:00"
- },
- {
-  "id": "a70ab928dd",
-  "slug": "nova-lei-institui-plano-nacional-de-cultura-com-vigencia-de-dez-anos-a70ab9",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Nova lei institui Plano Nacional de Cultura com vigência de dez anos",
-  "linha_fina": "Norma publicada no Diário Oficial da União define diretrizes, oito eixos estratégicos e um comitê de governança para a política cultural do país.",
-  "corpo": [
-   "A Lei 15.584/26, que institui o Plano Nacional de Cultura (PNC) com vigência de dez anos, foi publicada nesta terça-feira (15) no Diário Oficial da União. A norma estabelece diretrizes para a política cultural do país e prevê a integração das ações do poder público na área.",
-   "Entre os princípios do plano estão a valorização da diversidade e das identidades culturais, o reconhecimento da cultura como elemento essencial para um desenvolvimento democrático, inclusivo e sustentável, e a valorização dos trabalhadores do setor. O texto também garante direitos culturais como o acesso à produção e à fruição artística, a liberdade de expressão, a preservação da memória e do patrimônio e a proteção dos direitos autorais.",
-   "O PNC está organizado em oito eixos estratégicos: gestão e participação social; fomento à cultura; patrimônio e memória; formação; infraestrutura, equipamentos e espaços culturais; economia criativa, economia solidária, trabalho, emprego, renda e proteção social; cultura, bem viver e ação climática; e cultura digital e direitos digitais. Entre os objetivos estão uma distribuição mais equilibrada dos recursos públicos, a ampliação do acesso a espaços culturais, o fortalecimento da cultura nas escolas e a proteção de autores e artistas no ambiente digital e no uso da inteligência artificial.",
-   "As metas serão elaboradas pelo Ministério da Cultura, com participação do Conselho Nacional de Política Cultural (CNPC), dos estados, do Distrito Federal, dos municípios e da sociedade civil. O governo federal terá até 90 dias, contados da publicação, para divulgar as metas por meio de ato do Poder Executivo.",
-   "A norma cria o Comitê de Governança do Plano Nacional de Cultura (CG-PNC), responsável pela coordenação estratégica da implementação, com representantes do Ministério da Cultura, do CNPC e dos órgãos gestores de cultura dos entes federativos. Cabe ao ministério coordenar o monitoramento, a avaliação e a revisão periódica das metas. Estados, Distrito Federal e municípios deverão elaborar ou atualizar seus próprios planos de cultura, e a lei prevê pelo menos duas conferências nacionais de cultura ao longo da vigência.",
-   "A lei também altera a Política Nacional Aldir Blanc de Fomento à Cultura. A partir de 2028, só receberão recursos previstos nessa política os estados, o Distrito Federal e os municípios que tiverem aderido ao Sistema Nacional de Cultura (SNC), conforme regulamentação. A norma teve origem no Projeto de Lei 5894/25, de iniciativa do Poder Executivo, aprovado pela Câmara em setembro e pelo Senado em novembro. Os relatores foram o deputado Pedro Uczai (PT-SC), na Câmara, e o senador Humberto Costa (PT-PE), no Senado. A nova lei entrou em vigor na data de sua publicação."
-  ],
-  "tags": [
-   "Plano Nacional de Cultura",
-   "políticas culturais",
-   "Lei Aldir Blanc",
-   "Ministério da Cultura"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Lei institui Plano Nacional de Cultura com vigência de dez anos",
-    "url": "https://www.camara.leg.br/noticias/1329566-lei-institui-plano-nacional-de-cultura-com-vigencia-de-dez-anos"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/LcdT09HP-OnxDese_WB6pRBfQN0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ffraz_museu_131119abr_2688.jpg?itok=gHScRiT1",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T18:43:26+00:00"
- },
- {
-  "id": "b342e154f8",
-  "slug": "comissao-da-camara-aprova-incentivo-a-agricultura-urbana-e-comunitaria-b342e1",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Câmara aprova incentivo à agricultura urbana e comunitária",
-  "linha_fina": "Texto altera a Política Nacional de Agricultura Urbana e Periurbana e prevê crédito especial e capacitação para produtores em espaços urbanos.",
-  "corpo": [
-   "A Comissão de Desenvolvimento Urbano da Câmara dos Deputados aprovou um projeto de lei que cria estímulos à produção de alimentos em áreas urbanas e em iniciativas comunitárias. A medida prevê o uso de terrenos ociosos e de espaços da cidade para o cultivo, com apoio do poder público por meio de subsídios, benefícios fiscais, capacitação e assistência técnica.",
-   "Pelo texto, a capacitação deverá cobrir práticas de cultivo sustentável, manejo do solo, irrigação, compostagem e controle de pragas e doenças. A proposta também prevê orientações sobre as etapas de produção, beneficiamento, transformação, embalagem e comercialização dos alimentos.",
-   "O projeto também autoriza apoio técnico e financeiro às prefeituras, para que possam oferecer orientação e treinamento a agricultores urbanos. Outra previsão é a criação de linhas de crédito especiais voltadas a produtores urbanos e periurbanos e às suas organizações, com recursos que podem ser usados em produção, processamento, estrutura de comercialização e cooperativas comunitárias.",
-   "A versão aprovada é um substitutivo do relator, deputado Ícaro de Valmir (Republicanos-SE), ao Projeto de Lei 3503/24, de autoria do deputado Marcos Tavares (PDT-RJ). Em vez de criar um programa independente, como previa a proposta original, o texto altera a Política Nacional de Agricultura Urbana e Periurbana já em vigor.",
-   "Segundo o relator, parte dos objetivos da proposta original já está contemplada na legislação atual. Ele afirmou que a aprovação integral do texto original geraria sobreposição de normas e duplicidade de instrumentos, e que por isso considerou mais adequado aproveitar apenas os dispositivos que aperfeiçoam a lei vigente.",
-   "O projeto tramita em caráter conclusivo e ainda será analisado pelas comissões de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural; de Finanças e Tributação; e de Constituição e Justiça e de Cidadania. Para se tornar lei, precisa ser aprovado pela Câmara e pelo Senado."
-  ],
-  "tags": [
-   "agricultura urbana",
-   "Câmara dos Deputados",
-   "política agrícola",
-   "projeto de lei"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão aprova incentivo à agricultura urbana e comunitária",
-    "url": "https://www.camara.leg.br/noticias/1329065-comissao-aprova-incentivo-a-agricultura-urbana-e-comunitaria"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261125145319084-768x473.jpg",
-   "credito": "Thiago Cristino / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T18:43:30+00:00"
  }
 ]
