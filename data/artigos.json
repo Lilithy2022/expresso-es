@@ -1,5 +1,466 @@
 [
  {
+  "id": "fed3bf8381",
+  "slug": "ccj-da-camara-aprova-pena-maior-para-trafico-de-drogas-a-pessoas-em-si-fed3bf",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "CCJ da Câmara aprova pena maior para tráfico de drogas a pessoas em situação de rua",
+  "linha_fina": "Projeto de Lei 2550/25 prevê aumento de 1/3 até a metade da pena quando a droga for oferecida a pessoas em situação de rua.",
+  "corpo": [
+   "A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou o Projeto de Lei 2550/25, que inclui na Lei Antidrogas uma nova causa de aumento de pena para o tráfico destinado a pessoas em situação de rua.",
+   "De acordo com o texto, a pena poderá ser aumentada de um terço até a metade quando a substância entorpecente for vendida, oferecida, entregue ou distribuída a essas pessoas. Atualmente, o crime de tráfico de drogas tem pena de reclusão de 5 a 15 anos, além de multa.",
+   "O parecer favorável foi apresentado pela relatora, deputada Silvye Alves (União-GO). Segundo ela, a proposta dá tratamento mais rigoroso a condutas que exploram a extrema vulnerabilidade desse grupo, em linha com outras hipóteses já previstas na Lei Antidrogas para grupos vulneráveis. A parlamentar também afirmou que o agravamento recai sobre quem pratica o tráfico, e não sobre a pessoa em situação de rua.",
+   "A autoria da proposta é do deputado Daniel Agrobom (PSD-GO). O projeto também já foi aprovado pela Comissão de Segurança Pública e segue agora para votação no Plenário da Câmara.",
+   "Para que a mudança entre em vigor, o texto precisa ser aprovado pelos deputados e pelos senadores e, em seguida, sancionado."
+  ],
+  "tags": [
+   "tráfico de drogas",
+   "situação de rua",
+   "Câmara dos Deputados",
+   "Lei Antidrogas"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova pena mais severa para quem oferece drogas a pessoas em situação de rua",
+    "url": "https://www.camara.leg.br/noticias/1330916-comissao-aprova-pena-mais-severa-para-quem-oferece-drogas-a-pessoas-em-situacao-de-rua"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20250813191509538-768x473.jpg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T15:43:08+00:00"
+ },
+ {
+  "id": "5e3a936d1e",
+  "slug": "vazamento-em-rede-de-agua-e-registrado-durante-obras-na-beira-mar-em-v-5e3a93",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Vazamento em rede de água é registrado durante obras na Beira-Mar, em Vitória",
+  "linha_fina": "A Semob informou que a proximidade das obras com a rede da Cesan causou o rompimento, e as equipes trabalham no reparo.",
+  "corpo": [
+   "A Secretaria Municipal de Obras (Semob) da Prefeitura de Vitória informou que um vazamento foi registrado na rede de água da Companhia Espírito Santense de Saneamento (Cesan) durante as obras de revitalização da Beira-Mar, na capital capixaba. Segundo o órgão, a intervenção ocorre em área próxima à tubulação da companhia, o que levou à ocorrência.",
+   "De acordo com a Semob, as equipes da prefeitura e da Cesan atuam em conjunto para realizar o reparo de forma imediata. O material disponível não informa a data exata do vazamento, a extensão do problema nem a previsão de conclusão do serviço."
+  ],
+  "tags": [
+   "Beira-Mar",
+   "Vitória",
+   "Cesan",
+   "vazamento"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Vazamento é registrado durante obras de revitalização da Beira-Mar, em Vitória",
+    "url": "https://www.agazeta.com.br/agora/vazamento-e-registrado-durante-obras-de-revitalizacao-da-beira-mar-em-vitoria-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://mrae.es.gov.br/media/Galeria%20de%20Fotos/ETEAracas/Foto%20ETE%20Ara%C3%A7as%20%281%29.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=%2BqY46HSu37tZR%2ByCkiN%2BopIYwVmoKSuzZwF4EZUHaGo%3D",
+   "credito": "MRAE-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:10+00:00"
+ },
+ {
+  "id": "edcb524747",
+  "slug": "split-payment-do-pix-como-funcionara-a-separacao-de-impostos-na-reform-edcb52",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Split payment do Pix: como funcionará a separação de impostos na reforma tributária",
+  "linha_fina": "Mecanismo previsto na reforma tributária começa a ser implantado em 2027, inicialmente restrito a operações entre empresas.",
+  "corpo": [
+   "O split payment, um dos mecanismos previstos na reforma tributária, deverá separar os tributos de uma venda no momento do pagamento. Segundo a reportagem, o cliente paga o valor total, mas a parcela destinada aos impostos é retida pelo sistema antes do repasse do restante ao comerciante.",
+   "A novidade deve começar a valer em 2027, mas de forma gradual. De acordo com o Tribunal de Contas da União, a entrega do primeiro módulo foi reprogramada para 28 de fevereiro de 2027, e a operação inicial será restrita e facultativa, limitada às transações entre empresas. Já a Receita Federal iniciou em outubro de 2026 testes de integração dos prestadores de serviços de pagamento com a plataforma pública, em ambiente controlado, sem afetar compras reais.",
+   "O mecanismo se aplica a operações comerciais abrangidas pela reforma, que institui a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). Pode incidir sobre pagamentos por Pix, boleto e cartão, inclusive o Pix por QR Code dinâmico vinculado a uma compra. Transferências entre pessoas físicas e pagamentos que não envolvem operações comerciais incluídas no sistema não estão no escopo da medida.",
+   "Não há um percentual único de desconto ou acréscimo associado ao Pix. O valor retido dependerá das regras tributárias de cada venda. Ainda segundo a reportagem, o mecanismo altera a forma e o momento do recolhimento dos tributos, mas não define por si só o preço para o consumidor. Para as empresas, a principal mudança é a parcela destinada aos impostos deixar de entrar no caixa imediatamente após a venda, o que exige acompanhar o cronograma e adaptar os sistemas de cobrança."
+  ],
+  "tags": [
+   "split payment",
+   "reforma tributária",
+   "Pix",
+   "Receita Federal"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Pix vai mudar em 2027? Entenda quando o imposto poderá ser separado na hora do pagamento",
+    "url": "https://www.folhavitoria.com.br/economia/pix-vai-mudar-em-2027-entenda-quando-o-imposto-podera-ser-separado-na-hora-do-pagamento/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/HieFudtq93cPfv_GhNKw9xM4B3I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/lula5630-19.jpg?itok=vYcLA483",
+   "credito": "© Lula Marques/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:14+00:00"
+ },
+ {
+  "id": "7ab9c75330",
+  "slug": "inscricoes-abertas-para-a-segunda-edicao-da-corrida-100-voce-em-vitori-7ab9c7",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Inscrições abertas para a segunda edição da Corrida 100% Você em Vitória",
+  "linha_fina": "Prova idealizada por Bell Marques será disputada em 5 de abril de 2027, na Praia de Camburi, com percursos de 3 km, 5 km e 10 km.",
+  "corpo": [
+   "As inscrições para a edição de 2027 da Corrida 100% Você foram abertas nesta quinta-feira (17), em Vitória. A prova, idealizada pelo cantor baiano Bell Marques, será realizada no dia 5 de abril de 2027, na Praia de Camburi, na capital capixaba.",
+   "A largada está marcada para as 5h30. A corrida oferece percursos de 3 km, 5 km e 10 km, com participação nas categorias geral e PCD. As inscrições podem ser feitas pelo site oficial da corrida e permanecem abertas até 4 de abril, ou até o esgotamento das vagas.",
+   "A primeira edição da prova em Vitória foi realizada em 13 de abril deste ano e reuniu cerca de 10 mil participantes. Após a corrida, o público acompanhou um show de Bell Marques e de seus filhos, Rafa e Pipo Marques."
+  ],
+  "tags": [
+   "Corrida 100% Você",
+   "Bell Marques",
+   "Praia de Camburi",
+   "corrida Vitória"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Inscrições abertas para a segunda edição da corrida de Bell Marques em Vitória",
+    "url": "https://www.folhavitoria.com.br/esportes/inscricoes-abertas-para-a-segunda-edicao-da-corrida-de-bell-marques-em-vitoria/"
+   }
+  ],
+  "imagem": {
+   "url": "https://rtv.es.gov.br/Media/radio/Jornalismo/2019/05%20-%20Maio/1%20-%20detective-Pikachu.png",
+   "credito": "RTV-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:16+00:00"
+ },
+ {
+  "id": "06926d62d9",
+  "slug": "sindicatos-do-comercio-capixaba-seguem-sem-acordo-sobre-escala-5x2-06926d",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "Sindicatos do comércio capixaba seguem sem acordo sobre escala 5x2",
+  "linha_fina": "Sindicomerciários-ES orienta trabalhadores a não negociar individualmente com empresas enquanto impasse sobre tíquete e jornada persiste.",
+  "corpo": [
+   "Os sindicatos dos trabalhadores e dos empregadores do comércio no Espírito Santo ainda não chegaram a um consenso sobre o terceiro aditivo à convenção coletiva de trabalho, que trata da escala 5x2 e vale para o período de 2025 a 2027. Diante do impasse, o Sindicato dos Comerciários (Sindicomerciários-ES) informou que não fará acordos individuais diretamente com as empresas e orientou os trabalhadores a procurar o sindicato patronal dos lojistas ou a Câmara de Dirigentes Lojistas (CDLs) para tratar do assunto.",
+   "O principal ponto de divergência é o tíquete de alimentação. O Sindicomerciários-ES propõe um benefício de R$ 200 por mês, a partir de novembro deste ano, com a ressalva de que empresas que já oferecem alimentação, como refeitórios, ficariam dispensadas de conceder o valor. Em resposta enviada ao sindicato dos trabalhadores, a Federação do Comércio de Bens, Serviços e Turismo (Fecomércio-ES) afirmou que a criação de um benefício permanente seria incompatível com a capacidade atual das empresas, sobretudo diante das mudanças em curso nas escalas, e poderia representar risco à manutenção de empregos.",
+   "Os demais pontos da negociação tratam da jornada. A proposta prevê flexibilização das horas diárias, que poderiam chegar a 9 horas, desde que a carga semanal não ultrapasse 42 horas. Assim, um dia de nove horas seria compensado por jornadas menores em outros dias da mesma semana. Os dois dias de descanso semanal remunerado não precisariam ser consecutivos e poderiam ser fixos ou alternados, conforme a necessidade de cada empresa.",
+   "No período de fim de ano, de 15 a 31 de dezembro, quando a demanda do setor é alta, a proposta do sindicato dos trabalhadores prevê suspender a segunda folga semanal e concedê-la nos dias 8 e 9 de fevereiro, durante o carnaval, quando os empregados não poderiam trabalhar. Em contrapartida, seriam permitidas até duas horas extras diárias entre 14 e 27 de dezembro, pagas com adicional de 100% ou compensadas com folga. Também está em discussão o funcionamento das lojas de rua nos domingos 20 e 27 de dezembro, das 9h às 16h, e o horário estendido até as 17h nos dias 24 e 31 de dezembro, inclusive em shoppings."
+  ],
+  "tags": [
+   "escala 5x2",
+   "Sindicomerciários-ES",
+   "comércio capixaba",
+   "convenção coletiva"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Escala 5x2: Sindicomerciários não fará acordos individuais com empresas",
+    "url": "https://www.agazeta.com.br/es/economia/escala-5x2-sindicomerciarios-nao-fara-acordos-individuais-com-empresas-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/RGDzMHo4ZMxYc85lhs7GTva-YGY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb4108.jpg?itok=N65C5QHK",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:21+00:00"
+ },
+ {
+  "id": "33e52aef00",
+  "slug": "preso-ordena-assassinato-em-bar-da-serra-apos-receber-video-da-mae-com-33e52a",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Preso ordena assassinato em bar da Serra após receber vídeo da mãe com localização da vítima",
+  "linha_fina": "Sete pessoas foram presas por envolvimento no homicídio de Luciano da Silva Oliveira, morto com um tiro na cabeça em fevereiro.",
+  "corpo": [
+   "Um homem preso no sistema penitenciário capixaba foi apontado pela Polícia Civil como mandante do assassinato de Luciano da Silva Oliveira, de 34 anos, morto a tiros em um bar da Avenida Central, no bairro Jardim Tropical, na Serra, na noite de 28 de fevereiro deste ano. Ao todo, sete suspeitos foram identificados e presos.",
+   "Segundo a investigação conduzida pela Divisão Especializada de Homicídios e Proteção à Pessoa (DHPP) da Serra, o mandante, João Vitor Salles de Souza, já estava preso desde 2023, mas continuava usando celulares para comandar atividades criminosas. De acordo com o delegado Rodrigo Sandi Mori, chefe da unidade, a análise dos aparelhos apreendidos permitiu reconstruir a dinâmica do crime. Por volta das 19h50, a mãe do detento, Roberta Monteiro Salles, passou em frente ao bar, identificou a vítima, gravou um vídeo da mesa onde ele estava e enviou as imagens ao filho, com um áudio em que dizia haver policiais nas proximidades e pedia que ele aguardasse.",
+   "A polícia afirma que, a partir dessas informações, João Vitor repassou o material a dois comparsas, Cleferton Ribeiro e Lucas Gonçalves Pereira, e determinou que matassem Luciano. Como o bar era movimentado e havia câmeras de monitoramento, o grupo buscou um executor desconhecido da vítima. Matheus Assis Lima foi o atirador, segundo a investigação, e Mateus Moreira da Cruz Rocha, conhecido como FB, apontou o alvo. Ainda de acordo com o delegado, o disparo atingiu a cabeça de Luciano, que estava com a filha, de um ano, no colo, e também feriu o braço de uma mulher presente no local. Segundo Rodrigo Sandi Mori, a intenção era disparar várias vezes, mas uma falha no manuseio da arma impediu novos tiros.",
+   "Após o crime, de acordo com a polícia, Lucas entregou a uma pessoa a chave do carro usado na ação, um galão de gasolina e R$ 300 para que o veículo fosse incendiado. O automóvel foi encontrado parcialmente queimado na manhã de 1º de março, na Rodovia Audifax Barcelos.",
+   "A Polícia Civil aponta uma disputa ligada ao tráfico de drogas como motivação. Segundo o delegado, em julho de 2025 houve um rompimento entre lideranças do grupo, com disputa pelo controle do tráfico nos bairros Eldorado e Jardim Limoeiro. Luciano teria passado para o lado de um rival de João Vitor, levando armas e drogas pertencentes ao mandante e a Cleferton, o que, conforme a investigação, causou prejuízo estimado em R$ 100 mil. Luciano e João Vitor já haviam sido investigados por um homicídio ocorrido em 2017, durante a greve da Polícia Militar, em um bar do bairro Morada de Laranjeiras.",
+   "As prisões ocorreram em diferentes operações. Lucas e Cleferton foram presos em 6 de julho, nos bairros Porto Canoa e Morada de Laranjeiras, quando foram apreendidos armas, munições, drogas, balanças e R$ 19.250 em dinheiro. Matheus Assis Lima foi localizado em 8 de agosto, em uma fazenda de Ibiraçu, onde estava em uma festa. Roberta foi presa em 19 de agosto, no Eldorado, e, segundo a polícia, também servia de intermediária de informações sobre as atividades do filho, inclusive movimentações financeiras do tráfico. Mateus foi preso em 25 de setembro, no bairro Redenção, em Vitória, e Gabriel Silva Fernandes, conhecido como GB, em 7 de outubro, no André Carloni, na Serra. João Vitor, que já cumpria pena, recebeu novo mandado de prisão pelo homicídio e foi transferido para o Espírito Santo em setembro."
+  ],
+  "tags": [
+   "homicídio",
+   "Serra",
+   "tráfico de drogas",
+   "Polícia Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Em presídio, detento recebe vídeo da mãe e ordena assassinato em bar na Serra",
+    "url": "https://www.agazeta.com.br/es/policia/em-presidio-detento-recebe-video-da-mae-e-ordena-assassinato-em-bar-na-serra-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2021/WhatsApp%20Image%202021-09-21%20at%2011.08.54.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:28+00:00"
+ },
+ {
+  "id": "e8c999e352",
+  "slug": "nba-deve-votar-expansao-para-las-vegas-na-proxima-semana-seattle-fica-e8c999",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "NBA deve votar expansão para Las Vegas na próxima semana; Seattle fica para 2027",
+  "linha_fina": "Liga agenda votação sobre nova franquia em Las Vegas e segunda votação sobre retorno a Seattle deve ocorrer no início de 2027.",
+  "corpo": [
+   "O conselho de governadores da NBA agendou para a próxima semana uma votação sobre a adição de uma franquia em Las Vegas, e uma segunda votação sobre o retorno a Seattle deve ocorrer provavelmente no início de 2027, segundo informou uma fonte ligada às decisões, que pediu anonimato por não haver divulgação pública dos detalhes. A medida aproxima a liga do objetivo de chegar a 32 equipes.",
+   "Os proprietários se reuniram virtualmente nesta quarta-feira e planejam seguir com a atribuição das propostas: o grupo liderado por Nancy Walton Laurie, herdeira do Walmart, para Las Vegas, e o liderado por Samantha Holloway, proprietária do Seattle Kraken, para Seattle. Nenhum dos acordos foi concluído, e outros candidatos ainda podem surgir. Não estava prevista votação nesta reunião, o que torna o agendamento um indício de que há apoio suficiente entre os donos das equipes.",
+   "Os valores das propostas, já divulgados anteriormente, são de cerca de US$ 13 bilhões para Las Vegas, valor que inclui a nova arena planejada, e de cerca de US$ 8 bilhões para Seattle. Se as votações ocorrerem como previsto, as novas equipes começariam a disputar a temporada 2029-30.",
+   "O comissário Adam Silver afirmou que queria uma decisão dos donos até o fim de 2026. Ele disse ver progressos em ambas as cidades, mas explicou que Las Vegas será priorizada porque Seattle já possui uma arena moderna, que talvez precise apenas de ajustes, enquanto em Las Vegas ainda é preciso escolher o local, projetar, licenciar e construir a arena, processo de vários anos.",
+   "Seattle aguarda o retorno da liga desde 2008, quando o SuperSonics se mudou para Oklahoma City e deu origem ao Thunder. Pelas regras acordadas na época, uma nova franquia na cidade herdaria a história e os recordes do antigo time. Las Vegas, por sua vez, já sediа a Summer League da NBA todos os anos. A cidade também abriga o Golden Knights da NHL, o Aces da WNBA, o Raiders da NFL e um time da PWHL, e o Athletics da MLB deve começar a jogar lá em 2028."
+  ],
+  "tags": [
+   "NBA",
+   "Las Vegas",
+   "Seattle",
+   "expansão"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "NBA agenda votação sobre expansão para Las Vegas e acordo com Seattle está próximo",
+    "url": "https://www.agazeta.com.br/mais-esportes/nba-agenda-votacao-sobre-expansao-para-las-vegas-e-acordo-com-seattle-esta-proximo-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-17T15:43:32+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "6824c773a6",
+  "slug": "prefeito-de-itagimirim-no-sul-da-bahia-e-alvo-de-operacao-da-pf-6824c7",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Prefeito de Itagimirim, no sul da Bahia, é alvo de operação da PF",
+  "linha_fina": "Investigação apura desvios de recursos federais destinados à reforma e ampliação de escolas municipais; R$ 30 mil em espécie foram apreendidos.",
+  "corpo": [
+   "A Polícia Federal deflagrou nesta quinta-feira (17) uma operação que tem como alvo o prefeito de Itagimirim, cidade do extremo sul da Bahia. A ação investiga suspeitas de desvio de recursos federais que deveriam ser aplicados na reforma e na ampliação de escolas da rede municipal.",
+   "Durante a operação, agentes cumpriram mandados de busca e apreensão na residência do prefeito e na sede da prefeitura. Segundo a PF, foram apreendidos R$ 30 mil em espécie.",
+   "O prefeito é Luiz Carlos Júnior Silva de Oliveira, conhecido como Luizinho, filiado ao MDB. Ele cumpre seu segundo mandato à frente do município e, antes de chegar ao Executivo, exerceu mandato de vereador na cidade.",
+   "A reportagem está em atualização. Novas informações sobre a investigação e eventuais desdobramentos devem ser divulgadas posteriormente."
+  ],
+  "tags": [
+   "Itagimirim",
+   "Polícia Federal",
+   "Bahia",
+   "prefeito"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Prefeito de cidade baiana é alvo de operação da Polícia Federal",
+    "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/17/prefeito-de-cidade-baiana-e-alvo-de-operacao-da-policia-federal.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.mpc.es.gov.br/wp-content/uploads/2014/11/prefeitura_itapemirim2.jpg",
+   "credito": "MPC-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:36+00:00"
+ },
+ {
+  "id": "0bddd77223",
+  "slug": "franca-revisa-projeto-e-quer-barrar-redes-sociais-para-menores-de-15-a-0bddd7",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "França revisa projeto e quer barrar redes sociais para menores de 15 anos; Itália aprova veto para menores de 13",
+  "linha_fina": "Após o Conselho Constitucional barrar a proposta anterior, o governo francês prepara nova versão, enquanto a Itália adota regra mais branda e aguarda avaliação de Bruxelas.",
+  "corpo": [
+   "O presidente da França, Emmanuel Macron, anunciou nesta quinta-feira (17) que seu governo levará ao Parlamento um projeto de lei revisado para proibir que menores de 15 anos acessem redes sociais. Em publicação na rede X, ele afirmou que a iniciativa enfrentará obstáculos, mas disse esperar o apoio do governo, do Legislativo e de especialistas.",
+   "A tentativa francesa não é inédita. Em julho, os parlamentares aprovaram uma proposta semelhante, que previa a comprovação da idade dos usuários. O texto, porém, foi barrado pelo Conselho Constitucional, que entendeu que a medida violava a liberdade de expressão e o direito à privacidade.",
+   "Na Itália, o Parlamento aprovou na quarta-feira (16), como parte de um decreto de segurança do governo da primeira-ministra Giorgia Meloni, uma regra que proíbe crianças menores de 13 anos de terem contas em redes sociais. Adolescentes de 13 e 14 anos poderão usar as plataformas somente por meio de contas vinculadas às de seus pais, e, a partir dos 15 anos, poderão ter perfis próprios. A medida ainda não está em vigor: a AGCOM, autoridade reguladora das comunicações do país, terá nove meses para definir diretrizes sobre a verificação da idade dos usuários.",
+   "Parlamentares da oposição italiana criticaram o governo por deixar de lado uma proposta mais abrangente que já tramitava no Parlamento, com apoio de diferentes partidos e aval da Comissão Europeia. A deputada Giulia Pastorella, do partido Azione, afirmou que a nova versão poderá ser barrada por Bruxelas e que a escolha foi inexplicável, já que a Comissão havia orientado os países a não criarem leis próprias enquanto prepara o Kids Act, uma proposta para restringir o acesso de jovens às redes sociais em toda a União Europeia. Esse texto europeu também pretende incluir chatbots e companheiros de inteligência artificial, que, segundo ela, são hoje muito usados por crianças.",
+   "O movimento se insere em uma tendência internacional. Segundo levantamento da AFP, mais de 20 países aprovaram leis semelhantes, e a Austrália foi a primeira a proibir o uso de redes sociais por menores de 16 anos, no ano passado. Críticos das plataformas afirmam que algoritmos viciantes mantêm crianças conectadas e podem prejudicar a saúde mental, enquanto defensores da liberdade de expressão se opõem às proibições e questionam sua eficácia. As empresas, em geral, se opõem a vetos abrangentes, argumentam que já existem mecanismos de restrição por idade, mas dizem que cumprirão eventuais determinações dos governos."
+  ],
+  "tags": [
+   "redes sociais",
+   "menores",
+   "França",
+   "Itália"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "França prepara proibição de redes sociais para menores de 15 anos; Itália veta para menores de 13",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/franca-prepara-proibicao-de-redes-sociais-para-menores-de-15-anos-italia-veta-para-menores-de-13.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/taXhnv4AFAm5iQ-TrAzzj8-ZfDU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/capa1.jpg?itok=Y-9VLBpW",
+   "credito": "© Arquivo/EBC / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:45+00:00"
+ },
+ {
+  "id": "78a0547106",
+  "slug": "amazon-luna-recebe-novo-jogo-gratis-nesta-quinta-feira-veja-como-resga-78a054",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Amazon Luna recebe novo jogo grátis nesta quinta-feira; veja como resgatar",
+  "linha_fina": "Assinantes do Prime podem resgatar títulos gratuitos pelo Amazon Luna, antigo Prime Gaming, com lista de seis jogos em dezembro.",
+  "corpo": [
+   "O Amazon Luna, antigo Prime Gaming, ganhou mais um jogo gratuito para assinantes nesta quinta-feira (17). A novidade integra o catálogo de dezembro, que terá seis títulos disponíveis para resgate até o dia 29 de dezembro.",
+   "Entre os jogos listados estão Bloodshed, Warhammer 40.000: Space Marine – Master Crafted Edition e ABRISS - Build to Destroy, já disponíveis para resgate pela Epic Games Store. The Coma 2B: Catacomb será liberado no dia 22 de dezembro, e Unrailed! no dia 29. Construction Simulator 3 pode ser resgatado pela GOG.",
+   "Os jogos gratuitos são oferecidos aos assinantes do Amazon Prime, serviço que também inclui acesso ao Prime Video e frete grátis na loja Amazon. A assinatura parte de R$ 19,90 por mês, e a Amazon oferece teste gratuito de 30 dias.",
+   "Segundo a reportagem, não é necessário manter assinatura recorrente para resgatar os jogos, o que permite obter os títulos durante o período de teste. Para isso, o usuário deve criar uma conta com e-mail e cartão de crédito válido e, em seguida, acessar o site do Prime Gaming para resgatar os jogos disponíveis. Após o resgate, o assinante pode cancelar o serviço para evitar cobranças ou mantê-lo para usufruir dos demais benefícios."
+  ],
+  "tags": [
+   "Amazon Luna",
+   "Prime Gaming",
+   "jogos gratuitos",
+   "Amazon Prime"
+  ],
+  "fontes": [
+   {
+    "nome": "Tecmundo",
+    "titulo": "Amazon Luna, antigo Prime Gaming, recebe novo jogo grátis nesta quinta (17); veja como resgatar",
+    "url": "https://www.estadao.com.br/tecmundo/voxel/amazon-luna-antigo-prime-gaming-recebe-novo-jogo-gratis-nesta-quinta-17-veja-como-resgatar/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/303QTB_44SmcNJC2BsjDbeFRvtg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/games_celular_0204201449.jpg?itok=3FMtQxph",
+   "credito": "© Marcello Casal JrAgência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:49+00:00"
+ },
+ {
+  "id": "974b8ce896",
+  "slug": "camara-dos-eua-forma-maioria-para-derrubar-veto-de-trump-a-divulgacao-974b8c",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Câmara dos EUA forma maioria para derrubar veto de Trump a divulgação de arquivos de Epstein",
+  "linha_fina": "Decisão é derrota política ao presidente, que enfrenta pressão de republicanos por mais transparência no caso do financista.",
+  "corpo": [
+   "A Câmara dos Representantes dos Estados Unidos reuniu maioria para derrubar o veto do presidente Donald Trump a um projeto de lei que obriga o governo a divulgar mais documentos relacionados ao financista Jeffrey Epstein. A votação ocorreu nesta quinta-feira (17). Com a decisão, a proposta segue agora para o Senado, onde precisará de dois terços dos votos de cada Casa para que o veto seja revertido, conforme a Constituição americana.",
+   "O projeto amplia os mecanismos para que a divulgação dos arquivos seja exigida. Pelo texto, vítimas de Epstein, parlamentares e procuradores-gerais estaduais poderão recorrer à Justiça para contestar decisões do Departamento de Justiça que mantenham documentos sob sigilo. Autoridades também poderão responder a processos caso descumpram as exigências legais.",
+   "Trump vetou a medida na noite de quarta-feira (16), minutos antes do prazo para que ela virasse lei sem sua assinatura. Em publicação na rede social Truth Social, ele classificou o veto como corajoso, afirmou que o projeto é inconstitucional e argumentou que novas divulgações desviariam recursos do Departamento de Justiça de outras investigações. O presidente também disse que as vítimas de Epstein se recusaram a depor sob juramento, alegação contestada por sobreviventes, que afirmaram em abril já ter prestado informações ao FBI.",
+   "Segundo o governo, já foram divulgadas mais de 3,5 milhões de páginas relacionadas ao caso, e a legislação anterior foi cumprida integralmente. Parlamentares, porém, acusam o Departamento de Justiça de manter sob sigilo milhões de registros. O deputado democrata Jamie Raskin afirmou que cerca de 3 milhões de documentos ainda não foram publicados. Já o republicano Thomas Massie, um dos principais defensores da divulgação, acusou o órgão de ocultar informações e de fazer cortes excessivos nos arquivos já publicados.",
+   "O episódio evidencia o desgaste político de Trump, inclusive entre republicanos, partido que tem apoiado amplamente suas decisões no segundo mandato. O caso Epstein também recoloca em destaque a antiga relação entre Trump e o financista, que manteve amizade com o presidente durante anos antes de os dois romperem no início dos anos 2000. O nome de Trump aparece em documentos já divulgados, incluindo registros de voos no avião particular de Epstein. O presidente nega qualquer envolvimento nos crimes e não foi acusado de irregularidades relacionadas ao caso.",
+   "Epstein foi preso em 2019, acusado de tráfico sexual de menores, e morreu na prisão enquanto aguardava julgamento. As autoridades americanas consideraram a morte um suicídio."
+  ],
+  "tags": [
+   "Jeffrey Epstein",
+   "Donald Trump",
+   "Câmara dos EUA",
+   "veto"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Câmara dos EUA tem maioria para derrubar veto de Trump à divulgação de arquivos do caso Epstein",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/17/camara-dos-eua-vota-veto-de-trump-a-divulgacao-de-novos-arquivos-do-caso-epstein.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8VVMlMjBDYXBpdG9sJTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NzUyMjQyNnww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8VVMlMjBDYXBpdG9sJTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NzUyMjQyNnww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Louis Velazquez / Unsplash",
+   "autor": "Louis Velazquez",
+   "autor_url": "https://unsplash.com/@angelvela?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "The United States Capitol building with its white dome against a blue sky",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-17T15:43:54+00:00"
+ },
+ {
+  "id": "32ce95c5d7",
+  "slug": "stf-forma-maioria-para-aprovar-sumula-contra-pautas-bomba-no-congresso-32ce95",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "STF forma maioria para aprovar súmula contra 'pautas-bomba' no Congresso",
+  "linha_fina": "Seis ministros votaram para exigir estimativa de impacto orçamentário em leis que criem despesas ou reduzam receitas; julgamento segue até sexta-feira (18).",
+  "corpo": [
+   "O Supremo Tribunal Federal (STF) formou maioria de votos, nesta quinta-feira (17), para aprovar uma súmula vinculante destinada a combater as chamadas \"pautas-bomba\" no Congresso Nacional. Até o momento, seis dos onze ministros acompanharam a proposta, que ainda será concluída no plenário virtual da Corte, com prazo para manifestações até sexta-feira (18).",
+   "Pela tese apresentada, a Corte entende que são inconstitucionais leis ou atos normativos que criem ou alterem despesas obrigatórias, ou que impliquem renúncia de receitas, sem que venham acompanhados de estimativa de impacto orçamentário e financeiro. Também é exigida a previsão de medidas compensatórias durante a tramitação da proposta. O termo \"pauta-bomba\" designa projetos ou matérias legislativas que geram gastos elevados ou reduzem a arrecadação, pressionando as contas públicas.",
+   "A proposta foi apresentada pelo ministro Gilmar Mendes, e o relator é o presidente do STF, Edson Fachin. Em seu voto, Fachin defendeu que o legislador deve compatibilizar as escolhas políticas com a sustentabilidade orçamentária, citando a jurisprudência da Corte que, segundo ele, já consolidou o entendimento de que a ausência de estimativa de impacto configura vício formal de constitucionalidade. Além de Fachin e Gilmar Mendes, votaram a favor Flávio Dino, Cármen Lúcia, Cristiano Zanin e Dias Toffoli. Ainda faltam quatro votos.",
+   "Caso seja aprovada, a súmula vinculante deverá ser seguida por todas as instâncias do Poder Judiciário e observada pela administração pública, servindo de base para decisões futuras sobre o tema."
+  ],
+  "tags": [
+   "STF",
+   "pautas-bomba",
+   "súmula vinculante",
+   "orçamento"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "STF tem maioria para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/okB-tE75oY_7pPSoojizYhidhCo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/stf_1908200976.jpg?itok=sN9FfQfe",
+   "credito": "© Marcello Casal Jr/Agência Brasil/Arquivo",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:43:59+00:00"
+ },
+ {
+  "id": "0d1a3fa313",
+  "slug": "globo-diz-buscar-crescimento-fora-da-tv-aberta-e-entra-em-disputa-no-c-0d1a3f",
+  "editoria": "entretenimento",
+  "modo": "original",
+  "titulo": "Globo diz buscar crescimento fora da TV aberta e entra em disputa no Cade com a CazéTV",
+  "linha_fina": "Presidente da empresa nega crise, mas admite 2027 difícil; clubes da FFU contestam no Cade o pedido de investigação contra a CazéTV.",
+  "corpo": [
+   "A Globo trabalha em duas frentes que ajudam a entender seu momento. Na quinta-feira (17), o diretor-presidente, Paulo Marinho, falou a funcionários em transmissão ao vivo sobre a situação da empresa. Na quarta-feira (16), clubes da Futebol Forte União (FFU) e a Sports Media Entertainment (SME) levaram ao Cade uma manifestação contra um pedido da emissora para investigar a CazéTV. Os dois episódios mostram a empresa tentando se reposicionar e defendendo seu espaço num mercado de transmissões mais disputado.",
+   "Na conversa com os funcionários, Marinho negou que a Globo viva uma crise financeira. Também admitiu que 2027 deve ser um ano difícil. Segundo ele, a retração do mercado publicitário em 2026 foi maior do que a empresa esperava. O executivo afirmou que o foco da companhia é crescer fora da TV aberta.",
+   "Um dos caminhos citados por Marinho é o que ele chamou de \"multidistribuição\", com avanço da Globo em smart TVs. Pelo que foi divulgado, a ideia é levar a programação e os produtos da empresa a mais telas e plataformas, sem depender apenas do canal tradicional. Os detalhes desse plano, como prazos, investimentos e metas, não foram informados.",
+   "A TV aberta, porém, continua relevante para a operação comercial da empresa. A Globo exibirá em 21 de dezembro, logo após a novela \"Quem Ama Cuida\", um show acústico de Katy Perry gravado no Rio de Janeiro. O especial também ficará no Globoplay. Foi uma iniciativa da cervejaria Corona, da Ambev, em campanha de fim de ano. A diretora de marketing da marca, Mariana Dedivitis, disse que a intenção é levar a apresentação a milhões de brasileiros pela TV aberta, em horário nobre.",
+   "No terreno da concorrência, a disputa envolve a CazéTV. A Globo pediu ao Cade que investigue o canal por \"grave conflito de interesse\". Em resposta, a FFU e a SME protocolaram na quarta-feira (16) uma manifestação no órgão. Os clubes apontam contradição entre posicionamentos recentes da emissora e afirmam que ela é \"incoerente\". O material disponível não detalha os argumentos de cada lado nem a que situação concreta o pedido se refere.",
+   "A Globo foi procurada desde quarta-feira (16) para comentar a manifestação, mas não respondeu até a publicação. Também não há informação sobre se o Cade abriu investigação ou quando pode se pronunciar.",
+   "Para o público, o que se sabe é limitado. A empresa indica que quer estar em mais plataformas, como as smart TVs, e mantém conteúdos em TV aberta e streaming. Não há, no material, informação sobre mudanças em preços, na oferta de jogos ou em quem transmitirá o quê. Também falta saber se a disputa no Cade terá efeito sobre as transmissões esportivas ou sobre as regras do mercado.",
+   "Ficam em aberto, portanto, o alcance real da estratégia de multidistribuição, o tamanho do impacto da queda publicitária em 2027 e o desfecho do pedido ao Cade. Essas respostas devem indicar como a Globo vai equilibrar a TV aberta com novas plataformas e como será a concorrência com os canais digitais de transmissão."
+  ],
+  "tags": [
+   "Globo",
+   "CazéTV",
+   "Cade",
+   "TV aberta"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Presidente da Globo nega crise, admite 2027 difícil e diz que foco é crescer fora da TV aberta",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/presidente-da-globo-nega-crise-admite-2027-dificil-e-diz-que-foco-e-crescer-fora-da-tv-aberta.shtml"
+   },
+   {
+    "nome": "g1",
+    "titulo": "Katy Perry vai gravar acústico no Rio com transmissão da TV Globo e Globoplay",
+    "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/17/katy-perry-vai-gravar-acustico-no-rio-com-transmissao-da-tv-globo-e-globoplay.ghtml"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "FFU questiona Globo por investigação contra a CazéTV e diz que emissora é 'incoerente'",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/ffu-questiona-globo-por-investigacao-contra-a-cazetv-e-diz-que-emissora-e-incoerente.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/QvqKOYZ5avjpzleS7y0T5WZfDW8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/180515_-_jovem_celular_0829.jpg?itok=bYWzHnSo",
+   "credito": "© Valter Campanato/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T15:44:24+00:00"
+ },
+ {
   "id": "0a3b4764f4",
   "slug": "trecho-da-br-116-entre-caxias-do-sul-e-divisa-com-sc-passa-a-se-chamar-0a3b47",
   "editoria": "politica",
@@ -20506,471 +20967,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-15T22:43:29+00:00"
- },
- {
-  "id": "da13490960",
-  "slug": "camara-debate-regulamentacao-da-reforma-tributaria-sobre-o-consumo-da1349",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara debate regulamentação da reforma tributária sobre o consumo",
-  "linha_fina": "Deputados querem esclarecimentos sobre a alíquota da CBS e os efeitos do Imposto Seletivo na audiência com o secretário da Receita Federal.",
-  "corpo": [
-   "A Comissão de Finanças e Tributação da Câmara dos Deputados realiza nesta quarta-feira (16), às 10h30, no plenário 4, uma audiência pública para discutir a regulamentação da reforma tributária sobre o consumo. O secretário Especial da Receita Federal, Robinson Sakiyama Barreirinhas, foi convidado para tratar do tema com os parlamentares.",
-   "A audiência atende a pedidos dos deputados Hildo Rocha (MDB-MA) e Luiz Carlos Hauly (Pode-PR). Ambos apontam pontos da regulamentação que, segundo eles, merecem exame detalhado antes da definição das regras.",
-   "Hildo Rocha afirma que a fixação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) terá impacto direto sobre a carga tributária de bens e serviços. Ele defende a análise dos estudos técnicos, das projeções de arrecadação e dos efeitos da alíquota de 11,3% sobre os setores econômicos e sobre os preços ao consumidor, questionando se o percentual está fundamentado em estudos técnicos, projeções de arrecadação e estimativas de neutralidade da carga tributária.",
-   "Já Luiz Carlos Hauly destaca que a definição da alíquota da CBS para 2027 e a regulamentação das alíquotas do Imposto Seletivo podem afetar a arrecadação, os preços, os custos de produção, a competitividade das empresas e o equilíbrio fiscal da União, dos estados, do Distrito Federal e dos municípios. Segundo ele, o Congresso Nacional precisa conhecer as premissas econômicas, as bases de dados e os critérios usados no cálculo da alíquota de referência da CBS.",
-   "Hauly cita a aprovação, pelo Tribunal de Contas da União (TCU), do cálculo de 11,3468%, arredondado para 11,3%. Para o deputado, a fixação dessa alíquota não deve considerar apenas a suficiência arrecadatória, mas também seus efeitos sobre os contribuintes, os preços finais, o ambiente de negócios e a competitividade da economia brasileira.",
-   "O parlamentar propõe ainda avaliar os efeitos do Imposto Seletivo sobre o consumo, a arrecadação, a informalidade, o contrabando e os mercados ilícitos, além de esclarecer se as novas alíquotas foram incluídas nas estimativas usadas no cálculo da CBS."
-  ],
-  "tags": [
-   "reforma tributária",
-   "CBS",
-   "Imposto Seletivo",
-   "Câmara dos Deputados"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão debate a regulamentação da reforma tributária",
-    "url": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2024/05/ae24ff8f-29fa-4380-8fa8-42374b722586-768x459.jpeg",
-   "credito": "Marcelo Camargo/Agência Brasil / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T22:43:33+00:00"
- },
- {
-  "id": "1c30f3655b",
-  "slug": "comissao-debate-equiparacao-salarial-de-auxiliares-que-atuam-como-tecn-1c30f3",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão debate equiparação salarial de auxiliares que atuam como técnicos de enfermagem",
-  "linha_fina": "Representantes da categoria pediram remuneração compatível com a função exercida após a instituição do piso nacional da enfermagem.",
-  "corpo": [
-   "Representantes da categoria de enfermagem pediram, em audiência pública realizada nesta terça-feira (15) pela Comissão de Saúde da Câmara dos Deputados, que auxiliares com formação de técnico e que exercem essa atribuição recebam salário compatível com a função.",
-   "O debate foi motivado pela diferença de remuneração criada após a instituição do piso nacional da enfermagem, em 2022, pela Lei 14.434/22. Pela legislação, o técnico de enfermagem recebe 70% do piso do enfermeiro, enquanto o auxiliar recebe metade desse valor.",
-   "A reunião foi solicitada pela deputada Enfermeira Rejane (PCdoB-RJ), que presidiu a sessão e defende a votação da PEC 21/24, que prevê a equiparação salarial nesses casos. Segundo ela, há trabalhadores concursados como auxiliares que concluíram o curso técnico e passaram a exercer a função de técnico, mas continuam recebendo como auxiliares. Ela afirmou que o Estado não pode se beneficiar da qualificação desses profissionais sem reconhecer sua função e remuneração.",
-   "O representante do Conselho Federal de Enfermagem, Antônio Francisco Luz Neto, afirmou que, no Piauí, projetos de lei para o enquadramento de auxiliares como técnicos já tramitaram em câmaras municipais e se tornaram leis em mais de 30 municípios. Ele disse que a iniciativa é viável, mas encontra forte resistência das procuradorias municipais, que argumentam que o tema deve ser tratado em nível nacional por causa da Súmula Vinculante 43 do Supremo Tribunal Federal, que veda o acesso a cargo fora da carreira sem concurso específico.",
-   "Ainda segundo o conselho, dos mais de 257 mil auxiliares de enfermagem, 193 mil possuem inscrição como técnicos de enfermagem, o equivalente a 9 em cada 10 profissionais.",
-   "A diretora do Departamento de Gestão e Regulação do Trabalho na Saúde do Ministério da Saúde, Evellin Bezerra da Silva, apontou preocupação com cursos de formação de auxiliares sem estrutura adequada e fora do modelo técnico presencial, prática que, segundo ela, o conselho combate. A representante disse que a proposta organiza as carreiras e a qualidade da assistência no SUS, mas que é preciso debater a ascensão funcional sem concurso e o possível precedente para outras categorias.",
-   "A PEC já foi aprovada pela Comissão de Constituição e Justiça e ainda precisa ser analisada por uma comissão especial, que ainda será criada. A deputada Enfermeira Rejane também cobrou um levantamento nacional dos profissionais afetados por desvio de função, com a estimativa do impacto financeiro e previdenciário."
-  ],
-  "tags": [
-   "enfermagem",
-   "piso salarial",
-   "PEC 21/24",
-   "Câmara dos Deputados"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Deputada defende proposta que ajusta salário de auxiliar que atua como técnico de enfermagem",
-    "url": "https://www.camara.leg.br/noticias/1329884-deputada-defende-proposta-que-ajusta-salario-de-auxiliar-que-atua-como-tecnico-de-enfermagem"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261215105259983-768x473.jpeg",
-   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T22:43:39+00:00"
- },
- {
-  "id": "9dd197491a",
-  "slug": "comissao-da-mulher-da-camara-homenageia-quatro-deputadas-que-deixam-o-9dd197",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Mulher da Câmara homenageia quatro deputadas que deixam o cargo em 2027",
-  "linha_fina": "Benedita da Silva, Erika Kokay, Célia Xakriabá e Laura Carneiro não retornarão à Casa na legislatura 2027-2031.",
-  "corpo": [
-   "A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados prestou homenagem, nesta terça-feira (15), a quatro parlamentares que não voltarão à Casa na legislatura 2027-2031: Benedita da Silva (PT-RJ), Célia Xakriabá (PSOL-MG), Erika Kokay (PT-DF) e Laura Carneiro (PSD-RJ). A cerimônia foi chamada de \"feminagem\" pela coordenadora da bancada feminina, deputada Jack Rocha (PT-ES), que destacou o aniversário de dez anos do colegiado.",
-   "Segundo Jack Rocha, a homenagem reconhece o trabalho histórico das parlamentares dentro da comissão. \"As nossas batalhas são permanentes, mas quando a gente continua lado a lado, pode ter certeza que quem ganha é toda a sociedade brasileira\", afirmou.",
-   "Durante a reunião, um vídeo apresentou a trajetória de cada homenageada. Benedita da Silva foi a primeira mulher negra eleita para a Câmara e a única deputada negra da bancada feminina na Assembleia Nacional Constituinte (1987/88). Sua atuação foi decisiva para a aprovação da Emenda Constitucional 72/2013, conhecida como PEC das Domésticas, e do Estatuto da Igualdade Racial, entre outros temas.",
-   "Erika Kokay acompanha a comissão desde sua criação, em 2016, e foi relatora da proposta que incorporou o Observatório Nacional da Mulher na Política à estrutura da Câmara. Sua trajetória é marcada pelo combate às discriminações e pela defesa dos direitos da população LGBTQIA+.",
-   "Laura Carneiro foi relatora de cerca de 17% de todas as matérias aprovadas pelo colegiado ao longo de dez anos, o equivalente a quase 100 projetos. Atuou em temas de direito civil e penal, como a proibição do casamento de menores de 16 anos e a perda do poder familiar em casos de feminicídio. Já Célia Xakriabá foi a primeira mulher indígena a presidir a comissão, em 2025, e ficou conhecida por abrir os trabalhos a mulheres e idosas indígenas, realizar reuniões nos territórios e ampliar o debate intercultural.",
-   "A deputada Enfermeira Rejane (PCdoB-RJ) lamentou a saída das colegas. \"Que falta vai fazer tanto a deputada Laura Carneiro quanto a deputada Célia aqui dentro desta Casa. O que nos acalanta é que o Rio de Janeiro vai ter Laura, Benedita na luta das mulheres com muito mais potência\", afirmou."
-  ],
-  "tags": [
-   "Câmara dos Deputados",
-   "direitos da mulher",
-   "homenagem",
-   "legislatura 2027-2031"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão da Mulher homenageia deputadas que não estarão na Câmara na próxima legislatura",
-    "url": "https://www.camara.leg.br/noticias/1329920-comissao-da-mulher-homenageia-deputadas-que-nao-estarao-na-camara-na-proxima-legislatura"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/benedita-da-silva-pt-rj-erika-kokay-pt-df-celia-xakriaba-psol-mg-e-laura-carneiro-psd-rj-300x178.jpg",
-   "credito": "Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T22:43:43+00:00"
- },
- {
-  "id": "b91934ca38",
-  "slug": "camara-aprova-regra-mais-rigida-de-progressao-de-pena-para-reincidente-b91934",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova regra mais rígida de progressão de pena para reincidente em crime patrimonial com violência",
-  "linha_fina": "Projeto segue para o Senado e eleva de 30% para 50% a fração da pena em regime fechado para esses condenados.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou projeto de lei que endurece as regras de progressão de regime para condenados reincidentes em crimes contra o patrimônio cometidos com violência à pessoa ou grave ameaça. A proposta será enviada ao Senado na forma de um substitutivo apresentado pelo relator, deputado Alberto Fraga (PL-DF).",
-   "O texto original é de autoria do deputado Capitão Alden (PL-BA) e tramita como Projeto de Lei 2500/25. Pela legislação atual, a Lei de Execução Penal (Lei 7.210/84) exige o cumprimento de 30% da pena em regime fechado para a progressão. O substitutivo eleva esse percentual para 50%.",
-   "Outra condição prevista é a reparação do dano causado à vítima ou a devolução do produto do crime, acrescida dos encargos legais cabíveis. A exigência não se aplica apenas quando houver comprovada hipossuficiência econômica do condenado. Durante a discussão, Alberto Fraga defendeu que essa condição seja efetivamente comprovada, afirmando que a simples alegação de pobreza não é suficiente para conceder o benefício.",
-   "No caso da liberdade condicional, o texto também torna mais severos os requisitos para o mesmo grupo de condenados. O tempo mínimo de cumprimento da pena privativa de liberdade sobe da metade para dois terços. Atualmente, o Código Penal já exige dois terços da pena para condenados por crimes hediondos, tortura, tráfico ilícito de entorpecentes e drogas afins, tráfico de pessoas e terrorismo.",
-   "Com a aprovação na Câmara, a matéria passa agora à análise do Senado, onde poderá receber alterações antes de seguir para sanção presidencial."
-  ],
-  "tags": [
-   "Câmara dos Deputados",
-   "progressão de pena",
-   "crime patrimonial",
-   "Lei de Execução Penal"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara aprova regra mais rígida de progressão para condenado por crime contra o patrimônio praticado com violência",
-    "url": "https://www.camara.leg.br/noticias/1329965-camara-aprova-regra-mais-rigida-de-progressao-para-condenado-por-crime-contra-o-patrimonio-praticado-com-violencia"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261215190930400-768x473.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T22:43:47+00:00"
- },
- {
-  "id": "112f0a44db",
-  "slug": "comissao-da-mulher-da-camara-faz-balanco-de-2026-com-134-projetos-vota-112f0a",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Mulher da Câmara faz balanço de 2026 com 134 projetos votados",
-  "linha_fina": "Colegiado comemora dez anos de criação e reúne ministra Márcia Lopes para apresentar resultados e metas para o próximo período.",
-  "corpo": [
-   "A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados realizou nesta terça-feira (15) uma reunião para apresentar o balanço de suas atividades em 2026 e marcar os dez anos de criação do colegiado. Presidida pela deputada Erika Hilton (Psol-SP), a comissão votou 134 projetos de lei ao longo do ano.",
-   "Por área temática, o enfrentamento da violência contra as mulheres e as medidas de proteção concentraram 30 projetos aprovados. Na sequência aparecem saúde da mulher, direitos sexuais e reprodutivos, com 17; autonomia econômica, trabalho e proteção social, com 14; justiça, responsabilização e proteção jurídica, com 10; direito, igualdade e participação social, também com 10; e participação política e enfrentamento da violência política, com 2. Além das votações, o colegiado realizou eventos institucionais e visitas técnicas, entre elas uma à Casa da Saúde da Mulher Brasileira, em São Paulo.",
-   "A ministra das Mulheres, Márcia Lopes, participou da reunião e apresentou o balanço das políticas executadas pelo ministério em 2026. Entre os destaques, ela citou a elaboração do 4º Plano Nacional de Políticas para as Mulheres, construído com a participação de 38 ministérios e com base nas deliberações da 5ª Conferência Nacional e de quase mil conferências livres, municipais e estaduais.",
-   "Na área de atendimento, o balanço aponta que a Tenda Lilás, ação itinerante de escuta e orientação, percorreu 21 unidades federativas e 30 territórios no primeiro ano de funcionamento, alcançando mais de 300 mil mulheres e distribuindo 1,2 milhão de materiais orientativos. O orçamento discricionário do ministério cresceu 90% entre 2023 e 2026, passando de R$ 149 milhões para R$ 283 milhões. Já a rede de proteção deve chegar a 51 unidades da Casa da Mulher Brasileira, somando unidades em funcionamento, prontas ou em licitação, com a inauguração da primeira unidade de fronteira, em Foz do Iguaçu (PR). O investimento no Ligue 180 superou R$ 100 milhões, e o ministério destacou o marco de 100 leis sancionadas desde 2023 em favor dos direitos das mulheres.",
-   "Para o próximo período, a ministra apresentou projeções como a implantação do Sistema Nacional de Políticas para as Mulheres, que deve articular estados e municípios e estimular a criação de órgãos exclusivos para políticas femininas. Também foram citadas a mobilização intersetorial para a Copa do Mundo Feminina de 2027, sediada pelo Brasil, e a expansão da Política Nacional de Cuidados, com mais cuidotecas em universidades públicas e a criação de lavanderias coletivas.",
-   "Durante a reunião foi lançado o livro Quando o Estado escuta: Vozes, Redes e Territórios, elaborado pela Assessoria de Participação Social e Diversidade do Ministério das Mulheres. A obra reúne experiências de escuta comunitária, mobilização social em territórios e a instituição de memoriais para vítimas de violência de gênero. Ao defender o diálogo com a sociedade, Márcia Lopes afirmou que \"escutar não é uma etapa da formulação de políticas, mas é um método de gestão\"."
-  ],
-  "tags": [
-   "Câmara dos Deputados",
-   "direitos da mulher",
-   "políticas públicas",
-   "violência contra a mulher"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão da Mulher celebra dez anos e faz balanço de 2026 com 134 projetos votados",
-    "url": "https://www.camara.leg.br/noticias/1329901-comissao-da-mulher-celebra-dez-anos-e-faz-balanco-de-2026-com-134-projetos-votados"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261215140920599-768x473.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T22:43:53+00:00"
- },
- {
-  "id": "45679b1a56",
-  "slug": "mae-oba-deve-reger-2027-segundo-a-lider-espiritual-mae-sara-oni-do-cin-45679b",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Mãe Obá deve reger 2027, segundo a líder espiritual Mãe Sara Oni, do Cinzambi",
-  "linha_fina": "Vermelho e dourado são as cores indicadas para o Réveillon, junto com três práticas voltadas à prosperidade, ao amor e à harmonia familiar.",
-  "corpo": [
-   "Segundo a interpretação espiritual da líder religiosa Mãe Sara Oni, do Cinzambi, o ano de 2027 será regido por Mãe Obá, orixá associada à coragem, com características como a força feminina, a determinação e a realização. Para receber o novo ciclo, ela indica o vermelho como cor principal para a virada, por representar coragem, paixão pela vida e impulso para conquistar objetivos. O dourado aparece como alternativa para quem não quiser usar o vermelho.",
-   "De acordo com a previsão, 2027 será marcado por decisões, descobertas e oportunidades, com maior disposição das pessoas para transformar planos em atitudes. A expectativa é de um despertar feminino mais intenso, com mulheres ampliando sua participação na sociedade, reivindicando direitos e ocupando posições de liderança. Mãe Sara Oni resume o momento com a frase: \"É o ano do agora eu faço, agora eu realizo\".",
-   "A líder também faz um alerta. Para ela, a intensidade na busca por conquistas pode levar algumas pessoas a agir por impulso, sem avaliar as consequências. Ela menciona ainda a possibilidade de episódios graves de violência e acidentes, e orienta redobrar a responsabilidade nas decisões, evitar confrontos desnecessários e ter cuidado com as relações já no período que antecede a virada.",
-   "Para a noite de Réveillon, Mãe Sara Oni ensina três práticas. A primeira consiste em passar um perfume adocicado na sola do pé direito e esfregá-lo com a mão direita, repetindo frase voltada à prosperidade, com o objetivo de começar o ano disposto a realizar projetos. A segunda envolve escrever o nome completo e frases de afirmação sobre o amor em uma folha de papel branca, mantê-la presa ao corpo durante a virada e, depois, colocá-la em um vaso com terra. A terceira prevê beber três goles de água com açúcar entre 0h e 6h de 1º de janeiro, acompanhados de frases sobre harmonia familiar.",
-   "No Cinzambi, a prosperidade é compreendida em cinco dimensões: amor, harmonia, dinheiro, saúde e espiritualidade. Mãe Sara Oni destaca a harmonia como principal necessidade para 2027. \"A energia primordial para todo o tempo de vivente é a harmonia. Com harmonia, realizamos tudo, as nossas buscas se tornam bem mais favoráveis\", afirma."
-  ],
-  "tags": [
-   "Réveillon 2027",
-   "Mãe Obá",
-   "Cinzambi",
-   "virada do ano"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Mãe Obá em 2027: veja qual cor usar no Réveillon e práticas para a virada do ano",
-    "url": "https://www.agazeta.com.br/hz/astrologia/mae-oba-em-2027-veja-qual-cor-usar-no-reveillon-e-praticas-para-a-virada-do-ano-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/388QfzB7lrr7AZBqgEqrz6JwI_o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rj_secom_abr_010120192470.jpg?itok=VwU8s6bg",
-   "credito": "© Gabriel Monteiro/SECOM / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T22:43:57+00:00"
- },
- {
-  "id": "5d48d8a0dd",
-  "slug": "raoni-e-paje-sapaim-tratam-naturalista-augusto-ruschi-em-1986-5d48d8",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Raoni e pajé Sapaim tratam naturalista Augusto Ruschi em 1986",
-  "linha_fina": "Cacique e pajé conduziram pajelança no Rio de Janeiro para tentar curar o pesquisador capixaba, que acreditava estar intoxicado por sapos amazônicos.",
-  "corpo": [
-   "Em janeiro de 1986, o naturalista capixaba Augusto Ruschi, conhecido por pesquisas com beija-flores e orquídeas, enfrentava graves problemas de saúde que, segundo ele, teriam origem no contato com anfíbios venenosos durante uma expedição à Amazônia. Sem diagnóstico definitivo da medicina convencional, ele recorreu aos conhecimentos tradicionais dos povos indígenas.",
-   "O caso ganhou repercussão nacional após reportagem publicada em 12 de janeiro de 1986 no Jornal do Brasil, assinada pelo jornalista capixaba Rogério Medeiros. Dias depois, o escritor Affonso Romano de Sant'Anna cobrou do presidente José Sarney providências para salvar o cientista e sugeriu consultar os povos da Amazônia. Diante da mobilização de leitores, o governo recorreu ao cacique Raoni Metuktire, que indicou o pajé Sapaim Kamayurá para conduzir o tratamento.",
-   "A pajelança começou em 23 de janeiro de 1986, no Parque da Cidade, no Rio de Janeiro, e se estendeu até 25 de janeiro. Segundo registros do jornalista Rogério Medeiros, o ritual incluiu a fumaça de um cigarro indígena preparado com erva amazônica, soprada sobre o corpo do pesquisador.",
-   "Ruschi, que havia perdido peso e sofria hemorragias nasais, dores e insônia, já havia recebido, em 1970, uma carta do zoólogo Werner Bokermann informando que o veneno desses anfíbios se desdobrava no organismo e tinha efeito passageiro. Ainda assim, diante da falta de consenso entre os médicos, o naturalista voltou a considerar a hipótese de envenenamento.",
-   "O episódio também chamou atenção para as reivindicações dos povos originários. Segundo a historiadora Alyne dos Santos Gonçalves, curadora do Arquivo de História da Ciência do Instituto Nacional da Mata Atlântica, Raoni aproveitou a visibilidade do caso para destacar a causa indígena. O relato reúne ainda registros do jornal A Gazeta e documentos preservados pelo instituto."
-  ],
-  "tags": [
-   "Augusto Ruschi",
-   "Raoni Metuktire",
-   "Sapaim Kamayurá",
-   "pajelança"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Quando o cacique Raoni veio em socorro do naturalista Augusto Ruschi",
-    "url": "https://www.agazeta.com.br/capixapedia/quando-o-cacique-raoni-veio-em-socorro-do-naturalista-augusto-ruschi-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/MR-0MrWS2WyNuuE18d-Yhs-np-s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1016368-_dsc784529.04.2016_.jpg?itok=FgURhOy5",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T22:44:01+00:00"
- },
- {
-  "id": "b1deef24b4",
-  "slug": "sindicatos-e-patroes-negociam-adequacao-de-escalas-a-jornada-5x2-no-es-b1deef",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Sindicatos e patrões negociam adequação de escalas à jornada 5x2 no ES",
-  "linha_fina": "Setores de comércio, bares, hotéis e farmácias capixabas discutem como aplicar a nova jornada de 42 horas semanais a partir desta quarta-feira (16).",
-  "corpo": [
-   "A partir desta quarta-feira (16), entra em vigor no Espírito Santo o modelo de jornada 5x2, com 42 horas semanais e duas folgas por semana. Enquanto isso, sindicatos de trabalhadores e entidades patronais de diferentes setores ainda negociam como será a distribuição das horas e dos dias de descanso.",
-   "No comércio, supermercados, atacados, hortifrútis e lojas de material de construção já têm a escala definida: jornada de oito horas e 24 minutos por dia, com uma das folgas no domingo e a outra em outro dia do mesmo mês. Entre 20 de dezembro e 7 de fevereiro, supermercados, atacados e hortifrútis poderão abrir aos domingos, desde que respeitem as normas trabalhistas, incluindo as duas folgas semanais e o limite de seis dias seguidos de trabalho. Para os lojistas de rua, ainda há negociação: a Federação do Comércio (Fecomércio) propôs a compensação dos 24 minutos diários com jornadas de nove horas em quatro dias e de seis horas em um. Segundo o presidente do Sindilojistas de Cariacica, José Antônio Pupim, a maioria das lojas de rua deve abrir aos sábados e fechar aos domingos.",
-   "Nas padarias, cada estabelecimento deve definir com os funcionários a divisão das horas e os dias de funcionamento, segundo o Sindicato da Indústria de Panificação e Confeitaria (Sindipães). Já as farmácias aprovaram em convenção coletiva a jornada de oito horas e 24 minutos por cinco dias, com duas folgas semanais, e a organização das escalas fica a cargo de cada empresa, conforme o Sintrafarma-ES.",
-   "No setor de hotéis e pousadas, a Fecomércio propôs flexibilizar a distribuição das horas extras semanais, proposta que, segundo o advogado Nilton Basílio, ainda está em negociação. O presidente do SindiHotéis-ES, Flávio Nunes Matias, afirmou que a entidade busca uma proposta boa para todos. Em bares e restaurantes, o presidente do Sindbares, Rodrigo Vervloet, disse que as negociações seguem em andamento para adequar a convenção coletiva à nova regra.",
-   "Do lado dos trabalhadores, a Federação dos Trabalhadores em Turismo e Hospitalidade do ES (FETTHEES) afirmou que não houve avanço satisfatório com as representações patronais e orientou que, a partir de quarta-feira, a redução para 42 horas seja cumprida, com os dois dias de descanso remunerado e a manutenção dos salários. Para a federação, a falta de acordo não autoriza o descumprimento das regras. O Sintrabares, por sua vez, também cobra recomposição salarial de acordo com a inflação. Os sindicatos de comerciários e de hotéis não haviam se manifestado até a publicação."
-  ],
-  "tags": [
-   "jornada 5x2",
-   "escala de trabalho",
-   "Espírito Santo",
-   "negociação sindical"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Saiba como bares, padarias, farmácias, hotéis e lojas estão negociando a escala 5x2",
-    "url": "https://www.agazeta.com.br/es/economia/saiba-como-bares-padarias-farmacias-hoteis-e-lojas-estao-negociando-a-escala-5x2-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Ugga9eRO3wpbamNAJNnL_VqtZsE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/16/sem_titulo-9.jpg?itok=x8gF2rQ_",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T22:44:06+00:00"
- },
- {
-  "id": "8cff5cf09b",
-  "slug": "avela-nozes-e-castanhas-veja-os-beneficios-das-oleaginosas-nas-festas-8cff5c",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Avelã, nozes e castanhas: veja os benefícios das oleaginosas nas festas de fim de ano",
-  "linha_fina": "Nutrólogo explica que esses alimentos fornecem fibras, proteínas e gorduras insaturadas, desde que consumidos em porções moderadas.",
-  "corpo": [
-   "Presentes em farofas, saladas, arroz e sobremesas típicas das festas de fim de ano, as oleaginosas se destacam também pelo valor nutricional. Nozes, castanhas, amêndoas e pistaches são fontes de minerais, proteínas, fibras, vitaminas e gorduras insaturadas, componentes importantes para o funcionamento do organismo.",
-   "Segundo o nutrólogo Durval Ribas Filho, presidente da Associação Brasileira de Nutrologia (ABRAN), essa composição faz desses alimentos boas opções para complementar a alimentação. Ele afirma que as oleaginosas fornecem ácidos graxos insaturados, fibras, proteínas e compostos bioativos, e que o consumo regular, em porções moderadas e dentro de uma dieta equilibrada, pode trazer benefícios à saúde cardiovascular e ao controle de fatores de risco metabólicos.",
-   "Entre as opções citadas, a castanha-do-pará é apontada como uma das principais fontes de selênio, mineral ligado ao funcionamento da tireoide. A castanha-de-caju contém gorduras insaturadas, proteínas, magnésio e zinco. As nozes se destacam pelo ácido alfa-linolênico, um tipo de ômega 3 de origem vegetal, além de fibras e antioxidantes. As amêndoas oferecem vitamina E, fibras, magnésio e gorduras monoinsaturadas, e a avelã fornece vitamina E, fibras e gorduras monoinsaturadas.",
-   "A castanha portuguesa, tradicional nas festas natalinas, tem composição diferente das demais: menos gordura e mais carboidratos, além de fibras, potássio e vitamina C. Já o pistache combina proteínas, fibras, potássio e vitamina B6.",
-   "Apesar dos benefícios, as oleaginosas são calóricas. A referência prática indicada é de cerca de 30 gramas por dia de opções variadas, quantidade que pode ser ajustada conforme as necessidades individuais. Para o especialista, a regularidade e a variedade são mais importantes do que grandes quantidades, pois a combinação entre diferentes oleaginosas amplia a oferta de nutrientes."
-  ],
-  "tags": [
-   "oleaginosas",
-   "nozes",
-   "castanhas",
-   "alimentação"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Avelã, nozes e castanhas: saiba como esses alimentos podem beneficiar o organismo",
-    "url": "https://www.agazeta.com.br/se-cuida/avela-nozes-e-castanhas-saiba-como-esses-alimentos-podem-beneficiar-o-organismo-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Galeria%20de%20fotos/Nutri%C3%A7%C3%A3o_Reuni%C3%A3o%20de%20Acompanhantes_HEUE%20%28002%29.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T22:44:10+00:00"
- },
- {
-  "id": "50925456ed",
-  "slug": "fibrasa-abre-200-vagas-e-inicia-producao-em-nova-fabrica-na-serra-509254",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Fibrasa abre 200 vagas e inicia produção em nova fábrica na Serra",
-  "linha_fina": "Empresa de embalagens plásticas começou produção em escala piloto; inauguração oficial está prevista para março de 2027.",
-  "corpo": [
-   "A indústria de embalagens plásticas Fibrasa está com 200 vagas de emprego abertas na Serra. As contratações acompanham a expansão da empresa, que iniciou a produção em escala piloto de sua nova fábrica de baldes plásticos, usados em segmentos como tintas, produtos químicos e alimentos.",
-   "A unidade faz parte de um ciclo de investimentos iniciado em março de 2026. A inauguração oficial da fábrica está prevista para março de 2027. Com a nova estrutura, a companhia pretende ampliar a produção de embalagens plásticas no Espírito Santo.",
-   "Segundo a empresa, a maior parte das oportunidades é para operadores de produção, operadores de expedição, almoxarifes e inspetores de qualidade, com exigência de escolaridade a partir do ensino fundamental incompleto e sem necessidade de experiência prévia. Há também vagas para áreas técnicas, como automação, tecnologia industrial, mecânica e ferramentaria, que exigem formação técnica completa.",
-   "Os interessados podem se inscrever pela internet, na plataforma de recrutamento da empresa, ou comparecer presencialmente à unidade, na avenida Paulo Miguel Bohomoletz, nº 13, no bairro Civit I, em frente ao Senai, na Serra, de segunda a sexta, às 10h ou às 14h. Informações também podem ser obtidas pelo WhatsApp, no número (27) 99226-5620. De acordo com a Fibrasa, o processo seletivo é gratuito e não há cobrança de valores dos candidatos em nenhuma etapa.",
-   "Com 54 anos de atuação, a Fibrasa produz embalagens plásticas rígidas, termoformadas e injetadas em polipropileno, atendendo setores como alimentos, bebidas, produtos químicos e limpeza. Além da unidade na Serra, a empresa mantém uma fábrica em Abreu e Lima, em Pernambuco."
-  ],
-  "tags": [
-   "Fibrasa",
-   "vagas de emprego",
-   "Serra",
-   "embalagens plásticas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Fibrasa abre 200 vagas e inicia produção em fábrica de baldes de tinta na Serra",
-    "url": "https://www.folhavitoria.com.br/trabalho/fibrasa-abre-200-vagas-e-inicia-producao-em-fabrica-de-baldes-de-tinta-na-serra/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/20220526_113213.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Hélio Filho/Secom / Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-16T01:12:10+00:00",
-  "_aviso": 130,
-  "_aviso_em": "2026-12-15T22:50:21+00:00",
-  "sem_foto_ok": true,
-  "_aviso_fechado": true,
-  "em": "2026-12-16T01:12:19+00:00"
- },
- {
-  "id": "9eb2b801b1",
-  "slug": "alcolumbre-indica-votacao-no-senado-da-pec-que-acaba-com-a-reeleicao-n-9eb2b8",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Alcolumbre indica votação no Senado da PEC que acaba com a reeleição no Executivo",
-  "linha_fina": "Proposta também unifica eleições municipais e nacionais a partir de 2034 e fixa mandato de cinco anos para todos os cargos.",
-  "corpo": [
-   "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), indicou que a Casa deve votar ainda nesta semana a proposta de emenda à Constituição (PEC) que põe fim à reeleição para cargos do Poder Executivo a partir de 2028. O texto também unifica as eleições municipais e nacionais a partir de 2034 e estabelece mandato de cinco anos para todos os cargos.",
-   "A PEC foi aprovada pela Comissão de Constituição e Justiça (CCJ) do Senado em maio de 2025 e aguarda deliberação no plenário. Para entrar em vigor, ainda precisa ser aprovada pela Câmara dos Deputados.",
-   "Segundo o material apurado, a bancada do MDB pressiona para que a matéria entre na pauta desta terça-feira (15). A oposição, por sua vez, pediu pelo menos mais um dia para analisar o texto. O líder da oposição, Rogério Marinho (PL-RN), já sinalizou ser favorável ao fim da reeleição.",
-   "Atualmente, o país tem eleições a cada dois anos: em alguns pleitos são escolhidos presidente, governadores, senadores e deputados federais e estaduais; em outros, prefeitos e vereadores. A proposta reúne esses pleitos em um calendário único.",
-   "Para a transição, a PEC prevê um período específico para os eleitos em 2028 e 2030, a fim de viabilizar a unificação das eleições gerais e municipais a partir de 2034."
-  ],
-  "tags": [
-   "PEC",
-   "reeleição",
-   "Senado",
-   "Davi Alcolumbre"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Senado votará nesta semana PEC do fim da reeleição para o Executivo, indica Alcolumbre",
-    "url": "https://www.agazeta.com.br/brasil/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-indica-alcolumbre-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/4odFfPwZOw8dighFqKXEzomG9sU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/23/54470931076_69090b0270_z.jpg?itok=ZTAi5zD8",
-   "credito": "© Geraldo Magela/Agência Senado / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T22:44:16+00:00"
- },
- {
-  "id": "bb5ecf9250",
-  "slug": "policia-prende-dois-suspeitos-de-roubo-a-mao-armada-e-recupera-corrent-bb5ecf",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Polícia prende dois suspeitos de roubo à mão armada e recupera corrente de ouro em MG",
-  "linha_fina": "Dois homens foram presos em flagrante em São Sebastião do Paraíso; um terceiro suspeito é procurado e a Justiça foi acionada para pedir sua prisão preventiva.",
-  "corpo": [
-   "Dois homens foram presos em flagrante nesta terça-feira (15), suspeitos de participação em um roubo à mão armada ocorrido na segunda-feira (14), em São Sebastião do Paraíso, no Sul de Minas. A prisão foi realizada pela Polícia Civil durante uma operação destinada a apurar o crime. Na ação, também foi recuperada uma corrente de ouro que havia sido levada pelos criminosos.",
-   "Segundo a Polícia Civil, três pessoas participaram do roubo, que teve como vítima o proprietário de um estabelecimento comercial. Da vítima foi subtraída uma corrente de ouro de valor considerado expressivo pelas autoridades.",
-   "De acordo com as investigações, os suspeitos usaram dois veículos diferentes durante o crime e a fuga. O primeiro carro foi localizado pela Polícia Militar já na segunda-feira, com uma mulher, que foi encaminhada à Delegacia de Polícia Civil para prestar esclarecimentos. Na terça-feira, durante as diligências, os investigadores identificaram o segundo veículo, que foi encontrado abandonado durante a operação que resultou na prisão dos dois homens.",
-   "A Polícia Civil também identificou um terceiro homem suspeito de participação no roubo. Ele é procurado, e a corporação já solicitou à Justiça sua prisão preventiva. O caso segue em investigação."
-  ],
-  "tags": [
-   "roubo",
-   "São Sebastião do Paraíso",
-   "Polícia Civil",
-   "prisão"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Polícia prende dois suspeitos de roubo à mão armada e recupera corrente de ouro em São Sebastião do Paraíso, MG",
-    "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/policia-prende-suspeitos-de-roubo-a-mao-armada-e-recupera-corrente-de-ouro-em-sao-sebastiao-do-paraiso-mg.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/11/150913/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T22:44:22+00:00"
- },
- {
-  "id": "e3bad1ae7e",
-  "slug": "trabalho-noturno-por-mais-de-dez-anos-e-associado-a-maior-risco-de-can-e3bad1",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Trabalho noturno por mais de dez anos é associado a maior risco de câncer de próstata e intestino",
-  "linha_fina": "Estudo com mais de 14 mil participantes do ELSA-Brasil aponta aumento de 38% no risco de câncer de próstata e de 35% no de intestino.",
-  "corpo": [
-   "Um estudo brasileiro publicado em setembro na Revista de Saúde Pública associou o trabalho noturno por período superior a dez anos a um aumento de 38% no risco de câncer de próstata e de 35% no de intestino, em comparação a pessoas que cumprem jornada diurna. A pesquisa analisou dados de mais de 14 mil participantes do Estudo Longitudinal de Saúde do Adulto (ELSA-Brasil), acompanhados entre 2008 e 2023.",
-   "Segundo a estatística Maria de Jesus Mendes da Fonseca, pesquisadora da Fundação Oswaldo Cruz (Fiocruz) e autora correspondente do artigo, os resultados indicam que a duração acumulada da exposição ao trabalho noturno deve ser considerada na investigação da saúde do trabalhador. Para a pesquisadora, o levantamento traz uma contribuição inédita para a epidemiologia ocupacional brasileira.",
-   "Os investigadores apontam como principal hipótese a desregulação do ciclo circadiano, o chamado relógio biológico, que organiza atividades do organismo ao longo de 24 horas, como a produção de hormônios e os períodos de sono e vigília. Esse sistema é guiado sobretudo pela alternância entre luz e escuridão; a iluminação artificial noturna e a inversão de atividade e repouso podem confundi-lo. Quando isso ocorre, processos como o equilíbrio hormonal, a resposta imunológica, o controle de inflamações e a capacidade de reparar danos no DNA podem ser afetados, criando um ambiente favorável ao surgimento de tumores, segundo Fonseca.",
-   "Os cânceres de próstata e de intestino, também chamado colorretal, são os dois tipos mais frequentes entre homens no país. Estimativas do Instituto Nacional de Câncer (Inca), publicadas em março na Revista Brasileira de Cancerologia, projetam 77.920 novos casos anuais de câncer de próstata e 53.810 de câncer de cólon e reto no triênio 2026-2028, sendo 49% destes na população masculina. O oncologista Rodrigo Fogace, do Einstein Hospital Israelita em Goiânia, ressalta que parte do crescimento pode decorrer de exames mais avançados, mas que também há provável aumento real de casos.",
-   "Especialistas destacam a importância de reconhecer sintomas e buscar orientação médica. No câncer de próstata, os sinais incluem jato urinário mais fino, sensação de bexiga incompletamente esvaziada, maior frequência para urinar, impotência e sangramento na ejaculação. No câncer de intestino, há alteração marcante do hábito intestinal, podendo haver sangramentos quando o tumor está próximo ao final do órgão. Fogace afirma que o diagnóstico precoce pode permitir tratamentos menos agressivos e que a chance de cura chega a mais de 90% em alguns casos.",
-   "Sobre o rastreamento, o Ministério da Saúde não recomenda exames de próstata como rotina para todos os homens e orienta avaliação individual. Para o intestino, a pasta indica que pessoas entre 50 e 75 anos façam a cada dois anos o teste imunoquímico fecal (FIT), e que quem tiver resultado alterado passe pela colonoscopia. Pessoas com histórico familiar podem precisar começar antes."
-  ],
-  "tags": [
-   "câncer de próstata",
-   "câncer de intestino",
-   "trabalho noturno",
-   "saúde do trabalhador"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Trabalhar à noite tem relação com risco de câncer de próstata e intestino?",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/trabalhar-a-noite-tem-relacao-com-risco-de-cancer-de-prostata-e-intestino.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1758520145147-c30bc656f314?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8bmlnaHQlMjBzaGlmdCUyMHdvcmtlcnxlbnwxfDB8fHwxNzk3Mzc1MDE3fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1758520145147-c30bc656f314?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8bmlnaHQlMjBzaGlmdCUyMHdvcmtlcnxlbnwxfDB8fHwxNzk3Mzc1MDE3fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Vitaly Gariev / Unsplash",
-   "autor": "Vitaly Gariev",
-   "autor_url": "https://unsplash.com/@silverkblack?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "Man working late at a dimly lit office desk",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-15T22:44:31+00:00"
  }
 ]
