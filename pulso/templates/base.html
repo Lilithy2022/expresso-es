@@ -17,6 +17,9 @@
 <meta property="og:site_name" content="{{ portal.nome }}">
 {% block og_imagem %}<meta property="og:image" content="{{ portal.url }}/estatico/marca/expresso-es-avatar.png">{% endblock %}
 {% block cabeca %}{% endblock %}
+{% if not previa %}<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C4PWDTG83K"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-C4PWDTG83K');</script>{% endif %}
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
