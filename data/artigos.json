@@ -1,5 +1,311 @@
 [
  {
+  "id": "e728fc06d1",
+  "slug": "camara-aprova-projeto-que-libera-circulacao-de-tratores-em-acostamento-e728fc",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara aprova projeto que libera circulação de tratores em acostamentos",
+  "linha_fina": "Texto altera o Código de Trânsito Brasileiro e segue para sanção presidencial após a Câmara rejeitar emendas do Senado.",
+  "corpo": [
+   "A Câmara dos Deputados rejeitou as emendas apresentadas pelo Senado e enviou à sanção um projeto de lei que altera o Código de Trânsito Brasileiro (CTB) para permitir a circulação de tratores em acostamentos de vias.",
+   "A medida está prevista no Projeto de Lei 8841/17 e abrange tratores e outros aparelhos automotores destinados a puxar ou arrastar maquinário agrícola.",
+   "A proposta foi apresentada pelo deputado Alceu Moreira (MDB-RS). Na votação, foi aprovado um substitutivo do relator, deputado Tião Medeiros (PP-PR), que acrescentou outros temas ao texto, entre eles o formato da Carteira Nacional de Habilitação (CNH).",
+   "O projeto tramitou em conjunto com o PL 724/03, de autoria do ex-deputado Milton Monti."
+  ],
+  "tags": [
+   "Câmara dos Deputados",
+   "Código de Trânsito",
+   "tratores",
+   "acostamento"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Câmara aprova projeto que permite circulação de tratores em acostamento; texto segue para sanção",
+    "url": "https://www.camara.leg.br/noticias/1330807-camara-aprova-projeto-que-permite-circulacao-de-tratores-em-acostamento-texto-segue-para-sancao"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216175139206-768x473.jpg",
+   "credito": "Kayo Magalhães/Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T04:43:20+00:00"
+ },
+ {
+  "id": "2034e77efd",
+  "slug": "camara-aprova-projeto-que-regulamenta-a-profissao-de-brigadista-flores-2034e7",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara aprova projeto que regulamenta a profissão de brigadista florestal",
+  "linha_fina": "Texto segue para o Senado e prevê equipamentos de proteção, seguro, adicional de periculosidade e assistência médica e psicológica aos profissionais.",
+  "corpo": [
+   "A Câmara dos Deputados aprovou, na madrugada desta quinta-feira (17), um projeto que regulamenta a profissão de brigadista florestal. A proposta agora segue para análise do Senado.",
+   "O brigadista florestal atua na prevenção e no combate a incêndios em vegetação, além do manejo integrado do fogo. Pelo texto aprovado, esses profissionais terão direito a equipamentos de proteção, seguro de vida e contra acidentes pessoais, adicional de periculosidade ou insalubridade e assistência médica e psicológica.",
+   "A versão aprovada é um substitutivo elaborado pelo relator, deputado Airton Faleiro (PT-PA), que unificou dois projetos de lei: o PL 3485/24, de autoria dos deputados Weliton Prado (PSD-MG) e Célia Xakriabá (Psol-MG), e o PL 3621/24, apresentado pela própria Célia Xakriabá. Os textos originais apenas criavam a profissão e listavam as atividades do brigadista. O substitutivo acrescentou regras de carreira, contratação e garantias de proteção.",
+   "Segundo o relator, o fortalecimento das brigadas amplia a capacidade do Estado e das comunidades de agir antecipadamente, reduzindo danos humanos, sociais, econômicos e ambientais. Faleiro também afirmou que a resposta estatal não pode se limitar à atuação emergencial quando o fogo já está instalado, citando o agravamento dos eventos climáticos extremos.",
+   "A legislação atual já reconhece o termo brigadista florestal na Política Nacional de Manejo Integrado do Fogo (Lei 14.944/24), que também atribui ao Comitê Nacional de Manejo Integrado do Fogo (Comif) a função de fixar as regras de capacitação. Até então, no entanto, nenhuma lei regulamentava a profissão. A Lei 11.901/09, que trata do bombeiro civil, se aplica a incêndios em prédios, instalações e eventos, e não a incêndios em vegetação.",
+   "Durante a votação, a deputada Marina Silva afirmou que, somente em 2026, foram registrados 13 mil focos de incêndio florestal no país, e destacou o papel dos brigadistas do ICMBio, do Ibama, das brigadas voluntárias e das equipes estaduais. A deputada Célia Xakriabá defendeu a regulamentação ao citar a queima de mais de 15 milhões de animais no Pará. Já o deputado Pedro Aihara (PP-MG) atribuiu a minimização dos danos das queimadas no estado ao trabalho dos brigadistas."
+  ],
+  "tags": [
+   "brigadista florestal",
+   "Câmara dos Deputados",
+   "incêndios florestais",
+   "regulamentação profissional"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Câmara aprova projeto que regulamenta a profissão de brigadista florestal",
+    "url": "https://www.camara.leg.br/noticias/1330829-camara-aprova-projeto-que-regulamenta-a-profissao-de-brigadista-florestal"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216143800645-768x473.jpg",
+   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T04:43:25+00:00"
+ },
+ {
+  "id": "9a83eccbac",
+  "slug": "senado-aprova-adiamento-de-ibs-e-cbs-para-produtos-in-natura-e-isencao-9a83ec",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Senado aprova adiamento de IBS e CBS para produtos in natura e isenção para catadores de recicláveis",
+  "linha_fina": "Dois projetos que alteram regras da reforma tributária seguem para a Câmara e para sanção presidencial, respectivamente.",
+  "corpo": [
+   "O Senado Federal aprovou, nesta quarta-feira (16), dois projetos que modificam a forma como serão cobrados o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS), tributos criados pela reforma tributária.",
+   "O primeiro projeto permite que produtores rurais e empresas que vendam produtos in natura, como grãos, gado, peixe e madeira, adiem o pagamento desses dois tributos para o momento da venda. Para isso, basta indicar a opção na nota fiscal. Na prática, a medida transfere a cobrança para etapas posteriores da cadeia. A proposta é de autoria do senador Jayme Campos (União-MT) e teve como relator Wellington Fagundes (PL-MT), que argumentou que o modelo atual pode gerar prejuízo ao produtor, com custo financeiro que tende a ser repassado ao preço. Segundo o relator, o adiamento evita um ciclo de recolhimento e devolução de créditos. O texto ainda será analisado pela Câmara dos Deputados. Se a mercadoria for negociada no mercado interno, o comprador, que pode ser uma cooperativa, pagará os tributos ao revender; em caso de exportação, não haverá cobrança.",
+   "O segundo projeto, que segue para sanção do presidente da República, isenta do IBS e da CBS os catadores de materiais recicláveis e as cooperativas. Atualmente, os serviços de coleta e triagem são tributados, e o benefício de crédito presumido é concedido ao comprador apenas após a venda do material. A proposta transfere a cobrança para a segunda etapa da cadeia, paga pelo comprador, como ferro-velho ou indústria recicladora, deixando livres da tributação as atividades iniciais.",
+   "Durante a votação na Câmara, foram incluídos temas estranhos ao projeto original. Entre eles, a alíquota aplicável às passagens aéreas passa a ser a da data de emissão do bilhete, sem cobrança complementar caso a alíquota mude até a viagem. Também foi prevista redução de 40% no IBS e na CBS para a malha aérea doméstica de empresas consideradas regionais, aquelas cuja maioria dos voos tenha origem ou destino na Amazônia Legal, no Nordeste ou em capitais e centros regionais definidos pelo IBGE.",
+   "O texto também concede isenções de tributos sobre renda e receita bruta para recursos recebidos em projetos culturais e audiovisuais, permite a dedução de investimentos em acordos entre instituições públicas e empresas privadas para transferência de tecnologia e fabricação no Brasil de medicamentos, vacinas e equipamentos estratégicos para o SUS, e protege a Lei Rouanet, o Audiovisual e o Esporte de cortes lineares em benefícios fiscais. Segundo o líder do governo no Congresso, Randolfe Rodrigues (PT-AP), o impacto dessas medidas totalizará R$ 1,54 bilhão."
+  ],
+  "tags": [
+   "reforma tributária",
+   "IBS",
+   "CBS",
+   "Senado"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/hOt1dZJvbnzvPxsTjcdpo541DeM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/14/sem_titulo_1.jpg?itok=0s82Fxhg",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T04:43:33+00:00"
+ },
+ {
+  "id": "2f228eeca0",
+  "slug": "nicosia-ultima-capital-dividida-do-mundo-segue-separada-por-zona-tampa-2f228e",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Nicósia, última capital dividida do mundo, segue separada por zona-tampão há mais de 50 anos",
+  "linha_fina": "Cidade no Chipre mantém uma linha desmilitarizada da ONU que separa moradores gregos e turcos desde a invasão de 1974.",
+  "corpo": [
+   "Nicósia, capital do Chipre, é a última capital dividida do mundo. Uma zona-tampão da Organização das Nações Unidas, conhecida como Linha Verde, atravessa a cidade e separa o lado governado pela maioria cipriota grega do setor controlado pela minoria turca, que se autodeclarou como República Turca do Chipre do Norte, reconhecida apenas pela Turquia.",
+   "A divisão remonta a 1974, quando forças turcas invadiram o norte da ilha em resposta a um golpe militar apoiado pela junta que governava a Grécia. O conflito provocou o deslocamento de cerca de 150 mil cipriotas gregos e 50 mil cipriotas turcos. Em 1983, o Estado turco-cipriota foi proclamado de forma unilateral, sem reconhecimento internacional.",
+   "A fronteira só passou a ser aberta a visitantes e cidadãos em 2003, quando foi inaugurado o primeiro posto de controle dentro da zona-tampão, próximo ao antigo palácio Ledra. Hoje, o local preserva marcas da guerra, como buracos de bala em prédios abandonados e construções congeladas no tempo, enquanto o lado turco apresenta movimento mais intenso de pedestres e comércio.",
+   "Guias turísticos locais, como Eleni Ellinas, que cresceu em um campo de refugiados após fugir de Famagusta, afirmam que muitos moradores ainda carregam feridas do conflito, mas também demonstram desejo de reunificação. Segundo ela, há iniciativas de revitalização em áreas antes desertas, como o entorno da antiga rua Ermou, no lado grego."
+  ],
+  "tags": [
+   "Nicósia",
+   "Chipre",
+   "zona-tampão",
+   "Linha Verde"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Por dentro da última capital do mundo que segue dividida por arames farpados e torres de vigilância",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/17/por-dentro-da-ultima-capital-do-mundo-que-segue-dividida-por-arames-farpados-e-torres-de-vigilancia.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-17T04:43:37+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "c9e1651826",
+  "slug": "ferran-torres-marca-em-final-e-psg-vence-mamelodi-sundowns-por-2-a-0-n-c9e165",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Ferran Torres marca em final e PSG vence Mamelodi Sundowns por 2 a 0 na Intercontinental",
+  "linha_fina": "Atacante espanhol, que também marcou na final da Copa do Mundo, ajudou o clube francês a conquistar o bicampeonato mundial de clubes.",
+  "corpo": [
+   "O atacante espanhol Ferran Torres, de 26 anos, foi um dos autores dos gols da vitória do Paris Saint-Germain por 2 a 0 sobre o Mamelodi Sundowns, na final da Copa Intercontinental disputada na última quarta-feira, no Catar. O gol do jogador saiu aos 43 minutos do primeiro tempo, de dentro da área, e garantiu ao clube francês o bicampeonato mundial.",
+   "Ferran Torres também havia marcado em uma decisão mundial em julho, quando balançou as redes na final da Copa do Mundo, vencida pela Espanha contra a Argentina, na partida disputada em Nova Jersey, nos Estados Unidos. Em um intervalo de cinco meses, o atacante registrou dois gols em grandes decisões internacionais.",
+   "Com as ausências dos também atacantes Kvaratskhelia e Doué, lesionados, Ferran Torres foi escalado como titular na final. Em entrevista após o título, o jogador afirmou estar feliz por ajudar a equipe sempre que necessário e destacou a conquista do primeiro troféu pelo PSG. Ao ser questionado sobre a possibilidade de marcar em uma final da Liga dos Campeões, afirmou que, caso isso aconteça, ficaria satisfeito.",
+   "A transferência para o PSG ocorreu em agosto, por cerca de 50 milhões de euros, após o atacante deixar o Barcelona, clube pelo qual disputou 207 partidas e marcou 65 gols em quatro anos e meio. Segundo o jornalista Alex Pintanel, da rádio espanhola RAC1, o jogador não renovou o contrato com o clube catalão porque a negociação foi adiada enquanto o clube aguardava a definição sobre a permanência de Lewandowski. Pintanel também avaliou que a saída não foi motivada apenas por questões esportivas, já que o PSG possui três atacantes titulares consolidados, e considerou que ainda é cedo para afirmar se a decisão foi acertada."
+  ],
+  "tags": [
+   "Ferran Torres",
+   "PSG",
+   "Copa Intercontinental",
+   "Mamelodi Sundowns"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Dois mundiais em cinco meses: \"reserva de luxo\", Ferran Torres volta a brilhar em final",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/17/dois-mundiais-em-cinco-meses-reserva-de-luxo-ferran-torres-volta-a-brilhar-em-final.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/35pF9bno0LqRxX4M2BoB5HrkygI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tnrgo_abr20180715_1178.jpg?itok=YsbQoASq",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T04:43:44+00:00"
+ },
+ {
+  "id": "d32e0f285a",
+  "slug": "governo-lula-cogita-republicar-mp-que-proibiu-bets-e-estender-veto-ate-d32e0f",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Governo Lula cogita republicar MP que proibiu bets e estender veto até junho de 2027",
+  "linha_fina": "Tática do Planalto, citada por parlamentares da base, enfrenta resistência no Congresso e entraves na Constituição e no STF.",
+  "corpo": [
+   "Diante da resistência do Congresso em votar a medida provisória que proibiu as apostas online no país, o governo do presidente Luiz Inácio Lula da Silva (PT) pode republicar a MP no ano que vem, estendendo seus efeitos até 1º de junho de 2027. A informação foi apurada com parlamentares da base governista, segundo os quais a estratégia se apoiaria no artigo 62 da Constituição, que veda a reedição de uma medida provisória apenas dentro da mesma sessão legislativa.",
+   "Pelo plano, um texto semelhante ao atualmente em vigor seria publicado já na nova legislatura, que começa em fevereiro. Hoje, o veto às bets tem vigência prevista até 4 de março; com a republicação, o prazo passaria para 1º de junho, com contagem de 60 dias a partir de 1º de fevereiro e possibilidade de renovação em 2 de abril. Parlamentares petistas afirmam que a reedição serviria para ganhar tempo, já que há pouca disposição entre os pares para tratar do tema, em meio à oposição de emissoras de televisão e clubes de futebol.",
+   "A Presidência da República, em nota, afirmou que respeita o processo legislativo e defende a aprovação da medida como foi encaminhada ao Parlamento, reiterando que o texto tem vigência até março de 2027. Já o Instituto de Estudos para Políticas de Saúde (Ieps) avalia que o Supremo Tribunal Federal tem reforçado o entendimento de que a reedição não pode ser feita. Na ADI 2.984, a Corte decidiu que o presidente não pode simplesmente retirar uma MP já publicada, e, em 2019, considerou inconstitucional a revogação seguida de reedição com o mesmo objeto na mesma sessão legislativa.",
+   "A medida tem apoio elevado da população, na casa dos 70%, segundo pesquisas recentes, o que, de acordo com deputados e senadores, pesa contra a derrubada do texto. Há ainda cem emendas à MP, a maioria para abrandar a legislação. Advogados do setor de apostas dizem considerar certa a contestação judicial caso a tese da republicação avance. Enquanto isso, as duas principais associações do segmento acompanham a tramitação e apostam em um substitutivo do senador Carlos Portinho (PL-RJ), que trocaria o veto total por regras mais rígidas de controle, fiscalização e restrição à publicidade.",
+   "Do lado favorável à proibição, movimentos contrários às bets citam evidências de queda no endividamento após a publicação da MP, melhora na saúde mental e redução de brigas familiares. A bancada do PL, que terá 29 cadeiras no Senado e 121 na Câmara a partir de fevereiro, é apontada por entidades da sociedade civil como fator de um clima mais hostil à medida."
+  ],
+  "tags": [
+   "apostas online",
+   "medida provisória",
+   "bets",
+   "Congresso Nacional"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Governo Lula pode republicar MP que proibiu bets e estender veto até 1º de junho",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/governo-lula-pode-republicar-mp-que-proibiu-bets-e-estender-veto-ate-1o-de-junho.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/G2c00W3sq08rUlnyPRnxOUaNf3E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/22/pzzb0008.jpg?itok=WOBB1sUn",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T04:43:52+00:00"
+ },
+ {
+  "id": "2f1c36ee08",
+  "slug": "corte-interamericana-condena-brasil-por-falhas-em-investigacao-de-mort-2f1c36",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Corte Interamericana condena Brasil por falhas em investigação de mortes de bebês em Cabo Frio",
+  "linha_fina": "Tribunal reconhece violações de direitos das famílias de 64 recém-nascidos mortos em UTI neonatal entre 1996 e 1997 e determina reparações.",
+  "corpo": [
+   "A Corte Interamericana de Direitos Humanos condenou o Brasil por falhas nos procedimentos administrativos e judiciais relacionados à morte de 64 recém-nascidos em uma UTI neonatal de Cabo Frio, na Região dos Lagos do Rio de Janeiro. A sentença foi proferida em 19 de junho e divulgada nesta quarta-feira (16). Segundo o tribunal, o Estado violou garantias judiciais, proteção judicial, o direito à verdade, a integridade pessoal e a proteção da família.",
+   "Os bebês morreram entre março de 1996 e abril de 1997 na unidade da Clipel (Clínica Pediátrica da Região dos Lagos), estabelecimento privado instalado nas dependências do Hospital Irmandade de Santa Isabel, que recebia recursos do SUS. À época, a UTI era a única com atendimento neonatal intensivo na região, e 70% dos pacientes em 1997 eram encaminhados pelo sistema público. As certidões de óbito citam causas como sepse neonatal, prematuridade e insuficiência respiratória, e exames identificaram bactérias do gênero Klebsiella em 27 dos 64 casos.",
+   "A Corte identificou falhas na acusação criminal apresentada em 1999 contra o diretor da clínica e sete médicos, denunciados por homicídio culposo de 52 recém-nascidos. Os acusados foram absolvidos em 2003, decisão mantida em segunda instância. Para o tribunal, o Ministério Público não demonstrou adequadamente as causas das mortes nem a responsabilidade individual de cada profissional. Também houve extravio de 79 prontuários entregues às autoridades policiais, constatado em março de 1999, além de falhas na fundamentação das decisões judiciais e na apuração de denúncias contra autoridades da vigilância sanitária estadual e do Conselho Regional de Medicina do Rio de Janeiro.",
+   "A Corte considerou que a sentença de primeira instância atribuiu às mães responsabilidade pelas mortes, sem respaldo nas provas, o que reproduziu estereótipos de gênero. O tribunal ressaltou, porém, que sua competência foi limitada às ações e omissões posteriores a 10 de dezembro de 1998, data em que o Brasil reconheceu a jurisdição contenciosa da Corte. Por isso, não analisou a fiscalização da clínica nem a responsabilidade do Estado pelas mortes em si.",
+   "Entre as reparações, o Brasil deverá oferecer tratamento médico, psicológico e psiquiátrico gratuito aos familiares reconhecidos como vítimas, pagar indenizações de US$ 50 mil a cada mãe e pai por recém-nascido falecido e, para nove familiares, US$ 10 mil por dano ao projeto de vida. A sentença também prevê um ato público de reconhecimento da responsabilidade internacional, uma placa em homenagem às Mães de Cabo Frio, um documentário sobre a trajetória das famílias e formação continuada para juízes criminais e servidores do Ministério Público fluminense sobre investigação de mortes de recém-nascidos. O país terá de apresentar relatório à Corte em até um ano, e o cumprimento será monitorado pelo tribunal. O Conselho Nacional de Justiça afirmou que atua com o Executivo e os tribunais para viabilizar as medidas."
+  ],
+  "tags": [
+   "Cabo Frio",
+   "Corte Interamericana",
+   "UTI neonatal",
+   "direitos humanos"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Corte Interamericana condena Brasil por falhas na investigação de mortes de 64 bebês em Cabo Frio (RJ)",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/corte-interamericana-julga-responsabilidade-do-brasil-por-mortes-de-96-bebes-em-cabo-frio-rj.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/2NoD_S5KGEY4DwV7sb92eq2cjK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/07/05/51589727503_c682d9a603_o.jpg?itok=d_WmRp6U",
+   "credito": "© Karla Cordero/CIDH / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T04:44:02+00:00"
+ },
+ {
+  "id": "c6b969aba8",
+  "slug": "movimentos-de-mulheres-criticam-acordo-que-tirou-da-pauta-projeto-cont-c6b969",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Movimentos de mulheres criticam acordo que tirou da pauta projeto contra misoginia",
+  "linha_fina": "Entidades dizem que governo abriu mão da proposta em troca de barrar a PEC da maioridade penal, e avaliam que aprovação ficará mais difícil no próximo ano.",
+  "corpo": [
+   "Movimentos de defesa dos direitos das mulheres criticaram o governo federal após a retirada, nesta quarta-feira (16), do projeto de lei que equipara a misoginia aos crimes de preconceito previstos na Lei do Racismo da pauta de votações da Câmara dos Deputados. O texto define misoginia como conduta que exteriorize ódio ou aversão às mulheres.",
+   "A decisão foi tomada após um acordo que também retirou da pauta a proposta de emenda à Constituição que reduz a maioridade penal para 16 anos. Segundo o presidente da Câmara, Hugo Motta (Republicanos-PB), ambos os projetos saíram da votação por falta de consenso.",
+   "Entidades como o Levante Mulheres Vivas, que vinham negociando com lideranças religiosas resistentes à proposta, afirmam que contavam com o apoio do presidente Lula (PT) para a aprovação e se disseram frustradas. Para o movimento, na próxima legislatura, com um número maior de parlamentares conservadores, o ambiente para aprovar o texto tende a ser mais adverso.",
+   "A deputada federal Tabata Amaral (PSB-SP) criticou a articulação, afirmando que a pauta das mulheres foi usada como moeda de troca e que a Bancada Feminina da Câmara ficou fora das negociações. Já os movimentos interpretaram que o governo abriu mão do projeto para barrar a PEC da maioridade penal, que enfrentava resistência de grupos de esquerda."
+  ],
+  "tags": [
+   "misoginia",
+   "Câmara dos Deputados",
+   "maioridade penal",
+   "direitos das mulheres"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Movimentos de mulheres criticam governo por acordo que suspende votação de PL contra misonigia",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/movimentos-de-mulheres-criticam-governo-por-acordo-que-suspende-votacao-de-pl-contra-misonigia.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/OckKb2hN-RJpBc4j9UkmrD6yRyk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcmgo_abr_12081920443.jpg?itok=RtH1dLdO",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T04:44:07+00:00"
+ },
+ {
+  "id": "0b9b24af30",
+  "slug": "congresso-argentino-aprova-suspensao-das-eleicoes-primarias-de-2027-0b9b24",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Congresso argentino aprova suspensão das eleições primárias de 2027",
+  "linha_fina": "Medida, vista como vitória do presidente Javier Milei, retira etapa que funciona como termômetro da popularidade dos candidatos antes da eleição geral.",
+  "corpo": [
+   "O Congresso da Argentina aprovou nesta quarta-feira (16) um projeto de lei que suspende as eleições primárias do país. A Câmara dos Deputados votou a favor por 139 votos a 113. O Senado já havia dado aval ao texto em 26 de novembro, por 43 votos a 29. A medida é considerada uma vitória do presidente Javier Milei e pode favorecer suas chances de reeleição em 2027.",
+   "A proposta faz parte de uma reforma eleitoral mais ampla. Além de suspender as primárias de 2027, ela reduz o financiamento público dos partidos políticos e elimina a obrigatoriedade de debates presidenciais antes das eleições gerais, previstas para outubro de 2027. Desde 2011, todos os partidos precisavam participar das primárias para definir seus candidatos, e a votação era obrigatória para todos os eleitores.",
+   "Analistas avaliam que a suspensão elimina uma votação que servia como termômetro da popularidade dos candidatos antes da eleição geral. Com isso, a oposição peronista, hoje dividida, terá mais dificuldade para se unir em torno de um único nome capaz de enfrentar Milei. A aprovação também mostra a capacidade do presidente de construir apoio no Congresso, mesmo sem maioria em nenhuma das duas Casas.",
+   "O contexto é de dificuldades políticas e econômicas para o governo. A maioria dos economistas estima que a Argentina entrou em recessão técnica no terceiro trimestre de 2026, o desemprego está em alta e a inflação segue elevada em comparação com países vizinhos. A aprovação do presidente caiu de mais de 40% em janeiro para a faixa dos 35%, e algumas pesquisas indicam que o movimento peronista tem chances de voltar ao poder.",
+   "Críticos afirmam que a medida enfraquece uma garantia democrática, ao dificultar que os partidos resolvam disputas internas de forma aberta e transparente, e que pode passar a impressão de que o presidente tenta evitar o escrutínio das urnas. Já o governo argumenta que a suspensão reduzirá os custos das eleições e simplificará o calendário eleitoral."
+  ],
+  "tags": [
+   "Argentina",
+   "Javier Milei",
+   "eleições primárias",
+   "Congresso"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Congresso da Argentina aprova suspensão das eleições primárias em vitória para Milei",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/16/congresso-da-argentina-aprova-suspensao-das-eleicoes-primarias-em-vitoria-para-milei.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Qnj2te0HUJqTwIxY9rPQRW2NFyw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/18/toms0366.jpg?itok=Rf5o-VYz",
+   "credito": "© Tomaz Silva/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T04:44:12+00:00"
+ },
+ {
   "id": "4ea3010c56",
   "slug": "camara-aprova-projeto-que-permite-a-jovens-de-16-e-17-anos-dirigir-com-4ea301",
   "editoria": "politica",
@@ -365,7 +671,12 @@
     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-fecha-secretariado-com-8-novos-nomes-para-o-segundo-mandato-veja-quem-sao.shtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/DGrIU89w0HTnm08qcs5qc8uTvkw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ministro-infraestrutura_mcamgo_abr_201220211818-3.jpg?itok=6c5dz19E",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-17T03:44:14+00:00",
   "sem_foto_ok": true
  },
@@ -20757,315 +21068,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-15T12:43:20+00:00"
- },
- {
-  "id": "8ee93bb1b2",
-  "slug": "trump-diz-que-paz-na-ucrania-exige-a-participacao-de-zelensky-e-rebate-8ee93b",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Trump diz que paz na Ucrânia exige a participação de Zelensky e rebate críticas europeias a Putin",
-  "linha_fina": "Presidente dos EUA afirmou que 'é preciso duas pessoas para dançar tango' durante a cúpula do G20 em Miami, dominada pelo conflito.",
-  "corpo": [
-   "O presidente dos Estados Unidos, Donald Trump, afirmou na segunda-feira (14/12) que a guerra na Ucrânia só terá fim com o envolvimento de dois lados. Em declarações à imprensa em Miami, ele respondeu às críticas feitas por líderes europeus ao presidente russo, Vladimir Putin, no primeiro dia da cúpula do G20. Segundo Trump, o presidente ucraniano, Volodymyr Zelensky, também precisa participar das negociações. Ao comentar a situação, disse: \"é preciso duas pessoas para dançar tango\".",
-   "As críticas a Putin partiram de vários líderes. O primeiro-ministro britânico, Andy Burnham, afirmou que o líder russo é \"a única pessoa que poderia acabar com as mortes agora\". A presidente da Comissão Europeia, Ursula von der Leyen, questionou por que o conflito não poderia terminar \"hoje\". O chanceler alemão, Friedrich Merz, dirigiu-se diretamente ao ministro das Relações Exteriores russo, Sergei Lavrov, perguntando quantos soldados a Rússia pretende sacrificar. Líderes de Itália, França, Canadá, Austrália e da União Europeia também criticaram Moscou.",
-   "A cúpula, realizada no resort National Doral, em Miami, deveria discutir o crescimento econômico global, mas foi amplamente tomada pelo debate sobre a Ucrânia. Zelensky não foi convidado, embora tenha manifestado desejo de ir ao encontro. Em discurso publicado na rede X, ele agradeceu aos líderes que se opuseram a Putin e afirmou que a Rússia é a única causa da guerra, acusando o presidente russo de buscar pretextos para prolongar o conflito até o ano seguinte. Já Putin, em mensagem por videoconferência, disse que a ação não é uma invasão, mas uma operação para proteger a autodeterminação de pessoas da região.",
-   "Trump, que nas últimas semanas tem demonstrado mais simpatia pela Rússia, afirmou que as duas nações estariam \"chegando muito perto\" de um acordo. Ele também disse haver opiniões divergentes sobre Putin entre os líderes à mesa, sem especificar quem apoia o russo. Antes da abertura, havia pedido que os participantes fossem \"respeitosos\" com Putin. Em jantar em Mar-a-Lago, afirmou que há pessoas no grupo de quem não gosta, sem citar nomes.",
-   "A Rússia anunciou, no mesmo dia, que aceitou observar um cessar-fogo durante o Natal católico, o Ano Novo e o Natal ortodoxo, segundo o Ministério da Defesa russo. A cúpula continua nesta terça-feira (15/12), com discussões previstas sobre inteligência artificial e energia. Ao fim do encontro, Trump entregará formalmente a presidência do G20 a Burnham."
-  ],
-  "tags": [
-   "Donald Trump",
-   "Ucrânia",
-   "G20",
-   "Vladimir Putin"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
-    "url": "https://www.agazeta.com.br/mundo/a-reacao-de-trump-ao-discurso-de-putin-no-g20-e-as-criticas-de-lideres-europeus-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/I26sFYhlXdUYswn89nOwgTLv-2Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/28/bate-boca_trump_e_zelensky.jpg?itok=7ZzKAPRd",
-   "credito": "© BRIAN SNYDER / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:25+00:00"
- },
- {
-  "id": "eac87055fc",
-  "slug": "capixabas-mikaela-oliveira-e-fillipe-almeida-vencem-grand-slam-de-taek-eac870",
-  "editoria": "esporte-es",
-  "modo": "resumo",
-  "titulo": "Capixabas Mikaela Oliveira e Fillipe Almeida vencem Grand Slam de taekwondo em Natal",
-  "linha_fina": "Atletas do Espírito Santo conquistaram ouro nas categorias -73kg e -68kg e serão titulares da seleção brasileira em 2027.",
-  "corpo": [
-   "Dois atletas capixabas conquistaram o ouro no Grand Slam de Taekwondo, disputado no Colégio Salesiano Dom Bosco, em Natal, no Rio Grande do Norte. Mikaela Oliveira dos Santos venceu a categoria -73kg, e Fillipe Almeida Rabello, conhecido como Cabelinho, foi campeão na -68kg.",
-   "Com os títulos, os dois foram confirmados como titulares da seleção brasileira de taekwondo para a temporada de 2027.",
-   "Natural de Serra, Mikaela tem 23 anos e integrou a equipe mista brasileira que fez uma exibição da modalidade nos Jogos Olímpicos de Paris-2024. Em 2026, ela conquistou a prata na categoria 67kg+ nos Jogos Sul-Americanos, realizados em Santa Fé, na Argentina, e o ouro no Pan-Americano da modalidade, disputado no Rio de Janeiro, na categoria -73kg.",
-   "Em Natal, a vitória também garantiu à atleta vaga no Campeonato Mundial, que será disputado em Astana, no Cazaquistão, entre 7 e 13 de julho de 2027. Ao comentar a preparação, Mikaela afirmou que, a partir de janeiro, o foco total estará voltado para o Mundial. Em 2026, ela também se formou como 3ª Sargenta no Programa Olímpico da Marinha."
-  ],
-  "tags": [
-   "taekwondo",
-   "Grand Slam",
-   "seleção brasileira",
-   "Espírito Santo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Capixabas vencem o Grand Slam e serão titulares da seleção brasileira de taekwondo em 2027",
-    "url": "https://www.folhavitoria.com.br/esportes/capixabas-vencem-o-grand-slam-e-serao-titulares-da-selecao-brasileira-de-taekwondo-em-2027/"
-   }
-  ],
-  "imagem": {
-   "url": "https://sesport.es.gov.br/media/Galeria%20de%20Fotos/WhatsApp%20Image%202024-03-26%20at%2011.58.17-1.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=jVYapQkgvzvZngc96X3sFu9CsgWoWQHmQZ6AZvHy9aA%3D",
-   "credito": "Aline Oggioni / SESPORT-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:27+00:00"
- },
- {
-  "id": "44fbb84eac",
-  "slug": "como-escolher-servir-e-harmonizar-vinhos-e-espumantes-na-ceia-de-fim-d-44fbb8",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Como escolher, servir e harmonizar vinhos e espumantes na ceia de fim de ano",
-  "linha_fina": "Dicas de sommelier e chef reúnem quantidades, temperaturas, taças e uvas que combinam com os pratos das festas de Natal e réveillon.",
-  "corpo": [
-   "Natal e réveillon estão entre as datas em que os brasileiros mais compram vinhos e espumantes, e nessa época costumam surgir dúvidas sobre quantas garrafas levar, como gelar a bebida e qual uva combina com cada prato da ceia.",
-   "Para orientar a organização das bebidas, o sommelier Tiago Locatelli, da importadora Decanter, e a chef Janaina Rickmann, da Enoteca Decanter de Blumenau, sugerem começar pelo cálculo da quantidade. Segundo Locatelli, uma garrafa de 750 ml rende cerca de cinco taças de vinho ou de seis a oito de espumante, e uma conta segura é meia garrafa por pessoa que bebe, com ao menos uma garrafa de espumante para cada três ou quatro convidados no brinde do réveillon.",
-   "No momento da compra, a chef explica que o rótulo traz pistas sobre o estilo da bebida, incluindo, nos espumantes, o nível de açúcar, do nature ao doce. O brut é o mais versátil para acompanhar a refeição, enquanto o demi-sec e o doce combinam melhor com sobremesas. Até a festa, as garrafas devem ficar deitadas, longe da luz e do calor, e a cozinha e a área de serviço são citadas como os piores lugares da casa para guardá-las.",
-   "Na hora de servir, os especialistas indicam temperaturas diferentes para cada estilo: espumantes entre 6°C e 8°C, brancos e rosés entre 8°C e 12°C, tintos leves entre 12°C e 14°C e tintos encorpados entre 16°C e 18°C. Para resfriar rapidamente, Locatelli recomenda um balde com água, gelo e sal, em vez do freezer, e a escolha da taça também faz diferença, com bojo amplo para tintos e taça tulipa para espumantes, sempre preenchida até um terço.",
-   "Quanto à harmonização, a regra básica apontada pelos especialistas é equilibrar a intensidade do prato com a do vinho. Entre as uvas citadas estão a Sauvignon Blanc para saladas e frutos do mar, a Chardonnay para bacalhau, a Pinot Noir para peru, chester e tender, e o moscatel para panetone e sobremesas leves. Nas sobremesas, o vinho deve ser mais doce que o prato, e a chef lembra que quem prefere não beber álcool pode usar espumantes zero no brinde."
-  ],
-  "tags": [
-   "vinhos",
-   "espumantes",
-   "ceia de fim de ano",
-   "harmonização"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Saiba como escolher, servir e harmonizar vinhos e espumantes nas festas de fim de ano",
-    "url": "https://www.agazeta.com.br/hz/gastronomia/saiba-como-escolher-servir-e-harmonizar-vinhos-e-espumantes-nas-festas-de-fim-de-ano-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2017/12/15/61135/normal@2x.jpg",
-   "credito": "divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:32+00:00"
- },
- {
-  "id": "5ec7104002",
-  "slug": "dor-nas-costas-quando-a-ressonancia-e-necessaria-segundo-a-avaliacao-c-5ec710",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Dor nas costas: quando a ressonância é necessária, segundo a avaliação clínica",
-  "linha_fina": "Especialistas defendem que a indicação do exame depende da avaliação clínica e de sinais de alerta que exigem atendimento imediato.",
-  "corpo": [
-   "A decisão sobre fazer uma ressonância magnética da coluna em caso de dor nas costas começa pela avaliação clínica, segundo o médico que fala sobre o tema no material publicado pelo Folha Vitória. Ele explica que, na consulta, são investigados o início da dor, sua evolução, a existência de trauma, as atividades que ficaram difíceis e a presença de sintomas nas pernas, além de exame físico que avalia força, sensibilidade e movimentos.",
-   "De acordo com o texto, diretrizes recomendam evitar exames de imagem de rotina na avaliação inicial da dor lombar quando não há suspeita de causa específica. Na avaliação especializada, a imagem deve ser considerada quando puder mudar a conduta. O próprio médico ressalta que o exame não perde importância e é valioso quando existe uma pergunta clínica que ele pode responder, como em casos de dor após trauma, suspeita de fratura, infecção ou comprometimento dos nervos.",
-   "Ainda segundo a reportagem, alguns sinais exigem atendimento imediato, em emergência: dificuldade nova para urinar, perda do controle da urina ou das fezes, dormência na região íntima e fraqueza importante nas pernas. Quando não há suspeita de condição grave, o cuidado pode incluir orientação, manutenção das atividades possíveis e reabilitação, conforme a necessidade, função que a Organização Mundial da Saúde destaca como forma de recuperar a participação na vida diária.",
-   "Para orientar a conversa com o profissional, o médico sugere que o paciente pergunte: \"O que este exame pode mudar no meu tratamento?\". A persistência ou a piora dos sintomas pode levar a uma nova investigação, por isso o acompanhamento e a reavaliação são parte central do plano de cuidado."
-  ],
-  "tags": [
-   "dor nas costas",
-   "ressonância magnética",
-   "coluna",
-   "saúde"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Dor nas costas: quando é necessário fazer uma ressonância?",
-    "url": "https://www.folhavitoria.com.br/saude/dor-nas-costas-quando-e-necessario-fazer-uma-ressonancia/"
-   }
-  ],
-  "imagem": {
-   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:35+00:00"
- },
- {
-  "id": "43a0f160d0",
-  "slug": "camara-de-piracicaba-aprova-isencao-de-conta-de-agua-para-atingidos-po-43a0f1",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Câmara de Piracicaba aprova isenção de conta de água para atingidos por enchentes",
-  "linha_fina": "Projeto amplia benefício a moradores e comerciantes da região da Rua do Porto afetados pelas cheias do Rio Piracicaba.",
-  "corpo": [
-   "A Câmara Municipal de Piracicaba aprovou, na segunda-feira (14), um projeto de lei que garante isenção da conta de água referente ao mês de dezembro a moradores e comerciantes atingidos pelas inundações provocadas pelas cheias do Rio Piracicaba. A proposta amplia o benefício para a população afetada nas avenidas Alidor Pecorari e Beira Rio e na região da Rua do Porto. O texto segue agora para assinatura do Executivo.",
-   "De autoria do Executivo, o projeto 278/2026 complementa as ações de auxílio às famílias atingidas pelas enchentes ocorridas no dia 7 de dezembro. Segundo a justificativa, as chuvas causaram prejuízos materiais em residências e estabelecimentos comerciais, com danos a móveis, equipamentos e mercadorias, além de comprometerem a atividade econômica e a renda de diversas famílias.",
-   "De acordo com a proposta, a isenção considera o consumo extraordinário de água necessário à limpeza, higienização e recuperação dos imóveis. O benefício também alcança estabelecimentos comerciais localizados na bacia do Ribeirão Piracicamirim que comprovarem prejuízos causados pelas enchentes. O cadastramento dos imóveis ficará sob responsabilidade da Secretaria Municipal de Assistência, Desenvolvimento Social e Família, que encaminhará as informações ao Serviço Municipal de Água e Esgoto (Semae).",
-   "Em sessão anterior, em 10 de dezembro, a Câmara já havia aprovado, por unanimidade, com 21 votos, um auxílio financeiro de até R$ 3 mil às famílias atingidas na região da Bacia do Piracicamirim, proposta de autoria do prefeito Helinho Zanatta (PSD). O texto prevê repasse em parcela única, a ser usado prioritariamente na compra de móveis, eletrodomésticos e itens domésticos, além de reparos nos imóveis. Ao menos 500 casas foram afetadas pelas chuvas.",
-   "Também foi aprovada a abertura de crédito adicional especial de R$ 1,43 milhão para a elaboração de um plano de drenagem para a bacia do Ribeirão Piracicamirim, com contrapartida municipal de cerca de R$ 223,83 mil. O objetivo é planejar intervenções para prevenir e mitigar alagamentos e inundações na região.",
-   "No âmbito estadual, o governador Tarcísio de Freitas anunciou a intenção de conceder auxílio de R$ 1 mil por família afetada, destinado à compra de itens perdidos. Segundo o Governo de São Paulo, o valor ainda depende do cálculo de quantas pessoas precisarão do benefício, e os recursos serão repassados aos municípios com situação de emergência decretada, entre eles Piracicaba."
-  ],
-  "tags": [
-   "Piracicaba",
-   "enchentes",
-   "Rua do Porto",
-   "isenção conta de água"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Câmara aprova isenção de conta de água a atingidos pelas enchentes na região da Rua do Porto; entenda",
-    "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/camara-aprova-isencao-de-conta-de-agua-a-atingidos-pelas-enchentes-na-regiao-da-rua-do-porto-entenda.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/h8WOZLtq-_G9_boCPqMJ0KmFMTc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/06/chuva_sp_tarde_05.jpg?itok=4QFhKU9L",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:40+00:00"
- },
- {
-  "id": "473c185e60",
-  "slug": "dolar-abre-estavel-e-investidores-analisam-ata-do-copom-e-cenario-fisc-473c18",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Dólar abre estável e investidores analisam ata do Copom e cenário fiscal",
-  "linha_fina": "Moeda americana operava próxima da estabilidade nesta terça-feira, enquanto mercado avalia inflação, juros e medidas de ajuste das contas públicas.",
-  "corpo": [
-   "O dólar abriu próximo da estabilidade nesta terça-feira (15), com investidores atentos à ata do último encontro do Comitê de Política Monetária (Copom) do Banco Central, divulgada na manhã desta data. No mercado externo, a moeda americana subia frente à maior parte das demais divisas. Às 9h10, o dólar registrava queda de 0,02%, cotado a R$ 5,7721 na venda.",
-   "Na segunda-feira (14), a moeda americana havia fechado em alta de 0,41%, a R$ 5,773. No mesmo dia, a Bolsa brasileira recuou 0,98%, aos 163.550 pontos, em seu menor nível desde janeiro, pressionada pela desvalorização das ações da Vale, que caíram mais de 4%, e de grandes bancos. A queda acompanhou o mau humor dos mercados internacionais, com recuo dos principais índices acionários americanos.",
-   "Na ata, o Copom avaliou que a inflação ao consumidor acelerou nos dados mais recentes, com o índice acumulado em 12 meses acima do limite superior do intervalo de tolerância da meta. O documento também apontou aceleração dos preços aos produtores, tanto em bens intermediários quanto em bens de consumo. Já o boletim Focus, divulgado na segunda-feira, mostrou que economistas elevaram a projeção de inflação para 2026, de 5,18% para 5,20%, e reduziram a estimativa de crescimento do PIB de 2027, de 0,71% para 0,70%.",
-   "No cenário internacional, o Federal Reserve elevou os juros dos Estados Unidos para o intervalo entre 4% e 4,25% ao ano na semana passada, enquanto o Banco Central brasileiro manteve a Selic em 13,75% ao ano. Segundo a ferramenta FedWatch, cerca de 85% das apostas indicam nova alta de 0,25 ponto percentual na reunião de janeiro. A diferença entre os juros dos dois países influencia a atratividade de investimentos no Brasil para estrangeiros.",
-   "No plano doméstico, persiste a cautela com as contas públicas. Analistas avaliam que a vitória de Lula ampliou o receio de que o governo não adote medidas suficientes para conter o avanço da dívida. Em resposta, o Congresso aprovou na semana passada a PEC do ajuste fiscal, que limita em 1,8% o crescimento real das despesas dos três Poderes e corta em 10% as emendas parlamentares, ante os 30% inicialmente previstos. Segundo o governo, o Plano Moretti tem impacto estimado entre R$ 46 bilhões e R$ 56 bilhões em 2027. Projeções oficiais indicam que a dívida bruta deve encerrar 2026 em 83,7% do PIB. Para a Warren, a confirmação de Luiz Carlos Trabuco como ministro da Fazenda foi determinante para a recuperação dos ativos em novembro, mas parte desse alívio foi revertida no início de dezembro."
-  ],
-  "tags": [
-   "dólar",
-   "Copom",
-   "Ibovespa",
-   "Selic"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Acompanhe a cotação do dólar nesta terça-feira (15)",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/acompanhe-a-cotacao-do-dolar-nesta-terca-feira-15.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/HC6PhNU9RZRnPT1Tu5Kjxdw5jRA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/20190310_162000.jpg?itok=Jyj9cZ7G",
-   "credito": "© Rafa Neddermeyer/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:46+00:00"
- },
- {
-  "id": "5e60b5d130",
-  "slug": "mortes-em-conflitos-caem-16-mas-violencia-cresce-e-guerras-entre-estad-5e60b5",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Mortes em conflitos caem 16%, mas violência cresce e guerras entre Estados atingem recorde desde 1945",
-  "linha_fina": "Levantamento do IISS aponta 204 mil mortes em 37 conflitos principais entre julho de 2025 e junho de 2026, com aumento de ataques com drones.",
-  "corpo": [
-   "O número de mortos em guerras e conflitos civis no mundo caiu 16% no período de julho de 2025 a junho de 2026, na comparação com o intervalo anterior. Segundo a Pesquisa de Conflito Armado divulgada nesta terça-feira (15) em Londres pelo Instituto Internacional de Estudos Estratégicos (IISS), 204 mil pessoas morreram nos 37 principais conflitos armados do planeta. Os pesquisadores, porém, afirmam que a queda no total não reflete a evolução da violência, que se tornou mais intensa e complexa, e que o levantamento registrou o maior número de disputas armadas entre Estados desde 1945.",
-   "A redução foi puxada sobretudo pelo cessar-fogo entre Israel e o Hamas na Faixa de Gaza, que fez a mortalidade na região cair de 20,9 mil para 9 mil vítimas. Na Síria, a pacificação após a queda de Bashar al-Assad, em 2024, reduziu as mortes de 9,3 mil para 3,5 mil. Já a Guerra da Ucrânia registrou queda no total de mortos, de 87,5 mil para 67,7 mil, embora as estimativas de perdas militares de ambos os lados sejam imprecisas. No mesmo conflito, as mortes de civis ucranianos e russos subiram 26,3%, para 3.629, e a Organização das Nações Unidas calculou que, no segundo semestre de 2026, o número de mortos na Ucrânia foi 76% maior do que no mesmo período de 2025.",
-   "O IISS também registrou aumento da intensidade dos combates. Os eventos violentos na guerra europeia passaram de 80 mil para 101 mil, em meio à intensificação dos bombardeios russos e à campanha de ataques com drones ucranianos. Segundo a ONG americana Acled, os ataques com drones cresceram 63% no planeta, com destaque para as guerras na Ucrânia e no Oriente Médio. Ao todo, o levantamento identificou oito confrontos entre Estados, o dobro do período anterior: Rússia-Ucrânia, EUA/Israel-Irã, Tailândia-Camboja, Etiópia-Eritreia, Etiópia-Sudão, EUA-Venezuela, Paquistão-Afeganistão e Índia-Paquistão.",
-   "No Brasil, a pesquisa aponta crescimento da violência ligada a facções criminosas. O país saiu do décimo para o quinto lugar no ranking de mortes, com 10,2 mil vítimas em casos associados a gangues. Segundo a Acled, o Brasil aparece em décimo lugar no conjunto de conflitos e em terceiro como o lugar mais perigoso do mundo para civis, com 41% da população considerada exposta ao confronto entre grupos como PCC e Comando Vermelho, critério que considera a proximidade de até 5 km de incidentes violentos.",
-   "O estudo também destaca a desigualdade entre gastos militares e ajuda humanitária. Até agosto de 2026, apenas 40,6% dos US$ 35 bilhões considerados necessários pela Organização para Cooperação e Desenvolvimento Econômico (OCDE) para atender 135 milhões de pessoas em situação de maior vulnerabilidade haviam sido arrecadados. Ao mesmo tempo, os gastos com defesa atingiram US$ 2,6 trilhões em 2025, o maior valor da história. A Assistência Oficial ao Desenvolvimento deve cair pelo terceiro ano seguido em 2026, com a África Subsaariana como região mais afetada. A Nigéria aparece em segundo lugar no ranking de mortes, com 14,6 mil vítimas.",
-   "Para os analistas, a resolução de conflitos tornou-se mais difícil com a atuação de grupos não estatais interessados em lucro, e não apenas em ganhos territoriais. Além disso, dos 140 conflitos mapeados, 22 tiveram intervenção de terceiros países, e em 30 dos 37 casos principais houve ao menos um Estado externo atuando diretamente ou apoiando um dos lados. Nesse cenário, negociações diretas vêm ganhando espaço em relação a fóruns multilaterais como a ONU, cujas missões de paz têm diminuído."
-  ],
-  "tags": [
-   "conflitos armados",
-   "guerra",
-   "violência",
-   "IISS"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Morte em conflito cai, mas violência cresce e guerras batem recorde no mundo",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/morte-em-conflito-cai-mas-violencia-cresce-e-guerras-batem-recorde-no-mundo.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Xac9TP152Gj1RcqX0N3sM5oqBzQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2023-10-19t055205z_1574591874_rc2hv3aqwjn3_rtrmadp_3_israel-palestinians.jpg?itok=xuDNL6mv",
-   "credito": "© MOHAMMED SALEM / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:54+00:00"
- },
- {
-  "id": "98c54a0e73",
-  "slug": "bahia-tera-pre-temporada-em-manchester-pela-terceira-vez-desde-a-chega-98c54a",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Bahia terá pré-temporada em Manchester pela terceira vez desde a chegada do Grupo City",
-  "linha_fina": "Delegação tricolor ficará na Inglaterra de 5 a 18 de janeiro de 2027, após um ano sem viagens ao exterior para treinar.",
-  "corpo": [
-   "O Bahia vai voltar a realizar sua pré-temporada em Manchester, na Inglaterra. Segundo anúncio feito pelo clube nesta terça-feira, a delegação tricolor permanecerá no país entre os dias 5 e 18 de janeiro de 2027.",
-   "Esta será a terceira vez que o clube baiano prepara a temporada na Europa desde a venda de 90% de sua Sociedade Anônima do Futebol (SAF) ao Grupo City, concretizada em 2023. Em janeiro de 2024, a equipe já havia treinado na Inglaterra, no centro de treinamento do Manchester City, então comandado por Pep Guardiola. Em 2025, a preparação foi transferida para a Espanha, onde o grupo utilizou as instalações do Girona, também pertencente ao conglomerado.",
-   "A temporada de 2026 foi a única desde a entrada do Grupo City no clube em que o Bahia não realizou pré-temporada no exterior."
-  ],
-  "tags": [
-   "Bahia",
-   "pré-temporada",
-   "Manchester City",
-   "Grupo City"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Bahia anuncia pré-temproada na Europa e volta a Manchester após dois anos",
-    "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/15/bahia-anuncia-pre-temporada-na-europa-e-volta-a-manchester-apos-dois-anos.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-15T12:43:57+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "5e6c10def0",
-  "slug": "idosas-de-casa-de-repouso-na-franca-se-divertem-com-gta-6-e-relatam-al-5e6c10",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Idosas de casa de repouso na França se divertem com GTA 6 e relatam alívio da tristeza",
-  "linha_fina": "Moradoras de um lar para idosos na França têm feito do jogo um passatempo diário, com ganhos de convívio, coordenação e aproximação com a família.",
-  "corpo": [
-   "Desde o lançamento mundial em novembro, o videogame GTA 6 também chegou a uma casa de repouso na França, onde se tornou a atividade preferida de um grupo de idosas, que jogam por longos períodos e entre risadas.",
-   "Uma das moradoras, Jaqueline Bogais, de 82 anos, contou à agência alemã Deutsche Welle (DW) que o mundo virtual a faz deixar de lado lembranças dolorosas. Segundo ela, não imaginava que o jogo pudesse aliviar seus momentos de tristeza.",
-   "A coordenadora de atividades Karine Gomes, também ouvida pela DW, afirmou que o game diversifica a rotina e estimula a interação, já que as moradoras jogam umas com as outras e se ajudam. Ela também citou ganhos de destreza no manuseio do controle.",
-   "Para algumas participantes, a experiência aproximou ainda mais a família. Jaqueline disse compartilhar suas partidas com os netos, que, segundo ela, ficaram surpresos com o interesse da avó pelo jogo.",
-   "O GTA é uma das franquias de videogame de maior sucesso no mundo, mas também é alvo de controvérsias por retratar violência, crimes, drogas e conteúdo sexual."
-  ],
-  "tags": [
-   "GTA 6",
-   "casa de repouso",
-   "idosos",
-   "França"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "'Esqueço a tristeza': idosas jogam GTA 6 em casa de repouso na França; VÍDEO",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/15/video-idosas-jogam-gta-6-casa-de-repouso-franca.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/32wRNm3Z6YapnIwPRfQ4CIvVLWY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/17/tania_santana_madalena.jpg?itok=oLxsg3B2",
-   "credito": "© Tania Santana Madalena/arquivo pessoal / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:44:01+00:00",
-  "sem_foto_ok": true
  }
 ]
