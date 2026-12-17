@@ -1,5 +1,393 @@
 [
  {
+  "id": "03e9513823",
+  "slug": "camara-aprova-texto-base-que-regulamenta-registro-digital-de-direitos-03e951",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara aprova texto-base que regulamenta registro digital de direitos sobre imóveis",
+  "linha_fina": "Projeto de Lei 3024/26 cria regras para a representação digital de bens imobiliários e ainda pode ser alterado em novas sessões.",
+  "corpo": [
+   "A Câmara dos Deputados aprovou o texto-base do Projeto de Lei 3024/26, que estabelece regras para a representação digital de direitos ligados a imóveis. A proposta altera a Lei de Registros Públicos (Lei 6.015/73). A votação ainda poderá ser retomada em sessões posteriores.",
+   "O projeto é de autoria do deputado Leur Lomanto Júnior (União-BA). O parecer apresentado em Plenário foi do relator, deputado Rodrigo de Castro (União-MG).",
+   "Segundo o relator, a proposta leva ao ambiente digital a mesma sistematização já existente nos registros de imóveis. Ele afirmou que, por meio da tecnologia blockchain, seria possível combinar agilidade com segurança jurídica, e que o token seria a representação digital do bem imobiliário. Para Rodrigo de Castro, o objetivo é facilitar negociações, ampliar o acesso a investimentos e dar mais segurança a compradores e investidores.",
+   "De acordo com o deputado, iniciativas privadas na área já avançam mais rapidamente do que a regulação, e a ausência de regras nacionais tem gerado decisões divergentes entre as corregedorias de Justiça dos estados.",
+   "No parecer, o relator retirou a limitação da cobrança de emolumentos a 0,5% do valor do negócio, além de um dispositivo que classificava alterações e cancelamentos como atos sem valor econômico. Com a mudança, os valores cobrados pelos cartórios passarão a seguir as tabelas estaduais.",
+   "Durante o debate, a deputada Soraya Santos (PL-RJ) criticou as cobranças previstas no texto e afirmou que elas oneram o cidadão e empreendedores. Já o líder da federação Psol-Rede, deputado Tarcísio Motta (Psol-RJ), disse que o projeto promove a fragmentação e a financeirização da propriedade, beneficiando, em sua avaliação, donos de cartórios e a especulação imobiliária."
+  ],
+  "tags": [
+   "registro de imóveis",
+   "blockchain",
+   "Câmara dos Deputados",
+   "emolumentos"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
+    "url": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261215185531027-768x473.jpg",
+   "credito": "Thiago Cristino/Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T05:43:15+00:00"
+ },
+ {
+  "id": "ce16f74bc5",
+  "slug": "camara-aprova-politica-nacional-de-tecnologia-social-texto-segue-para-ce16f7",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara aprova política nacional de tecnologia social; texto segue para o Senado",
+  "linha_fina": "Projeto da deputada Jandira Feghali cria diretrizes para soluções técnicas voltadas a saúde, energia, educação e água, e agora tramita no Senado.",
+  "corpo": [
+   "A Câmara dos Deputados aprovou um projeto de lei que institui a Política Nacional de Tecnologia Social, voltada ao desenvolvimento de soluções técnicas e socioculturais para problemas em áreas como saúde, energia, educação e água. A proposta seguirá agora para análise do Senado.",
+   "O Projeto de Lei 5294/25 é de autoria da deputada Jandira Feghali (PCdoB-RJ). Ele foi aprovado na forma de um substitutivo apresentado pela relatora, deputada Daiana Santos (PCdoB-RS), na Comissão de Ciência, Tecnologia e Inovação.",
+   "Uma das mudanças mais relevantes em relação ao texto original diz respeito ao financiamento. A versão inicial previa que 5% dos recursos anuais do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) fossem destinados obrigatoriamente à política. Pelo texto aprovado, o apoio às tecnologias sociais será feito com recursos do orçamento público, seguindo a orientação técnica do Ministério da Ciência, Tecnologia e Inovação (MCTI).",
+   "Entre as características que definem a tecnologia social, o projeto cita o acesso público, a possibilidade de reaplicação, a eficiência econômica e o potencial de gerar impacto social. Pedidos de patente ou de registro dessas tecnologias no Instituto Nacional da Propriedade Industrial (INPI) terão prioridade de análise.",
+   "Sobre a propriedade intelectual, a titularidade dos direitos de invenção será definida nos próprios contratos de fomento. A medida busca garantir que as comunidades que participaram da criação da solução também se beneficiem dos resultados. O texto original previa licenças gratuitas automáticas ao governo, dispositivo que não consta da versão aprovada.",
+   "O projeto também incorpora as tecnologias assistivas, voltadas à autonomia de pessoas com deficiência. Para a governança, estão previstos dois comitês: um responsável pela elaboração do Plano Nacional de Tecnologia Social e outro pela certificação dessas tecnologias. Há ainda mecanismos de cooperação federativa para que estados, municípios e o Distrito Federal possam aderir às ações e receber apoio técnico do governo federal.",
+   "Por fim, a proposta altera a Lei de Licitações e Contratos Administrativos e a Lei de Inovação Tecnológica para facilitar a compra dessas soluções pelo poder público, com previsão de margem de preferência em licitações e de contratação direta, por dispensa de licitação, em casos específicos."
+  ],
+  "tags": [
+   "tecnologia social",
+   "Câmara dos Deputados",
+   "inovação",
+   "Senado"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Câmara aprova projeto que cria a Política Nacional de Tecnologia Social",
+    "url": "https://www.camara.leg.br/noticias/1330863-camara-aprova-projeto-que-cria-a-politica-nacional-de-tecnologia-social"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216201036233-768x473.jpg",
+   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T05:43:20+00:00"
+ },
+ {
+  "id": "09f878f055",
+  "slug": "camara-aprova-aumento-de-pena-para-roubo-com-uso-de-capacete-ou-mascar-09f878",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara aprova aumento de pena para roubo com uso de capacete ou máscara",
+  "linha_fina": "Projeto prevê acréscimo de um terço na pena quando o criminoso ocultar o rosto; texto segue para análise do Senado.",
+  "corpo": [
+   "A Câmara dos Deputados aprovou um projeto de lei que eleva em um terço a pena para o crime de roubo quando o autor usar capacete, máscara, balaclava ou qualquer outro meio que oculte o rosto ou dificulte sua identificação. A proposta segue agora para o Senado.",
+   "O Projeto de Lei 6147/26 foi apresentado pelo deputado Marcos Pereira (Republicanos-SP). A versão aprovada no Plenário é um substitutivo elaborado pelo relator, deputado Wilson Santiago (Republicanos-PB).",
+   "Pelo texto, passa a existir um novo agravante, também com aumento de um terço da pena, para crimes dolosos cometidos com violência ou grave ameaça quando o agente se vale desses recursos para esconder o rosto.",
+   "A votação ocorreu durante sessão do Plenário realizada nesta quarta-feira, em que os parlamentares analisaram a matéria. A íntegra da sessão foi transmitida ao vivo pela TV Câmara."
+  ],
+  "tags": [
+   "roubo",
+   "Câmara dos Deputados",
+   "Código Penal",
+   "projeto de lei"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Câmara aprova aumento de pena para quem praticar roubo usando capacete ou máscara",
+    "url": "https://www.camara.leg.br/noticias/1330857-camara-aprova-aumento-de-pena-para-quem-praticar-roubo-usando-capacete-ou-mascara"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216175139206-768x473.jpg",
+   "credito": "Kayo Magalhães/Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T05:43:23+00:00"
+ },
+ {
+  "id": "6868038dca",
+  "slug": "milan-esta-disposto-a-pagar-ate-80-milhoes-de-euros-por-endrick-mas-re-686803",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Milan está disposto a pagar até 80 milhões de euros por Endrick, mas Real Madrid resiste",
+  "linha_fina": "Clube italiano aceita as exigências financeiras e contratuais, mas a saída do atacante brasileiro depende de mudança de postura dos espanhóis.",
+  "corpo": [
+   "O Milan está disposto a oferecer entre 70 milhões e 80 milhões de euros, o equivalente a R$ 432 milhões a R$ 494 milhões, pela contratação do atacante brasileiro Endrick, segundo apuração do ge. O clube italiano também se mostra disposto a atender às exigências do Real Madrid em relação às cláusulas contratuais. A dúvida é se o clube espanhol aceitará liberar o jogador diante dessa proposta.",
+   "Endrick, que deseja deixar o Real Madrid, tem interesse em defender o Milan, onde vislumbra mais espaço e sequência de jogos. O clube italiano trabalha pela contratação definitiva do jogador. Segundo a imprensa italiana, a operação incluiria uma cláusula de recompra em favor do Real Madrid, e o tema ganhou destaque em veículos como a La Gazzetta dello Sport na última quarta-feira.",
+   "Do lado espanhol, a postura é de manter o atacante. O técnico José Mourinho afirmou que o clube já se posicionou sobre o futuro do jogador e que Endrick seguirá no elenco para a sequência da temporada. Ele também minimizou as declarações do agente do atacante e disse que o Real Madrid é maior do que qualquer treinador, agente ou jogador.",
+   "Desde que retornou do empréstimo ao Lyon, Endrick não conseguiu conquistar espaço na equipe comandada por Mourinho. Na temporada atual, ele foi titular em apenas uma partida. Apesar da disposição financeira do Milan, a concretização do negócio depende de uma mudança de posição do Real Madrid em relação à saída do jogador."
+  ],
+  "tags": [
+   "Endrick",
+   "Milan",
+   "Real Madrid",
+   "transferências"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Milan se mostra disposto a atender exigências por Endrick, mas Real Madrid resiste",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/17/milan-se-mostra-disposto-a-atender-exigencias-por-endrick-mas-real-madrid-resiste.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-17T05:43:31+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "eb307e65c8",
+  "slug": "congresso-aprova-projeto-do-desenrola-3-0-com-versao-para-microempreen-eb307e",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Congresso aprova projeto do Desenrola 3.0 com versão para microempreendedores",
+  "linha_fina": "Texto segue para sanção de Lula e inclui renegociação de dívidas de MEIs, além de trechos sobre Gás do Povo, portabilidade do INSS e habitação.",
+  "corpo": [
+   "O Congresso Nacional aprovou nesta quarta-feira (16) o projeto de lei originado da medida provisória que criou o Desenrola 3.0, com uma versão do programa destinada a microempreendedores individuais (MEIs). A proposta segue agora para sanção do presidente Luiz Inácio Lula da Silva (PT).",
+   "Na Câmara dos Deputados, os parlamentares derrubaram as mudanças feitas pelo Senado e restabeleceram o texto que já tinha sido aprovado por eles na segunda-feira (15). Com isso, voltaram ao projeto os trechos que elevam multas para o setor de combustíveis e que responsabilizam solidariamente sócios e administradores. Pelo texto, o governo fica autorizado a criar, para os MEIs, os mesmos mecanismos previstos para pessoas físicas no programa.",
+   "A versão original do Desenrola 3.0 prevê a compra, com desconto mínimo de 90%, de dívidas de até R$ 10 mil que constam nos balanços dos bancos, com teto de R$ 15 bilhões. A ideia do governo é negociar com os endividados e repassar os descontos obtidos no atacado às instituições financeiras, liberando-as para ampliar o crédito.",
+   "O texto também reúne dispositivos sem relação direta com o tema central, chamados de jabutis. Entre eles, a prorrogação do programa Gás do Povo até 19 de novembro de 2031, que oferece recargas gratuitas de botijões de 13 kg a famílias de baixa renda inscritas no CadÚnico. Há ainda trechos sobre o Minha Casa, Minha Vida, o aporte de R$ 750 milhões no Fundo Garantidor da Habitação Popular, a prorrogação do prazo do FCVS até 30 de junho de 2027 para novos contratos, e a restrição à portabilidade de benefícios do INSS, que passa a ser possível apenas para bancos habilitados nos leilões de folha da Previdência.",
+   "O relator, senador Cid Gomes (PDT-CE), afirmou que incluiu parte desses dispositivos a pedido do governo e da Caixa Econômica Federal. Já a mudança na portabilidade foi uma sugestão do presidente da comissão especial, Jonas Donizete (PSD-SP), que argumenta que a medida busca proteger o modelo de licitação da folha do INSS. Parte semelhante já havia sido retirada do relatório da medida provisória das dívidas rurais no plenário, em uma votação que teve como um dos problemas o fato de o relator não ter lido, durante a discussão na comissão, os artigos que tratavam de temas alheios."
+  ],
+  "tags": [
+   "Desenrola 3.0",
+   "MEI",
+   "Congresso",
+   "Gás do Povo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Congresso aprova Desenrola 3.0 com renegociação de dívidas para MEIs",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/WNohLEeM0J0xTlV0O9diWm-n_cs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548439_7685e3bd6c_o.jpg?itok=1c77-sVV",
+   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T05:43:38+00:00"
+ },
+ {
+  "id": "1b0274c416",
+  "slug": "governo-ucraniano-rebate-lula-e-lembra-referendo-de-1991-sobre-indepen-1b0274",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Governo ucraniano rebate Lula e lembra referendo de 1991 sobre independência",
+  "linha_fina": "Porta-voz do Itamaraty ucraniano diz que consulta já foi feita em 1991 e que cabe a Putin encerrar a guerra.",
+  "corpo": [
+   "O governo da Ucrânia respondeu, nesta quarta-feira (16), a uma declaração do presidente Luiz Inácio Lula da Silva, que havia sugerido, em tom de brincadeira, que o líder russo, Vladimir Putin, contratasse o instituto de pesquisas Quaest para ouvir a população dos territórios ucranianos reivindicados por Moscou.",
+   "Em publicação na rede social X, o porta-voz do Ministério das Relações Exteriores da Ucrânia, Heorhii Tykhyi, lembrou que uma consulta desse tipo já havia sido realizada em 1º de dezembro de 1991, quando, segundo ele, mais de 90% dos eleitores, com maioria em todas as regiões do país, votaram a favor de viver em uma Ucrânia soberana e independente. Tykhyi acrescentou que a guerra não é necessária e que a única pessoa que precisa ser convencida disso é Putin, que, segundo ele, poderia encerrar o conflito a qualquer momento, sem a necessidade de novas pesquisas.",
+   "A fala de Lula foi feita na terça-feira (15), em entrevista a jornalistas após o encerramento da cúpula do G20, realizada em Doral, na Flórida. Ao comentar os argumentos usados por Putin para justificar a guerra, o presidente brasileiro afirmou que, se fossem verdadeiras as alegações do líder russo sobre a identidade cultural dos habitantes dessas regiões, não haveria necessidade de um conflito armado, e sugeriu que se fizesse uma pesquisa para que a população escolhesse se queria ser russa ou ucraniana. Putin participou da cúpula por meio de pronunciamento em vídeo. O presidente ucraniano, Volodimir Zelenski, não foi convidado pelo governo de Donald Trump para o encontro.",
+   "O tema tem histórico recente. Em setembro de 2022, a Rússia realizou referendos de anexação em quatro regiões ucranianas parcialmente ocupadas por suas forças: Donetsk, Lugansk, Kherson e Zaporíjia, que juntas representam cerca de 15% do território do país. As consultas, feitas sob forte presença militar, foram classificadas como ilegítimas por potências ocidentais, por contrariarem o direito internacional e a Constituição ucraniana, que determina que alterações territoriais sejam decididas apenas por referendo nacional. Segundo os resultados divulgados à época, a anexação obteve apoio de 87% em Kherson e de mais de 99% em Donetsk, em votações de baixa transparência e sem acompanhamento internacional.",
+   "Uma pesquisa do jornal americano The Washington Post, feita em parceria com três institutos independentes em janeiro de 2022, antes da invasão russa, apontou cenário diferente. Entre 4.000 entrevistados no Donbass, 42% disseram preferir permanecer na Ucrânia, 31% defenderam a anexação pela Rússia e 9% almejavam a independência. Nas áreas controladas por Kiev, 72% queriam que os territórios ficassem com a Ucrânia; já nas porções controladas por separatistas, 49% disseram querer fazer parte da Rússia."
+  ],
+  "tags": [
+   "Ucrânia",
+   "Lula",
+   "Rússia",
+   "Putin"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Ucrânia rebate Lula após brasileiro sugerir 'pesquisa da Quaest' sobre guerra",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ucrania-rebate-lula-apos-brasileiro-sugerir-pesquisa-da-quaest-sobre-guerra.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/xiMQxi6FS5osznPstH27mZzELmQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/20/img_2660.jpg?itok=j2hamPJl",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T05:43:44+00:00"
+ },
+ {
+  "id": "651e00e127",
+  "slug": "walter-salles-critica-projeto-de-regulacao-do-streaming-e-cobra-correc-651e00",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Walter Salles critica projeto de regulação do streaming e cobra correções",
+  "linha_fina": "Diretor de Ainda Estou Aqui aponta distorções no texto aprovado pelo Senado, que aguarda sanção presidencial.",
+  "corpo": [
+   "O cineasta Walter Salles divulgou uma carta em que critica o projeto de regulamentação do streaming aprovado pelo Senado na semana passada e afirma que pontos do texto que prejudicam o cinema nacional devem ser corrigidos com urgência. A proposta aguarda sanção do presidente Lula.",
+   "Diretor de Ainda Estou Aqui, vencedor do Oscar de Melhor Filme Internacional de 2025, Salles defende que a lei preveja janelas de exclusividade para a exibição de filmes nos cinemas, mecanismo que existe na França e ficou fora do texto brasileiro. Segundo ele, o percentual do faturamento das plataformas que deverá ser investido em produções nacionais, de 3%, é bem inferior ao adotado em outros países com legislação semelhante, onde varia de 20% a 25%.",
+   "O diretor também considera inaceitável a possibilidade, prevista no projeto, de que cada capítulo de uma série ou novela seja contabilizado como obra brasileira distinta. Para ele, essa brecha prejudica a pluralidade da produção independente do país. Na carta, Salles afirma que a regulação do setor deveria ter ocorrido desde o início da atuação das plataformas no Brasil e atribui a demora aos sucessivos governos.",
+   "A manifestação se soma a críticas de outros nomes do cinema nacional e internacional, como Kleber Mendonça Filho, Gabriel Mascaro, Anna Muylaert, Laís Bodanzky e a atriz Sonia Braga."
+  ],
+  "tags": [
+   "streaming",
+   "Walter Salles",
+   "regulação",
+   "cinema brasileiro"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Walter Salles critica projeto de streaming e cobra correções urgentes; leia carta",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/PqiNH7_kDq7Q8ArwufK751_Ncb0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb2009-2.jpg?itok=nOJ4uP-G",
+   "credito": "© Fabio Rodrigues Pozzebom/Agência Brasil/Arquivo",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T05:43:48+00:00"
+ },
+ {
+  "id": "c2f6f605e8",
+  "slug": "stf-rejeita-queixa-de-ratinho-contra-erika-hilton-por-postagem-sobre-t-c2f6f6",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "STF rejeita queixa de Ratinho contra Erika Hilton por postagem sobre trabalho escravo",
+  "linha_fina": "Relator, ministro Dias Toffoli, negou ação por calúnia e difamação apresentada pelo apresentador contra a deputada do PSOL-SP.",
+  "corpo": [
+   "O Supremo Tribunal Federal (STF) rejeitou a queixa-crime apresentada pelo apresentador Carlos Roberto Massa, o Ratinho, contra a deputada federal Erika Hilton (PSOL-SP). A ação acusava a parlamentar de calúnia e difamação por publicações feitas em redes sociais sobre um caso de trabalho escravo ocorrido em 2016.",
+   "O ministro Dias Toffoli, relator do caso, foi quem analisou a ação. O material disponível não detalha os fundamentos da decisão nem o conteúdo exato das postagens questionadas.",
+   "O apresentador do SBT questionava falas da deputada relacionadas ao caso de 2016. Procurado para comentar a situação, o empresário não se manifestou até o fechamento desta matéria."
+  ],
+  "tags": [
+   "STF",
+   "Erika Hilton",
+   "Ratinho",
+   "trabalho escravo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "STF rejeita queixa de Ratinho contra Erika Hilton por postagem sobre trabalho escravo",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/stf-rejeita-queixa-de-ratinho-contra-erika-hilton-por-postagem-sobre-trabalho-escravo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/FCn-aWQNg28FTAxx8uY9bpm2dn0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/lula3781-14.jpg?itok=TgyA5r5d",
+   "credito": "© Lula Marques/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T05:43:52+00:00"
+ },
+ {
+  "id": "fc7febaa1a",
+  "slug": "flamengo-avalia-opcoes-no-elenco-apos-punicao-de-jorginho-por-doping-fc7feb",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Flamengo avalia opções no elenco após punição de Jorginho por doping",
+  "linha_fina": "Com Jorginho afastado nos primeiros quatro meses de 2027, Lucas Paquetá aparece como principal alternativa, e o clube deve manter cautela no mercado.",
+  "corpo": [
+   "Com a confirmação da punição aplicada a Jorginho, o Flamengo precisará levar em conta, no planejamento para a próxima temporada, a ausência do jogador nos primeiros quatro meses de 2027. O novo técnico, Joaquín Papa, chega ao Rio de Janeiro nesta quinta-feira e já deve começar a estudar as possibilidades para o elenco.",
+   "Lucas Paquetá é apontado como o nome que pode ganhar mais oportunidades. Contratado pelo clube por R$ 315,6 milhões, somando compra de direitos federativos, luvas e intermediação, o meia-atacante foi a opção preferida de Leonardo Jardim nas ausências de Jorginho na temporada. A expectativa interna é que ele ganhe regularidade em 2027, após uma pré-temporada e férias, como ocorreu com Samuel Lino em 2026.",
+   "Saúl e De la Cruz, cotados para deixar o clube na janela, podem ter sua permanência reavaliada diante da ausência do volante. Evertton Araújo, que costuma atuar como primeiro volante, também pode ser utilizado, e Allan, que retorna de empréstimo do Corinthians, será avaliado. O clube precisa ainda reduzir o número de estrangeiros: terá 11, e o limite para relacionar será de oito em 2027.",
+   "Quanto a reforços para a posição, a diretoria deve adotar postura mais cautelosa. Já foi contratado para 2027 o volante Pedro Henrique, de 18 anos, vindo do Paysandu por R$ 3 milhões, que se apresenta no início do ano. A diretoria também projeta redução da folha salarial para o próximo ano. Papa se reunirá com Eduardo Barroca, coordenador técnico do clube, na sexta-feira e no sábado, no Ninho do Urubu, e depois seguirá as conversas de forma remota."
+  ],
+  "tags": [
+   "Flamengo",
+   "Jorginho",
+   "doping",
+   "Lucas Paquetá"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Flamengo vai contratar substituto de Jorginho? Entenda cenário e veja as opções no elenco",
+    "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/flamengo-vai-contratar-substituto-de-jorginho-entenda-cenario-e-veja-as-opcoes-no-elenco.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/GOrGGBXYCfiX09VU7N9_TcMVETA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/jorge_jesus_e_zico_dois_personagens_que_marcaram_o_futebol_do_flamengo.jpg?itok=0-IybXTl",
+   "credito": "© fotoscrflamengo / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T05:44:00+00:00"
+ },
+ {
+  "id": "0a2d3a775e",
+  "slug": "onu-enfrenta-impasse-inedito-e-nao-consegue-eleger-proximo-secretario-0a2d3a",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "ONU enfrenta impasse inédito e não consegue eleger próximo secretário-geral",
+  "linha_fina": "Após 11 votações e cinco meses de disputa, Conselho de Segurança segue dividido; cresce a possibilidade de nomeação de um interino.",
+  "corpo": [
+   "A Organização das Nações Unidas (ONU) não conseguiu escolher seu próximo secretário-geral na 11ª votação realizada nesta quarta-feira (16), em Nova York. A eleição ocorre a menos de duas semanas do fim do mandato de António Guterres e já se arrasta por cinco meses, sem consenso entre os cinco membros permanentes do Conselho de Segurança: China, Estados Unidos, França, Reino Unido e Rússia.",
+   "Na votação desta quarta, a candidata da Costa Rica, Rebeca Grynspan, teve três apoios de membros permanentes, mas recebeu dois vetos. A candidata dos Emirados Árabes Unidos, Lana Nusseibeh, obteve dois apoios, um veto e duas posições indiferentes. Para ser nomeado, um candidato precisa não ter nenhum veto entre os permanentes e alcançar maioria entre os dez membros rotativos do colegiado.",
+   "Os vetos refletem resistências específicas. Grynspan é alvo de oposição dos Estados Unidos e da Rússia, apesar de um entendimento informal de que o cargo deveria caber a um representante da América Latina e do Caribe. Já o Reino Unido se opõe a Nusseibeh, citando o suposto envolvimento dos Emirados Árabes Unidos na guerra civil do Sudão, por meio do envio de drones e mercenários às Forças de Apoio Rápido, facção acusada de crimes de guerra. O premiê britânico, Andy Burnham, tornou público o veto, algo incomum em negociações diplomáticas, que costumam ser discretas.",
+   "Há sete candidatos na disputa, mas a escolha se concentra em Grynspan, ex-vice-presidente da Costa Rica, e Nusseibeh, ex-representante permanente dos Emirados na ONU. Outros postulantes são Carolyn Birkett, Rafael Grossi, Ivone A-Baki, Olara Otunnu e Feridun Hadi Sinirlioglu. Michelle Bachelet, Maria Fernanda Espinosa e Macky Sall desistiram ao longo do processo.",
+   "Diante do travamento, o jornal Financial Times informou que três diplomatas estariam sendo considerados para uma eventual nomeação de secretário-geral interino: Catherine Pollard, de Guiana, Movses Abelian, da Armênia, e Elinor Hammarskjold, da Suécia. A última é sobrinha-neta de Dag Hammarskjold, secretário-geral morto em um acidente aéreo em 1961, caso em que, naquele ano, U Thant foi nomeado para completar o mandato e depois foi eleito efetivamente.",
+   "O processo atual já é o mais longo da história da instituição, criada após a Segunda Guerra Mundial. Em 1981, foram necessárias 17 rodadas de votação para escolher o peruano Javier Pérez de Cuéllar, mas a disputa durou três meses, de outubro a dezembro, menos da metade do tempo já transcorrido agora."
+  ],
+  "tags": [
+   "ONU",
+   "secretário-geral",
+   "Conselho de Segurança",
+   "António Guterres"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Em impasse histórico, ONU não consegue eleger próximo secretário-geral",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/em-impasse-historico-onu-nao-consegue-eleger-proximo-secretario-geral.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/DA0g3DR0GPJAalE6UxG-fpp-rvY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/23/54807403399_cdd733fbc5_o.jpg?itok=462x0Hiq",
+   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-17T05:44:07+00:00"
+ },
+ {
+  "id": "aad16abe74",
+  "slug": "entenda-a-suspensao-de-insumos-para-canetas-emagrecedoras-manipuladas-aad16a",
+  "editoria": "ciencia-saude",
+  "modo": "original",
+  "titulo": "Entenda a suspensão de insumos para canetas emagrecedoras manipuladas",
+  "linha_fina": "Anvisa barra por 270 dias a importação de IFAs; perícia da PF achou produtos sem princípio ativo ou com mistura não aprovada no mundo.",
+  "corpo": [
+   "A Anvisa suspendeu, em caráter cautelar e imediato, por 270 dias, a importação de insumos farmacêuticos ativos (IFAs) usados por farmácias de manipulação para produzir medicamentos que imitam o hormônio GLP-1. É o caso da semaglutida e da tirzepatida, presentes nas chamadas canetas emagrecedoras. A decisão foi tomada pela diretoria colegiada na quarta-feira (16).",
+   "Segundo a agência, a medida responde a irregularidades identificadas na importação desses insumos e na manipulação dos medicamentos, entre elas a produção em larga escala em desacordo com as normas sanitárias. O objetivo declarado é interromper a entrada de novas cargas enquanto a Anvisa revisa as regras que regem a manipulação. A diretoria deverá reavaliar a suspensão antes de os 270 dias terminarem.",
+   "A votação estava parada desde 6 de maio, quando o diretor Thiago Campos pediu vista do processo. O relator, Daniel Meirelles, defendia manter as importações com análise documental e laboratorial de cada lote pelo INCQS, da Fiocruz. Campos divergiu, por entender que critérios mais rigorosos para novas importações não bastariam diante dos problemas encontrados na cadeia de distribuição e manipulação. Ele citou uma auditoria interna que apontou importação por empresa impedida de fazê-la, pedidos aprovados com laudos de laboratórios não habilitados e demora para interditar cargas. Segundo o material, a maioria dos diretores também considerou insuficiente a proposta de novas regras. Meirelles não participou da reunião: pediu férias após vir a público que é alvo de investigação da Polícia Federal sobre suposto favorecimento a empresas do setor de manipulados.",
+   "Na prática, a suspensão não proíbe a manipulação. As farmácias podem continuar usando estoques de insumos que já tenham autorização definitiva da Anvisa. Os insumos já importados, mas ainda não liberados, e as cargas comprovadamente embarcadas antes da entrada em vigor da medida passarão por testes de qualidade exclusivamente no INCQS. As canetas industrializadas com registro seguem à venda normalmente.",
+   "Em paralelo, a Anvisa divulgou uma perícia da Polícia Federal feita a seu pedido, com 341 amostras apreendidas ao longo de 2026: 277 de industrializados e 64 de manipulados. Entre os manipulados, que correspondiam a 220 frascos, cinco amostras não informavam o princípio ativo no rótulo. Nas outras 59, 13,6% tinham composição diferente da declarada. Em 21 frascos não foram detectadas semaglutida nem tirzepatida, e em outros oito havia as duas substâncias juntas, combinação cuja segurança e eficácia não foram avaliadas, segundo a Anvisa.",
+   "Entre os industrializados, que somavam 11.632 frascos e canetas, 212 amostras eram de produtos sem registro no Brasil, e 205 delas declaravam origem paraguaia. Outras 63 tinham procedência desconhecida e duas não traziam identificação. Das 42 amostras cuja formulação pôde ser verificada, 14,3% continham substâncias diferentes dos análogos de GLP-1, o equivalente a pelo menos 797 unidades. Em 19 amostras, os produtos eram apresentados como destinados a pesquisa, estratégia que, para a Anvisa, serve para disfarçar a venda irregular. Os resultados não permitem estimar quanto do mercado é irregular, porque as amostras são pequena parte do que foi apreendido.",
+   "A Anvisa também registrou, entre agosto de 2025 e agosto de 2026, 1.904 notificações de eventos adversos ligados a agonistas de GLP-1, das quais 1.623 (85%) foram classificadas como graves. Houve 392 casos com hospitalização ou prolongamento de internação, 48 com ameaça à vida e 47 com incapacidade persistente ou significativa. O material não detalha a relação entre esses casos e produtos manipulados ou irregulares.",
+   "Há pontos em aberto. A associação das farmácias de manipulação de estéreis, a Anme, criticou a decisão: diz defender fiscalização rigorosa, mas afirma que a medida penaliza empresas regulares e irregulares, ameaça a continuidade de tratamentos, pode concentrar o mercado e estimular o comércio clandestino. A agência não detalhou como a suspensão afetará a oferta de manipulados ao longo dos 270 dias. Anvisa e Polícia Federal ainda finalizam um acordo de cooperação para ampliar fiscalização, monitoramento e investigação, com troca de informações e análises laboratoriais."
+  ],
+  "tags": [
+   "Anvisa",
+   "canetas emagrecedoras",
+   "Polícia Federal",
+   "medicamentos manipulados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "Polícia Federal identifica emagrecedores manipulados sem nenhum princípio ativo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/policia-federal-identifica-emagrecedores-manipulados-sem-nenhum-principio-ativo.shtml"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Qbx0k1tiQrzmxRdzCgk6qqYycd0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/17/canetas_reutilizaveis_para_insulina.jpg?itok=zj5HxjJn",
+   "credito": "© Caroline Morais/Ministério da S / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-17T05:44:34+00:00"
+ },
+ {
   "id": "e728fc06d1",
   "slug": "camara-aprova-projeto-que-libera-circulacao-de-tratores-em-acostamento-e728fc",
   "editoria": "politica",
@@ -128,7 +516,12 @@
     "url": "https://g1.globo.com/mundo/noticia/2026/12/17/por-dentro-da-ultima-capital-do-mundo-que-segue-dividida-por-arames-farpados-e-torres-de-vigilancia.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/9qV0BQrvbqGp8POdybo34Soa78g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/30/1000478816.jpg?itok=p_5KDj_3",
+   "credito": "© Agência de Notícias Saharaui/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-17T04:43:37+00:00",
   "sem_foto_ok": true
  },
@@ -705,7 +1098,12 @@
     "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-faz-novos-cortes-no-jornalismo-e-demite-principal-diretora-do-sbt-news.shtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/gFZVARHnk9GomL8O1fxzYFAgosk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/25061059447_5922b13fb7_o.jpg?itok=r7f92Om6",
+   "credito": "© Alan Santos/PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-17T03:44:18+00:00",
   "sem_foto_ok": true
  },
@@ -20661,412 +21059,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-15T13:50:24+00:00"
- },
- {
-  "id": "bb7f2d9b3c",
-  "slug": "cni-preve-queda-de-1-7-na-industria-de-transformacao-em-2027-bb7f2d",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "CNI prevê queda de 1,7% na indústria de transformação em 2027",
-  "linha_fina": "Projeção indica segundo recuo seguido do setor, após retração estimada de 1,4% em 2026; PIB total deve crescer 0,5%.",
-  "corpo": [
-   "A Confederação Nacional da Indústria (CNI) estimou nesta terça-feira (15) que o Produto Interno Bruto (PIB) da indústria de transformação deve recuar 1,7% em 2027. Caso a previsão se confirme, será a segunda queda consecutiva do setor, já que a entidade projeta retração de 1,4% para este ano.",
-   "Para o conjunto da economia, a CNI estima crescimento de 0,5% no próximo ano, a menor expansão em sete anos. Segundo a entidade, o cenário mostra que o modelo atual de crescimento começa a apresentar sinais de esgotamento.",
-   "O presidente da CNI, Ricardo Alban, afirmou que o resultado é preocupante, sobretudo porque a indústria deve permanecer estagnada. Ele argumentou que nenhum país se desenvolveu sem o protagonismo industrial e citou os juros altos e a falta de previsibilidade como entraves ao setor.",
-   "De acordo com a CNI, a indústria de transformação enfrentará, além dos juros elevados, a concorrência de produtos importados e o fim da escala 6 por 1, que deve elevar o custo do trabalho. Por outro lado, a entidade considera que a expectativa de queda no preço do petróleo, o reajuste do salário mínimo e de benefícios sociais podem atenuar parte do impacto negativo, mas não o suficiente para evitar um novo recuo do setor."
-  ],
-  "tags": [
-   "CNI",
-   "indústria",
-   "PIB",
-   "juros"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido",
-    "url": "https://g1.globo.com/economia/noticia/2026/12/15/cni-estima-queda-de-17percent-na-industria-de-transformacao-em-2027-o-segundo-tombo-seguido.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/0pz48-z7AA-9N2AsN8QkIgahEnY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/cni.jpg?itok=nja-4_uF",
-   "credito": "© CNI/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T13:50:30+00:00"
- },
- {
-  "id": "1a67591263",
-  "slug": "g7-e-trem-disputam-a-final-do-campeonato-amapaense-sub-15-de-futsal-1a6759",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "G7 e Trem disputam a final do Campeonato Amapaense Sub-15 de Futsal",
-  "linha_fina": "Equipes venceram as semifinais na segunda-feira e decidem o título estadual na quarta-feira, às 20h10.",
-  "corpo": [
-   "G7 e Trem estão na final do Campeonato Amapaense Sub-15 de Futsal 2026. As equipes garantiram a vaga nas semifinais disputadas na noite desta segunda-feira (14), no Ginásio da Polícia Militar, em Macapá.",
-   "Na primeira semifinal, o G7 venceu o Independente por 2 a 1 e terminou em primeiro lugar. O resultado interrompeu a sequência invicta do adversário, que havia somado quatro vitórias em quatro jogos até chegar à semifinal. O Independente havia liderado o Grupo C na primeira fase, com nove pontos.",
-   "Na segunda semifinal, o Trem venceu o Butão por 3 a 2 e conquistou a outra vaga na decisão. O Butão também chegou ao mata-mata sem derrotas, após liderar o Grupo A com sete pontos.",
-   "A final está marcada para quarta-feira (16), às 20h10, também no Ginásio da Polícia Militar. G7 e Trem já se enfrentaram na fase de grupos, em jogo vencido pelo G7 por 5 a 3. Antes da decisão do Sub-15, Butão e G7 disputam o título do Campeonato Amapaense Sub-13, às 19h20, no mesmo local."
-  ],
-  "tags": [
-   "futsal",
-   "Amapaense Sub-15",
-   "G7",
-   "Trem"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "G7 derruba invicto Independente e Trem vence o Butão para fazer final do Amapaense Sub-15 de Futsal",
-    "url": "https://ge.globo.com/ap/noticia/2026/12/15/g7-derruba-invicto-independente-e-trem-vence-o-butao-para-fazer-final-do-amapaense-sub-15-de-futsal.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2022/10/06/104701/normal@2x.jpg",
-   "credito": "Brunella França / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T13:50:34+00:00"
- },
- {
-  "id": "dde8ef1749",
-  "slug": "governo-do-rj-divulga-calendario-do-ipva-2027-com-desconto-de-3-a-vist-dde8ef",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Governo do RJ divulga calendário do IPVA 2027 com desconto de 3% à vista",
-  "linha_fina": "Cota única vence entre 19 de janeiro e 3 de fevereiro; parcelamento em três vezes segue até 7 de abril.",
-  "corpo": [
-   "O governo do Rio de Janeiro publicou nesta terça-feira (15), no Diário Oficial, o calendário do Imposto sobre a Propriedade de Veículos Automotores (IPVA) de 2027. Segundo a resolução da Secretaria de Estado de Fazenda, a cota única terá vencimentos entre 19 de janeiro e 3 de fevereiro, enquanto o pagamento parcelado seguirá até 7 de abril.",
-   "Pelo calendário, quem pagar o imposto à vista terá desconto de 3%, desde que o valor integral seja quitado até a data de vencimento da cota única. Já os contribuintes que preferirem dividir o tributo poderão fazê-lo em três cotas mensais, iguais e sucessivas, sem desconto. A tabela com os valores da base de cálculo e os procedimentos detalhados para o recolhimento ainda serão divulgados em uma resolução específica.",
-   "O documento de arrecadação (Darj), necessário para o pagamento, deverá ser emitido exclusivamente pelo endereço oficial do governo, informando o Renavam na opção \"Emissão DARJ IPVA\". A guia pode ser quitada via Pix, em qualquer banco, ou por código de barras em instituições financeiras credenciadas. A Fazenda informou que o Darj estará disponível para impressão nos primeiros dias de janeiro.",
-   "De acordo com a legislação, as alíquotas são de 4% para carros flex, 2% para motos, 1,5% para veículos a GNV e 0,5% para elétricos, aplicadas sobre os valores de mercado definidos pela Fundação Fipe. Veículos com mais de 15 anos de fabricação são isentos do imposto, benefício concedido automaticamente, sem necessidade de requerimento pelo proprietário, segundo a Sefaz-RJ.",
-   "Quem perder o prazo estará sujeito a multa de mora de 0,33% por dia de atraso, limitada a 20% do valor do imposto, além de juros equivalentes à taxa Selic acumulada mensalmente, somados a 1% referente ao mês do pagamento. Débitos de anos anteriores não impedem o pagamento do IPVA do exercício atual, mas bloqueiam o agendamento de serviços no Detran e a emissão de certidão negativa de tributos estaduais, podendo levar o débito a protesto ou à inscrição em dívida ativa.",
-   "A Fazenda orienta que o contribuinte digite o endereço do site diretamente no navegador, evitando buscadores que possam levar a páginas falsas usadas em golpes, e confira o CNPJ 42.498.675/0001-52 e o recebedor \"SEFAZ RJ - Secretaria de Estado de Fazenda do RJ\" antes de confirmar qualquer pagamento via Pix. Dúvidas podem ser esclarecidas pelo telefone (21) 2334-4440 ou pelo e-mail ipva.atendimento@fazenda.rj.gov.br."
-  ],
-  "tags": [
-   "IPVA",
-   "Rio de Janeiro",
-   "calendário IPVA 2027",
-   "Sefaz-RJ"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Governo do Rio divulga calendário de desconto e parcelamento do IPVA 2027; veja por placa",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-do-rio-divulga-calendario-de-desconto-e-parcelamento-do-ipva-2027-veja-por-placa.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://sefaz.es.gov.br/media/Not%C3%ADcias/WhatsApp%20Image%202025-12-02%20at%2011.19.49.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=9ILl4Pk%2Fk5wjGBMh7DNpxCvxIaWLbZrLyX6muGCg39k%3D",
-   "credito": "SEFAZ-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T13:50:44+00:00"
- },
- {
-  "id": "3fa9102dca",
-  "slug": "onu-diz-que-russia-cometeu-crime-de-guerra-com-doutrinacao-de-criancas-3fa910",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "ONU diz que Rússia cometeu crime de guerra com doutrinação de crianças ucranianas",
-  "linha_fina": "Relatório da Comissão de Investigação aponta russificação de crianças em territórios ocupados e cita pressão sobre famílias e militarização escolar.",
-  "corpo": [
-   "A Rússia violou o direito internacional ao obrigar centenas de milhares de crianças ucranianas a ingressar em seu sistema educacional nos territórios ocupados da Ucrânia desde o início da invasão, em 2022, segundo uma investigação da Organização das Nações Unidas (ONU) divulgada nesta terça-feira (15).",
-   "De acordo com o relatório da Comissão de Investigação da ONU, o documento descreve uma \"doutrinação e russificação de crianças\" em larga escala no leste da Ucrânia. Famílias que se recusavam a aderir enfrentavam ameaças, intimidação e punições, e outras foram forçadas a deixar a região. Para o órgão, ao causar sofrimento grave às crianças e a seus pais, as autoridades russas cometeram o crime de guerra de tratamento desumano. A comissão também apontou a prática de perseguição, enquadrada como crime contra a humanidade, por negar às crianças uma educação que respeitasse sua língua, cultura e valores.",
-   "O texto, de 28 páginas, baseia-se principalmente em 161 relatos de crianças e jovens, de seus familiares e de educadores, além de documentos oficiais e publicações de instituições russas. Segundo a investigação, escolas e outras instituições de ensino foram usadas para incentivar o alistamento no Exército russo. Militares que combateram na Ucrânia eram convidados a visitar escolas para falar sobre suas ações, e alunos a partir de 14 anos eram obrigados a manusear armas e participar de exercícios militares como parte do currículo. Depoimentos citados no documento indicam que muitas crianças passaram a se identificar como russas.",
-   "A missão diplomática russa em Genebra não respondeu às perguntas sobre o relatório e encaminhou à agência Reuters um comunicado que critica o histórico da Ucrânia e condena o que chamou de \"russofobia desenfreada\" no país. Um porta-voz da comissão afirmou que uma versão preliminar foi compartilhada com a Federação Russa, sem resposta.",
-   "As conclusões somam-se a outros documentos recentes da ONU. Um deles aponta que a Rússia confiscou milhares de imóveis de pessoas deslocadas nos territórios ucranianos sob ocupação, em uma política de \"confisco em massa\"; Moscou não quis comentar. Já o alto comissário da ONU para os Direitos Humanos, Volker Türk, manifestou na segunda-feira (14) preocupação com milhares de civis ucranianos detidos em áreas ocupadas sob acusações de alta traição ou espionagem. Em resposta, a Rússia acusou a Ucrânia de violações sistemáticas de direitos humanos, sem abordar as preocupações levantadas por Türk."
-  ],
-  "tags": [
-   "Rússia",
-   "Ucrânia",
-   "ONU",
-   "crianças"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Rússia cometeu crime de guerra com 'doutrinação e russificação' de crianças ucranianas, denuncia ONU",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/15/doutrinacao-de-criancas-ucranianas-pela-russia-viola-o-direito-internacional-diz-onu.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/hT3E4zrL9JjzacQOUjgLAlvNmPw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/s6aqt0gfiqlimimy9syztsaplsrlxgao.jpg?itok=atMKSQah",
-   "credito": "© kremlin.ru / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T13:50:49+00:00"
- },
- {
-  "id": "d565221516",
-  "slug": "novo-regulamento-da-cbf-libera-transferencias-na-serie-a-em-2027-enten-d56522",
-  "editoria": "esportes",
-  "modo": "original",
-  "titulo": "Novo regulamento da CBF libera transferências na Série A em 2027; entenda o efeito",
-  "linha_fina": "Regras do Brasileirão mudam inscrição e troca de clubes. Botafogo, rebaixado, depende de vendas para fechar o orçamento da Série B.",
-  "corpo": [
-   "A CBF divulgou nesta segunda-feira (14) o regulamento do Campeonato Brasileiro de 2027, com mudanças aprovadas em novembro em conselho técnico com os clubes. A principal altera a inscrição e a transferência de jogadores durante a competição.",
-   "Até a temporada atual, um atleta só podia trocar de clube dentro da Série A se tivesse disputado no máximo 12 rodadas. Passando disso, não poderia jogar pela nova equipe no torneio. Com o novo texto, esse limite de partidas deixa de existir. Também cai a restrição ao número de jogadores vindos de outros times da mesma divisão.",
-   "O regulamento confirma ainda a criação de duas listas de inscrição na Série A. A \"Lista A\" é destinada a jogadores acima de 23 anos, com 30 vagas por clube. A \"Lista B\" reserva 20 vagas para atletas com menos de 23 anos.",
-   "Há ajustes nos critérios de desempate, cuja redação foi reescrita para evitar interpretações diferentes. A ordem é: vitórias, saldo de gols, gols marcados, confronto direto, menos cartões vermelhos, menos cartões amarelos e sorteio. O confronto direto só é descartado quando mais de duas equipes empatam nos três primeiros itens. Cartões passam a contar apenas para quem estiver relacionado na súmula, seguindo regra da IFAB.",
-   "No caso do Botafogo, o peso das transferências aparece em outro plano: o do caixa. Segundo o último relatório da recuperação judicial, divulgado no fim de novembro, a SAF projeta saldo positivo de R$ 149,7 milhões em janeiro, valor que considera as operações de compra e venda de jogadores. As previsões seguintes são de R$ 147,4 milhões em julho e R$ 17,7 milhões em dezembro.",
-   "A janela de transferências abre em 4 de janeiro, e o clube, que disputará a Série B, já recebe sondagens por seus atletas. O Botafogo fixou em 25 milhões de euros (cerca de R$ 154 milhões) o preço do volante Danilo, que aguarda propostas e prioriza o Palmeiras. Só essa venda superaria o saldo projetado, mas o clube pretende investir em reforços para a Série B, o que reduziria o resultado final. Também estão na lista Arthur Cabral, alvo do Grêmio, e Artur, emprestado ao São Paulo, que deve tentar mantê-lo. Allan e Edenilson têm contrato perto do fim.",
-   "A outra frente é a folha. O clube projeta gasto mensal de R$ 12 milhões a R$ 15 milhões com salários do futebol na Série B, contra R$ 25 milhões mensais em 2026.",
-   "O que ainda não está claro é o efeito direto das novas regras sobre o Botafogo. O material disponível não relaciona o regulamento da Série A às negociações do clube, que jogará a segunda divisão. Também não há detalhes sobre como as mudanças afetarão as contratações de outros times nem sobre eventuais regras específicas da Série B."
-  ],
-  "tags": [
-   "CBF",
-   "Botafogo",
-   "Transferências",
-   "Brasileirão 2027"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Quanto o Botafogo precisa vender? Entenda o peso das transferências no orçamento de 2027",
-    "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/15/quanto-o-botafogo-precisa-vender-entenda-o-peso-das-transferencias-no-orcamento-de-2027.ghtml"
-   },
-   {
-    "nome": "Folha",
-    "titulo": "CBF muda regulamento de transferências de jogadores para o próximo Brasileiro",
-    "url": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/cbf-muda-regulamento-de-transferencias-de-jogadores-para-o-proximo-brasileiro.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/kZz3N6CyCPHJ8t1qabd8eAQUxeg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/whatsapp_image_2026-11-29_at_18.56.19.jpeg?itok=N3WH_c7A",
-   "credito": "© JP Pinheiro/Agencia Mirassol / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T13:51:09+00:00"
- },
- {
-  "id": "5210864f7d",
-  "slug": "brasil-mexico-e-canada-se-aproximam-para-reagir-ao-tarifaco-de-trump-521086",
-  "editoria": "brasil",
-  "modo": "original",
-  "titulo": "Brasil, México e Canadá se aproximam para reagir ao tarifaço de Trump",
-  "linha_fina": "Encontro à margem do G20, em Miami, pode resultar em grupo sobre comércio e crime organizado; veja o que se sabe e o que falta definir.",
-  "corpo": [
-   "O presidente Lula, a presidente do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, se reúnem nesta terça-feira (15), às margens da cúpula do G20, em Miami. A agenda oficial do presidente brasileiro prevê o início da conversa às 11h15, no horário de Brasília. O encontro acontece na cidade onde o presidente dos EUA, Donald Trump, recebe os líderes das maiores economias do mundo.",
-   "A motivação central é comercial. Desde 2025, o Brasil enfrenta ondas de tarifas americanas sobre seus produtos. A primeira, em julho daquele ano, foi justificada por Washington como resposta ao julgamento do ex-presidente Jair Bolsonaro. Os EUA também abriram duas investigações comerciais contra o Brasil, citando, entre outros pontos, trabalho forçado, desmatamento ilegal e pouco combate à pirataria. O governo brasileiro rebate que as acusações servem para criar barreiras unilaterais.",
-   "Nesse cenário, o Brasil busca ampliar espaço em outros mercados das Américas. Dados do governo brasileiro mostram que México e Canadá importaram US$ 14,9 bilhões em produtos brasileiros em 2025, cerca de 40% do que o país exportou aos EUA no mesmo ano (US$ 37 bilhões). Somados, os três países têm 383 milhões de habitantes e PIB combinado de US$ 6,3 trilhões. Segundo diplomatas e especialistas ouvidos, a escolha de Miami também tem peso simbólico: é uma forma de buscar caminhos para contornar o efeito das tarifas na própria casa do anfitrião.",
-   "O que sairá do encontro é objeto de versões diferentes. Uma delas fala em uma aliança para se contrapor à influência de Trump no continente, tanto no comércio quanto no combate ao crime organizado, com anúncio previsto após a reunião. Outra descreve algo mais modesto: um grupo que se reuniria anualmente para discutir comércio e segurança e buscar acordos nessas áreas, cujos detalhes ainda podem mudar, segundo uma fonte ouvida. Há ainda informação de que o foco imediato são as negociações bilaterais do Brasil com o México e com o Canadá. Segundo a apuração, a reunião foi proposta por Lula após um encontro com Carney no mês passado.",
-   "No campo econômico, o governo brasileiro trabalha com a expectativa de fechar um acordo de livre comércio com o Canadá em até seis meses. Com o México, a previsão é de que um acordo semelhante leve mais tempo. Se avançarem, os acordos podem reduzir a dependência do mercado americano. Os textos, porém, ainda não existem, e o material disponível não traz estimativas de ganho em exportações.",
-   "No plano diplomático, o gesto reforça o tom crítico do Brasil às medidas comerciais americanas. Na segunda-feira (14), no discurso de abertura do G20, Lula, sem citar Trump, afirmou que aceitar a \"discriminação tarifária\" equivale a \"usar o comércio como arma\". Ele disse ainda que \"crescimento econômico depende de estabilidade, previsibilidade e confiança\" e alertou que medidas unilaterais podem causar desabastecimento, inflação e desemprego. Não há previsão de reunião de Lula, Carney ou Sheinbaum com Trump durante a cúpula.",
-   "Muita coisa segue em aberto. Os governos do Brasil e do México não haviam respondido a pedidos de comentário sobre o plano, e o do Canadá se recusou a comentar. Não está claro se haverá um anúncio formal, qual será o formato do grupo, que compromissos ele envolverá nem como o governo americano reagirá. Também não há prazo definido para os acordos com México e Canadá, além da expectativa brasileira para o caso canadense."
-  ],
-  "tags": [
-   "Lula",
-   "G20",
-   "Tarifaço",
-   "Comércio exterior"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Em contraponto a Trump, Lula se reúne nesta terça com líderes do México e do Canadá no G20",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml"
-   },
-   {
-    "nome": "g1",
-    "titulo": "Brasil, México e Canadá planejam formar grupo para conter influência de Trump nas Américas",
-    "url": "https://g1.globo.com/economia/noticia/2026/12/15/brasil-mexico-canada-grupo.ghtml"
-   },
-   {
-    "nome": "BBC News Brasil",
-    "titulo": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
-    "url": "https://www.bbc.com/portuguese/articles/crgj392y16zpo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "nome": "BBC News Brasil",
-    "titulo": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço",
-    "url": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/klEN_sG2uJkfDNnoPJaTEoDHV-w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/01/lula8581.jpg?itok=FTLtR9E_",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T13:51:34+00:00"
- },
- {
-  "id": "f9979994f5",
-  "slug": "asas-de-dois-avioes-colidem-no-solo-no-aeroporto-jfk-em-nova-york-e-de-f99799",
-  "editoria": "mundo",
-  "modo": "oficial",
-  "titulo": "Asas de dois aviões colidem no solo no aeroporto JFK, em Nova York, e deixam três feridos leves",
-  "linha_fina": "Incidente ocorreu de madrugada, não interrompeu as operações do terminal e envolveu voos da El Al e da Endeavor Air.",
-  "corpo": [
-   "Duas aeronaves colidiram no solo durante a madrugada no Aeroporto Internacional John F. Kennedy, em Nova York, e três pessoas ficaram levemente feridas. Segundo as autoridades, as operações do terminal não foram interrompidas.",
-   "De acordo com a Autoridade Portuária de Nova York e Nova Jersey, os aviões envolvidos foram o voo 008, da companhia israelense El Al, e o voo 5264, da Endeavor Air, uma empresa regional americana controlada pela Delta. O órgão informou que o incidente aconteceu por volta de 0h11, no horário da costa leste dos Estados Unidos, o que equivale a 2h11 em Brasília.",
-   "O Corpo de Bombeiros da cidade de Nova York informou que havia 310 passageiros somados nas duas aeronaves e que a situação estava sob controle. Os três feridos recusaram atendimento médico, segundo a corporação.",
-   "A Administração Federal de Aviação dos EUA não havia respondido, até a publicação, ao pedido de comentário enviado fora do horário comercial.",
-   "O episódio ocorre em um momento em que parlamentares de diferentes partidos, da Câmara e do Senado, anunciaram neste mês um acordo sobre uma legislação de segurança da aviação. A proposta exigiria que as aeronaves fossem equipadas com tecnologia anticolisão considerada essencial."
-  ],
-  "tags": [
-   "aeroporto JFK",
-   "colisão de aviões",
-   "El Al",
-   "Nova York"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Aviões colidem no solo em aeroporto de Nova York",
-    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Q7XTR315_AHIr8j95qf1oNWzTGk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/21_07_2020_balao_aeroporto.jpg?itok=KE-zqFbI",
-   "credito": "© Divulgação/Polícia Federal / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:02+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "14550614d7",
-  "slug": "comissao-da-camara-aprova-projeto-de-formacao-continuada-para-educacao-145506",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Câmara aprova projeto de formação continuada para educação inclusiva",
-  "linha_fina": "Proposta prevê capacitação de professores e acesso de alunos com autismo ao currículo e às avaliações em condições de igualdade.",
-  "corpo": [
-   "A Comissão de Educação da Câmara dos Deputados aprovou o Projeto de Lei 2357/26, de autoria do deputado Romero Rodrigues (Pode-PB), que determina a formação continuada e a capacitação de profissionais da educação para fortalecer a educação especial inclusiva, sobretudo na rede pública.",
-   "Entre os pontos do texto, está a previsão de medidas para que estudantes com transtorno do espectro autista (TEA) tenham acesso ao currículo e às avaliações escolares em condições de igualdade com os demais alunos. A proposta também prevê a disponibilização de instrumentos e critérios de avaliação que permitam à escola inclusiva favorecer o desenvolvimento máximo dos talentos e habilidades desses estudantes, levando em conta suas características e necessidades de aprendizagem.",
-   "O relator da matéria, deputado Pastor Gil (PL-MA), recomendou a aprovação do texto sem alterações. Em seu parecer, ele afirmou que o atendimento às necessidades específicas dos alunos deve incluir também a forma como o aprendizado é aferido, e que a formação em serviço dos educadores reforça uma diretriz considerada essencial para consolidar uma rede verdadeiramente inclusiva.",
-   "Segundo o texto, a legislação atual não prevê formação continuada nem capacitação em serviço dos profissionais da educação para o atendimento de pessoas com deficiência. Por isso, a proposta altera a Lei de Diretrizes e Bases da Educação (LDB) e a Lei Berenice Piana, que trata dos direitos da pessoa com transtorno do espectro autista.",
-   "A matéria segue em análise na Câmara dos Deputados em caráter conclusivo, passando pelas Comissões de Defesa dos Direitos das Pessoas com Deficiência e de Constituição e Justiça e de Cidadania. Para virar lei, o projeto ainda precisará ser aprovado pelos deputados e pelos senadores."
-  ],
-  "tags": [
-   "educação inclusiva",
-   "autismo",
-   "formação de professores",
-   "Câmara dos Deputados"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão aprova projeto que estabelece formação continuada de profissionais para fortalecer educação inclusiva",
-    "url": "https://www.camara.leg.br/noticias/1329172-comissao-aprova-projeto-que-estabelece-formacao-continuada-de-profissionais-para-fortalecer-educacao-inclusiva"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20251015174453996-768x473.jpg",
-   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T12:43:07+00:00"
- },
- {
-  "id": "2a9955c340",
-  "slug": "bombeiros-seguem-combatendo-incendio-em-predio-no-centro-de-sao-paulo-2a9955",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Bombeiros seguem combatendo incêndio em prédio no centro de São Paulo após mais de 30 horas",
-  "linha_fina": "Fogo começou em uma loja na região da Rua 25 de Março e se espalhou para imóveis vizinhos; risco de colapso impede combate interno.",
-  "corpo": [
-   "O Corpo de Bombeiros mantinha, na manhã desta terça-feira (15), o combate às chamas em um edifício de cerca de dez andares no centro da capital paulista, mais de 30 horas após o início do incêndio, registrado na noite de domingo (13).",
-   "Segundo a corporação, o trabalho se concentra principalmente próximo ao telhado, na face posterior do prédio, com uso de canhão de água. Na fachada voltada para a rua Abdo Schahin, as equipes retomam a operação sempre que as chamas reaparecem. Os bombeiros avaliam que o foco está no centro da construção, área que a água não consegue alcançar, razão pela qual o fogo tende a voltar. Por causa do risco de colapso da estrutura, não é possível atacar as chamas no interior do imóvel.",
-   "O incêndio começou em uma loja da rua Comendador Afonso Kherlakian, por volta da meia-noite de domingo, e se propagou para imóveis vizinhos, todos geminados, até atingir o edifício, onde funcionam diversas lojas.",
-   "A região é próxima à Rua 25 de Março, um dos principais polos de comércio popular, varejo e atacado da América Latina.",
-   "Em uma vistoria inicial, a Defesa Civil Municipal interditou nove imóveis nas ruas Abdo Schahin, paralela à 25 de Março, e Comendador Afonso Kherlakian, que se conecta à principal rua de comércio popular da cidade. A Defesa Civil de São Paulo também começou a avaliar os imóveis afetados."
-  ],
-  "tags": [
-   "incêndio",
-   "São Paulo",
-   "Corpo de Bombeiros",
-   "Rua 25 de Março"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Bombeiros seguem combatendo incêndio em prédio no centro de SP",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-seguem-combatendo-incendio-em-predio-no-centro-de-sp"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/CvkUuyWjNcQOOxdzAf3dV4IYotU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/_int2456.jpg.jpg?itok=YtzDqrrK",
-   "credito": "© Paulo Pinto/Agência Brasil / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-15T12:43:13+00:00"
- },
- {
-  "id": "2a38022040",
-  "slug": "economia-brasileira-debate-sobre-distribuicao-de-renda-e-produtividade-2a3802",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Economia brasileira: debate sobre distribuição de renda e produtividade divide opiniões",
-  "linha_fina": "Coluna argumenta que o país precisa aumentar a produção antes de redistribuir riqueza, e defende o papel das empresas no desenvolvimento.",
-  "corpo": [
-   "O Brasil segue com renda por habitante bem abaixo da média dos países desenvolvidos. Em 2025, o PIB per capita brasileiro, medido pela paridade do poder de compra, ficou em cerca de US$ 23,4 mil, pouco mais de um terço da média da OCDE, de US$ 64,2 mil, segundo os números citados em artigo de opinião publicado pelo Expresso ES. O país é classificado pelo Banco Mundial como economia de renda média alta.",
-   "Em sua coluna, o autor Andre Motta questiona a tese de que a redução da desigualdade, por meio de tributação maior para os mais ricos, ampliação de transferências e estímulo ao consumo, seja suficiente para desenvolver a economia. Para ele, distribuir melhor é importante, mas não substitui a necessidade de aumentar a produtividade, investir em tecnologia e qualificar a mão de obra.",
-   "O texto também critica o ambiente de negócios, citando carga tributária, obrigações, instabilidade de regras e insegurança jurídica como fatores que desestimulam investimentos de longo prazo. Como exemplo de medida com custo econômico, cita o fim da escala 6x1, que, segundo o autor, pode elevar custos para empresas e ser repassado aos preços, afetando sobretudo a classe média.",
-   "A coluna conclui que o desenvolvimento depende de crescimento consistente da produtividade e de um ambiente que estimule a iniciativa privada. Trata-se de uma opinião, e o debate sobre o tema envolve posições divergentes entre economistas, empresários e defensores de políticas redistributivas."
-  ],
-  "tags": [
-   "produtividade",
-   "desigualdade",
-   "PIB per capita",
-   "escala 6x1"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "O Brasil quer distribuir a riqueza que ainda não aprendeu a produzir",
-    "url": "https://www.agazeta.com.br/dinheiro/andre-motta/o-brasil-quer-distribuir-a-riqueza-que-ainda-nao-aprendeu-a-produzir-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/b9f_Wfp4JYN3MfJV-r2SvDjxWow=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/31/_d6a8105_0.jpg?itok=YNzr7G7_",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:16+00:00"
- },
- {
-  "id": "a502380d01",
-  "slug": "policia-deflagra-operacao-contra-faccao-de-trafico-em-boa-esperanca-e-a50238",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Polícia deflagra operação contra facção de tráfico em Boa Esperança e mira mãe de líder preso",
-  "linha_fina": "Ação cumpre 13 mandados de prisão e cinco de busca e apreensão; investigadores apontam que grupo substituiu comando por familiares do líder.",
-  "corpo": [
-   "A Polícia Civil do Espírito Santo deflagrou na manhã desta terça-feira (15) a Operação Hydra, que tem como principal alvo uma mulher suspeita de assumir o comando do tráfico de drogas em Boa Esperança, no Noroeste do estado, após a prisão de seu filho. A ação prevê o cumprimento de 13 mandados de prisão e cinco de busca e apreensão contra investigados por integrar uma organização criminosa que atua no município.",
-   "De acordo com as investigações, mesmo depois da prisão do principal líder do grupo, as atividades criminosas continuaram na cidade, com sucessivas trocas na estrutura de comando que contaram com a participação de familiares do homem preso. Inicialmente, a irmã do líder teria sido responsável por repassar as ordens enviadas de dentro do sistema prisional. Em seguida, a função passou a ser exercida por um primo e, por fim, pela mãe dele, apontada como a principal alvo da operação.",
-   "Até o momento, dez pessoas foram presas: sete em cumprimento de mandados judiciais e uma em flagrante. As diligências seguiam ao longo do dia, e o caso deve ter novas informações divulgadas pela polícia.",
-   "Segundo a Polícia Civil, a organização já havia sido alvo da Operação Forseti, deflagrada em dezembro de 2024, e de outra ação policial realizada em julho de 2025. A operação desta terça-feira contou com 64 militares e 24 policiais civis.",
-   "A corporação explicou que o nome Hydra faz referência à Hidra de Lerna, criatura da mitologia grega que regenerava uma nova cabeça sempre que outra era cortada. Para a polícia, a denominação simboliza a capacidade de reorganização do grupo: a cada prisão de um familiar que transmitia ordens, outro integrante assumia a função."
-  ],
-  "tags": [
-   "Operação Hydra",
-   "Boa Esperança",
-   "tráfico de drogas",
-   "Polícia Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Operação mira mãe que assumiu tráfico em Boa Esperança após prisão do filho",
-    "url": "https://www.agazeta.com.br/es/policia/operacao-mira-mae-que-assumiu-trafico-em-boa-esperanca-apos-prisao-do-filho-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/FPrv-MJgEObABlPOK4xEyRCkzMc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/09/05/materiaisapreendidos7_0.jpg?itok=250G-ZWf",
-   "credito": "© Ascom-PCBA / Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-15T12:43:20+00:00"
  }
 ]
