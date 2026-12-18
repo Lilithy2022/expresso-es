@@ -1,5 +1,527 @@
 [
  {
+  "id": "4e6175c4af",
+  "slug": "governo-federal-lanca-plataforma-circulagov-para-reaproveitar-bens-pub-4e6175",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Governo federal lança plataforma CirculaGov para reaproveitar bens públicos",
+  "linha_fina": "Sistema permite que computadores, móveis, livros e veículos que já não atendem a órgãos federais sejam doados a escolas, hospitais e projetos sociais.",
+  "corpo": [
+   "O governo federal lançou nesta sexta-feira (18) a plataforma CirculaGov, voltada ao reaproveitamento de equipamentos como computadores, móveis, livros e até veículos. A ferramenta permite que bens que já não atendem às demandas de órgãos federais sejam direcionados a escolas, hospitais e projetos sociais, entre outros destinatários.",
+   "De acordo com o Ministério da Gestão e da Inovação em Serviços Públicos (MGI), a proposta é facilitar a reutilização desses bens, reduzindo a necessidade de novas compras pelo governo e os gastos com a guarda de itens parados. A plataforma também busca dar destinação social e ambientalmente adequada aos materiais. O CirculaGov substituirá o sistema Doações.gov.br.",
+   "Pelo modelo, órgãos públicos federais anunciam os bens que deixaram de ser úteis para eles. Podem manifestar interesse em recebê-los órgãos da União, dos estados, do Distrito Federal e dos municípios, além de organizações da sociedade civil habilitadas. No caso das entidades da sociedade civil, é necessário ter cadastro no Instituto de Pesquisa Econômica Aplicada (Ipea). Pessoas físicas e empresas também podem doar bens e serviços ao sistema, que serão recebidos por órgãos federais.",
+   "O processo segue quatro etapas: inclusão do item na plataforma pelo governo federal, manifestação de interesse por parte do interessado, autorização da doação e confirmação do recebimento. Quem ofereceu o bem é responsável por autorizar a doação e define a quantidade máxima disponível. Qualquer pessoa pode consultar os anúncios sem precisar de cadastro ou login, e cada anúncio informa onde o item está disponível.",
+   "Associações de catadores também podem participar, desde que estejam cadastradas no Sistema Nacional de Informações sobre a Gestão dos Resíduos Sólidos (Sinir). Segundo o MGI, mesas, armários e estantes desativados por órgãos federais podem ser úteis a essas organizações. Para bens considerados antieconômicos ou irrecuperáveis, cooperativas e associações de catadores têm preferência na doação, seguidas pelas Organizações da Sociedade Civil de Interesse Público (Oscips)."
+  ],
+  "tags": [
+   "CirculaGov",
+   "reaproveitamento",
+   "bens públicos",
+   "MGI"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/d5MJJBbj8_TXuCydUT_gv_O9uh4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2021-05-06_at_16.45.10.jpeg?itok=6YptMJ47",
+   "credito": "© Divulgação/CRC Gama / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-18T21:43:04+00:00"
+ },
+ {
+  "id": "4595157fbf",
+  "slug": "sub-ti-da-prefeitura-de-vitoria-apresenta-resultados-de-2026-e-metas-p-459515",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Sub-TI da Prefeitura de Vitória apresenta resultados de 2026 e metas para 2027",
+  "linha_fina": "Encontro reuniu equipes técnicas para compartilhar entregas do ano e alinhar prioridades da área de tecnologia da informação.",
+  "corpo": [
+   "A Subsecretaria de Tecnologia da Informação (Sub-TI) da Prefeitura Municipal de Vitória (PMV) reuniu suas equipes, nesta sexta-feira (18), no auditório do órgão, para apresentar os resultados de 2026 e os desafios previstos para 2027. Os trabalhos incluíram a apresentação de relatórios, projetos desenvolvidos e perspectivas para o próximo ano.",
+   "Vinculada à Secretaria Municipal de Fazenda (Semfa), a Sub-TI responde pela coordenação de ações de tecnologia da informação, com foco na modernização dos serviços, na integração de sistemas e no aprimoramento da gestão pública municipal.",
+   "A programação teve início com a palestra de Carlos Renato, representante da empresa ISH Tecnologia Inteligência, sobre o tema \"Inteligência Artificial, Segurança e Infraestrutura\". Segundo a proposta do encontro, a abordagem buscou ampliar conhecimentos dos servidores sobre temas estratégicos para o setor diante das transformações da área.",
+   "Na sequência, as gerências e equipes técnicas apresentaram suas entregas. Danilo Oliveira falou sobre a Assessoria Técnica, e Edilson Rizzo e Marcilene Favarato expuseram os trabalhos da área de Geoprocessamento. Rafael Nascimento, da Gerência de Integração, Usabilidade, Suporte e Experiência com o Usuário (GIU), destacou a Vivi, ferramenta de inteligência artificial que está em fase de testes e deve auxiliar os servidores municipais em demandas iniciais e cotidianas. Cristiano Louzada, da Gerência de Desenvolvimento de Sistemas (GDS), apresentou os resultados da equipe e os desafios para 2027. Já José Roberto Amorim Junior, gerente em exercício da Gerência de Arquitetura e Infraestrutura de Tecnologia (GAIT), tratou das entregas da área e das perspectivas para o próximo ano.",
+   "Ao fazer o balanço de 2026, o subsecretário Vicente de Paulo Braga Secchin ressaltou a importância do trabalho coletivo, da segurança, da continuidade dos serviços e da escuta dos usuários. \"Nenhuma entrega relevante acontece isoladamente\", afirmou, acrescentando que priorizar é tão importante quanto executar.",
+   "Segundo a Prefeitura, a dinâmica de apresentações buscou dar visibilidade ao trabalho das equipes, compartilhar experiências, fortalecer a integração entre os profissionais e alinhar prioridades para 2027, reforçando o papel da Sub-TI na construção de soluções tecnológicas voltadas ao funcionamento e à modernização da administração pública municipal."
+  ],
+  "tags": [
+   "Prefeitura de Vitória",
+   "Sub-TI",
+   "tecnologia da informação",
+   "inteligência artificial"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Sub-TI apresenta resultados de 2026 e desafios para 2027 durante encontro com equipes",
+    "url": "https://www.vitoria.es.gov.br/noticia/sub-ti-apresenta-resultados-de-2026-e-desafios-para-2027-durante-encontro-com-equipes-58028"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/18/151087/normal@2x.jpg",
+   "credito": "Leonardo Silveira / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-18T21:43:09+00:00"
+ },
+ {
+  "id": "5cbe7e31fc",
+  "slug": "hospital-de-venda-nova-do-imigrante-alerta-para-golpe-contra-pacientes-5cbe7e",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Hospital de Venda Nova do Imigrante alerta para golpe contra pacientes internados",
+  "linha_fina": "Criminosos se passam por funcionários e pedem dinheiro para exames e procedimentos; hospital reforça que pacientes do SUS não devem pagar.",
+  "corpo": [
+   "O Hospital Padre Máximo (HPM), em Venda Nova do Imigrante, na Região Serrana do Espírito Santo, emitiu um alerta sobre golpes aplicados contra pacientes internados e seus acompanhantes. Segundo a instituição, novos casos foram identificados nesta semana.",
+   "De acordo com o hospital, os criminosos se apresentam como funcionários da unidade e pedem dinheiro para a realização de exames e procedimentos. Diante das tentativas, a equipe conversou com pacientes internados e entrou em contato com familiares de pessoas que estão na Unidade de Terapia Intensiva (UTI). A instituição também reforçou os alertas nas redes sociais e diretamente com pacientes e acompanhantes.",
+   "A diretora-geral do HPM, Esla Lessa, afirmou que nenhum paciente atendido pelo Sistema Único de Saúde (SUS) deve receber cobranças por exames ou procedimentos. Ela disse que qualquer cobrança é proibida, seja por WhatsApp, telefone, e-mail ou pessoalmente, e pediu que quem receber esse tipo de contato não pague, procure a instituição e registre um boletim de ocorrência, mesmo que o suposto cobrador diga ser médico do hospital.",
+   "Segundo o hospital, as abordagens começam por ligação telefônica ou mensagem pelo WhatsApp e costumam ser feitas com urgência, para pressionar familiares a transferir dinheiro antes de verificar a cobrança. Em nota enviada ao jornal A Gazeta, o HPM informou que não realiza esse tipo de cobrança e que não há registros desse tipo de cobrança em seus sistemas.",
+   "A orientação é encerrar o contato, não fazer pagamentos nem fornecer dados pessoais ou bancários, anotar o número usado pelo golpista e registrar um boletim de ocorrência. O registro deve ser feito pelo próprio paciente ou familiar abordado, já que o hospital não faz ocorrências em nome de terceiros. Casos suspeitos também podem ser comunicados ao hospital pelo telefone (28) 3546-1131 ou pelo e-mail ouvidoria@hpmaximo.org.br."
+  ],
+  "tags": [
+   "golpe",
+   "Hospital Padre Máximo",
+   "Venda Nova do Imigrante",
+   "SUS"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Hospital do ES alerta para golpe contra pacientes internados",
+    "url": "https://www.agazeta.com.br/es/cotidiano/hospital-do-es-alerta-para-golpe-contra-pacientes-internados-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Galeria%20de%20fotos/Venda%20Nova%202012.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Leonardo Duarte/Secom / Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:13+00:00"
+ },
+ {
+  "id": "d7de6a148e",
+  "slug": "pazolini-se-emociona-ao-ser-diplomado-governador-eleito-do-espirito-sa-d7de6a",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Pazolini se emociona ao ser diplomado governador eleito do Espírito Santo",
+  "linha_fina": "Diplomação no TRE-ES oficializa a eleição do republicano, que assume o governo com a vice Eliane Leal em janeiro de 2027.",
+  "corpo": [
+   "O governador eleito do Espírito Santo, Lorenzo Pazolini (Republicanos), se emocionou durante a cerimônia de diplomação realizada na tarde desta sexta-feira (18), na sede do Tribunal Regional Eleitoral do Espírito Santo (TRE-ES), em Vitória.",
+   "A diplomação é uma das etapas finais do calendário eleitoral que antecede a posse. Nela, a Justiça Eleitoral entrega o diploma que confirma oficialmente a eleição e autoriza o futuro governante a exercer o mandato. O ato formaliza a escolha feita pelos eleitores nas eleições de 2026.",
+   "Ao agradecer à família, Pazolini citou a esposa, Paula, e a filha, e lamentou a ausência da mãe, que não pôde comparecer presencialmente por motivo de força maior. Segundo ele, ela acompanhou a solenidade pela transmissão. Ao fazer a referência, o governador eleito teve dificuldade para conter as lágrimas e foi aplaudido pelo público presente.",
+   "Pazolini e a vice-governadora eleita, Eliane Leal, tomarão posse em 6 de janeiro de 2027, em cerimônia na Assembleia Legislativa do Espírito Santo."
+  ],
+  "tags": [
+   "Lorenzo Pazolini",
+   "diplomação",
+   "TRE-ES",
+   "governo do ES"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Lorenzo Pazolini se emociona ao ser diplomado governador do ES",
+    "url": "https://www.folhavitoria.com.br/politica/lorenzo-pazolini-se-emociona-ao-ser-diplomado-como-governador-do-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/PbE3PzaYkCvP9tTki1ClpU6WFcE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/02/lorenzo_pazolini.jpg?itok=pVrYB3n7",
+   "credito": "© Tati Beling/Ales / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:16+00:00"
+ },
+ {
+  "id": "c76d476c0a",
+  "slug": "rafael-camara-e-premiado-pela-fia-com-ultrapassagem-do-ano-na-f1-c76d47",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Rafael Câmara é premiado pela FIA com ultrapassagem do ano na F1",
+  "linha_fina": "Piloto pernambucano venceu a votação popular após manobra sobre Alonso e Albon no GP de Abu Dhabi, sua melhor corrida da temporada.",
+  "corpo": [
+   "O piloto brasileiro Rafael Câmara foi eleito pelo público a ultrapassagem do ano na Fórmula 1 pela FIA (Federação Internacional de Automobilismo), em votação popular que escolheu o lance do GP de Abu Dhabi, disputado na temporada de 2026.",
+   "Na última volta da corrida, o pernambucano seguia de perto os pilotos Fernando Alonso, da Aston Martin, e Alexander Albon, da Williams, no setor 3. Aproveitando um erro de Alonso, que saiu muito para fora na Curva 9 e obrigou os dois adversários a reduzirem a velocidade, Câmara encontrou espaço por dentro e superou ambos ao mesmo tempo.",
+   "Segundo o próprio piloto, em declaração ao GE, a manobra foi semelhante às disputas da Fórmula 2, categoria em que correu anteriormente. Ele afirmou que Alonso tentou fechá-lo após a ultrapassagem sobre Albon. A jogada é conhecida no automobilismo como 'X', e permitiu a Câmara terminar a prova em 15º lugar, seu melhor resultado no ano.",
+   "O lance integra uma lista de vencedores do prêmio, criado em 2022, que inclui Max Verstappen (2025), Franco Colapinto (2024), Charles Leclerc (2023) e Sebastian Vettel (2022). Alonso aparece como o piloto superado em duas ocasiões, em 2026 e 2024.",
+   "Câmara disputou quatro corridas na temporada 2026, sem pontuar, em fase de adaptação, por ter entrado na reta final do campeonato para substituir Esteban Ocon, que deixou a Haas antes do previsto. Ele já estava contratado pela equipe americana para correr em tempo integral em 2027, ao lado de Oliver Bearman, que terminou o Mundial de Pilotos em 13º lugar, com 24 pontos. Gabriel Bortoleto, que segue na Audi, completará a presença brasileira no grid."
+  ],
+  "tags": [
+   "Rafael Câmara",
+   "Fórmula 1",
+   "FIA",
+   "GP de Abu Dhabi"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Rafael Câmara ganha prêmio de ultrapassagem do ano na F1",
+    "url": "https://www.agazeta.com.br/esportes/rafael-camara-ganha-premio-de-ultrapassagem-do-ano-na-f1-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-18T21:43:21+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "41e84c5eac",
+  "slug": "shopping-praia-da-costa-recebe-chase-e-skye-da-patrulha-canina-com-enc-41e84c",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Shopping Praia da Costa recebe Chase e Skye da Patrulha Canina com encontros gratuitos",
+  "linha_fina": "Atividades natalinas temáticas ocorrem entre sexta-feira e domingo, com cupons liberados pelo aplicativo do shopping.",
+  "corpo": [
+   "O Shopping Praia da Costa, em Vila Velha, recebe os personagens Chase e Skye, da Patrulha Canina, em encontros gratuitos com o público infantil entre sexta-feira (18) e domingo (20). A ação faz parte da decoração de Natal inspirada no desenho animado, que inclui brinquedos e atividades interativas.",
+   "Os encontros duram 30 minutos e têm horários às 14h, 15h, 16h, 17h, 18h e 19h. Para participar, é preciso baixar o aplicativo do shopping e resgatar gratuitamente o cupom da sessão desejada. Os cupons são liberados às 6h de cada dia e valem apenas para as atividades da própria data. Quem não conseguir o cupom poderá entrar em uma fila alternativa, atendida conforme a disponibilidade após o atendimento dos agendados. Segundo a organização, o atendimento prioritário previsto em lei será respeitado.",
+   "Além dos personagens, as famílias podem visitar a decoração temática instalada na Praça de Eventos, no Piso L1. O espaço tem uma árvore de Natal de mais de 12 metros, esculturas tridimensionais dos personagens, uma casa cenográfica, árvores decoradas e caixas de presentes. As atrações gratuitas incluem uma torre de controle com escorregador, um desafio de pontaria no veículo do Chase e jogos em telas instalados no veículo da Everest e no Paw Patroller, ônibus da equipe. Essas atividades também exigem o resgate de cupom pelo aplicativo.",
+   "A decoração poderá ser visitada até 27 de dezembro, no horário de funcionamento do shopping, exceto em 25 de dezembro, quando não haverá funcionamento. O Papai Noel também seguirá recebendo as crianças para fotos e pedidos de Natal."
+  ],
+  "tags": [
+   "Patrulha Canina",
+   "Shopping Praia da Costa",
+   "Natal",
+   "Vila Velha"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Patrulha Canina invade Natal de shopping em Vila Velha com encontros gratuitos neste fim de semana",
+    "url": "https://www.agazeta.com.br/hz/cultura/patrulha-canina-invade-natal-de-shopping-em-vila-velha-com-encontros-gratuitos-neste-fim-de-semana-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/11/29/143884/normal@2x.jpg",
+   "credito": "Leonardo Duarte / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:24+00:00"
+ },
+ {
+  "id": "dac234784d",
+  "slug": "chuvas-deixam-mais-de-160-desabrigados-em-guacui-e-cachoeiro-de-itapem-dac234",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Chuvas deixam mais de 160 desabrigados em Guaçuí e Cachoeiro de Itapemirim",
+  "linha_fina": "Alagamentos e transbordamento de rios atingem o Sul do Espírito Santo, e a Defesa Civil orienta moradores de Pacotuba a deixarem suas casas.",
+  "corpo": [
+   "As fortes chuvas que atingem o Sul do Espírito Santo já deixaram 168 pessoas desabrigadas nos municípios de Guaçuí e Cachoeiro de Itapemirim. Segundo informações divulgadas nesta sexta-feira (18), houve alagamentos, transbordamento de rios e famílias que precisaram deixar suas casas.",
+   "Em Cachoeiro de Itapemirim, a situação mais crítica foi registrada no distrito de Pacotuba, alagado após o aumento do volume de água vindo da região do Caparaó. De acordo com o levantamento da Defesa Civil, até as 12h45 desta sexta-feira, 68 pessoas estavam desabrigadas ou desalojadas no distrito, sendo 48 em 15 cadastros de famílias desabrigadas e 17 em sete cadastros de desalojados. O órgão orienta que os moradores de Pacotuba deixem suas casas e procurem os responsáveis para solicitar abrigo. O atendimento seguia durante a tarde.",
+   "Já em Guaçuí, cerca de 100 famílias estão desabrigadas. O município contabilizou cinco ruas alagadas e pontos de transbordamento, como no bairro Lagoa e na Avenida Agenor Luiz Thomé, onde o rio também saiu do leito. Nas últimas 24 horas, foram registrados 83 milímetros de chuva na cidade. Até o momento, não havia sido decretada situação de emergência.",
+   "A previsão do tempo indica possibilidade de continuidade das chuvas no Sul do Estado. Para a tarde e a noite desta sexta-feira, a probabilidade é de 70% para precipitações entre 10 e 30 milímetros nas regiões do Caparaó e Sul, além de partes do Oeste, da Serrana e do Noroeste. A Defesa Civil também aponta chance inferior a 20% de acumulados entre 30 e 50 milímetros nessas localidades.",
+   "O Instituto Nacional de Meteorologia (Inmet) emitiu dois alertas de tempestade para o estado nesta sexta-feira. O alerta amarelo abrange todos os municípios capixabas, com chuva de 20 a 30 milímetros por hora e ventos de 40 a 60 km/h. O alerta laranja, de perigo, atinge 42 cidades, principalmente nas regiões Sul, Serrana, Noroeste e Norte, incluindo Cachoeiro de Itapemirim e Guaçuí, com previsão de chuva de 30 a 60 milímetros por hora e ventos de 60 a 100 km/h. Os avisos também preveem possibilidade de queda de granizo."
+  ],
+  "tags": [
+   "chuvas",
+   "Guaçuí",
+   "Cachoeiro de Itapemirim",
+   "Defesa Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Chuva deixa mais de 160 famílias desabrigadas e provoca alagamentos no ES",
+    "url": "https://www.folhavitoria.com.br/tempo/chuva-deixa-mais-de-160-familias-desabrigadas-e-provoca-alagamentos-no-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://der.es.gov.br/media/Noticias/BOLETIM%20CHUVAS.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=igAL6S%2BJxKtWIyfxzmAm80JRZOndP7isGWxSMV1PdwE%3D",
+   "credito": "DER-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:28+00:00"
+ },
+ {
+  "id": "3c42452c41",
+  "slug": "receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-22-9-m-3c4245",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
+  "linha_fina": "Inscrições começam neste domingo (21) pelo site da FGV; provas estão marcadas para 21 de março de 2027.",
+  "corpo": [
+   "A Receita Federal do Brasil publicou nesta sexta-feira (18) o edital de um concurso público com 146 vagas de nível superior, distribuídas entre os cargos de auditor-fiscal e analista-tributário. As remunerações iniciais são de R$ 22.921,71 para o primeiro cargo e de R$ 12.735,99 para o segundo, e as inscrições têm início neste domingo (21).",
+   "O certame será executado pela Fundação Getulio Vargas (FGV). São 30 vagas para auditor-fiscal e 116 para analista-tributário. Para os dois cargos é exigido diploma de graduação reconhecido pelo Ministério da Educação, sem restrição de área de formação. As taxas de inscrição são de R$ 230,00 para auditor-fiscal e de R$ 130,00 para analista-tributário.",
+   "As vagas incluem ampla concorrência e reservas. Do total, 5% são destinadas a pessoas com deficiência e 30% a candidatos negros, indígenas e quilombolas, sendo 25% para pretos e pardos, 3% para indígenas e 2% para quilombolas.",
+   "As inscrições devem ser feitas no site da FGV entre as 16h deste domingo (21) e as 16h de 4 de fevereiro de 2027, no horário de Brasília. Após o preenchimento do formulário, o candidato deve emitir o DARF e pagar a taxa até 5 de fevereiro, por rede arrecadadora ou via Pix. A isenção pode ser pedida entre 21 de dezembro e 5 de janeiro por inscritos no Cadastro Único com renda familiar por pessoa de até meio salário mínimo, por quem comprovar hipossuficiência econômica, e por doadores de medula óssea.",
+   "As provas objetiva e discursiva estão previstas para 21 de março de 2027, em todas as capitais e no Distrito Federal. A prova objetiva terá 140 questões, sendo 60 de conhecimentos básicos e 80 de específicos, com exigência de no mínimo 50% de acertos em cada bloco. O concurso terá duas etapas e validade de 24 meses após a homologação do resultado final, prorrogável por igual período."
+  ],
+  "tags": [
+   "Receita Federal",
+   "concurso público",
+   "auditor-fiscal",
+   "analista-tributário"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil; veja como se inscrever",
+    "url": "https://www.folhavitoria.com.br/trabalho/concursos/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil-veja-como-se-inscrever/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2021/03/24/90873/normal@2x.jpg",
+   "credito": "Jansen Lube/PMV / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:32+00:00"
+ },
+ {
+  "id": "ffd5bcc4d4",
+  "slug": "demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-data-center-ffd5bc",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em data centers no Brasil",
+  "linha_fina": "Brasscom diz que projetos já foram para o México, Chile e EUA; governo ainda não publicou regras do regime tributário e impasse envolve o gás natural.",
+  "corpo": [
+   "O Brasil perdeu cerca de US$ 5 bilhões em investimentos previstos para a construção de novos data centers nos últimos seis meses, segundo a Brasscom, associação que representa empresas de tecnologia da informação e serviços digitais. A entidade afirma que outros US$ 10 bilhões podem ser direcionados a outros países nos próximos três meses, caso o governo federal não regulamente o Regime Especial de Tributação para Serviços de Datacenter (Redata) até o próximo trimestre.",
+   "De acordo com a associação, os projetos que deixaram o país foram transferidos para mercados como México, Chile e Estados Unidos, pois as empresas não conseguiram acessar a tempo os benefícios tributários previstos no regime. Em entrevista à Reuters, o presidente da Brasscom, Affonso Nina, afirmou que há projetos identificados nominalmente e que a situação é concreta.",
+   "Sancionado em setembro, o Redata é visto pelo setor como uma medida importante para reduzir custos de compra e importação de equipamentos usados em data centers, estruturas que armazenam, processam e distribuem grandes volumes de dados. Sem a publicação das regras que detalham o funcionamento do regime, porém, as empresas não conseguem colocar os benefícios em prática.",
+   "O principal impasse está na definição sobre o uso do gás natural como fonte de energia para abastecer os data centers. Nina considera que essa discussão não deveria atrasar a publicação das demais regras, e sugere que o governo regulamente primeiro pontos como a lista de códigos da Nomenclatura Comum do Mercosul (NCM) que identifica os equipamentos autorizados, deixando o gás para uma etapa posterior. O Ministério de Minas e Energia já defendeu publicamente o uso do gás, mas há dentro do governo uma corrente que defende aceitar apenas fontes renováveis.",
+   "A lei prevê que a demanda de energia dos data centers seja atendida por fontes \"renováveis ou de baixa emissão\", mas os critérios técnicos que definirão quais fontes se enquadram ainda não foram estabelecidos. Representantes do setor de gás natural, como a Eneva e a Energisa, defendem o combustível como opção por segurança no fornecimento, possível redução de custos e capacidade de atender projetos de grande porte, que enfrentam limitações de conexão à rede elétrica. Consultorias ouvidas pela Reuters também avaliam que modelos híbridos podem ser viáveis.",
+   "Procurada, a Casa Civil informou que a regulamentação está em análise e que divulgará informações sobre o assunto oportunamente."
+  ],
+  "tags": [
+   "Redata",
+   "data centers",
+   "gás natural",
+   "Brasscom"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2024/05/ae24ff8f-29fa-4380-8fa8-42374b722586-768x459.jpeg",
+   "credito": "Marcelo Camargo/Agência Brasil / Agência Câmara",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:37+00:00"
+ },
+ {
+  "id": "1e35712e45",
+  "slug": "policiais-salvam-recem-nascida-de-11-dias-engasgada-com-leite-em-loren-1e3571",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Policiais salvam recém-nascida de 11 dias engasgada com leite em Lorena",
+  "linha_fina": "Bebê foi socorrida por policiais militares em patrulhamento e liberada após atendimento na Santa Casa da cidade do interior paulista.",
+  "corpo": [
+   "Uma recém-nascida de 11 dias foi resgatada por policiais militares depois de se engasgar com leite materno em Lorena, no interior de São Paulo. O episódio ocorreu na segunda-feira (14), mas só foi divulgado nesta sexta-feira (18), segundo a Polícia Militar.",
+   "De acordo com a corporação, uma equipe fazia patrulhamento de rotina quando foi abordada pela mãe da criança, que estava em desespero e pediu ajuda. Ao chegar ao local, os policiais encontraram a bebê já desfalecida e iniciaram os primeiros socorros, com manobras de desengasgo.",
+   "Enquanto aplicavam as manobras, os policiais levaram a criança em viatura até a Santa Casa de Lorena. No hospital, a equipe concluiu o atendimento e conseguiu desengasgar a recém-nascida, que foi avaliada pela equipe médica e liberada.",
+   "O caso motivou uma mobilização legislativa em São Paulo. A Assembleia Legislativa (Alesp) aprovou nesta quarta-feira (16) um projeto de lei que prevê orientação a pais e responsáveis sobre manobras para salvar bebês em casos de engasgamento. A proposta foi criada após a morte de Violeta, de cinco meses, que se engasgou com leite em São José dos Campos, em 2023.",
+   "O texto prevê que as orientações sejam oferecidas ainda nas maternidades e em unidades de saúde, incluindo manobras de desengasgo, identificação de sinais de engasgo e parada respiratória, noções de primeiros socorros em recém-nascidos e cuidados com segurança durante o sono, a alimentação e o transporte. Dados da Universidade Veiga de Almeida, com base no Ministério da Saúde, indicam que 185 bebês com menos de um ano morreram por engasgo no Brasil em 2022, uma média de uma morte a cada dois dias. A chamada Lei Violeta segue para sanção do governador, que terá 15 dias úteis para sancionar ou vetar a proposta."
+  ],
+  "tags": [
+   "Lorena",
+   "engasgo bebê",
+   "Polícia Militar",
+   "Lei Violeta"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Policiais resgatam bebê recém-nascida de 11 dias engasgada com leite em Lorena",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/18/policiais-resgatam-recem-nascida-de-11-dias-engasgada-com-leite-em-lorena.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://pm.es.gov.br/media/Noticias/materia130mes052018_principal.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=0j%2FV3Zf%2BxZAC4MMhTUPjpWGhdkBNha1S2m8epxCdGkU%3D",
+   "credito": "PMES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:42+00:00"
+ },
+ {
+  "id": "94f1a3f3df",
+  "slug": "sao-paulo-recebe-3-mil-frascos-de-vacina-contra-mpox-e-prioriza-a-capi-94f1a3",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "São Paulo recebe 3 mil frascos de vacina contra mpox e prioriza a capital",
+  "linha_fina": "Doses integram lote de 25 mil distribuído pelo Ministério da Saúde; casos confirmados recuaram após pico em novembro.",
+  "corpo": [
+   "O estado de São Paulo recebeu nesta sexta-feira (18) 3 mil frascos da vacina contra a mpox, que devem ampliar a imunização de pessoas com maior risco de exposição ao vírus ou de desenvolver formas graves da doença. A distribuição será priorizada na capital paulista, onde se concentram 620 dos 973 casos confirmados no estado em 2026, o equivalente a 63,7%, e também o maior número de pessoas indicadas para se vacinar.",
+   "Segundo as informações divulgadas, o volume pode imunizar até 12 mil pessoas com a primeira dose, já que cada frasco pode render até quatro doses quando a aplicação por via intradérmica é indicada. Para alguns pacientes, porém, a orientação é outra, com aplicação por via subcutânea. O esquema vacinal prevê duas doses, com intervalo de 28 dias, conforme as orientações do Programa Nacional de Imunizações (PNI). O lote paulista faz parte das 25 mil doses que começaram a ser distribuídas pelo Ministério da Saúde nesta sexta-feira. Outros 3 mil frascos devem chegar ao estado no mês que vem.",
+   "De acordo com a Secretaria Estadual da Saúde (SES), os casos confirmados recuaram nas semanas seguintes ao pico registrado em novembro. O painel da pasta aponta 159 casos entre 15 e 21 de novembro, 94 entre 22 e 28 de novembro, 84 entre 29 de novembro e 5 de dezembro, e 39 entre 6 e 12 de dezembro. Até o momento, São Paulo soma duas mortes pela doença em 2026. O Instituto Adolfo Lutz identificou o subclado 1b nas amostras dos dois pacientes que morreram. O clado 1 do vírus tem sido historicamente associado a formas mais graves, embora a maioria dos casos evolua de forma leve a moderada, e pessoas imunossuprimidas têm maior risco de complicações.",
+   "Têm prioridade para a vacinação pessoas com 18 anos ou mais que vivem com HIV/Aids e apresentam contagem de CD4 abaixo de 200 células/mm³, indicativo de comprometimento mais acentuado do sistema imunológico. Com a ampliação da oferta, a expectativa é imunizar também todas as pessoas que vivem com HIV/Aids, independentemente da contagem de CD4, usuários de PrEP e técnicos de laboratório que manipulam amostras de mpox, a partir dos 18 anos. A vacina também pode ser indicada para pessoas de 18 a 49 anos que tiveram contato de alto risco com caso suspeito, provável ou confirmado. Nesses casos, a aplicação deve ocorrer preferencialmente nos primeiros quatro dias após a exposição, podendo ser feita em até 14 dias, desde que a pessoa não apresente sinais ou sintomas da doença.",
+   "A vacina é oferecida nos Serviços de Atenção Especializada em HIV/Aids (SAEs) e, na capital, também no Centro de Referência e Treinamento em IST/Aids (CRT). Segundo as orientações divulgadas, a imunização não impede a transmissão do vírus, mas previne as formas graves da doença e a morte."
+  ],
+  "tags": [
+   "mpox",
+   "vacina",
+   "São Paulo",
+   "Ministério da Saúde"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Estado de São Paulo recebe 3.000 frascos de vacina contra mpox",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/estado-de-sao-paulo-recebe-3000-frascos-de-vacina-contra-mpox.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/f1_m8GMUYXBAdmENMW_vRO7-DAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/08/whatsapp_image_2026-11-08_at_18.05.58.jpeg?itok=4tiF0ppO",
+   "credito": "© MS/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:49+00:00"
+ },
+ {
+  "id": "82a440c2fc",
+  "slug": "cbf-discute-revisao-de-escanteios-pelo-var-para-a-temporada-de-2027-82a440",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "CBF discute revisão de escanteios pelo VAR para a temporada de 2027",
+  "linha_fina": "Mudança faz parte de novas regras de arbitragem debatidas com os clubes do Campeonato Brasileiro a partir de 2027.",
+  "corpo": [
+   "A Confederação Brasileira de Futebol (CBF) reuniu os clubes nesta sexta-feira para discutir a implementação de mudanças no Campeonato Brasileiro a partir de 2027, incluindo alterações nas regras de arbitragem. Entre as novidades está a possibilidade de o árbitro de vídeo (VAR) revisar lances de escanteio concedidos por engano.",
+   "A medida integra um pacote de regras que foi aplicado na última Copa do Mundo, disputada neste ano nos Estados Unidos, Canadá e México. Parte dessas novidades já foi incorporada ao futebol brasileiro após o torneio de seleções, mas a revisão de escanteios só foi definida na reunião desta sexta-feira, com foco na próxima temporada.",
+   "O material consultado não detalha como o procedimento de revisão será operacionalizado nem quais critérios serão adotados para a checagem dos lances."
+  ],
+  "tags": [
+   "CBF",
+   "VAR",
+   "escanteio",
+   "Campeonato Brasileiro"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "VAR poderá fazer revisão de escanteio concedido por engano em 2027",
+    "url": "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/18/var-podera-fazer-revisao-de-escanteio-concedido-por-engano-em-2027.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/oefy5CIrnN4yzscriLlyZobNzxY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/22/54602946080_6c5e881fb9_o.jpg?itok=8Px_Qdc3",
+   "credito": "© Gilvan de Souza/Flamengo / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:52+00:00"
+ },
+ {
+  "id": "ad1ed21660",
+  "slug": "projeto-que-limita-descontos-em-livros-deve-ser-arquivado-no-senado-ad1ed2",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Projeto que limita descontos em livros deve ser arquivado no Senado",
+  "linha_fina": "Relatora da proposta pediu retirada da pauta diante da incerteza de aprovação; sem votação até o recesso, texto teria de ser reapresentado do zero.",
+  "corpo": [
+   "A chamada Lei Cortez, que limita o desconto aplicável ao preço de capa de livros, não deve ser votada nesta legislatura e tende a ser arquivada definitivamente. A proposta tramita no Senado desde 2015 e foi levada ao plenário da Casa na última terça-feira (15), mas a relatora, a senadora Teresa Leitão (PT-PE), pediu que o texto fosse retirado da pauta diante da incerteza sobre sua aprovação.",
+   "Na sessão, Teresa Leitão foi a única parlamentar a defender o projeto. Os outros seis discursos foram de senadores da oposição, entre eles Rogério Marinho (PL), Eduardo Girão (Novo) e Esperidião Amin (PP), que se manifestaram contra a medida. Para os críticos, a lei afrontaria o livre mercado e acabaria prejudicando o consumidor com preços mais altos.",
+   "O texto previa que o desconto sobre o preço de capa de um livro, no primeiro ano após o lançamento, ficasse limitado a no máximo 10%. Setores do mercado editorial apoiavam a regra, argumentando que o excesso de promoções em plataformas de compra online, como a Amazon, prejudica o ecossistema do livro e compete de forma desleal com as livrarias. Ao justificar o pedido de retirada, a relatora afirmou que os profissionais do setor que defendiam a lei se sentiam prejudicados por ter havido pouco debate com quem era favorável à proposta.",
+   "Pelo regimento do Senado, o projeto já foi desarquivado uma vez, em 2023, quando a relatoria original, da ex-senadora Fátima Bezerra, havia sido herdada após sua saída da Casa em 2018. Com o recesso parlamentar previsto para a próxima semana, não haverá mais votações nesta legislatura. Assim, para que a discussão prossiga, o texto precisaria ser reapresentado como um novo projeto, a partir do zero."
+  ],
+  "tags": [
+   "Lei Cortez",
+   "Senado",
+   "mercado editorial",
+   "livros"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Projeto de lei que limita descontos em livros deve ser arquivado de vez",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/colunas/walter-porto/2026/12/projeto-de-lei-que-limita-descontos-em-livros-deve-ser-arquivado-de-vez.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/zWRlHZV0c2H3mBI6bvdi4IHLMGk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dia_do_livro_sp_rvrsa_abr_2810212701.jpg?itok=RXLhxgU1",
+   "credito": "© Rovena Rosa/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:43:58+00:00"
+ },
+ {
+  "id": "5c9364e006",
+  "slug": "governo-de-sp-da-inicio-a-ppp-do-novo-centro-administrativo-campos-eli-5c9364",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Governo de SP dá início à PPP do Novo Centro Administrativo Campos Elíseos",
+  "linha_fina": "Arsesp emitiu a ordem de serviço da concessão de 30 anos, com investimentos estimados em R$ 6 bilhões, e secretário Guilherme Afif recebeu o consórcio responsável.",
+  "corpo": [
+   "A Arsesp, Agência Reguladora de Serviços Públicos do Estado de São Paulo, emitiu a ordem de serviço que formaliza o início da concessão do Novo Centro Administrativo Campos Elíseos, no centro da capital paulista. O documento fixou 16 de dezembro de 2026 como marco inicial do contrato, que terá duração de 30 anos. A parceria público-privada teve o contrato assinado em outubro.",
+   "O complexo, idealizado pela gestão Tarcísio de Freitas (Republicanos), vai reunir secretarias e órgãos estaduais hoje distribuídos por cerca de 40 endereços na cidade. Segundo o governo, a concessão prevê investimentos estimados em R$ 6 bilhões e a construção de sete edifícios, além de teatro, auditórios e salas multiuso. O contrato também prevê a restauração de 17 imóveis tombados da região.",
+   "Ainda segundo o governo, o início da concessão não significa o começo das obras. Neste momento, a concessionária trabalha no desenvolvimento dos projetos e na preparação de cronogramas, que serão divulgados posteriormente.",
+   "Na sexta-feira (18), o secretário de Projetos Estratégicos do Estado, Guilherme Afif Domingos, recebeu no Palácio dos Bandeirantes representantes do Consórcio Novo Centro e do escritório Ópera Quatro, responsável pelo projeto arquitetônico. Durante o encontro, foi apresentada a maquete do complexo e um panorama do acervo artístico e histórico do governo. Em nota, a gestão afirmou que a proposta é aproximar a visão estratégica do Estado da expertise técnica da concessionária e dos profissionais que desenvolvem o projeto."
+  ],
+  "tags": [
+   "Campos Elíseos",
+   "PPP",
+   "Governo de SP",
+   "Guilherme Afif"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Governo de SP dá início a PPP do novo centro administrativo e Afif recebe consórcio",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-de-sp-da-inicio-a-ppp-do-novo-centro-administrativo-e-afif-recebe-consorcio.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Seb-roaB88r6l9vT3PIO3xYQnmo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/26/pint5760.jpg.jpg?itok=I5MZcMni",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:44:02+00:00"
+ },
+ {
+  "id": "ee5b2df1f5",
+  "slug": "clubes-em-recuperacao-judicial-podem-perder-pontos-no-brasileiro-a-par-ee5b2d",
+  "editoria": "esportes",
+  "modo": "original",
+  "titulo": "Clubes em recuperação judicial podem perder pontos no Brasileiro a partir de 2028",
+  "linha_fina": "Proposta da Anresf, discutida no Conselho Técnico da CBF, prevê perda de nove pontos. Clubes divergem sobre prazo e forma de aplicação.",
+  "corpo": [
+   "Os clubes que pedirem recuperação judicial a partir de 2028 poderão perder nove pontos no Campeonato Brasileiro. A medida foi sugerida pela Anresf, agência que cuida do fair play financeiro do futebol, e discutida pelos 20 clubes da Série A em reunião do Conselho Técnico na sede da CBF, no Rio de Janeiro, em uma sexta-feira (18). O encontro durou cerca de três horas.",
+   "Hoje, a recuperação judicial acarreta apenas restrições. A primeira é um transfer ban preventivo: as vendas de jogadores precisam superar as compras de direitos econômicos. A segunda é um limite para a folha salarial, que não pode passar da média dos últimos seis meses. A perda de pontos seria uma punição adicional, e a regra só valeria para pedidos feitos a partir de 2028.",
+   "Na mesma reunião, os clubes aprovaram, desta vez em votação, outra punição, que vale já em 2027: perda de até seis pontos para quem descumprir o cronograma de pagamento de dívidas. Se um clube ficar 60 dias inadimplente, terá mais dois dias para justificar o atraso. Sem justificativa, poderá perder pontos no Brasileiro seguinte, desde que o processo ocorra até a 19ª rodada. Se acontecer a partir da 20ª, a dedução fica para o campeonato do ano seguinte, para não alterar a disputa em andamento.",
+   "A Anresf entende que as recuperações judiciais, da forma como vêm sendo usadas no futebol, causam desequilíbrio nas competições. Nos últimos anos, a entrada de alguns clubes nesse regime foi criticada por rivais, e o tema já vinha sendo debatido nas conversas para a formação de uma liga das Séries A e B. O diretor da agência, Caio Resende, defendeu medidas rígidas e rápidas diante do alto endividamento de muitos clubes. O vice-presidente de futebol do Vila Nova, Hugo Bravo, apoiou a proposta e sugeriu uma punição maior que os nove pontos.",
+   "A divergência girou principalmente em torno do formato. O ponto mais questionado foi o prazo de um ano para o início das punições. Alan Belaciano, presidente da Assembleia Geral do Vasco e representante do clube na reunião, argumentou que uma recuperação judicial bem organizada exige mais tempo e lembrou que a do Vasco levou quase dois anos para sair do papel. O diretor de futebol do Santos, Alexandre Mattos, apoiou o argumento. Os dois clubes discordaram do modelo apresentado, embora, segundo relatos da reunião, a maior parte dos dirigentes tenha concordado com a medida.",
+   "Há versões diferentes sobre o status da regra. Uma delas trata os nove pontos como proposta debatida e com apoio majoritário. Outra afirma que a perda será automática, mas relata que alguns clubes foram surpreendidos porque a CBF não abriu votação para confirmar a medida, ao contrário do que ocorreu com a punição por atraso de pagamentos.",
+   "Quanto aos clubes atuais, Botafogo, Coritiba, Cruzeiro e Vasco estão em recuperação judicial e não seriam afetados, pois a regra só vale a partir de 2028. O Vasco formalizou o processo em 2025 e tem dois anos de pagamentos garantidos, no total de R$ 27 milhões, por aporte do empresário Marcos Lamacchia, dono da nova SAF. O Santos não está em recuperação judicial e quita dívidas principalmente pelo Regime Centralizado de Execuções. O material disponível não detalha os próximos passos formais, como nova votação, ajustes no prazo ou a inclusão da regra no regulamento, e esses pontos seguem em aberto."
+  ],
+  "tags": [
+   "recuperação judicial",
+   "CBF",
+   "Brasileirão",
+   "fair play financeiro"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Bastidores: clubes divergem sobre forma de punição a quem aderir à recuperação judicial",
+    "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/18/bastidores-clubes-divergem-sobre-forma-de-punicao-a-quem-aderir-a-recuperacao-judicial.ghtml"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "Clubes que entrarem em recuperação judicial vão perder pontos no Brasileiro",
+    "url": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/clubes-que-entrarem-em-recuperacao-judicial-vao-perder-pontos-no-brasileiro.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/bVlyTFqXM2LBVC7kh5fzj-XT_Ts=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/08/vasco_vai_a_final_e_decide_titulo_do_feminino_a2_contra_itabirito.jpg?itok=lIWldVvd",
+   "credito": "© Julia Santos/Vasco / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T21:44:24+00:00"
+ },
+ {
   "id": "c3f872b28e",
   "slug": "alckmin-indicado-para-a-seguranca-promete-firmeza-contra-o-crime-organ-c3f872",
   "editoria": "politica",
@@ -686,7 +1208,12 @@
     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/time-da-terceira-divisao-da-espanha-faz-festa-por-pegar-real-madrid-na-copa-do-rei-veja.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/RQlG1DHxzRySZP_eucdMzJikinY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51237943850_d93bf2cc99_h.jpg?itok=aNqy8Md-",
+   "credito": "© Cesar Greco / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-18T19:43:49+00:00",
   "sem_foto_ok": true
  },
@@ -786,7 +1313,12 @@
     "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://guia.folha.uol.com.br/passeios/2026/12/bai-naite-reune-poesia-comida-e-discotecagem-na-noite-do-bom-retiro-em-sp.shtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/SB-kb5v1aVnqnI3m4QoB_ChB2H4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/18/virada_cultural_05.jpg?itok=fYlT2tVa",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-18T19:44:08+00:00",
   "sem_foto_ok": true
  },
@@ -20489,532 +21021,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-17T06:43:41+00:00"
- },
- {
-  "id": "d16f0a37c3",
-  "slug": "janones-sugere-que-apoiadores-processem-jornalistas-que-chamaram-canal-d16f0a",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Janones sugere que apoiadores processem jornalistas que chamaram canal de milícia digital",
-  "linha_fina": "Deputado publicou no X incentivo a ações judiciais contra quem classificou o 'Exército do Lula' como milícia digital; Abraji e STF tratam prática como assédio judicial.",
-  "corpo": [
-   "O deputado federal André Janones (Rede-MG) sugeriu, em publicação no X feita no dia 14 de dezembro, que apoiadores acionem a Justiça contra jornalistas que chamarem o canal do WhatsApp \"Exército do Lula\" de \"milícia digital\". Na manhã desta quarta-feira (16), a postagem não estava visível em suas redes. Após a publicação de uma reportagem sobre o caso, Janones republicou o conteúdo e afirmou não ter apagado o texto original. Ele não quis comentar a matéria.",
-   "No texto, o parlamentar citou jornalistas que empregaram a expressão para se referir ao canal. \"Já é o segundo jornalista que chama o Exército do Lula de 'milícia digital'. Somos 8 MILHÕES de brasileiros exercendo nosso legítimo direito à participação política e sendo chamados de MILICIANOS\", escreveu. Na sequência, indicou que quem se sentisse ofendido poderia procurar o Juizado Especial Cível de sua cidade, afirmando que, com isso, os profissionais poderiam \"repensar suas atitudes\" diante do custo de se defender em diferentes estados.",
-   "A reação ocorreu após o jornalista Carlos Andreazza, do jornal O Estado de S. Paulo, defender, na segunda-feira (14), que o canal pudesse ser classificado como milícia digital, seguindo posição semelhante do comentarista Demétrio Magnoli, da GloboNews, na sexta-feira (11). Em vídeo publicado após a postagem do deputado, Andreazza classificou a mensagem como \"instigação a assédio judicial\".",
-   "O STF (Supremo Tribunal Federal) declarou inconstitucional, em maio de 2024, o assédio judicial contra jornalistas, prática caracterizada pelo ajuizamento de diversas ações contra os mesmos acusados, pelos mesmos fatos, em foros diferentes, com o objetivo de constranger, dificultar ou encarecer a defesa. A Abraji (Associação Brasileira de Jornalismo Investigativo) afirmou que toda pessoa que se sinta ofendida por uma publicação tem direito de recorrer à Justiça, mas que incitar ações judiciais para intimidar ou silenciar jornalistas não deve ser tolerado. A entidade disse ainda estar à disposição para qualificar o debate.",
-   "O caso se soma a uma discussão mais ampla. Na sexta-feira, Demétrio Magnoli também é colunista da Folha e integra o Conselho Editorial do jornal. No sábado (12), o presidente Lula (PT) se referiu implicitamente a ele, chamando-o de \"imbecil\" em uma live. Magnoli, por sua vez, afirmou que a fala de Lula é típica de um presidente em campanha permanente, que se vê como líder de um exército voltado para combater inimigos internos. O canal \"Exército do Lula\" chegou a reunir mais de 10 milhões de pessoas no WhatsApp e, segundo analistas citados na reportagem, teve papel relevante na virada do presidente sobre Flávio Bolsonaro (PL), que havia vencido o primeiro turno da disputa presidencial de 2026."
-  ],
-  "tags": [
-   "André Janones",
-   "Exército do Lula",
-   "assédio judicial",
-   "liberdade de imprensa"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Janones sugere que apoiadores processem jornalistas por chamarem 'Exército do Lula' de milícia digital",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-sugere-que-apoiadores-processem-jornalistas-por-chamarem-exercito-do-lula-de-milicia-digital.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/2UuUO4nP5CK1n5wbNMFzhp-qqXw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/live_lula_com_a_juventude02.jpg?itok=ApadLQCw",
-   "credito": "© Printe@LulaOficial/Youtube / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T06:43:48+00:00"
- },
- {
-  "id": "77da4750d9",
-  "slug": "estudo-aponta-alteracoes-na-conectividade-cerebral-que-podem-preceder-77da47",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Estudo aponta alterações na conectividade cerebral que podem preceder o Alzheimer",
-  "linha_fina": "Pesquisadores da Universidade Stanford desenvolveram um modelo baseado em ressonância magnética funcional que busca identificar sinais precoces de declínio cognitivo.",
-  "corpo": [
-   "Alterações na comunicação entre diferentes regiões do cérebro podem surgir antes dos primeiros sinais de perda de memória e do acúmulo detectável de proteínas associadas ao Alzheimer. A conclusão é de um estudo liderado por pesquisadores da Universidade Stanford, nos Estados Unidos, publicado em novembro na revista Science Advances.",
-   "Para chegar aos resultados, a equipe avaliou 433 pessoas com mais de 75 anos situadas em dois extremos do envelhecimento cognitivo: indivíduos com doença de Alzheimer e os chamados superidosos, cujo desempenho de memória episódica se assemelha ao de adultos de 45 anos. Os participantes passaram por testes cognitivos em três etapas.",
-   "A partir desses dados, os cientistas criaram um modelo denominado Conectoma de Resiliência-Vulnerabilidade da Doença de Alzheimer (ARC). Em seguida, aplicaram-no a cerca de 1.200 adultos entre 55 e 75 anos, sem comprometimento cognitivo aparente, para verificar se o modelo identificava padrões associados ao risco de declínio futuro. Segundo o estudo, os participantes com características semelhantes às do grupo com Alzheimer tiveram declínio mais rápido, maior acúmulo de beta-amiloide e maior risco de demência.",
-   "O método se baseia na ressonância magnética funcional, exame que registra a atividade cerebral em tempo real e de forma não invasiva. Ao comparar idosos com boa memória e pessoas com demência, os pesquisadores identificaram falhas no mapa de comunicação entre regiões do cérebro em quem apresentava declínio cognitivo.",
-   "A neurologista Jerusa Smid, do Einstein Hospital Israelita, ressalta que os dados ainda precisam ser replicados em outros estudos e populações. Ela afirma que o ARC pode ser mais um recurso laboratorial para detectar alterações de conectividade em estágio muito precoce. Segundo a médica, o modelo não deve ser suficiente para prever o prognóstico de todos os casos, já que cerca de 40% a 50% dos superidosos também apresentam acúmulo de beta-amiloide em estudos anteriores.",
-   "Smid também orienta que a avaliação médica seja buscada sempre que houver declínio cognitivo que interfira nas atividades habituais, pois o tratamento tende a ser mais eficaz quando iniciado cedo. Ela lembra que hipotireoidismo, lesões vasculares, deficiência de vitamina B12 e depressão também podem causar declínio cognitivo, por isso devem ser investigados."
-  ],
-  "tags": [
-   "Alzheimer",
-   "declínio cognitivo",
-   "ressonância magnética",
-   "envelhecimento"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Estudo identifica sinais cerebrais que podem anteceder o Alzheimer",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/estudo-identifica-sinais-cerebrais-que-podem-anteceder-o-alzheimer.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/mHbu5lBs-2VNrocEIFqittZPu6M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/12/_d6a2331.jpg?itok=7pFaap9q",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T06:43:53+00:00"
- },
- {
-  "id": "6dea94d537",
-  "slug": "motociclista-cai-de-ponte-em-quixeramobim-e-nao-lembra-do-acidente-6dea94",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Motociclista cai de ponte em Quixeramobim e não lembra do acidente",
-  "linha_fina": "Gabriel Guimarães, de 22 anos, foi retirado de rio após perder o controle da moto e sofreu apenas ferimentos leves.",
-  "corpo": [
-   "O auxiliar de produção Gabriel Guimarães, de 22 anos, caiu em um rio após perder o controle da motocicleta em uma ponte de Quixeramobim, no Sertão Central do Ceará, no último domingo (13). O motociclista afirma que não se recorda do momento da queda.",
-   "Segundo o relato de Gabriel, ele acredita ter perdido o equilíbrio depois de passar em alta velocidade por um quebra-molas próximo a uma curva. Ele só entendeu como o acidente ocorreu ao assistir às imagens de uma câmera de segurança que registrou a queda. Ele disse que estava voltando de uma confraternização do trabalho e que, pelos relatos de quem o retirou da água, seu capacete caiu já durante o acidente.",
-   "Um jovem que estava próximo ao local entrou na água para socorrê-lo, pois ele apresentava sinais de afogamento. Um amigo desse jovem também ajudou a retirar a vítima. O Serviço de Atendimento Móvel de Urgência (Samu) foi acionado e levou o motociclista à Unidade de Pronto Atendimento (UPA) de Quixeramobim. Gabriel relatou ter sofrido um arranhão no joelho, um corte na língua e uma pancada no abdômen, e afirmou estar sóbrio no momento do acidente.",
-   "Após o caso, Gabriel retirou a motocicleta do rio e pretende levá-la a uma oficina para avaliar os danos. O mesmo trecho da ponte já havia registrado outro acidente em outubro deste ano, quando um carro desgovernado derrubou parte da mureta de proteção e caiu às margens da barragem. Naquela ocasião, o motorista, que estava sozinho, conseguiu sair do veículo com ajuda de testemunhas."
-  ],
-  "tags": [
-   "Quixeramobim",
-   "acidente de moto",
-   "Ceará",
-   "resgate"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Motociclista que caiu de ponte e foi resgatado em rio relata não se lembrar do acidente",
-    "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/17/motociclista-que-caiu-de-ponte-e-foi-resgatado-em-rio-relata-nao-se-lembrar-do-acidente.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://detran.es.gov.br/media/MAIOAMARELO_2023/maio%20amarelo_terceiraponte%20%2821%29.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=evw6mTPrbISYP4f%2BFEgUgRHhkBRkWXSMycjF5GiNMNg%3D",
-   "credito": "Detran-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T06:43:57+00:00"
- },
- {
-  "id": "cd7c571ded",
-  "slug": "atletico-mg-avalia-futuro-de-junior-santos-fausto-vera-e-gabriel-menin-cd7c57",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Atlético-MG avalia futuro de Júnior Santos, Fausto Vera e Gabriel Menino para 2027",
-  "linha_fina": "Trio retorna de empréstimo e o clube busca novos destinos para os jogadores, enquanto o técnico Eduardo Dominguez não os inclui nos planos.",
-  "corpo": [
-   "O Atlético-MG precisa definir o destino de três jogadores que retornam de empréstimo no planejamento para 2027. Segundo a reportagem, a intenção inicial do clube é encontrar novos times para o atacante Júnior Santos e os volantes Fausto Vera e Gabriel Menino. Alguns atletas do grupo podem ganhar nova chance, enquanto outros não estão nos planos do técnico Eduardo Dominguez.",
-   "Júnior Santos estava cedido ao Botafogo desde março do ano passado. Em 30 jogos, sendo 14 como titular, marcou dois gols. O clube carioca foi rebaixado no Campeonato Brasileiro. O atacante chegou ao Atlético em 2025, contratado do próprio Botafogo, por R$ 48 milhões, com vínculo até 2028. Pelo Galo, disputou 28 partidas, com dois gols e duas assistências. O Botafogo tinha opção de compra por US$ 8 milhões, cerca de R$ 44,7 milhões. Ele recebe salário considerado alto, e uma negociação ajudaria a aliviar a folha mensal.",
-   "Fausto Vera foi contratado em junho de 2024, com contrato até o fim de 2027, por US$ 4,5 milhões (R$ 24,7 milhões na época), vindo do Corinthians. Pelo Atlético, fez 61 jogos e marcou três gols. No fim de 2025 foi emprestado ao River Plate, que pagou US$ 500 mil (R$ 2,7 milhões) pela cessão e tem opção de compra de US$ 4,5 milhões (R$ 24,8 milhões). Pelo clube argentino, atuou em 34 jogos e marcou um gol.",
-   "Gabriel Menino chegou na temporada passada, vindo do Santos, onde estava cedido com opção de compra. A negociação envolveu o Palmeiras e o atacante Paulinho. O Atlético recebeu 18 milhões de euros (cerca de R$ 114,9 milhões na época), além de Menino e do volante Patrick. No Santos, o meio-campista disputou 26 partidas e marcou quatro gols. Seu contrato com o Atlético vai até o fim de 2028."
-  ],
-  "tags": [
-   "Atlético-MG",
-   "Júnior Santos",
-   "Fausto Vera",
-   "Gabriel Menino"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Cabe no seu time? Júnior Santos, Vera e Menino têm futuro indefinido no Atlético-MG",
-    "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/17/cabe-no-seu-time-junior-santos-vera-e-menino-tem-futuro-indefinido-no-atletico-mg.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/EGa85xmo84Kns61A6Qq-tj244Nw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51750550524_07cef633a1_o.jpg?itok=TmJwunEQ",
-   "credito": "© Pedro Souza / Atlético / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T06:44:02+00:00"
- },
- {
-  "id": "03e9513823",
-  "slug": "camara-aprova-texto-base-que-regulamenta-registro-digital-de-direitos-03e951",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova texto-base que regulamenta registro digital de direitos sobre imóveis",
-  "linha_fina": "Projeto de Lei 3024/26 cria regras para a representação digital de bens imobiliários e ainda pode ser alterado em novas sessões.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou o texto-base do Projeto de Lei 3024/26, que estabelece regras para a representação digital de direitos ligados a imóveis. A proposta altera a Lei de Registros Públicos (Lei 6.015/73). A votação ainda poderá ser retomada em sessões posteriores.",
-   "O projeto é de autoria do deputado Leur Lomanto Júnior (União-BA). O parecer apresentado em Plenário foi do relator, deputado Rodrigo de Castro (União-MG).",
-   "Segundo o relator, a proposta leva ao ambiente digital a mesma sistematização já existente nos registros de imóveis. Ele afirmou que, por meio da tecnologia blockchain, seria possível combinar agilidade com segurança jurídica, e que o token seria a representação digital do bem imobiliário. Para Rodrigo de Castro, o objetivo é facilitar negociações, ampliar o acesso a investimentos e dar mais segurança a compradores e investidores.",
-   "De acordo com o deputado, iniciativas privadas na área já avançam mais rapidamente do que a regulação, e a ausência de regras nacionais tem gerado decisões divergentes entre as corregedorias de Justiça dos estados.",
-   "No parecer, o relator retirou a limitação da cobrança de emolumentos a 0,5% do valor do negócio, além de um dispositivo que classificava alterações e cancelamentos como atos sem valor econômico. Com a mudança, os valores cobrados pelos cartórios passarão a seguir as tabelas estaduais.",
-   "Durante o debate, a deputada Soraya Santos (PL-RJ) criticou as cobranças previstas no texto e afirmou que elas oneram o cidadão e empreendedores. Já o líder da federação Psol-Rede, deputado Tarcísio Motta (Psol-RJ), disse que o projeto promove a fragmentação e a financeirização da propriedade, beneficiando, em sua avaliação, donos de cartórios e a especulação imobiliária."
-  ],
-  "tags": [
-   "registro de imóveis",
-   "blockchain",
-   "Câmara dos Deputados",
-   "emolumentos"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
-    "url": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261215185531027-768x473.jpg",
-   "credito": "Thiago Cristino/Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-17T05:43:15+00:00"
- },
- {
-  "id": "ce16f74bc5",
-  "slug": "camara-aprova-politica-nacional-de-tecnologia-social-texto-segue-para-ce16f7",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova política nacional de tecnologia social; texto segue para o Senado",
-  "linha_fina": "Projeto da deputada Jandira Feghali cria diretrizes para soluções técnicas voltadas a saúde, energia, educação e água, e agora tramita no Senado.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou um projeto de lei que institui a Política Nacional de Tecnologia Social, voltada ao desenvolvimento de soluções técnicas e socioculturais para problemas em áreas como saúde, energia, educação e água. A proposta seguirá agora para análise do Senado.",
-   "O Projeto de Lei 5294/25 é de autoria da deputada Jandira Feghali (PCdoB-RJ). Ele foi aprovado na forma de um substitutivo apresentado pela relatora, deputada Daiana Santos (PCdoB-RS), na Comissão de Ciência, Tecnologia e Inovação.",
-   "Uma das mudanças mais relevantes em relação ao texto original diz respeito ao financiamento. A versão inicial previa que 5% dos recursos anuais do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) fossem destinados obrigatoriamente à política. Pelo texto aprovado, o apoio às tecnologias sociais será feito com recursos do orçamento público, seguindo a orientação técnica do Ministério da Ciência, Tecnologia e Inovação (MCTI).",
-   "Entre as características que definem a tecnologia social, o projeto cita o acesso público, a possibilidade de reaplicação, a eficiência econômica e o potencial de gerar impacto social. Pedidos de patente ou de registro dessas tecnologias no Instituto Nacional da Propriedade Industrial (INPI) terão prioridade de análise.",
-   "Sobre a propriedade intelectual, a titularidade dos direitos de invenção será definida nos próprios contratos de fomento. A medida busca garantir que as comunidades que participaram da criação da solução também se beneficiem dos resultados. O texto original previa licenças gratuitas automáticas ao governo, dispositivo que não consta da versão aprovada.",
-   "O projeto também incorpora as tecnologias assistivas, voltadas à autonomia de pessoas com deficiência. Para a governança, estão previstos dois comitês: um responsável pela elaboração do Plano Nacional de Tecnologia Social e outro pela certificação dessas tecnologias. Há ainda mecanismos de cooperação federativa para que estados, municípios e o Distrito Federal possam aderir às ações e receber apoio técnico do governo federal.",
-   "Por fim, a proposta altera a Lei de Licitações e Contratos Administrativos e a Lei de Inovação Tecnológica para facilitar a compra dessas soluções pelo poder público, com previsão de margem de preferência em licitações e de contratação direta, por dispensa de licitação, em casos específicos."
-  ],
-  "tags": [
-   "tecnologia social",
-   "Câmara dos Deputados",
-   "inovação",
-   "Senado"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara aprova projeto que cria a Política Nacional de Tecnologia Social",
-    "url": "https://www.camara.leg.br/noticias/1330863-camara-aprova-projeto-que-cria-a-politica-nacional-de-tecnologia-social"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216201036233-768x473.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-17T05:43:20+00:00"
- },
- {
-  "id": "09f878f055",
-  "slug": "camara-aprova-aumento-de-pena-para-roubo-com-uso-de-capacete-ou-mascar-09f878",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova aumento de pena para roubo com uso de capacete ou máscara",
-  "linha_fina": "Projeto prevê acréscimo de um terço na pena quando o criminoso ocultar o rosto; texto segue para análise do Senado.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou um projeto de lei que eleva em um terço a pena para o crime de roubo quando o autor usar capacete, máscara, balaclava ou qualquer outro meio que oculte o rosto ou dificulte sua identificação. A proposta segue agora para o Senado.",
-   "O Projeto de Lei 6147/26 foi apresentado pelo deputado Marcos Pereira (Republicanos-SP). A versão aprovada no Plenário é um substitutivo elaborado pelo relator, deputado Wilson Santiago (Republicanos-PB).",
-   "Pelo texto, passa a existir um novo agravante, também com aumento de um terço da pena, para crimes dolosos cometidos com violência ou grave ameaça quando o agente se vale desses recursos para esconder o rosto.",
-   "A votação ocorreu durante sessão do Plenário realizada nesta quarta-feira, em que os parlamentares analisaram a matéria. A íntegra da sessão foi transmitida ao vivo pela TV Câmara."
-  ],
-  "tags": [
-   "roubo",
-   "Câmara dos Deputados",
-   "Código Penal",
-   "projeto de lei"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara aprova aumento de pena para quem praticar roubo usando capacete ou máscara",
-    "url": "https://www.camara.leg.br/noticias/1330857-camara-aprova-aumento-de-pena-para-quem-praticar-roubo-usando-capacete-ou-mascara"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216175139206-768x473.jpg",
-   "credito": "Kayo Magalhães/Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-17T05:43:23+00:00"
- },
- {
-  "id": "6868038dca",
-  "slug": "milan-esta-disposto-a-pagar-ate-80-milhoes-de-euros-por-endrick-mas-re-686803",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Milan está disposto a pagar até 80 milhões de euros por Endrick, mas Real Madrid resiste",
-  "linha_fina": "Clube italiano aceita as exigências financeiras e contratuais, mas a saída do atacante brasileiro depende de mudança de postura dos espanhóis.",
-  "corpo": [
-   "O Milan está disposto a oferecer entre 70 milhões e 80 milhões de euros, o equivalente a R$ 432 milhões a R$ 494 milhões, pela contratação do atacante brasileiro Endrick, segundo apuração do ge. O clube italiano também se mostra disposto a atender às exigências do Real Madrid em relação às cláusulas contratuais. A dúvida é se o clube espanhol aceitará liberar o jogador diante dessa proposta.",
-   "Endrick, que deseja deixar o Real Madrid, tem interesse em defender o Milan, onde vislumbra mais espaço e sequência de jogos. O clube italiano trabalha pela contratação definitiva do jogador. Segundo a imprensa italiana, a operação incluiria uma cláusula de recompra em favor do Real Madrid, e o tema ganhou destaque em veículos como a La Gazzetta dello Sport na última quarta-feira.",
-   "Do lado espanhol, a postura é de manter o atacante. O técnico José Mourinho afirmou que o clube já se posicionou sobre o futuro do jogador e que Endrick seguirá no elenco para a sequência da temporada. Ele também minimizou as declarações do agente do atacante e disse que o Real Madrid é maior do que qualquer treinador, agente ou jogador.",
-   "Desde que retornou do empréstimo ao Lyon, Endrick não conseguiu conquistar espaço na equipe comandada por Mourinho. Na temporada atual, ele foi titular em apenas uma partida. Apesar da disposição financeira do Milan, a concretização do negócio depende de uma mudança de posição do Real Madrid em relação à saída do jogador."
-  ],
-  "tags": [
-   "Endrick",
-   "Milan",
-   "Real Madrid",
-   "transferências"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Milan se mostra disposto a atender exigências por Endrick, mas Real Madrid resiste",
-    "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/17/milan-se-mostra-disposto-a-atender-exigencias-por-endrick-mas-real-madrid-resiste.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-17T05:43:31+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "eb307e65c8",
-  "slug": "congresso-aprova-projeto-do-desenrola-3-0-com-versao-para-microempreen-eb307e",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Congresso aprova projeto do Desenrola 3.0 com versão para microempreendedores",
-  "linha_fina": "Texto segue para sanção de Lula e inclui renegociação de dívidas de MEIs, além de trechos sobre Gás do Povo, portabilidade do INSS e habitação.",
-  "corpo": [
-   "O Congresso Nacional aprovou nesta quarta-feira (16) o projeto de lei originado da medida provisória que criou o Desenrola 3.0, com uma versão do programa destinada a microempreendedores individuais (MEIs). A proposta segue agora para sanção do presidente Luiz Inácio Lula da Silva (PT).",
-   "Na Câmara dos Deputados, os parlamentares derrubaram as mudanças feitas pelo Senado e restabeleceram o texto que já tinha sido aprovado por eles na segunda-feira (15). Com isso, voltaram ao projeto os trechos que elevam multas para o setor de combustíveis e que responsabilizam solidariamente sócios e administradores. Pelo texto, o governo fica autorizado a criar, para os MEIs, os mesmos mecanismos previstos para pessoas físicas no programa.",
-   "A versão original do Desenrola 3.0 prevê a compra, com desconto mínimo de 90%, de dívidas de até R$ 10 mil que constam nos balanços dos bancos, com teto de R$ 15 bilhões. A ideia do governo é negociar com os endividados e repassar os descontos obtidos no atacado às instituições financeiras, liberando-as para ampliar o crédito.",
-   "O texto também reúne dispositivos sem relação direta com o tema central, chamados de jabutis. Entre eles, a prorrogação do programa Gás do Povo até 19 de novembro de 2031, que oferece recargas gratuitas de botijões de 13 kg a famílias de baixa renda inscritas no CadÚnico. Há ainda trechos sobre o Minha Casa, Minha Vida, o aporte de R$ 750 milhões no Fundo Garantidor da Habitação Popular, a prorrogação do prazo do FCVS até 30 de junho de 2027 para novos contratos, e a restrição à portabilidade de benefícios do INSS, que passa a ser possível apenas para bancos habilitados nos leilões de folha da Previdência.",
-   "O relator, senador Cid Gomes (PDT-CE), afirmou que incluiu parte desses dispositivos a pedido do governo e da Caixa Econômica Federal. Já a mudança na portabilidade foi uma sugestão do presidente da comissão especial, Jonas Donizete (PSD-SP), que argumenta que a medida busca proteger o modelo de licitação da folha do INSS. Parte semelhante já havia sido retirada do relatório da medida provisória das dívidas rurais no plenário, em uma votação que teve como um dos problemas o fato de o relator não ter lido, durante a discussão na comissão, os artigos que tratavam de temas alheios."
-  ],
-  "tags": [
-   "Desenrola 3.0",
-   "MEI",
-   "Congresso",
-   "Gás do Povo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Congresso aprova Desenrola 3.0 com renegociação de dívidas para MEIs",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/WNohLEeM0J0xTlV0O9diWm-n_cs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704548439_7685e3bd6c_o.jpg?itok=1c77-sVV",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T05:43:38+00:00"
- },
- {
-  "id": "1b0274c416",
-  "slug": "governo-ucraniano-rebate-lula-e-lembra-referendo-de-1991-sobre-indepen-1b0274",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Governo ucraniano rebate Lula e lembra referendo de 1991 sobre independência",
-  "linha_fina": "Porta-voz do Itamaraty ucraniano diz que consulta já foi feita em 1991 e que cabe a Putin encerrar a guerra.",
-  "corpo": [
-   "O governo da Ucrânia respondeu, nesta quarta-feira (16), a uma declaração do presidente Luiz Inácio Lula da Silva, que havia sugerido, em tom de brincadeira, que o líder russo, Vladimir Putin, contratasse o instituto de pesquisas Quaest para ouvir a população dos territórios ucranianos reivindicados por Moscou.",
-   "Em publicação na rede social X, o porta-voz do Ministério das Relações Exteriores da Ucrânia, Heorhii Tykhyi, lembrou que uma consulta desse tipo já havia sido realizada em 1º de dezembro de 1991, quando, segundo ele, mais de 90% dos eleitores, com maioria em todas as regiões do país, votaram a favor de viver em uma Ucrânia soberana e independente. Tykhyi acrescentou que a guerra não é necessária e que a única pessoa que precisa ser convencida disso é Putin, que, segundo ele, poderia encerrar o conflito a qualquer momento, sem a necessidade de novas pesquisas.",
-   "A fala de Lula foi feita na terça-feira (15), em entrevista a jornalistas após o encerramento da cúpula do G20, realizada em Doral, na Flórida. Ao comentar os argumentos usados por Putin para justificar a guerra, o presidente brasileiro afirmou que, se fossem verdadeiras as alegações do líder russo sobre a identidade cultural dos habitantes dessas regiões, não haveria necessidade de um conflito armado, e sugeriu que se fizesse uma pesquisa para que a população escolhesse se queria ser russa ou ucraniana. Putin participou da cúpula por meio de pronunciamento em vídeo. O presidente ucraniano, Volodimir Zelenski, não foi convidado pelo governo de Donald Trump para o encontro.",
-   "O tema tem histórico recente. Em setembro de 2022, a Rússia realizou referendos de anexação em quatro regiões ucranianas parcialmente ocupadas por suas forças: Donetsk, Lugansk, Kherson e Zaporíjia, que juntas representam cerca de 15% do território do país. As consultas, feitas sob forte presença militar, foram classificadas como ilegítimas por potências ocidentais, por contrariarem o direito internacional e a Constituição ucraniana, que determina que alterações territoriais sejam decididas apenas por referendo nacional. Segundo os resultados divulgados à época, a anexação obteve apoio de 87% em Kherson e de mais de 99% em Donetsk, em votações de baixa transparência e sem acompanhamento internacional.",
-   "Uma pesquisa do jornal americano The Washington Post, feita em parceria com três institutos independentes em janeiro de 2022, antes da invasão russa, apontou cenário diferente. Entre 4.000 entrevistados no Donbass, 42% disseram preferir permanecer na Ucrânia, 31% defenderam a anexação pela Rússia e 9% almejavam a independência. Nas áreas controladas por Kiev, 72% queriam que os territórios ficassem com a Ucrânia; já nas porções controladas por separatistas, 49% disseram querer fazer parte da Rússia."
-  ],
-  "tags": [
-   "Ucrânia",
-   "Lula",
-   "Rússia",
-   "Putin"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Ucrânia rebate Lula após brasileiro sugerir 'pesquisa da Quaest' sobre guerra",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ucrania-rebate-lula-apos-brasileiro-sugerir-pesquisa-da-quaest-sobre-guerra.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/xiMQxi6FS5osznPstH27mZzELmQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/20/img_2660.jpg?itok=j2hamPJl",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T05:43:44+00:00"
- },
- {
-  "id": "651e00e127",
-  "slug": "walter-salles-critica-projeto-de-regulacao-do-streaming-e-cobra-correc-651e00",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Walter Salles critica projeto de regulação do streaming e cobra correções",
-  "linha_fina": "Diretor de Ainda Estou Aqui aponta distorções no texto aprovado pelo Senado, que aguarda sanção presidencial.",
-  "corpo": [
-   "O cineasta Walter Salles divulgou uma carta em que critica o projeto de regulamentação do streaming aprovado pelo Senado na semana passada e afirma que pontos do texto que prejudicam o cinema nacional devem ser corrigidos com urgência. A proposta aguarda sanção do presidente Lula.",
-   "Diretor de Ainda Estou Aqui, vencedor do Oscar de Melhor Filme Internacional de 2025, Salles defende que a lei preveja janelas de exclusividade para a exibição de filmes nos cinemas, mecanismo que existe na França e ficou fora do texto brasileiro. Segundo ele, o percentual do faturamento das plataformas que deverá ser investido em produções nacionais, de 3%, é bem inferior ao adotado em outros países com legislação semelhante, onde varia de 20% a 25%.",
-   "O diretor também considera inaceitável a possibilidade, prevista no projeto, de que cada capítulo de uma série ou novela seja contabilizado como obra brasileira distinta. Para ele, essa brecha prejudica a pluralidade da produção independente do país. Na carta, Salles afirma que a regulação do setor deveria ter ocorrido desde o início da atuação das plataformas no Brasil e atribui a demora aos sucessivos governos.",
-   "A manifestação se soma a críticas de outros nomes do cinema nacional e internacional, como Kleber Mendonça Filho, Gabriel Mascaro, Anna Muylaert, Laís Bodanzky e a atriz Sonia Braga."
-  ],
-  "tags": [
-   "streaming",
-   "Walter Salles",
-   "regulação",
-   "cinema brasileiro"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Walter Salles critica projeto de streaming e cobra correções urgentes; leia carta",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/walter-salles-critica-projeto-de-streaming-e-cobra-correcoes-urgentes-leia-carta.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/PqiNH7_kDq7Q8ArwufK751_Ncb0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb2009-2.jpg?itok=nOJ4uP-G",
-   "credito": "© Fabio Rodrigues Pozzebom/Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T05:43:48+00:00"
- },
- {
-  "id": "c2f6f605e8",
-  "slug": "stf-rejeita-queixa-de-ratinho-contra-erika-hilton-por-postagem-sobre-t-c2f6f6",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "STF rejeita queixa de Ratinho contra Erika Hilton por postagem sobre trabalho escravo",
-  "linha_fina": "Relator, ministro Dias Toffoli, negou ação por calúnia e difamação apresentada pelo apresentador contra a deputada do PSOL-SP.",
-  "corpo": [
-   "O Supremo Tribunal Federal (STF) rejeitou a queixa-crime apresentada pelo apresentador Carlos Roberto Massa, o Ratinho, contra a deputada federal Erika Hilton (PSOL-SP). A ação acusava a parlamentar de calúnia e difamação por publicações feitas em redes sociais sobre um caso de trabalho escravo ocorrido em 2016.",
-   "O ministro Dias Toffoli, relator do caso, foi quem analisou a ação. O material disponível não detalha os fundamentos da decisão nem o conteúdo exato das postagens questionadas.",
-   "O apresentador do SBT questionava falas da deputada relacionadas ao caso de 2016. Procurado para comentar a situação, o empresário não se manifestou até o fechamento desta matéria."
-  ],
-  "tags": [
-   "STF",
-   "Erika Hilton",
-   "Ratinho",
-   "trabalho escravo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "STF rejeita queixa de Ratinho contra Erika Hilton por postagem sobre trabalho escravo",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/stf-rejeita-queixa-de-ratinho-contra-erika-hilton-por-postagem-sobre-trabalho-escravo.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/FCn-aWQNg28FTAxx8uY9bpm2dn0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/lula3781-14.jpg?itok=TgyA5r5d",
-   "credito": "© Lula Marques/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T05:43:52+00:00"
- },
- {
-  "id": "fc7febaa1a",
-  "slug": "flamengo-avalia-opcoes-no-elenco-apos-punicao-de-jorginho-por-doping-fc7feb",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Flamengo avalia opções no elenco após punição de Jorginho por doping",
-  "linha_fina": "Com Jorginho afastado nos primeiros quatro meses de 2027, Lucas Paquetá aparece como principal alternativa, e o clube deve manter cautela no mercado.",
-  "corpo": [
-   "Com a confirmação da punição aplicada a Jorginho, o Flamengo precisará levar em conta, no planejamento para a próxima temporada, a ausência do jogador nos primeiros quatro meses de 2027. O novo técnico, Joaquín Papa, chega ao Rio de Janeiro nesta quinta-feira e já deve começar a estudar as possibilidades para o elenco.",
-   "Lucas Paquetá é apontado como o nome que pode ganhar mais oportunidades. Contratado pelo clube por R$ 315,6 milhões, somando compra de direitos federativos, luvas e intermediação, o meia-atacante foi a opção preferida de Leonardo Jardim nas ausências de Jorginho na temporada. A expectativa interna é que ele ganhe regularidade em 2027, após uma pré-temporada e férias, como ocorreu com Samuel Lino em 2026.",
-   "Saúl e De la Cruz, cotados para deixar o clube na janela, podem ter sua permanência reavaliada diante da ausência do volante. Evertton Araújo, que costuma atuar como primeiro volante, também pode ser utilizado, e Allan, que retorna de empréstimo do Corinthians, será avaliado. O clube precisa ainda reduzir o número de estrangeiros: terá 11, e o limite para relacionar será de oito em 2027.",
-   "Quanto a reforços para a posição, a diretoria deve adotar postura mais cautelosa. Já foi contratado para 2027 o volante Pedro Henrique, de 18 anos, vindo do Paysandu por R$ 3 milhões, que se apresenta no início do ano. A diretoria também projeta redução da folha salarial para o próximo ano. Papa se reunirá com Eduardo Barroca, coordenador técnico do clube, na sexta-feira e no sábado, no Ninho do Urubu, e depois seguirá as conversas de forma remota."
-  ],
-  "tags": [
-   "Flamengo",
-   "Jorginho",
-   "doping",
-   "Lucas Paquetá"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Flamengo vai contratar substituto de Jorginho? Entenda cenário e veja as opções no elenco",
-    "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/flamengo-vai-contratar-substituto-de-jorginho-entenda-cenario-e-veja-as-opcoes-no-elenco.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/GOrGGBXYCfiX09VU7N9_TcMVETA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/jorge_jesus_e_zico_dois_personagens_que_marcaram_o_futebol_do_flamengo.jpg?itok=0-IybXTl",
-   "credito": "© fotoscrflamengo / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T05:44:00+00:00"
- },
- {
-  "id": "0a2d3a775e",
-  "slug": "onu-enfrenta-impasse-inedito-e-nao-consegue-eleger-proximo-secretario-0a2d3a",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "ONU enfrenta impasse inédito e não consegue eleger próximo secretário-geral",
-  "linha_fina": "Após 11 votações e cinco meses de disputa, Conselho de Segurança segue dividido; cresce a possibilidade de nomeação de um interino.",
-  "corpo": [
-   "A Organização das Nações Unidas (ONU) não conseguiu escolher seu próximo secretário-geral na 11ª votação realizada nesta quarta-feira (16), em Nova York. A eleição ocorre a menos de duas semanas do fim do mandato de António Guterres e já se arrasta por cinco meses, sem consenso entre os cinco membros permanentes do Conselho de Segurança: China, Estados Unidos, França, Reino Unido e Rússia.",
-   "Na votação desta quarta, a candidata da Costa Rica, Rebeca Grynspan, teve três apoios de membros permanentes, mas recebeu dois vetos. A candidata dos Emirados Árabes Unidos, Lana Nusseibeh, obteve dois apoios, um veto e duas posições indiferentes. Para ser nomeado, um candidato precisa não ter nenhum veto entre os permanentes e alcançar maioria entre os dez membros rotativos do colegiado.",
-   "Os vetos refletem resistências específicas. Grynspan é alvo de oposição dos Estados Unidos e da Rússia, apesar de um entendimento informal de que o cargo deveria caber a um representante da América Latina e do Caribe. Já o Reino Unido se opõe a Nusseibeh, citando o suposto envolvimento dos Emirados Árabes Unidos na guerra civil do Sudão, por meio do envio de drones e mercenários às Forças de Apoio Rápido, facção acusada de crimes de guerra. O premiê britânico, Andy Burnham, tornou público o veto, algo incomum em negociações diplomáticas, que costumam ser discretas.",
-   "Há sete candidatos na disputa, mas a escolha se concentra em Grynspan, ex-vice-presidente da Costa Rica, e Nusseibeh, ex-representante permanente dos Emirados na ONU. Outros postulantes são Carolyn Birkett, Rafael Grossi, Ivone A-Baki, Olara Otunnu e Feridun Hadi Sinirlioglu. Michelle Bachelet, Maria Fernanda Espinosa e Macky Sall desistiram ao longo do processo.",
-   "Diante do travamento, o jornal Financial Times informou que três diplomatas estariam sendo considerados para uma eventual nomeação de secretário-geral interino: Catherine Pollard, de Guiana, Movses Abelian, da Armênia, e Elinor Hammarskjold, da Suécia. A última é sobrinha-neta de Dag Hammarskjold, secretário-geral morto em um acidente aéreo em 1961, caso em que, naquele ano, U Thant foi nomeado para completar o mandato e depois foi eleito efetivamente.",
-   "O processo atual já é o mais longo da história da instituição, criada após a Segunda Guerra Mundial. Em 1981, foram necessárias 17 rodadas de votação para escolher o peruano Javier Pérez de Cuéllar, mas a disputa durou três meses, de outubro a dezembro, menos da metade do tempo já transcorrido agora."
-  ],
-  "tags": [
-   "ONU",
-   "secretário-geral",
-   "Conselho de Segurança",
-   "António Guterres"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Em impasse histórico, ONU não consegue eleger próximo secretário-geral",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/em-impasse-historico-onu-nao-consegue-eleger-proximo-secretario-geral.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/DA0g3DR0GPJAalE6UxG-fpp-rvY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/23/54807403399_cdd733fbc5_o.jpg?itok=462x0Hiq",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T05:44:07+00:00"
- },
- {
-  "id": "aad16abe74",
-  "slug": "entenda-a-suspensao-de-insumos-para-canetas-emagrecedoras-manipuladas-aad16a",
-  "editoria": "ciencia-saude",
-  "modo": "original",
-  "titulo": "Entenda a suspensão de insumos para canetas emagrecedoras manipuladas",
-  "linha_fina": "Anvisa barra por 270 dias a importação de IFAs; perícia da PF achou produtos sem princípio ativo ou com mistura não aprovada no mundo.",
-  "corpo": [
-   "A Anvisa suspendeu, em caráter cautelar e imediato, por 270 dias, a importação de insumos farmacêuticos ativos (IFAs) usados por farmácias de manipulação para produzir medicamentos que imitam o hormônio GLP-1. É o caso da semaglutida e da tirzepatida, presentes nas chamadas canetas emagrecedoras. A decisão foi tomada pela diretoria colegiada na quarta-feira (16).",
-   "Segundo a agência, a medida responde a irregularidades identificadas na importação desses insumos e na manipulação dos medicamentos, entre elas a produção em larga escala em desacordo com as normas sanitárias. O objetivo declarado é interromper a entrada de novas cargas enquanto a Anvisa revisa as regras que regem a manipulação. A diretoria deverá reavaliar a suspensão antes de os 270 dias terminarem.",
-   "A votação estava parada desde 6 de maio, quando o diretor Thiago Campos pediu vista do processo. O relator, Daniel Meirelles, defendia manter as importações com análise documental e laboratorial de cada lote pelo INCQS, da Fiocruz. Campos divergiu, por entender que critérios mais rigorosos para novas importações não bastariam diante dos problemas encontrados na cadeia de distribuição e manipulação. Ele citou uma auditoria interna que apontou importação por empresa impedida de fazê-la, pedidos aprovados com laudos de laboratórios não habilitados e demora para interditar cargas. Segundo o material, a maioria dos diretores também considerou insuficiente a proposta de novas regras. Meirelles não participou da reunião: pediu férias após vir a público que é alvo de investigação da Polícia Federal sobre suposto favorecimento a empresas do setor de manipulados.",
-   "Na prática, a suspensão não proíbe a manipulação. As farmácias podem continuar usando estoques de insumos que já tenham autorização definitiva da Anvisa. Os insumos já importados, mas ainda não liberados, e as cargas comprovadamente embarcadas antes da entrada em vigor da medida passarão por testes de qualidade exclusivamente no INCQS. As canetas industrializadas com registro seguem à venda normalmente.",
-   "Em paralelo, a Anvisa divulgou uma perícia da Polícia Federal feita a seu pedido, com 341 amostras apreendidas ao longo de 2026: 277 de industrializados e 64 de manipulados. Entre os manipulados, que correspondiam a 220 frascos, cinco amostras não informavam o princípio ativo no rótulo. Nas outras 59, 13,6% tinham composição diferente da declarada. Em 21 frascos não foram detectadas semaglutida nem tirzepatida, e em outros oito havia as duas substâncias juntas, combinação cuja segurança e eficácia não foram avaliadas, segundo a Anvisa.",
-   "Entre os industrializados, que somavam 11.632 frascos e canetas, 212 amostras eram de produtos sem registro no Brasil, e 205 delas declaravam origem paraguaia. Outras 63 tinham procedência desconhecida e duas não traziam identificação. Das 42 amostras cuja formulação pôde ser verificada, 14,3% continham substâncias diferentes dos análogos de GLP-1, o equivalente a pelo menos 797 unidades. Em 19 amostras, os produtos eram apresentados como destinados a pesquisa, estratégia que, para a Anvisa, serve para disfarçar a venda irregular. Os resultados não permitem estimar quanto do mercado é irregular, porque as amostras são pequena parte do que foi apreendido.",
-   "A Anvisa também registrou, entre agosto de 2025 e agosto de 2026, 1.904 notificações de eventos adversos ligados a agonistas de GLP-1, das quais 1.623 (85%) foram classificadas como graves. Houve 392 casos com hospitalização ou prolongamento de internação, 48 com ameaça à vida e 47 com incapacidade persistente ou significativa. O material não detalha a relação entre esses casos e produtos manipulados ou irregulares.",
-   "Há pontos em aberto. A associação das farmácias de manipulação de estéreis, a Anme, criticou a decisão: diz defender fiscalização rigorosa, mas afirma que a medida penaliza empresas regulares e irregulares, ameaça a continuidade de tratamentos, pode concentrar o mercado e estimular o comércio clandestino. A agência não detalhou como a suspensão afetará a oferta de manipulados ao longo dos 270 dias. Anvisa e Polícia Federal ainda finalizam um acordo de cooperação para ampliar fiscalização, monitoramento e investigação, com troca de informações e análises laboratoriais."
-  ],
-  "tags": [
-   "Anvisa",
-   "canetas emagrecedoras",
-   "Polícia Federal",
-   "medicamentos manipulados"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras"
-   },
-   {
-    "nome": "Folha",
-    "titulo": "Polícia Federal identifica emagrecedores manipulados sem nenhum princípio ativo",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/policia-federal-identifica-emagrecedores-manipulados-sem-nenhum-principio-ativo.shtml"
-   },
-   {
-    "nome": "Folha",
-    "titulo": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Qbx0k1tiQrzmxRdzCgk6qqYycd0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/17/canetas_reutilizaveis_para_insulina.jpg?itok=zj5HxjJn",
-   "credito": "© Caroline Morais/Ministério da S / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-17T05:44:34+00:00"
  }
 ]
