@@ -1,5 +1,355 @@
 [
  {
+  "id": "b5bae97df4",
+  "slug": "bc-limita-movimentacao-de-dinheiro-recebido-a-noite-e-nos-fins-de-sema-b5bae9",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "BC limita movimentação de dinheiro recebido à noite e nos fins de semana",
+  "linha_fina": "Novas regras para prevenir golpes entram em vigor em 1º de março de 2027, com teto de R$ 7 mil para pessoas físicas e R$ 30 mil para empresas não reguladas.",
+  "corpo": [
+   "A partir de 1º de março de 2027, a movimentação de dinheiro recebido durante a noite, nos fins de semana e nos feriados passará a ter restrições no Brasil. A medida foi aprovada pelo Banco Central (BC) por meio de resolução que busca prevenir fraudes em transações de pagamento.",
+   "Pelas novas regras, pessoas físicas e empresários individuais poderão movimentar, nesses horários, até R$ 7 mil acumulados. Já as pessoas jurídicas não autorizadas a funcionar pelo BC, ou seja, empresas que não são instituições financeiras reguladas, terão teto de R$ 30 mil. Os valores que excederem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte.",
+   "A restrição vale apenas para o dinheiro que entrar na conta entre 20h e 6h, além dos fins de semana e feriados. Segundo o BC, a limitação não representa um teto geral para as transferências do cliente, pois considera somente os recursos recebidos nesses períodos. Em nota, a autarquia afirmou que a medida pretende dificultar a transferência rápida de valores obtidos por golpes e aumentar as chances de identificar operações suspeitas e recuperar os recursos.",
+   "Para evitar que o limite seja contornado por operações fracionadas, o cálculo deverá incluir o valor total das transações de pagamento, inclusive as agendadas. Linhas de crédito pré-aprovadas, como cheque especial e conta garantida, não serão consideradas saldo preexistente. As instituições financeiras deverão ainda intensificar o monitoramento nas duas horas antes e nas duas horas depois dos períodos definidos.",
+   "Clientes que precisarem movimentar valores acima dos limites poderão solicitar aumento à instituição financeira, mas a liberação não é automática. O banco deverá fazer avaliação de risco considerando perfil e histórico do cliente, atividade econômica, padrão de movimentação e eventuais indícios de fraude. As decisões deverão ser registradas e revisadas pelo menos uma vez por ano.",
+   "O BC também prevê fiscalização. Se forem identificadas falhas nos mecanismos de prevenção a fraudes, a autarquia poderá determinar medidas corretivas, exigir verificações adicionais de segurança ou suspender a concessão de limites superiores aos previstos na norma. A implementação será feita em duas etapas: entre 1º de janeiro e 28 de fevereiro de 2027, as instituições deverão comunicar os clientes e permitir a adoção antecipada dos novos limites, e a aplicação obrigatória começa em 1º de março de 2027. A iniciativa integra a Agenda BC."
+  ],
+  "tags": [
+   "Banco Central",
+   "golpes",
+   "pagamentos",
+   "fraudes"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/voll0v2UWNvDmquNcnT9CodBuVA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_dinheiro_mcajr_2904223671.jpg?itok=aw5KJz5a",
+   "credito": "© Marcello Casal JrAgência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-18T23:07:19+00:00"
+ },
+ {
+  "id": "4592f4e36c",
+  "slug": "jack-rocha-reeleita-deputada-federal-e-sondada-para-ministerio-e-cogit-4592f4",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Jack Rocha, reeleita deputada federal, é sondada para ministério e cogita disputar Prefeitura de Vitória",
+  "linha_fina": "Petista diz que a capital capixaba está em seu radar, enquanto Lula ainda define a composição de sua equipe ministerial.",
+  "corpo": [
+   "A deputada federal Jack Rocha (PT), reeleita em 2026 e a mulher mais votada da história do Espírito Santo para a Câmara dos Deputados, foi sondada pelo presidente Lula para assumir o Ministério da Igualdade Racial. Segundo a parlamentar, a definição ainda depende exclusivamente do presidente, que, de acordo com ela, afirmou na última quinta-feira (17), durante evento no Palácio do Planalto, que a montagem do ministério está 99% concluída.",
+   "Jack contou que o presidente também citou pastas com caráter transversal, como Desenvolvimento Agrário e Empreendedorismo, e destacou ações afirmativas e cotas, que segundo ela já representam mais de 51,6% das vagas nas universidades. Caso aceite o convite, a deputada precisará se licenciar do mandato, e a suplente Iriny Lopes assumiria a cadeira na Câmara a partir de fevereiro. Ela afirmou que o convite parte diretamente do presidente e de dirigentes nacionais do partido, e não de articulação local.",
+   "No cenário estadual, Jack confirmou pela primeira vez a intenção de disputar a Prefeitura de Vitória em 2028, prevista para a eleição municipal daquele ano. A possibilidade já é mencionada dentro do PT. A vereadora Karla Coser, eleita deputada estadual, também aparece nos bastidores como nome do partido para a capital, e a sigla precisaria escolher entre as duas. Jack disse não ter conversado ainda com Karla sobre o tema e defendeu a formação de uma frente ampla para a disputa.",
+   "Sobre a relação com o governo estadual, comandado por Lorenzo Pazolini (Republicanos), adversário do PT nas urnas, a deputada afirmou esperar ações republicanas e citou obras como o Hospital Geral de Cariacica, o Complexo Norte e duplicações de rodovias federais. Ela também comentou a aprovação do fim da escala 6x1, cuja transição reduz a jornada de 44 para 40 horas semanais, e o projeto que criminaliza a misoginia, cuja votação foi adiada para 2027 após mudanças no texto da relatora, a deputada Tabata Amaral (PSB)."
+  ],
+  "tags": [
+   "Jack Rocha",
+   "Prefeitura de Vitória",
+   "Ministério da Igualdade Racial",
+   "PT"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Sondada para ministério, Jack Rocha diz que Prefeitura de Vitória \"está no radar\"",
+    "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/sondada-para-ministerio-jack-rocha-diz-que-prefeitura-de-vitoria-esta-no-radar-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/img/comum-brasao-facebook.png",
+   "credito": "Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T23:07:26+00:00"
+ },
+ {
+  "id": "6056d6e652",
+  "slug": "hoteis-do-es-terao-jantares-tematicos-no-natal-e-no-reveillon-6056d6",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Hotéis do ES terão jantares temáticos no Natal e no réveillon",
+  "linha_fina": "Estabelecimentos na Grande Vitória e na Região Serrana abrem ceias e jantares de virada ao público, com valores e reservas definidos.",
+  "corpo": [
+   "Quem pretende celebrar o fim de ano fora de casa encontra, neste Natal e réveillon, a opção de jantares temáticos promovidos por hotéis do Espírito Santo. Um levantamento divulgado pelo HZ reúne quatro espaços de hospedagem que vão receber o público em eventos festivos na Grande Vitória e na Região Serrana.",
+   "No Hotel Senac Ilha do Boi, em Vitória, o restaurante funcionará na noite de 24 de dezembro, das 21h à 1h, com jantar comandado pela chef Fabrícia Sarria. O bufê inclui mesa receptiva com doces natalinos, saladas, embutidos, queijos e opções veganas, além de pratos principais como peru assado, tender com mel trufado e bacalhoada. O valor é de R$ 300 por pessoa, com bebidas e sobremesas inclusas. As reservas podem ser feitas pelo telefone (27) 99958-9406.",
+   "Na região de Pedra Azul, em Vargem Alta, o Natureza Ecolodge terá programação natalina entre 22 e 26 de dezembro, com oficinas, contação de histórias e café da manhã com o Papai Noel no dia 25. A ceia, das 19h à meia-noite, será aberta também a quem não é hóspede, desde que a reserva seja feita com pelo menos 48 horas de antecedência, pelo telefone (28) 99966-9580. Para a virada, de 29 de dezembro a 1º de janeiro, o hotel prevê jantar com música ao vivo e espumantes, das 19h às 2h, ao custo de R$ 440 para adultos e R$ 165 para crianças acima de cinco anos.",
+   "Em Vitória, o Golden Tulip Porto Vitória promoverá um jantar temático na noite de 31 de dezembro, das 19h às 22h, no restaurante Tulipe. O cardápio inclui opções como salada de bifum com camarão, pernil de cordeiro ao molho de hortelã e paella de frutos do mar. Os valores são de R$ 200 por adulto, com bebidas alcoólicas cobradas à parte, e R$ 100 para crianças de sete a 11 anos. As reservas podem ser feitas pelo telefone (27) 3533-1323 ou pelo e-mail gtpv.reservas@goldentulip.com.br.",
+   "Também na Capital, o Sheraton Vitória terá ceia de réveillon no dia 31 de dezembro, das 20h à 0h, com bufê, bebidas inclusas e banda ao vivo. O preço é de R$ 700 por pessoa, com estacionamento de cortesia, e as reservas podem ser feitas pelo telefone (27) 2125-8000 ou pelo WhatsApp (27) 98121-0806."
+  ],
+  "tags": [
+   "ceia de natal",
+   "réveillon",
+   "hotéis",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Hotéis do ES promovem jantares especiais no Natal e no réveillon; veja lista",
+    "url": "https://www.agazeta.com.br/hz/gastronomia/hoteis-do-es-promovem-jantares-especiais-no-natal-e-no-reveillon-veja-lista-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2010/07/13/15724/normal@2x.jpg",
+   "credito": "Elizabeth Nader / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T23:07:32+00:00"
+ },
+ {
+  "id": "c7656caf4a",
+  "slug": "tjes-suspende-lei-da-serra-que-previa-multa-para-consumo-de-drogas-em-c7656c",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "TJES suspende lei da Serra que previa multa para consumo de drogas em espaço público",
+  "linha_fina": "Decisão da desembargadora Marianne Júdice de Mattos aponta indícios de inconstitucionalidade na norma aprovada pela Câmara Municipal.",
+  "corpo": [
+   "O Tribunal de Justiça do Espírito Santo (TJES) suspendeu a Lei Municipal nº 6.292/2026, da Serra, que previa multas de até R$ 3 mil para quem consumisse drogas ilícitas em espaços públicos do município.",
+   "Em seu voto, a desembargadora relatora Marianne Júdice de Mattos apontou indícios de inconstitucionalidade. Segundo ela, a norma invade a competência privativa da União para legislar sobre matéria penal e cria atribuições indevidas para órgãos do Executivo municipal. O Ministério Público do Espírito Santo (MPES) também se manifestou a favor da suspensão.",
+   "A decisão atende a uma Ação Direta de Inconstitucionalidade (ADI) ajuizada em julho deste ano pelo PSOL, por iniciativa do vereador Dr. Thiago Peixoto, que votou contra a proposta. A matéria foi aprovada em março na Câmara da Serra, por nove votos a favor e seis contra.",
+   "A inconstitucionalidade já era apontada antes da aprovação. O primeiro projeto sobre o tema, apresentado no ano passado, recebeu parecer negativo da procuradoria da Câmara, que identificou falhas técnicas, e foi arquivado. Uma nova versão alterou o Código de Posturas do município em vez de criar lei autônoma, e recebeu parecer favorável quanto à forma, sem análise do mérito.",
+   "Pela norma, as multas variavam de 7 a 28 Unidades de Referência Fiscal (URFs), que na Serra equivalem a R$ 109,33 cada, resultando em valores entre R$ 765,31 e R$ 3.061,24, conforme as circunstâncias do flagrante. A lei foi promulgada pela própria Câmara, já que o prefeito Weverson Meireles (PDT) não se manifestou no prazo, o que configura sanção tácita.",
+   "Até a conclusão deste texto, a Prefeitura da Serra não havia se posicionado sobre a suspensão da lei."
+  ],
+  "tags": [
+   "Serra",
+   "TJES",
+   "lei municipal",
+   "drogas"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "TJES suspende lei da Serra que previa multa para consumo de drogas em espaço público",
+    "url": "https://www.agazeta.com.br/es/politica/tjes-suspende-lei-da-serra-que-previa-multa-para-consumo-de-drogas-em-espaco-publico-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://sejus.es.gov.br/media/Galeria%20de%20Fotos/WhatsApp%20Image%202026-04-01%20at%2016.19.54.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=yVBMn67lUIeKSRwc2PysgsZY1jZdz9bbTI3j6itErII%3D",
+   "credito": "SEJUS-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T23:07:35+00:00"
+ },
+ {
+  "id": "f7e9bda618",
+  "slug": "mpes-denuncia-motorista-por-morte-de-namorada-em-racha-na-leste-oeste-f7e9bd",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "MPES denuncia motorista por morte de namorada em racha na Leste-Oeste",
+  "linha_fina": "Ramon Mapelli dos Santos responde por homicídio qualificado após capotamento na madrugada de 21 de abril, em Cariacica.",
+  "corpo": [
+   "O Ministério Público do Espírito Santo (MPES) denunciou Ramon Mapelli dos Santos por homicídio qualificado e tentativa de homicídio qualificado, em razão de uma disputa automobilística ilegal na Rodovia Leste-Oeste, em Cariacica. O acidente ocorreu na madrugada de 21 de abril deste ano e causou a morte da universitária Sara Gimenes Torres, que estava no veículo dirigido por seu namorado.",
+   "Segundo o MPES, Ramon dirigia em avançado estado de embriaguez no momento do capotamento. A denúncia também atinge outros dois motoristas, André Ramos Bergamini e Rodrigo Maklen da Silva Faria, que, conforme a investigação, conduziam carros da marca BMW em alta velocidade e participaram da disputa, sendo denunciados pelo crime de racha previsto no Código de Trânsito Brasileiro.",
+   "Além do homicídio, o Ministério Público atribuiu a Ramon as práticas de omissão de socorro, afastamento do local do acidente, embriaguez ao volante e participação em competição automobilística não autorizada. As qualificadoras apontadas são motivo fútil, perigo comum e recurso que dificultou a defesa da vítima. O órgão pediu à Justiça a manutenção da prisão preventiva do principal denunciado e o pagamento de indenização às famílias das vítimas.",
+   "O processo tramita sob sigilo judicial, e o MPES afirmou não poder divulgar outros detalhes neste momento. A defesa de Ramon, formada pelos advogados Ricardo Luiz de Oliveira Rocha Filho e Maria Eduarda da Silva Tacon, disse que ainda não teve acesso integral aos autos e, por isso, não se manifestará sobre o mérito da acusação.",
+   "A defesa de Rodrigo Maklen da Silva Faria, conduzida pelo advogado Fábio Marçal, sustenta que não houve racha, afirmando que a denúncia não atribui a ele participação no acidente e que trafegar em determinada velocidade configuraria, no máximo, infração de trânsito. Já a defesa de André Ramos Bergamini, feita pela advogada Eriane Moreira, afirma que ele se apresentou espontaneamente à polícia na semana do acidente e que a velocidade, por si só, não caracteriza racha."
+  ],
+  "tags": [
+   "Leste-Oeste",
+   "racha",
+   "MPES",
+   "Cariacica"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "MPES denuncia motorista por morte de namorada em racha na Leste-Oeste",
+    "url": "https://www.folhavitoria.com.br/justica/mpes-denuncia-motorista-por-morte-de-namorada-em-racha-na-leste-oeste/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/OTWw9EVRN0HiefBPCXX11UWUDdM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/06/condutor_de_porsche_que_matou_motorista_em_acidente_esta_foragido.jpg?itok=zhqiud-q",
+   "credito": "© Policia Civil SP/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T23:07:39+00:00"
+ },
+ {
+  "id": "76bba3cc96",
+  "slug": "vivo-e-condenada-por-permitir-linha-fraudulenta-em-nome-de-advogado-no-76bba3",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Vivo é condenada por permitir linha fraudulenta em nome de advogado no Rio",
+  "linha_fina": "Justiça fluminense determinou indenização de R$ 2,5 mil e proibiu cobrança de dívida ligada a contrato considerado nulo.",
+  "corpo": [
+   "A Telefônica Brasil, responsável pela operadora Vivo, foi condenada pela Justiça do Rio de Janeiro por ter permitido que criminosos ativassem uma linha de celular em nome de um advogado, sem que ele tivesse conhecimento. Segundo o processo, o número foi utilizado para aplicar golpes contra clientes do profissional.",
+   "A empresa deverá pagar R$ 2,5 mil por danos morais e está impedida de cobrar qualquer débito relacionado ao contrato irregular. A decisão da Primeira Turma Recursal dos Juizados Especiais Cíveis manteve a sentença proferida pelo 18º Juizado Especial Cível de Campo Grande, que declarou a nulidade absoluta do contrato e determinou o cancelamento de qualquer cobrança vinculada à linha.",
+   "De acordo com o processo, o caso teve início em 10 de fevereiro de 2026, quando o advogado passou a receber mensagens de seus próprios clientes alertando que estelionatários estariam usando seu nome e sua imagem em um número desconhecido. Ao apurar a situação, ele constatou que a linha fora contratada com seus dados pessoais na cidade de São José dos Campos (SP), local com o qual afirma não ter nenhuma ligação.",
+   "Mesmo após registrar boletim de ocorrência e solicitar o cancelamento imediato, a operadora recusou-se a interromper o serviço, alegando a existência de pendência financeira vinculada ao contrato. A empresa sustentou que a contratação foi feita de forma válida por telefone, mas a Justiça considerou que a gravação apresentada trazia a voz de uma pessoa com sotaque paulista, diferente da do autor da ação. Também foi comprovado que o único número profissional do advogado já havia sido transferido para outra operadora.",
+   "Para a Turma Recursal, a companhia não adotou mecanismos rigorosos de verificação de identidade, o que violou dispositivos do Código de Defesa do Consumidor e da Lei Geral de Proteção de Dados (LGPD). O juiz relator Flávio Citro Vieira de Mello destacou que a operadora responde de forma objetiva pelos riscos de sua atividade e que a recusa em encerrar o serviço expôs a reputação do profissional perante seus clientes. O recurso da empresa foi negado, e a condenação foi mantida, com honorários advocatícios de 20% sobre o valor da condenação."
+  ],
+  "tags": [
+   "Vivo",
+   "golpe",
+   "Justiça do Rio",
+   "dados pessoais"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Vivo é condenada por deixar golpistas ativarem linha em nome de advogado no Rio",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/vivo-e-condenada-por-deixar-golpistas-ativarem-linha-em-nome-de-advogado-no-rio.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/qGkNJvn5ICK2nV4eQHIE92l7wbU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/02/12_dp_hilario_de_gouveira_0725_7458054978.jpg?itok=E6pH-_ru",
+   "credito": "© Divulgação/Polícia Civil do RJ / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T23:07:46+00:00"
+ },
+ {
+  "id": "fba01fb2bb",
+  "slug": "naufragio-perto-de-lampedusa-deixa-15-migrantes-mortos-entre-eles-sete-fba01f",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Naufrágio perto de Lampedusa deixa 15 migrantes mortos, entre eles sete crianças",
+  "linha_fina": "Bote inflável bateu contra rochas na costa da ilha italiana na noite de quinta-feira; duas pessoas seguem desaparecidas.",
+  "corpo": [
+   "Quinze migrantes africanos, sendo sete crianças e oito mulheres, morreram depois que um bote inflável bateu contra rochas perto da ilha italiana de Lampedusa, no mar Mediterrâneo, na noite de quinta-feira (17). Outras 32 pessoas sobreviveram, e duas seguiam desaparecidas nesta sexta-feira (18), segundo autoridades da Itália.",
+   "Entre as vítimas havia uma criança que vestia uma camiseta com a palavra \"esperança\", segundo a imprensa local. O prefeito de Lampedusa, Filippo Mannino, disse à agência italiana Adnkronos, ao chegar à praia, que ficou abalado com a cena. Ele afirmou ter visto os corpos de três crianças pequenas deitados na areia.",
+   "A embarcação havia partido da Líbia na manhã de quarta-feira (16) com 49 pessoas a bordo e enfrentou problemas ao se aproximar do território italiano. Parte dos passageiros chegou à costa por conta própria depois que o bote atingiu uma formação rochosa. A polícia os encontrou por volta de 0h50, no horário local, na região de Cala Maluk, no sudeste da ilha. Quatro sobreviventes foram hospitalizados.",
+   "A primeira-ministra da Itália, Giorgia Meloni, manifestou solidariedade às vítimas e às famílias e afirmou que a tragédia reforça a necessidade de combater criminosos que lucram com o desespero de migrantes. Meloni, no cargo desde 2022, declarou estado de emergência durante uma chegada massiva de imigrantes em 2023, e foi eleita com promessas de \"fechar os portos\" à imigração.",
+   "Dados do governo italiano mostram que 30.648 migrantes chegaram ao país pelo mar desde o início do ano, menos da metade dos registros do mesmo período de 2025 (65.644) e de 2024 (65.145). Lampedusa é o principal ponto de chegada de imigrantes na Europa e fica em uma das principais rotas do Mediterrâneo central, considerada uma das mais perigosas do mundo. Segundo um porta-voz da Organização Internacional para as Migrações (OIM), mais de 1.200 pessoas morreram ou desapareceram nessa rota neste ano. O naufrágio de quinta-feira pode ser o mais mortal na região desde 1º de abril, quando 19 corpos de migrantes foram encontrados após uma embarcação apresentar problemas no mar."
+  ],
+  "tags": [
+   "Lampedusa",
+   "migrantes",
+   "Mediterrâneo",
+   "Itália"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Naufrágio em Lampedusa mata 15 migrantes, incluindo criança que vestia camiseta com palavra 'esperança'",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/naufragio-em-lampedusa-mata-15-migrantes-incluindo-crianca-que-vestia-camiseta-com-palavra-esperanca.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1792574339199-35ac4e4dbfbb?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NXx8bWlncmFudCUyMGJvYXQlMjByZXNjdWUlMjBNZWRpdGVycmFuZWFufGVufDF8MHx8fDE3OTc2MzU0NTJ8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1792574339199-35ac4e4dbfbb?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NXx8bWlncmFudCUyMGJvYXQlMjByZXNjdWUlMjBNZWRpdGVycmFuZWFufGVufDF8MHx8fDE3OTc2MzU0NTJ8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Louis Davis / Unsplash",
+   "autor": "Louis Davis",
+   "autor_url": "https://unsplash.com/@louisdavisphotography?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "A small boat with people on board crossing a deep blue sea near a rocky coastline",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-18T23:07:51+00:00"
+ },
+ {
+  "id": "ae015d7f36",
+  "slug": "csa-acerta-liberacao-do-volante-luciano-junto-ao-sport-antes-do-prazo-ae015d",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "CSA acerta liberação do volante Luciano junto ao Sport antes do prazo previsto",
+  "linha_fina": "Jogador de 23 anos deve chegar a Maceió no fim de semana e assinar contrato após exames médicos, com contrato válido até 2028.",
+  "corpo": [
+   "O CSA confirmou na noite desta sexta-feira a contratação do volante Luciano, de 23 anos, que pertence ao Sport. O Rubro-negro pernambucano liberou o atleta para defender o clube alagoano, e a chegada à capital, Maceió, está prevista para o fim de semana.",
+   "Segundo nota divulgada pela diretoria azulina, o acordo com o Sport previa a liberação antecipada do jogador, já que o pré-contrato firmado inicialmente indicava a chegada apenas em abril. O clube pernambucano manteve um percentual dos direitos econômicos do volante.",
+   "Após a realização dos exames médicos, Luciano deverá assinar contrato com o CSA até o fim de 2028. O atleta foi titular do Sport na partida contra o Amazonas, o que aparece no material como um dos registros recentes de sua trajetória no clube pernambucano."
+  ],
+  "tags": [
+   "CSA",
+   "Luciano",
+   "Sport",
+   "contratação"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "CSA consegue liberação do Sport e confirma acerto com volante Luciano",
+    "url": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/18/csa-consegue-liberacao-do-sport-e-confirma-acerto-com-volante-luciano.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-18T23:07:55+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "ad1e3b1f66",
+  "slug": "convidado-para-o-mec-fonteles-tem-vinculos-com-grupo-educacional-priva-ad1e3b",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Convidado para o MEC, Fonteles tem vínculos com grupo educacional privado que fundou no Piauí",
+  "linha_fina": "Governador reeleito do Piauí é cotado para comandar a Educação; grupo CEV é administrado por ex-sócios, e pais do político figuram entre os sócios de empresa ligada ao grupo.",
+  "corpo": [
+   "Convidado pelo presidente Lula para assumir o Ministério da Educação, o governador reeleito do Piauí, Rafael Fonteles (PT), fundou em Teresina um grupo educacional privado com o qual sua família ainda mantém vínculos. A empresa é hoje administrada pelos sócios Bruno Agrélio Ribeiro e Bruno Lopes de Oliveira.",
+   "Fonteles criou, em 2003, aos 18 anos, um cursinho pré-vestibular focado inicialmente em matemática, física e química. O empreendimento cresceu e se transformou em uma rede que atua da educação infantil ao ensino superior. O nome CEV vem de Cursos Específicos para Vestibulares. Em 2017, o grupo ampliou sua atuação com o lançamento do iCEV, instituto que oferece graduações em direito, administração e engenharia de software, além de pós-graduações e MBAs.",
+   "Segundo a reportagem, os pais do governador, Nazareno e Nereida, são sócios e administradores da empresa TF3, que aparece como sócia de alguns CNPJs do grupo. Uma notícia de 2025 publicada em uma página do CEV identifica Nazareno como presidente do conselho do grupo. Fonteles, por sua vez, não é mais sócio nem participa da administração, segundo o próprio grupo, que afirma que ele se afastou em 2015, quando ingressou na vida pública. Procurado, o governador, por meio da Secretaria de Comunicação do Piauí, declarou que não iria comentar.",
+   "Ao ser questionado sobre eventual influência de Fonteles, Agrélio afirmou que o governador \"não participa mais\" do negócio e que não há o que comentar sobre o assunto. Em 2017, o próprio sócio havia contado que os dois se conheceram no Impa, no Rio de Janeiro, quando faziam mestrado, e que Fonteles o convidou para estruturar uma empresa de finanças e o pré-vestibular em Teresina.",
+   "Especialistas ouvidos pela reportagem têm avaliações divergentes. A professora aposentada da USP Odete Medauar não vê conflito de interesse, argumentando que, nesse caso, pessoas com origem no setor privado não poderiam ocupar cargos públicos. Já a pesquisadora da Uespi Lucineide Barros afirma que, mesmo sem constar formalmente como administrador, a trajetória e o envolvimento de Fonteles com o grupo podem influenciar decisões políticas do ministério, e demonstra preocupação com a gestão da educação pública por alguém com histórico na educação privada. O professor da UFPI Luís Carlos Sales considera a indicação \"uma boa escolha\" e diz que a avaliação de conflito depende da perspectiva de quem analisa.",
+   "A indicação também é tema de críticas de entidades do setor. Em assembleia realizada na quinta-feira, a Adcesp, sindicato dos docentes da Uespi, manifestou-se contra a postura do governador em relação à educação privada. Fonteles, reeleito no primeiro turno com o maior percentual entre os governadores do país, havia sido inicialmente cogitado para o Ministério da Fazenda. Ele foi um dos coordenadores da campanha de Lula no Piauí, estado que deu ao petista a maior votação proporcional nos dois turnos. Segundo a reportagem, se confirmado no MEC, Fonteles terá de renunciar ao governo do Piauí."
+  ],
+  "tags": [
+   "Rafael Fonteles",
+   "Ministério da Educação",
+   "Grupo CEV",
+   "Piauí"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Convidado para o MEC, Fonteles construiu grupo educacional privado no Piauí",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/convidado-para-o-mec-fonteles-construiu-grupo-educacional-privado-no-piaui.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/YfwFp57vHf1qJWZLnDuoHg71fX4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/31/pzzb5014.jpg.jpg?itok=UskXG7QR",
+   "credito": "© Fabio Rodrigues-Pozzebom/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T23:08:02+00:00"
+ },
+ {
+  "id": "66208fa9ac",
+  "slug": "gm-anuncia-compra-de-fabrica-em-horizonte-ce-e-investimento-de-r-1-4-b-66208f",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "GM anuncia compra de fábrica em Horizonte (CE) e investimento de R$ 1,4 bi",
+  "linha_fina": "Unidade que produz modelos eletrificados da marca sob contrato passará a ser de propriedade integral da montadora, com conclusão prevista para 2027.",
+  "corpo": [
+   "A General Motors anunciou nesta sexta-feira (18) um acordo para adquirir a fábrica de veículos de Horizonte, no Ceará, atualmente operada pelo grupo Comexport, que fabrica modelos eletrificados da marca sob contrato. Segundo a montadora norte-americana, em comunicado à imprensa, a unidade passará a ser de propriedade integral da companhia. O valor da negociação não foi divulgado.",
+   "Além da compra, a GM informou que pretende investir R$ 1,4 bilhão nos próximos anos para modernizar e ampliar as operações industriais da instalação. A planta, conhecida como PACE, manterá sua estrutura operacional e equipe de gestão próprias, segundo a empresa.",
+   "A iniciativa contou com apoio institucional do governo do Ceará. A conclusão da transação está prevista para o primeiro semestre de 2027 e depende de aprovações regulatórias, incluindo a do Cade (Conselho Administrativo de Defesa Econômica), de acordo com a GM.",
+   "A unidade já pertenceu à Ford, que deixou de produzir veículos no Brasil."
+  ],
+  "tags": [
+   "General Motors",
+   "Horizonte",
+   "Ceará",
+   "indústria automobilística"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "GM faz acordo para comprar fábrica de carros no Ceará",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/gm-faz-acordo-para-comprar-fabrica-de-carros-no-ceara.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/rcJ8zItgfq9v6q13k4fkiqW-BVI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/09/54843242316_efde9a58d3_o.jpg?itok=4JeJYlH4",
+   "credito": "© Ricardo Stuckert / PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T23:08:07+00:00"
+ },
+ {
   "id": "bc75ce995c",
   "slug": "dolar-recua-0-31-e-fecha-a-semana-cotado-a-r-5-65-bc75ce",
   "editoria": "economia",
@@ -20677,356 +21027,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-17T08:43:49+00:00"
- },
- {
-  "id": "1718809c90",
-  "slug": "braithwaite-segue-no-gremio-para-2027-mas-clube-avalia-alternativas-171880",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Braithwaite segue no Grêmio para 2027, mas clube avalia alternativas",
-  "linha_fina": "Com a saída de Carlos Vinicius, centroavante dinamarquês vira peça de dúvida diante do corte de despesas do clube.",
-  "corpo": [
-   "O atacante dinamarquês Martin Braithwaite encerrou a temporada de 2026 sem espaço definido no Grêmio. Após ser o artilheiro da equipe em 2025, ele passou a ocupar a reserva de Carlos Vinicius e marcou seis gols em 44 partidas no ano. Nos bastidores do clube, a avaliação é de que o jogador tem contrato caro, válido até o fim de 2027, com valorização salarial, mas a intenção atual é mantê-lo no elenco.",
-   "Com a saída de Carlos Vinicius para o Vasco, o Grêmio já busca um novo centroavante. Sem Braithwaite, a necessidade de reposição fica ainda mais urgente, em um cenário de contenção de despesas que limita as possibilidades de contratação. A rescisão contratual é vista como alternativa pouco atrativa, já que gera custos financeiros ao clube e pode resultar em restrições de registro caso as parcelas não sejam pagas. Segundo a reportagem, o que pode alterar o destino do atleta é a viabilização de um empréstimo ou de uma venda que alivie de imediato a folha salarial.",
-   "Do lado do jogador, Braithwaite mantém treinos físicos nos primeiros dias de férias, com o objetivo de recuperar espaço no time. Ele trabalhou com o técnico Renato em 2024 e novamente em 2026, e a permanência do treinador é vista como um estímulo para o atacante, de 35 anos. Ele se recupera de uma lesão no tendão de Aquiles sofrida em setembro de 2025, que o afastou até março do ano seguinte.",
-   "O histórico de relação com o clube inclui um episódio envolvendo valores atrasados. No início de 2026, o Grêmio pagou R$ 7 milhões em luvas contratuais pendentes desde a contratação, em 2024. Na ocasião, o jogador também publicou uma carta aberta detalhando as tentativas, até então sem sucesso, de acerto com a direção."
-  ],
-  "tags": [
-   "Grêmio",
-   "Braithwaite",
-   "Brasileirão",
-   "centroavante"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "O que o Grêmio pensa sobre Braithwaite para 2027",
-    "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/17/o-que-o-gremio-pensa-sobre-braithwaite-para-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/ciBSDba2jEltYPR4YKk3hO2WcL8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/27/54681397068_3be9edd0c2_h.jpg?itok=bAxOuc48",
-   "credito": "© Cesar Greco/Palmeiras FC / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T08:43:54+00:00"
- },
- {
-  "id": "05445afd63",
-  "slug": "jovem-perde-olho-apos-agressao-com-capacete-do-ex-namorado-em-peruibe-05445a",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Jovem perde olho após agressão com capacete do ex-namorado em Peruíbe",
-  "linha_fina": "Beatriz Dantas da Silva, de 19 anos, aguarda liberação médica para prótese ocular e vive com medo, enquanto o suspeito não havia sido preso até a última atualização.",
-  "corpo": [
-   "Beatriz Dantas da Silva, de 19 anos, perdeu o olho direito após ser atingida com um capacete pelo ex-namorado em Peruíbe, no litoral de São Paulo. O caso ocorreu no dia 18 de novembro, em um evento de pagode. Segundo o boletim de ocorrência, o homem também efetuou dois disparos de arma de fogo para assustá-la. Ele não foi preso e sua identidade não foi divulgada pela polícia.",
-   "Na época, a Secretaria de Segurança Pública de São Paulo (SSP-SP) informou que a corporação trabalhava para localizar o investigado e esclarecer as circunstâncias do fato. A reportagem questionou a pasta sobre a situação atual do suspeito, mas não obteve resposta até a última atualização do texto. A defesa dele também não foi localizada.",
-   "De acordo com a jovem, o relacionamento foi bom no início, mas o ex-namorado era ciumento e possessivo. As agressões ocorreram cerca de quatro meses após o término. Ela afirmou que foi ao evento acreditando que ele estaria trabalhando, mas o encontrou no local. Após vê-la, ele teria se aproximado e disparado um tiro no chão. Beatriz disse que seguiu de moto até a casa de uma amiga e só percebeu que era seguida ao estacionar. Ao tentar pegar o celular, que havia sido tomado pelo ex-companheiro, deixou o capacete no chão, e ele o usou para atingir seu olho.",
-   "A vítima aguarda liberação médica para colocar uma prótese ocular, previsão que, segundo ela, deve ocorrer em fevereiro. Ela realiza uma campanha nas redes sociais para arrecadar o valor necessário para o dispositivo. Beatriz trabalha como operadora de caixa, mas está afastada desde a agressão. Sua mãe, Raquel Ferreira da Silva, de 60 anos, relatou que a filha toma remédios controlados e faz acompanhamento com psiquiatra e psicólogo.",
-   "Ao falar sobre o caso, Beatriz disse esperar que o ex-namorado seja responsabilizado. \"Eu espero que isso seja resolvido. Que ele pague o preço\", declarou. A mãe afirmou que a família vive com receio de que o homem esteja em Peruíbe e não sabe onde ele se encontra."
-  ],
-  "tags": [
-   "Peruíbe",
-   "violência doméstica",
-   "agressão",
-   "Beatriz Dantas da Silva"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Jovem que perdeu olho após ser agredida com capacete pelo ex vive com medo: 'Que ele pague'",
-    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/17/jovem-que-perdeu-olho-apos-ser-agredida-com-capacete-pelo-ex-vive-com-medo-que-ele-pague.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/DP%20ibatiba.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T08:44:00+00:00"
- },
- {
-  "id": "8dadf75651",
-  "slug": "dezembro-vermelho-marca-avancos-e-cortes-na-luta-contra-o-hiv-e-a-aids-8dadf7",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Dezembro Vermelho marca avanços e cortes na luta contra o HIV e a Aids",
-  "linha_fina": "Enquanto o Brasil registra mais de 1,1 milhão de pessoas vivendo com HIV, pesquisas em vacinas avançam e os EUA cancelam verba de US$ 258 milhões.",
-  "corpo": [
-   "Desde 1988, o dia 1º de dezembro é lembrado como o Dia Mundial de Combate à Aids, e o mês é dedicado a campanhas de conscientização sobre a doença. Segundo o Ministério da Saúde, por meio de seu boletim epidemiológico, mais de 1,7 milhão de brasileiros foram identificados com HIV/Aids desde 1980.",
-   "De acordo com o Painel Integrado de Monitoramento do cuidado do HIV e da Aids, do próprio Ministério, 1.107.411 brasileiros vivem atualmente com o vírus, e 914.960 deles fazem tratamento pelo SUS. Em 2025, foram registrados 39.051 novos casos. A doença atinge quase três homens para cada mulher, e na faixa etária de 20 a 29 anos a proporção chega a quatro homens para cada mulher.",
-   "Na prevenção, o SUS oferece a profilaxia pré-exposição (PrEP), que utiliza uma pílula diária para reduzir significativamente o risco de contaminação. Há ainda versões injetáveis, aplicadas a cada dois meses ou a cada seis meses. Em estudo realizado na África, duas injeções por ano mostraram eficácia próxima de 100% na prevenção.",
-   "No campo científico, pesquisadores do La Jolla Institute for Immunology and Scripps Research relataram, em julho, a produção de anticorpos anti-HIV considerados os mais potentes já descritos, em primatas não humanos. Em novembro, a revista Nature publicou reportagem sobre o tema. Segundo o material, diversos grupos relataram a prevenção da infecção em macacos com injeções de anticorpos amplamente neutralizantes. Mark Feinberg, presidente da IAVI (International Aids Vaccine Initiative), afirmou que nunca se esteve tão perto de uma vacina.",
-   "Em contrapartida, o National Institute of Health (NIH), principal financiador de pesquisas em vacinas no mundo, decidiu cancelar 258 milhões de dólares destinados a esse fim neste ano. A decisão foi tomada pelo governo Trump."
-  ],
-  "tags": [
-   "HIV",
-   "Aids",
-   "Dezembro Vermelho",
-   "vacina"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Dezembro Vermelho e a esperança de uma vacina contra o HIV",
-    "url": "https://www.agazeta.com.br/colunas/lauro-ferreira-pinto/dezembro-vermelho-e-a-esperanca-de-uma-vacina-contra-o-hiv-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://aracruz.es.gov.br/storage/54358/dezembro-vermelho-mes-de-conscientizacao-e-prevencao-ao-hivaids-e-outras-infeccoes-sexualmente-transmissiveis-14753-capa.jpeg",
-   "credito": "Comunicação / ARACRUZ-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T07:50:07+00:00"
- },
- {
-  "id": "26cc2e71c9",
-  "slug": "irmao-e-denunciado-por-feminicidio-de-neurocientista-em-canoas-no-rs-26cc2e",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Irmão é denunciado por feminicídio de neurocientista em Canoas, no RS",
-  "linha_fina": "Alberto Karkow confessou a morte de Ana Raquel Karkow, que ficou escondida cinco dias no apartamento onde os dois moravam.",
-  "corpo": [
-   "O Ministério Público do Rio Grande do Sul (MPRS) denunciou Alberto Karkow, de 33 anos, pelos crimes de feminicídio e ocultação de cadáver. Ele é suspeito de matar a irmã, a neurocientista Ana Raquel Menezes Karkow, de 47 anos, em um apartamento em Canoas, na Região Metropolitana de Porto Alegre. Segundo a Polícia Civil, Alberto confessou o assassinato. A denúncia foi apresentada nesta quarta-feira (16), e o acusado permanece preso.",
-   "De acordo com a acusação, o crime ocorreu entre os dias 20 e 21 de novembro, após uma discussão entre os irmãos em um imóvel no bairro Olaria. Ana Raquel teria sido atingida por um objeto que não foi identificado. A perícia não conseguiu determinar a causa exata da morte, pois o corpo estava em avançado estado de decomposição quando foi encontrado.",
-   "Ainda conforme o MPRS, Alberto manteve a rotina e tentou esconder o corpo dos vizinhos, usando produtos de limpeza e dando explicações diferentes para o odor, como lixo, resíduos de um animal doméstico e a caixa de gordura. O corpo permaneceu em um dos quartos até a noite de 25 de novembro, quando moradores acionaram a Brigada Militar por causa do cheiro cada vez mais forte. Ao entrar no imóvel, os policiais encontraram o cadáver.",
-   "A promotora de Justiça Daniela Fistarol afirmou que o crime se deu em contexto de violência doméstica e familiar, considerando a convivência e os conflitos anteriores entre os irmãos. A denúncia foi encaminhada à 1ª Vara Criminal de Canoas. O MPRS pede que a Justiça receba a acusação, que o acusado seja citado, que oito testemunhas sejam ouvidas e que o caso seja levado ao Tribunal do Júri. A Promotoria também solicitou a verificação dos antecedentes do denunciado e aguarda resultados de novas diligências da polícia.",
-   "Ana Raquel atuava como psicóloga desde 2003 e era doutora em Neurociências pela Universidade Federal do Rio Grande do Sul (UFRGS). Sua pesquisa abordou a neurobiologia do comportamento e os efeitos de longo prazo do ambiente no início da vida. Ela lecionou em instituições do Rio Grande do Sul, Ceará e Mato Grosso, e desde 2023 dava aulas na especialização em Neurociências e Comportamento da Uninassau. Em 2025, trabalhou como psicóloga na Brigada Militar. O g1 não localizou a defesa de Alberto e mantém espaço aberto para manifestação."
-  ],
-  "tags": [
-   "feminicídio",
-   "Canoas",
-   "Ministério Público RS",
-   "neurocientista"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Irmão é denunciado por matar neurocientista e esconder corpo por 5 dias em apartamento no RS; ele confessou o crime",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/17/irmao-denunciado-matar-neurocientista-esconder-corpo-apartamento-rs.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/dhpm-1.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Olga Samara Gomes / Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T07:50:14+00:00"
- },
- {
-  "id": "f7cc257ff1",
-  "slug": "governador-eleito-do-rj-critica-contratos-e-gastos-da-gestao-ricardo-c-f7cc25",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Governador eleito do RJ critica contratos e gastos da gestão Ricardo Couto",
-  "linha_fina": "Douglas Ruas aponta uso de TACs na Saúde, licitações atrasadas e aumento de R$ 9 bilhões em despesas com pessoal para 2027.",
-  "corpo": [
-   "O governador eleito do Rio de Janeiro, Douglas Ruas (PL), fez críticas diretas à gestão interina do desembargador Ricardo Couto no Executivo estadual, em entrevista à Folha nesta segunda-feira (14). Ruas afirmou que sua equipe de transição identificou falhas que, segundo ele, podem levar à interrupção de serviços por falta de novas licitações. Ao mesmo tempo, evitou responsabilizar diretamente Couto e direcionou as críticas ao secretário estadual de Saúde, Ronaldo Damião, um dos poucos nomes escolhidos pelo desembargador.",
-   "Na área da Saúde, Ruas afirmou que contratações feitas por meio de termos de ajustes de contas (TACs) não obedecem à Lei de Licitações. A equipe de transição diz ter identificado 700 TACs mantidos pela atual gestão. O instrumento, segundo a reportagem, é usado para pagar fornecedores por serviços prestados ou bens entregues sem cobertura contratual, e vem sendo utilizado na pasta desde a gestão de Cláudio Castro (PL). Em nota, a Secretaria de Saúde afirmou que uma auditoria interna analisou 1.805 processos de contratos emergenciais e TACs, e que 109 processos licitatórios foram homologados desde maio para substituí-los.",
-   "Ruas também citou a greve dos médicos das UPAs e disse que o modelo de contratação reduziu drasticamente a remuneração dos profissionais, além de haver fornecedores sem receber há mais de três meses. A Secretaria de Saúde declarou que o valor dos plantões foi definido no resultado de licitação realizada em abril e que a Fundação Saúde negocia com a categoria e com as empresas vencedoras, além de ter recorrido ao Tribunal Regional do Trabalho para restabelecer os serviços nas 27 UPAs estaduais.",
-   "Na Segurança Pública, o governador eleito afirmou que o contrato para operação das câmeras corporais de policiais encerra em maio e que a licitação deveria ter começado antes. Segundo a transição, apenas 22 dos 55 contratos de manutenção de viaturas estão ativos. A Secretaria de Segurança informou que o processo das câmeras está em andamento, com estudo técnico preliminar concluído e audiência pública realizada, e que o Termo de Referência deve ser finalizado na semana seguinte.",
-   "Por fim, Ruas relativizou a redução de cargos promovida por Couto. Segundo ele, os números levantados pela transição mostram aumento significativo na despesa com pessoal, que deve gerar impacto de cerca de R$ 9 bilhões a mais em 2027 na comparação com 2026. Couto assumiu o governo em março, após a renúncia de Cláudio Castro, e Ruas, que integrou a gestão de Castro como secretário das Cidades, havia reivindicado no STF o comando do Palácio Guanabara por ser presidente da Alerj, sem sucesso. Até então, segundo a reportagem, os embates entre as equipes ocorriam nos bastidores. Ruas afirmou que apresentará os resultados em um relatório final da transição, a ser concluído em breve."
-  ],
-  "tags": [
-   "Douglas Ruas",
-   "Ricardo Couto",
-   "TACs",
-   "Governo do Rio"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Douglas Ruas critica contratos da gestão do desembargador Ricardo Couto",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-critica-contratos-da-gestao-do-desembargador-ricardo-couto.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261111200606179-768x473.jpg",
-   "credito": "Thiago Cristino / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T07:50:21+00:00"
- },
- {
-  "id": "3b60d3380f",
-  "slug": "edson-silva-relembra-conselhos-de-ceni-e-apoio-de-muricy-no-sao-paulo-3b60d3",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Edson Silva relembra conselhos de Ceni e apoio de Muricy no São Paulo",
-  "linha_fina": "Ex-zagueiro, aposentado, revela bastidores do período no Tricolor e diz que não pretende voltar a jogar",
-  "corpo": [
-   "O ex-zagueiro Edson Silva, aposentado dos gramados, relatou em entrevista ao ge detalhes de seu relacionamento com lideranças do São Paulo durante a passagem pelo clube, onde recebeu orientações de Rogério Ceni e apoio do treinador Muricy Ramalho.",
-   "Natural de Água Preta, na Mata-Sul de Pernambuco, Edson começou no futebol alagoano e, dois anos após sua estreia profissional, foi contratado pelo Botafogo. Também defendeu Mirassol, Fortaleza e América-RN. No São Paulo, onde atuou por quatro temporadas, somou 109 jogos, com destaque para 2015, quando teve mais oportunidades, 35 partidas.",
-   "Segundo o ex-defensor, Ceni era focado e profissional, mas também brincava com o elenco no vestiário e o incentivava a seguir se dedicando, com a promessa de espaço no time. Já Muricy elogiava publicamente sua dedicação nos treinos e nas entrevistas, o que, segundo Edson, o motivava ainda mais.",
-   "Edson guarda como momento especial o jogo de 2014 contra o Cruzeiro, no Morumbi, pelo Campeonato Brasileiro, disputado em meio à briga ponto a ponto pelo título. Na vitória por 2 a 0, ele diz ter sido um dos melhores em campo e lembra com emoção da torcida gritando seu nome ao fim da partida.",
-   "Onze anos após deixar o clube, Edson afirma ter se distanciado dos antigos companheiros; Paulo Miranda e Maicon são os únicos do elenco de 2014 que mantêm contato com ele. Aos 40 anos, confirmou a aposentadoria, após sua última atuação em 2025, pelo Murici-AL, e disse não pretender voltar a jogar."
-  ],
-  "tags": [
-   "Edson Silva",
-   "São Paulo",
-   "Rogério Ceni",
-   "Muricy Ramalho"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Conselhos de Ceni e apoio de Muricy: Edson Silva revela bastidores no São Paulo",
-    "url": "https://ge.globo.com/pe/caruaru-regiao/futebol/noticia/2026/12/17/conselhos-de-ceni-e-apoio-de-muricy-edson-silva-revela-bastidores-no-sao-paulo.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/4ljIZeTKrsNhmgoRMcRbNppx33E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/luizao_20_anos_sp_para_west_ham.jpg?itok=-kLsQqZH",
-   "credito": "© Rubens Chiri / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T07:50:26+00:00"
- },
- {
-  "id": "a5caa7a71e",
-  "slug": "unilever-e-alvo-de-inquerito-da-senacon-sobre-rotulagem-de-transgenico-a5caa7",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Unilever é alvo de inquérito da Senacon sobre rotulagem de transgênicos na maionese Hellmann's",
-  "linha_fina": "Disputa com a Heinz questiona a ausência do símbolo T na embalagem; órgão diz que não há punição neste momento.",
-  "corpo": [
-   "A Secretaria Nacional do Consumidor (Senacon), vinculada ao Ministério da Justiça, mantém um procedimento de monitoramento para verificar se a maionese Hellmann's, fabricada pela Unilever, cumpre a legislação brasileira sobre a informação de organismos geneticamente modificados nas embalagens. O procedimento foi aberto em novembro do ano passado a pedido da Heinz, concorrente do grupo Kraft Heinz.",
-   "A Hellmann's é líder do mercado nacional de maionese, com 61,4% de participação, segundo a Nielsen. A Kraft Heinz, dona das marcas Heinz, Hemmer e Quero, aparece em seguida, com 21,6%. Pela legislação, a presença de insumos transgênicos acima de 1% da composição deve ser indicada no rótulo. Como a maionese industrial costuma usar óleo de soja, e quase toda a soja brasileira é transgênica, a maior parte das marcas exibe o símbolo T, mas a Hellmann's não.",
-   "A Unilever afirma que seu produto cumpre integralmente a regra e que análises laboratoriais não detectaram organismos geneticamente modificados acima do limite de 1%. A empresa apresentou à Senacon dois laudos da Eurofins, de outubro de 2025, com resultado negativo. A Heinz, por sua vez, contesta a metodologia usada pela rival e apresentou seis laudos do mesmo laboratório sobre marcas que trazem o símbolo, também negativos, o que, segundo ela, evidencia a necessidade de um parâmetro único para o cálculo do 1%.",
-   "Especialistas ouvidos pelo jornal explicam que testes de DNA como o PCR costumam não detectar material modificado na maionese pronta, pois o refino do óleo e a adição de vinagre degradam o DNA. Por isso, a legislação prevê a comprovação da origem por rastreabilidade documental, e não por análise do produto final. O advogado Luiz Hoffmann, ex-conselheiro do Cade, afirma que a ausência do símbolo pode criar uma percepção de maior qualidade no consumidor, mas que seriam necessários estudos econômicos para indicar concorrência desleal. O pesquisador da Embrapa Alexandre Nepomuceno afirma que, pela lei, o produto deveria ser rotulado.",
-   "Segundo a Senacon, o procedimento ainda está em curso e não há posição conclusiva sobre os fatos analisados. O órgão afirma que não se trata de processo sancionador nem de recall, e que sanções ou recolhimento de produtos não são considerados nesta etapa. A Unilever pede o arquivamento do caso, enquanto a Heinz pede a abertura de processo administrativo sancionador, com possíveis multas e advertências. A Senacon não informou quando deve decidir."
-  ],
-  "tags": [
-   "Hellmann's",
-   "transgênicos",
-   "Senacon",
-   "Unilever"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Maionese Hellmann's vira alvo de inquérito sobre transgênico a pedido da Heinz",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/maionese-hellmanns-vira-alvo-de-inquerito-sobre-transgenico-a-pedido-da-heinz.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/_jGx1_6rK1omby5aoKfB6yDfJTI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_9158_1.jpg?itok=RQtqZAiM",
-   "credito": "© Rovena Rosa/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T07:50:32+00:00"
- },
- {
-  "id": "914ef6b6d7",
-  "slug": "justice-compoe-trilha-do-gta-6-e-emplaca-hit-global-com-sza-e-tame-imp-914ef6",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Justice compõe trilha do GTA 6 e emplaca hit global com SZA e Tame Impala",
-  "linha_fina": "Dupla francesa de música eletrônica diz que a faixa \"Flower in a Hurricane\" nasceu de uma colaboração com King Gizzard, Tame Impala e SZA.",
-  "corpo": [
-   "A dupla francesa de música eletrônica Justice alcançou seu primeiro grande sucesso com \"Flower in a Hurricane\", faixa feita para o jogo GTA 6 em parceria com a cantora SZA, o grupo King Gizzard and the Lizard Wizard e o Tame Impala. A música chegou ao topo das paradas globais no fim de novembro, segundo a reportagem.",
-   "Em entrevista ao g1, Gaspard Augé, integrante do Justice, afirmou que o sucesso parece estar dentro do próprio jogo e que a dupla ainda não sente totalmente o alcance do hit. Segundo ele, a trilha completa, intitulada \"Grand Theft Auto VI: Original Score\", reúne mais de quarenta horas de música, entre faixas instrumentais e canções mais pop.",
-   "De acordo com Augé, o processo começou com um pedido ao King Gizzard and the Lizard Wizard para criar bases instrumentais. A partir de um riff, o Justice viu potencial para uma canção pop inspirada nos anos 1970 e 1980. A demo foi enviada a Kevin Parker, do Tame Impala, que criou a melodia que, nas palavras do músico, \"mudou completamente as faixas\".",
-   "A dupla também relatou que a produtora Rockstar demorou alguns dias para responder à demo, o que levou o grupo a duvidar da aceitação da música, mas a empresa teria gostado do resultado. A faixa passou a contar com um dueto masculino e feminino, e a escolha de SZA foi motivada pelo alcance vocal da cantora.",
-   "A trilha também inclui parcerias com outros artistas, como Michael McDonald, dos Doobie Brothers e Steely Dan, na faixa \"Starting From Zero\", e o cantor Djo, também conhecido como Joe Keery, ator de \"Stranger Things\", em \"The Night's Coming\". Segundo a plataforma Spotify, Djo teve a música mais ouvida globalmente em 2026."
-  ],
-  "tags": [
-   "GTA 6",
-   "Justice",
-   "Flower in a Hurricane",
-   "trilha sonora"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "GTA 6: Justice revela bastidores de hits do jogo com SZA, Tame Impala e Djo",
-    "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/17/gta-6-justice-revela-bastidores-de-hits-do-jogo-com-sza-tame-impala-e-djo.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-17T07:50:36+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "ac65246747",
-  "slug": "paris-vai-retirar-quase-todas-as-placas-de-orientacao-de-transito-ate-ac6524",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Paris vai retirar quase todas as placas de orientação de trânsito até 2032",
-  "linha_fina": "Instaladas nos anos 1970, cerca de 1.800 a 2.000 estruturas serão removidas gradualmente, sob o argumento de que o GPS tornou a sinalização obsoleta e cara de manter.",
-  "corpo": [
-   "A Prefeitura de Paris anunciou a remoção de quase a totalidade das placas de orientação de destino instaladas na capital francesa na década de 1970. Segundo a administração, há entre 1.800 e 2.000 estruturas, que deverão desaparecer gradualmente até o fim do mandato do prefeito Emmanuel Grégoire, em 2032. O anúncio foi feito pelo vice-prefeito Pierre Lombard, responsável pela limpeza urbana, em um vídeo publicado nas redes sociais, e as retiradas começaram em novembro.",
-   "De acordo com a prefeitura, as placas tornaram-se obsoletas em um cenário em que o GPS está presente em veículos e smartphones e a mobilidade não motorizada ganhou espaço. Lombard afirmou no vídeo que, hoje, circulam mais bicicletas do que carros na cidade. Dados do Instituto Paris Region citados na reportagem indicam que a bicicleta responde por 11,2% dos deslocamentos dentro dos limites municipais, ante 4,3% do automóvel, embora os carros sigam predominantes nos trajetos entre a capital e a região metropolitana. A administração pretende, com a medida, liberar as calçadas para pedestres e carrinhos de bebê e reduzir a poluição visual.",
-   "A decisão divide opiniões. Alguns críticos alertam para os riscos de depender totalmente de smartphones no trânsito. Observadores e associações apontam, ainda, que enquanto as placas voltadas a automóveis desaparecem, as calçadas seguem ocupadas por novas sinalizações destinadas a bicicletas, caronas, zonas de tráfego restrito e estações de recarga para veículos elétricos. Também há limites legais: regulamentações federais exigem a manutenção da sinalização de orientação nas grandes vias e nos itinerários nacionais, o que impede a remoção total.",
-   "O pano de fundo é técnico e orçamentário. As estruturas, retroiluminadas, foram instaladas pelo grupo JCDecaux em troca da exploração de espaços publicitários e transferidas à prefeitura no início dos anos 2000, quando a empresa deixou de fazer a manutenção. Hoje, grande parte está fora de serviço, deteriorada ou com indicações desatualizadas. Arno Bayard, presidente da associação de preservação do patrimônio rodoviário Ciere, afirmou que restaurá-las não é viável, pois seria preciso substituí-las por painéis com superfícies retrorrefletivas, o que, segundo ele, não faz sentido econômico. A prefeitura pretende manter a sinalização apenas nos arredores do anel viário e em alguns grandes cruzamentos, e as placas mais emblemáticas serão incorporadas ao acervo do Museu Carnavalet.",
-   "Paris não é a única cidade a seguir esse caminho. Lyon, Bordeaux, Nantes e Estrasburgo também removeram centenas de postes de sinalização direcional, em uma iniciativa incentivada pelo Ministério dos Transportes francês. Em outros países, cidades como Bohmte, na Alemanha, Drachten, na Holanda, e o bairro de South Kensington, em Londres, foram além e retiraram quase toda a sinalização convencional de certas vias centrais, apostando na atenção mútua entre motoristas e pedestres. A ideia de \"ruas nuas\" foi defendida em dezembro de 2025 por Louis Sarkozy, filho do ex-presidente Nicolas Sarkozy, em sua pré-candidatura à prefeitura de Menton."
-  ],
-  "tags": [
-   "Paris",
-   "trânsito",
-   "sinalização",
-   "mobilidade urbana"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Na era do GPS, Paris quer aposentar placas de orientação de trânsito",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/na-era-do-gps-paris-quer-aposentar-placas-de-orientacao-de-transito.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1697994391437-f04ad87a9aa5?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NXx8cGFyaXMlMjByb2FkJTIwc2lnbnN8ZW58MXwwfHx8MTc5NzQ5NDIwMXww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1697994391437-f04ad87a9aa5?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NXx8cGFyaXMlMjByb2FkJTIwc2lnbnN8ZW58MXwwfHx8MTc5NzQ5NDIwMXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Wyatt Simpson / Unsplash",
-   "autor": "Wyatt Simpson",
-   "autor_url": "https://unsplash.com/@wyattsimpson98?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "a city street filled with lots of tall buildings",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-17T07:50:43+00:00"
- },
- {
-  "id": "ba02050730",
-  "slug": "leitura-e-o-exercicio-mais-completo-para-o-cerebro-afirma-neurocientis-ba0205",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Leitura é o exercício mais completo para o cérebro, afirma neurocientista",
-  "linha_fina": "Suzana Herculano-Houzel defende combinar atividade mental e física para preservar a cognição ao longo do envelhecimento.",
-  "corpo": [
-   "Para chegar à velhice com raciocínio e memória preservados, é preciso se esforçar tanto na mente quanto no corpo. A afirmação é da neurocientista Suzana Herculano-Houzel, que participou de uma live da CasaFolha, o streaming de conhecimento do jornal. Segundo ela, não há atalhos: nenhum medicamento ou suplemento substitui a prática regular de atividades.",
-   "Na avaliação da pesquisadora, cada região do cérebro desempenha funções distintas e é acionada por tarefas diferentes, o que torna inexistente um exercício capaz de trabalhar todas elas de uma vez. Entre as opções, ela considera a leitura a mais completa. Ao ler, afirma, a pessoa entra em contato com realidades diferentes, precisa fazer conexões, recorrer à memória e se colocar no lugar dos personagens.",
-   "Suzana também ressalta a importância da atividade física. O funcionamento cerebral depende da quantidade de sangue que chega ao órgão, e a capacidade cardíaca tende a diminuir com a idade. Segundo ela, a circulação cerebral se reduz ao longo da vida, e essa queda seria um dos principais fatores da perda cognitiva. Ela citou os chamados 'supervelhinhos', pessoas de 80 ou 90 anos que mantêm a cognição, e disse que, nelas, a redução da circulação cerebral é bem menor.",
-   "A neurocientista também associa a atividade mental à prevenção do Alzheimer. De acordo com ela, pessoas mentalmente ativas tendem a apresentar menor risco de desenvolver a doença. Uma possível explicação está na perda de sinapses, característica da enfermidade, já que o uso frequente das conexões neuronais ajudaria a formar novas e a preservar as existentes.",
-   "A live, com o título 'O potencial do cérebro', está disponível para assinantes da CasaFolha no endereço casafolhasp.com.br. A assinatura anual custa R$ 19,90 por mês com desconto promocional de 67%, ou R$ 59,90 sem a promoção, e dá acesso ilimitado às notícias da Folha no site e no aplicativo. Assinantes do jornal podem fazer upgrade por R$ 10 adicionais. A plataforma reúne 44 cursos de especialistas em diferentes áreas."
-  ],
-  "tags": [
-   "neurociência",
-   "envelhecimento",
-   "leitura",
-   "Suzana Herculano-Houzel"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Leitura é o melhor exercício para cuidar do cérebro, diz neurocientista na CasaFolha",
-    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/leitura-e-o-melhor-exercicio-para-cuidar-do-cerebro-diz-neurocientista-na-casafolha.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Of-3lJNar6xgeVNd26bLVggvGco=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_1116.jpg?itok=r2c5ZIwK",
-   "credito": "© Hector Santos/Prefeitura do Rio / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T07:50:48+00:00"
  }
 ]
