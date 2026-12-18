@@ -1,5 +1,392 @@
 [
  {
+  "id": "47d2c5c136",
+  "slug": "pai-e-dois-filhos-morrem-em-desabamento-de-casa-na-zona-leste-de-sao-p-47d2c5",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Pai e dois filhos morrem em desabamento de casa na zona leste de São Paulo",
+  "linha_fina": "Policial militar de 45 anos e as duas crianças, de 3 e 5 anos, morreram após a queda da residência na madrugada desta sexta-feira (18).",
+  "corpo": [
+   "Um policial militar de 45 anos e seus dois filhos, de 3 e 5 anos, morreram após o desabamento de uma casa na madrugada desta sexta-feira (18), na zona leste de São Paulo.",
+   "Outras duas pessoas que moravam no imóvel, uma mulher de 39 anos e um adolescente de 15, sobreviveram ao acidente. Segundo as informações divulgadas, ambos estão estáveis e sofreram ferimentos leves. Eles foram retirados com vida dos escombros, ainda conscientes, e levados ao pronto-socorro do Hospital Santa Marcelina, no bairro de Itaquera, também na zona leste.",
+   "Os bombeiros foram acionados por volta da 1h31. Ao todo, 13 viaturas e 40 profissionais foram mobilizados para o resgate, com apoio da Defesa Civil. De acordo com o Corpo de Bombeiros, que já encerrou os trabalhos no local, não havia outras vítimas sob os destroços.",
+   "A edificação tinha três pavimentos. As autoridades ainda não informaram o que provocou o desabamento, e uma investigação deverá apontar as causas do acidente."
+  ],
+  "tags": [
+   "desabamento",
+   "zona leste",
+   "São Paulo",
+   "Corpo de Bombeiros"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Pai e dois filhos morrem em desabamento de casa em São Paulo",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-18T11:43:13+00:00"
+ },
+ {
+  "id": "68c02be4b9",
+  "slug": "chuva-forte-causa-alagamentos-em-guacui-e-cachoeiro-de-itapemirim-68c02b",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Chuva forte causa alagamentos em Guaçuí e Cachoeiro de Itapemirim",
+  "linha_fina": "Vídeos mostram ruas tomadas pela água na madrugada desta sexta-feira (18); Inmet emitiu alertas amarelo e laranja para o Espírito Santo.",
+  "corpo": [
+   "Uma forte chuva provocou alagamentos em municípios do interior do Espírito Santo, principalmente em Guaçuí e Cachoeiro de Itapemirim, no Sul do estado. Vídeos registrados na madrugada desta sexta-feira (18) mostram ruas tomadas pela água e veículos parcialmente cobertos.",
+   "Em Guaçuí, as imagens mostram a água correndo com força pelas vias. O Corpo de Bombeiros, a Defesa Civil e a Prefeitura do município atuaram no local para dar assistência à população atingida. Segundo o prefeito, que acompanhou a situação, não havia registro de um cenário semelhante na região. Os moradores foram orientados a não permanecer em áreas de risco. Em um dos vídeos, uma retroescavadeira aparece tentando conter a lama empurrada pela enxurrada.",
+   "Em Cachoeiro de Itapemirim, vídeos também mostram ruas alagadas após a chuva, com alguns carros com a água quase na altura das janelas.",
+   "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta amarelo, de perigo potencial, válido para todos os municípios capixabas até as 23h59 desta sexta-feira. O aviso prevê chuva de 20 a 30 milímetros por hora, ou até 50 milímetros ao dia, ventos de 40 a 60 km/h e possibilidade de granizo. Segundo o órgão, o risco de corte de energia, estragos em plantações, queda de galhos e alagamentos é baixo.",
+   "Já um alerta laranja, que indica perigo, abrange 42 municípios do Caparaó, da região serrana e do noroeste do estado, entre eles Guaçuí e Cachoeiro de Itapemirim. Nessas localidades, a previsão é de chuva de 30 a 60 milímetros por hora, ou acumulado de 50 a 100 milímetros ao dia, além de ventos de 60 a 100 km/h e queda de granizo. O Inmet alerta para risco de interrupção no fornecimento de energia, danos em plantações, queda de árvores e novos alagamentos."
+  ],
+  "tags": [
+   "chuva",
+   "alagamentos",
+   "Guaçuí",
+   "Cachoeiro de Itapemirim"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Chuva forte provoca alagamentos em cidades do interior do ES",
+    "url": "https://www.folhavitoria.com.br/tempo/chuva-forte-provoca-alagamentos-em-cidades-do-interior-do-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/h8WOZLtq-_G9_boCPqMJ0KmFMTc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/06/chuva_sp_tarde_05.jpg?itok=4QFhKU9L",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:43:17+00:00"
+ },
+ {
+  "id": "15fc29732c",
+  "slug": "lentes-cosmeticas-e-modelos-maxi-lideram-as-tendencias-de-oculos-de-so-15fc29",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Lentes cosméticas e modelos maxi lideram as tendências de óculos de sol para o verão",
+  "linha_fina": "Coleções de grifes internacionais trazem lentes coloridas, armações maxi e aviadores metálicos, com destaque para a cor Aqua Splash.",
+  "corpo": [
+   "As lentes cosméticas são a grande tendência de óculos de sol para o verão, segundo a diretora-executiva das Óticas Paris, Ana Luiza Azevedo. Ela voltou recentemente de Milão, onde acompanhou showrooms do setor, e afirmou que a rede já recebeu as coleções das principais grifes. A rede capixaba completa 47 anos.",
+   "Por serem mais claras e levemente coloridas, as lentes cosméticas deixam os olhos visíveis e iluminam o rosto, o que permite usar os óculos até em ambientes fechados. As cores vão de tons neutros, como marrom e acinzentado, a azul, rosa, âmbar, laranja e amarelo, além do Aqua Splash, cor do ano de 2027 segundo a Pantone. Essas lentes aparecem em todas as coleções citadas.",
+   "Outro destaque são os modelos maxi, que combinam referências dos anos 60 e 70 com armações de maior cobertura contra o sol. Segundo a reportagem, o aviador maxi da Bottega Veneta, com lente amarela e mistura de acetato e metal, é um dos mais vendidos da grife e a aposta da ótica para a estação. A Tom Ford também apresenta modelos nessa linha.",
+   "Os aviadores metálicos, em dourado, prateado e preto, seguem em alta combinados a lentes degradê, rosé ou fotossensíveis. Já os óculos sem aro, chamados de 'três peças', e os formatos gatinho e oval, com releituras de décadas passadas, também aparecem entre as tendências das marcas citadas.",
+   "De acordo com a matéria, os óculos devem oferecer proteção contra a radiação ultravioleta, por isso a escolha deve priorizar lentes com proteção UV certificada."
+  ],
+  "tags": [
+   "óculos de sol",
+   "tendências verão",
+   "lentes cosméticas",
+   "moda"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Óculos de sol: lentes cosméticas e modelos maxi lideram as tendências do verão",
+    "url": "https://www.folhavitoria.com.br/cotidiano/oculos-de-sol-lentes-cosmeticas-e-modelos-maxi-lideram-as-tendencias-do-verao/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Uo7-EQy7zPLM9IcJUdhrybES69w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/09/20/_mg_1146.jpg?itok=yRi6nTLC",
+   "credito": "© Bruno Peres/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:43:25+00:00"
+ },
+ {
+  "id": "2c3912d4cb",
+  "slug": "jacare-do-pantanal-com-topete-parecido-com-o-de-elvis-vence-premio-mun-2c3912",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Jacaré do Pantanal com topete parecido com o de Elvis vence prêmio mundial de fotografia",
+  "linha_fina": "Imagem de fotógrafo Paolo Torre venceu a categoria de répteis, anfíbios e insetos do Nikon Comedy Wildlife Awards 2026.",
+  "corpo": [
+   "Um jacaré do Pantanal ganhou destaque internacional ao ser eleito o melhor em sua categoria no Nikon Comedy Wildlife Awards 2026, concurso que premia flagrantes bem-humorados da vida selvagem. A foto \"Elvis\", do fotógrafo Paolo Torre, venceu na categoria de répteis, anfíbios e insetos.",
+   "Na imagem, o animal aparece saindo da água com uma porção de vegetação aquática sobre a cabeça, que lembra o penteado do cantor Elvis Presley. Segundo a descrição do prêmio, o cabelo improvisado é apenas vegetação flutuante que ficou grudada no bicho quando ele emergiu, e o visual remete a um penteado de rock and roll dos anos 1950.",
+   "O grande vencedor do concurso foi o americano Kevin Lohman, com a foto \"Are You Kidding Me!\", feita na Califórnia, que mostra um esquilo pulando em direção a uma coruja filhote. O prêmio geral inclui uma semana de safári no Quênia. Entre os demais premiados estão Jan Wittmer, em aves, Tanner Mansell, em mamíferos, e Marek Jackowski, em animais aquáticos. Na categoria portfólio, o vencedor foi Jeremy Richards.",
+   "O concurso recebeu mais de 10 mil inscrições de fotógrafos de 112 países. Segundo os organizadores, a premiação usa o humor para aproximar as pessoas da natureza e estimular a conservação da biodiversidade. Will Travers, cofundador e presidente executivo da Born Free, organização parceira, integra o júri, e as imagens finalistas foram exibidas em uma exposição gratuita em Londres."
+  ],
+  "tags": [
+   "Nikon Comedy Wildlife Awards",
+   "jacaré",
+   "fotografia",
+   "Pantanal"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Jacaré do Pantanal com “topete de Elvis” ganha prêmio mundial de foto",
+    "url": "https://www.folhavitoria.com.br/cultura/famosos/jacare-topete-elvis-premio-fotografia-nikon-comedy-wildlife/"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1652366508868-23b11331ed72?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8YWxsaWdhdG9yJTIwd2F0ZXIlMjBwaG90b2dyYXBoeXxlbnwxfDB8fHwxNzk3NTk0NDUxfDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1652366508868-23b11331ed72?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8YWxsaWdhdG9yJTIwd2F0ZXIlMjBwaG90b2dyYXBoeXxlbnwxfDB8fHwxNzk3NTk0NDUxfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Marsha Reid / Unsplash",
+   "autor": "Marsha Reid",
+   "autor_url": "https://unsplash.com/@marsha_reid?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "a snake in the grass",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-18T11:43:28+00:00"
+ },
+ {
+  "id": "0ed292cb57",
+  "slug": "feriado-nao-conta-como-uma-das-duas-folgas-da-escala-5x2-dizem-especia-0ed292",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Feriado não conta como uma das duas folgas da escala 5x2, dizem especialistas",
+  "linha_fina": "Advogada trabalhista explica que empregador não pode usar o feriado para substituir o descanso semanal remunerado previsto na nova jornada.",
+  "corpo": [
+   "A nova regra da escala 5x2 entrou em vigor na última quarta-feira (16). O modelo prevê cinco dias de trabalho e dois dias de descanso remunerado, sem redução de salário, e o limite atual é de 42 horas semanais, com previsão de cair para 40 horas em dezembro de 2027.",
+   "Diante da mudança, surgiu a dúvida sobre se um feriado pode ser contado como uma das duas folgas semanais. Segundo a advogada trabalhista Josânia Pretto, a resposta é não: as folgas semanais são garantidas pela Constituição Federal, enquanto os feriados são regulamentados por legislação específica, de modo que o empregador não pode tratar um como substituto do outro.",
+   "O Ministério do Trabalho esclarece que, se o feriado cair em um dia em que o trabalhador já estaria de folga, não há previsão legal de outro descanso. Como exemplo, Josânia cita o Natal em uma sexta-feira: quem folga sábado e domingo descansa três dias, enquanto quem já folga na sexta e no domingo descansa os mesmos dois.",
+   "Quando o trabalhador é convocado a trabalhar em feriado, ele pode ter direito a outro dia de folga ou ao pagamento em dobro. Segundo a advogada, essa folga deve ser adicional às duas semanais, e a empresa não pode alegar que o descanso normal já compensou o feriado. Ela também afirma que, em regra, pagar mais pelo dia não substitui a obrigação de conceder os dois dias de descanso.",
+   "Para o trabalhador que acredita ter sido prejudicado, a orientação é reunir provas, como escalas, registros de ponto, contracheques e mensagens, e formalizar pedido de correção ao setor de Recursos Humanos. Persistindo o problema, é possível acionar a Justiça do Trabalho; em caso de irregularidade que atinja um grupo, a denúncia coletiva pode ser feita ao Ministério Público do Trabalho, que tem unidades no Espírito Santo."
+  ],
+  "tags": [
+   "escala 5x2",
+   "feriado",
+   "folga",
+   "direitos trabalhistas"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Escala 5x2: feriado pode ser considerado uma das duas folgas semanais?",
+    "url": "https://www.agazeta.com.br/ta-no-lucro/escala-5x2-feriado-pode-ser-considerado-uma-das-duas-folgas-semanais-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/uCaOIG-tNQVIGWjj2ekMtY7faZE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/16/whatsapp_image_2026-10-16_at_10.32.59.jpg?itok=CZoMSe3W",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:43:32+00:00"
+ },
+ {
+  "id": "36ff60d190",
+  "slug": "homem-de-58-anos-desaparece-na-serra-e-familia-encontra-casa-revirada-36ff60",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Homem de 58 anos desaparece na Serra e família encontra casa revirada",
+  "linha_fina": "Ildefonso Santos Pinto não é visto há cerca de 20 dias; polícia analisa mancha no chão e investiga o caso como desaparecimento.",
+  "corpo": [
+   "Um homem de 58 anos está desaparecido na Serra. Ildefonso Santos Pinto teve o último contato com a família há cerca de 20 dias. Sem conseguir falar com ele por telefone, a filha e o sogro foram até a residência dele e encontraram o imóvel revirado e uma poça de líquido escuro no chão.",
+   "Ildefonso morava sozinho no Cantinho do Céu, na região de Central Carapina. Segundo informou a repórter Luciana Leitch, da TV Vitória/Record, ele havia comprado passagem para reencontrar os familiares. Após a visita à casa, a família registrou o desaparecimento na Delegacia Regional da Serra, em Laranjeiras.",
+   "A Polícia Civil realizou perícia no imóvel. O material encontrado no chão será analisado em laboratório para verificar se é sangue e, em caso positivo, se pertence a Ildefonso. Até o momento, a origem da mancha não foi confirmada.",
+   "O delegado Tarcísio Otoni, da Delegacia Especializada de Pessoas Desaparecidas, informou que a equipe tomou conhecimento do registro na quarta-feira (16) e já ouviu algumas pessoas. A investigação busca esclarecer o que aconteceu e localizar o homem.",
+   "Após a exibição do caso no programa Cidade Alerta, a família recebeu uma ligação de número privado. A pessoa indicou um local onde o corpo de Ildefonso supostamente estaria, mas a informação não foi confirmada. A filha também esteve no Instituto Médico Legal (IML), onde não reconheceu nenhum dos homens sem identificação que deram entrada no órgão. O caso segue tratado como desaparecimento.",
+   "Quem tiver informações sobre o paradeiro de Ildefonso pode ligar para o Disque-Denúncia, no 181, sem se identificar."
+  ],
+  "tags": [
+   "desaparecimento",
+   "Serra",
+   "Ildefonso Santos Pinto",
+   "Polícia Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Homem de 58 anos desaparece e família encontra casa revirada na Serra",
+    "url": "https://www.folhavitoria.com.br/policia/homem-de-58-anos-desaparece-e-familia-encontra-casa-revirada-na-serra/"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2020/DSC_6225.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:43:35+00:00"
+ },
+ {
+  "id": "8e3d4e5a70",
+  "slug": "estrada-da-pedreira-em-mogi-das-cruzes-e-totalmente-interditada-apos-d-8e3d4e",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Estrada da Pedreira, em Mogi das Cruzes, é totalmente interditada após deslizamento de terra",
+  "linha_fina": "Queda de barreira ocorreu após chuvas dos últimos dias deixarem o solo encharcado; previsão é de desobstrução durante a tarde desta sexta-feira.",
+  "corpo": [
+   "A Estrada da Pedreira, em Mogi das Cruzes, está totalmente interditada nesta sexta-feira (18), após a queda de uma barreira que atingiu a pista. Segundo a Prefeitura, o excesso de chuvas registrado nos últimos dias deixou o solo encharcado e provocou o deslizamento de terra.",
+   "Uma equipe da Administração Regional das Divisas está no local. Máquinas da Secretaria Municipal de Serviços Urbanos e Zeladoria também foram mobilizadas para retirar o material que se acumulou na via. Agentes municipais de trânsito foram acionados para sinalizar o trecho interditado. A previsão da Prefeitura é que a estrada seja desobstruída durante a tarde.",
+   "Enquanto a via permanece fechada, a orientação aos motoristas é evitar o trecho. Para quem precisa se deslocar entre Mogi das Cruzes e Suzano, os condutores podem utilizar a Avenida Comendador Fumio Horii (Avenida das Orquídeas) e o corredor formado pelas avenidas Francisco Ferreira Lopes e Lourenço de Souza Franco."
+  ],
+  "tags": [
+   "Mogi das Cruzes",
+   "Estrada da Pedreira",
+   "deslizamento de terra",
+   "interdição"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Estrada da Pedreira, em Mogi das Cruzes, é totalmente interditada após deslizamento de terra",
+    "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/estrada-da-pedreira-em-mogi-das-cruzes-e-totalmente-interditada-apos-deslizamento-de-terra.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/iwcbiJ6Y88CGQJhYeen6KVZCc1E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2023-01-07_at_12.38.52.jpeg?itok=UbjmxgIV",
+   "credito": "© Vladimir Platonow/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:43:39+00:00"
+ },
+ {
+  "id": "e781c57cfb",
+  "slug": "governo-confirma-salario-minimo-de-r-1-743-em-2027-e-decreto-deve-sair-e781c5",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Governo confirma salário mínimo de R$ 1.743 em 2027 e decreto deve sair antes do Natal",
+  "linha_fina": "Reajuste de R$ 122, ou 7,52%, combina inflação do ano anterior e crescimento do PIB de dois anos antes, conforme a regra vigente.",
+  "corpo": [
+   "O Ministério do Planejamento, Orçamento e Gestão confirmou que o salário mínimo será de R$ 1.743 a partir de janeiro de 2027, com pagamento em fevereiro. O decreto presidencial que formaliza o valor deve ser publicado por volta de 23 de dezembro, antes do Natal. Em relação ao piso atual, o reajuste é de R$ 122, o equivalente a 7,52%.",
+   "Pela fórmula de correção, o aumento é a soma de dois índices. O primeiro é a inflação medida pelo Índice Nacional de Preços ao Consumidor (INPC) em 12 meses até novembro, prevista na Constituição, que ficou em 4,89%. O segundo é o crescimento real do Produto Interno Bruto (PIB) dos dois anos anteriores; no caso de 2026, vale o resultado de 2024, que cresceu 2,5%, valor revisado.",
+   "O modelo atual passou por mudanças ao longo dos últimos governos. Na gestão do ex-presidente Jair Bolsonaro, o piso era corrigido apenas pela inflação do ano anterior, sem ganho real. No início do terceiro mandato do presidente Lula, voltou a valer a soma da inflação com a variação do PIB de dois anos antes, critério já adotado no governo de Dilma Rousseff. Em 2024, o governo propôs e o Congresso aprovou um teto de 2,5% para o aumento real acima da inflação, o mesmo limite do arcabouço fiscal para as demais despesas. A regra vale até 2030.",
+   "A mudança na jornada de trabalho também altera o valor pago por hora. Com o fim da escala 6 por 1 e a adoção do formato 5 por 2 a partir de 16 de dezembro, o Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) projeta que o valor-hora passe de R$ 7,37 em 2026 para R$ 7,72 a partir de 16 de dezembro deste ano, chegando a R$ 8,30 em 1º de janeiro de 2027, com jornada de 42 horas. Em 16 de dezembro de 2027, com jornada de 40 horas semanais, o valor-hora deve atingir R$ 8,72, segundo o órgão.",
+   "Segundo o Dieese, o salário mínimo serve de referência para 62,6 milhões de pessoas, entre trabalhadores assalariados, servidores públicos, beneficiários da Previdência Social, do Benefício de Prestação Continuada e do abono salarial. O órgão calcula ainda que o mínimo necessário para sustentar uma família de quatro pessoas seria de R$ 8.556,34 em julho, valor 5,3 vezes superior ao piso atual de R$ 1.621. O cálculo considera a exigência constitucional de que o salário atenda às despesas com alimentação, moradia, saúde, educação, vestuário, higiene, transporte, lazer e previdência."
+  ],
+  "tags": [
+   "salário mínimo",
+   "reajuste 2027",
+   "INPC",
+   "Dieese"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261217132716827-768x473.jpeg",
+   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:43:48+00:00"
+ },
+ {
+  "id": "dcdd157ac5",
+  "slug": "coreia-do-norte-acusa-japao-de-se-tornar-estado-de-guerra-com-novo-pla-dcdd15",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Coreia do Norte acusa Japão de se tornar 'Estado de guerra' com novo plano de segurança",
+  "linha_fina": "Pyongyang reagiu ao plano japonês que prevê preparo para conflito prolongado e submarinos de longo alcance, possivelmente nucleares.",
+  "corpo": [
+   "A Coreia do Norte acusou o Japão de se transformar em um \"Estado de guerra\" e em um país agressor, segundo comentário divulgado pela agência estatal KCNA nesta sexta-feira (18). A declaração foi uma reação ao novo plano de segurança nacional apresentado por Tóquio no mesmo dia.",
+   "De acordo com o documento japonês, as Forças Armadas e a sociedade devem se preparar para um conflito prolongado, o que representa mais um afastamento da postura pacifista adotada após a Segunda Guerra Mundial. O plano também prevê a modernização da capacidade de combate do país.",
+   "Segundo a KCNA, o Japão estaria reforçando sua postura militar para adquirir capacidades de ataque preventivo. A agência afirmou ainda que o país planeja construir submarinos capazes de lançar mísseis de longo alcance e que poderiam ser equipados com reatores nucleares, em uma iniciativa descrita pela mídia norte-coreana como feita de forma \"astuta e conspiratória\".",
+   "Pyongyang afirmou que, quanto mais capacidades de ataque preventivo Tóquio mobilizar, mais áreas do território japonês serão incluídas em uma lista de alvos. O comentário repete alertas anteriores de que instalações militares japonesas poderiam se tornar alvos das armas estratégicas norte-coreanas."
+  ],
+  "tags": [
+   "Coreia do Norte",
+   "Japão",
+   "segurança nacional",
+   "defesa"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Coreia do Norte diz que Japão se prepara para se tornar 'Estado de guerra' com submarinos de propulsão nuclear",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/18/coreia-do-norte-acusa-japao-se-preparar-estado-de-guerra-submarinos-nucleares.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/spauO97v0fBnouEBj2G4VEC0zB0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/coreia_do_norte.jpg?itok=COvHnPu6",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:43:52+00:00"
+ },
+ {
+  "id": "4838e737fc",
+  "slug": "departamento-de-estado-dos-eua-tira-sistemas-do-ar-apos-possivel-incid-4838e7",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Departamento de Estado dos EUA tira sistemas do ar após possível incidente de segurança",
+  "linha_fina": "Órgão investiga caso enquanto ondas de invasões ligadas a falha em software da Microsoft atingem órgãos públicos e empresas nos Estados Unidos.",
+  "corpo": [
+   "O Departamento de Estado dos Estados Unidos desativou alguns de seus sistemas após um possível incidente de segurança cibernética, segundo um memorando interno ao qual a agência de notícias Reuters teve acesso nesta quinta-feira (17). O documento informa que a Equipe de Resposta a Incidentes Cibernéticos do órgão está investigando o caso e que os sistemas afetados permanecerão fora do ar enquanto durarem as atividades de investigação e correção.",
+   "Em nota, o Departamento de Estado não respondeu diretamente sobre a ocorrência de uma invasão. O órgão afirmou que, após a divulgação, na semana passada, de uma vulnerabilidade no software Internet Information Services, amplamente usado pela Microsoft, adotou correções e medidas adicionais de proteção às suas informações. Em entrevista ao programa America Reports, da Fox News, o porta-voz Tommy Pigott não confirmou o incidente, mas disse que agentes de várias partes do mundo tentam invadir sistemas governamentais e empresariais e que, quando identificados acessos indevidos, a pasta reage com rapidez para corrigir e proteger os sistemas.",
+   "A Reuters não conseguiu determinar a gravidade, o impacto ou a causa da possível invasão.",
+   "Se confirmado como ataque, será o segundo caso de violação no Departamento de Estado em duas semanas. No início de dezembro, a emissora NBC News informou que uma ferramenta de pagamentos usada por embaixadas dos Estados Unidos havia sido invadida. Outros órgãos federais, estaduais e locais também foram alvo de invasões, entre eles a Nasa, a FAA, o Departamento de Justiça, o Departamento de Energia, o FBI, o Departamento do Trabalho, o Departamento do Tesouro e o Escritório de Patentes e Marcas.",
+   "O jornal Wall Street Journal relatou que quase 40 sistemas estaduais de seguro-desemprego voltaram a ser atingidos, citando uma autoridade federal. Na semana passada, o inspetor-geral do Departamento do Trabalho havia informado que autoridades federais e estaduais respondiam a incidentes que deixaram sites de seguro-desemprego fora do ar em pelo menos oito estados.",
+   "Especialistas afirmam que as violações foram generalizadas porque o IIS é muito usado para hospedar sites e serviços digitais. A empresa de segurança Wiz, controlada pela Alphabet, classificou a vulnerabilidade como uma das mais exploradas recentemente. A onda de ataques ocorre ainda em meio a um aumento de invasões impulsionadas por inteligência artificial, o que tem sobrecarregado equipes de resposta a incidentes, algumas das quais passaram a recusar potenciais clientes."
+  ],
+  "tags": [
+   "Departamento de Estado",
+   "ataque cibernético",
+   "Microsoft",
+   "segurança digital"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Departamento de Estado dos EUA tirou sistemas do ar após tentativa de invasão",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/departamento-de-estado-dos-eua-tirou-sistemas-do-ar-apos-tentativa-de-invasao.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/SA5Ax6_pHg_r9UV9Y9MXrualBi4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/microsoft_reuters.jpg?itok=faB30GBv",
+   "credito": "© GONZALO FUENTES / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:43:58+00:00"
+ },
+ {
+  "id": "c89e33589f",
+  "slug": "anthropic-divulga-centenas-de-hipoteses-em-biologia-geradas-por-ia-c89e33",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Anthropic divulga centenas de hipóteses em biologia geradas por IA",
+  "linha_fina": "Empresa convida cientistas a testar ideias produzidas por seus agentes e lança prêmio de US$ 120 mil para estudos de continuidade.",
+  "corpo": [
+   "A empresa de inteligência artificial Anthropic convidou biólogos, nesta quinta-feira (17), a investigar centenas de hipóteses científicas identificadas por seus sistemas de IA. As ideias vão de curiosidades sobre corais e beija-flores a observações que, se confirmadas, podem dar origem a tratamentos médicos. A companhia divulgou as propostas de forma aberta, ainda como ideias preliminares, para que pesquisadores as explorem e verifiquem por meio de estudos e experimentos.",
+   "Segundo Eric Kauderer-Abrams, chefe da área de ciências da vida da Anthropic, a empresa suspeitava havia tempos que agentes de IA poderiam participar, e até liderar, etapas do processo de pesquisa científica. Ele afirmou que, agora, esse cenário começa a se concretizar. A Anthropic obteve as hipóteses pedindo aos seus agentes que analisassem estudos já publicados e grandes bases de dados biológicos, com critérios gerais do que seria considerado interessante.",
+   "Parte das propostas surgiu da análise de padrões no código genético. Uma das abordagens, chamada pela empresa de contemplação do genoma, consiste em pedir que os agentes examinem trechos de DNA de até 64 mil letras em busca de padrões incomuns. Outra ferramenta compara rapidamente as formas tridimensionais de proteínas, para identificar possíveis funções semelhantes. Entre as hipóteses, há indícios de um novo aminoácido e de novas formas de edição do genoma, tecnologia de grande potencial médico.",
+   "Para estimular a verificação das ideias, a empresa lançou o programa Claude Conjectures, com prêmio de US$ 120 mil (cerca de R$ 687 mil) para cientistas que deem seguimento às descobertas. O anúncio se insere em um esforço mais amplo do setor e da academia para acelerar a descoberta de medicamentos com IA, área que já rendeu o Prêmio Nobel de Química de 2024 a pesquisadores do Google e da Universidade de Washington, pelo desenvolvimento de ferramentas de previsão e geração de proteínas.",
+   "Há, no entanto, um possível gargalo. Um estudo divulgado em setembro, com participação de cientistas do Google e ouvidos mais de 600 pesquisadores, apontou que muitos já acumulam hipóteses não testadas. Dos entrevistados, 4 em cada 10 disseram ter uma lista crescente dessas ideias guardadas. César de la Fuente, da Universidade da Pensilvânia, afirmou que seu laboratório, que usa IA para buscar moléculas candidatas a antibióticos, consegue testar apenas uma pequena parte das previsões, e que a dificuldade está em decidir quais merecem investigação e em produzir evidências experimentais."
+  ],
+  "tags": [
+   "Anthropic",
+   "inteligência artificial",
+   "biologia",
+   "pesquisa científica"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Anthropic divulga série de hipóteses em biologia geradas por IA",
+    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/anthropic-divulga-serie-de-hipoteses-em-biologia-geradas-por-ia.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261217165658879-768x473.jpg",
+   "credito": "Vinicius Loures / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-18T11:44:05+00:00"
+ },
+ {
   "id": "47806bb03e",
   "slug": "crea-rj-fiscaliza-montagem-da-estrutura-do-reveillon-de-copacabana-par-47806b",
   "editoria": "brasil",
@@ -20663,397 +21050,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-16T20:43:59+00:00"
- },
- {
-  "id": "d267909dba",
-  "slug": "alepa-aprova-por-unanimidade-orcamento-de-r-56-1-bilhoes-para-o-para-e-d26790",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Alepa aprova por unanimidade orçamento de R$ 56,1 bilhões para o Pará em 2027",
-  "linha_fina": "Proposta prevê crescimento de 3,49% em relação a 2026 e segue para sanção; pessoal responde por mais da metade das despesas.",
-  "corpo": [
-   "A Assembleia Legislativa do Estado do Pará (Alepa) aprovou por unanimidade, nesta quarta-feira (16), o projeto de Lei Orçamentária Anual (LOA) para 2027, que estima a receita e fixa as despesas do estado em R$ 56,14 bilhões. O texto agora segue para sanção governamental.",
-   "O valor representa alta de cerca de 3,49% em relação ao orçamento de 2026, de R$ 54,249 bilhões, um acréscimo de R$ 1,89 bilhão. A proposta foi elaborada e enviada ao Legislativo pela governadora Hana Ghassan (MDB). Segundo a Alepa, o planejamento define os recursos que estarão sob a gestão do governador eleito, Daniel Santos (Podemos), no primeiro ano de mandato.",
-   "Pela divisão, R$ 37,97 bilhões (67,63%) compõem o orçamento fiscal, R$ 17,40 bilhões (31,01%) o da seguridade social e R$ 764,33 milhões os investimentos de estatais não dependentes. Como a arrecadação própria da seguridade é estimada em R$ 8,13 bilhões, o caixa estadual precisará complementar R$ 9,27 bilhões com recursos do orçamento fiscal.",
-   "A maior despesa será com pessoal e encargos sociais, de R$ 29,96 bilhões, equivalentes a 54,1% dos orçamentos fiscal e de seguridade. Também estão previstos R$ 17,25 bilhões para custeio, R$ 3,92 bilhões para investimentos diretos e R$ 2,89 bilhões para dívida pública.",
-   "Na educação, a Secretaria de Estado de Educação (Seduc) receberá R$ 8,49 bilhões, dos quais R$ 6,25 bilhões destinados a salários e encargos. Na saúde, a verba total é de R$ 6,74 bilhões, equivalente a 12,54% da base de cálculo constitucional. Na segurança pública, os seis principais órgãos somam R$ 6,03 bilhões, com R$ 2,54 bilhões para a Polícia Militar e R$ 1,68 bilhão para a Polícia Civil.",
-   "Os deputados apresentaram 642 emendas, sendo 578 impositivas, todas validadas após ajustes técnicos. O texto também mantém a autorização para o Executivo abrir créditos suplementares por meio de anulação de dotações, até o limite de 50% do Orçamento Geral do Estado."
-  ],
-  "tags": [
-   "Alepa",
-   "orçamento 2027",
-   "Pará",
-   "Lei Orçamentária"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Alepa aprova orçamento de R$ 56,1 bilhões para o Pará em 2027",
-    "url": "https://g1.globo.com/pa/para/noticia/2026/12/16/alepa-aprova-orcamento-de-r-561-bilhoes-para-o-para-em-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/zewqfpZrI1GgsajH_HJ0rJ5qKNI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/0d9a6664.jpg?itok=zR2mDbBV",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-16T20:44:04+00:00"
- },
- {
-  "id": "a53e8eb08e",
-  "slug": "como-a-uniao-europeia-deve-reagir-ao-mercantilismo-da-china-a53e8e",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Como a União Europeia deve reagir ao mercantilismo da China",
-  "linha_fina": "Colunista defende que o bloco vá além da defesa e formule uma estratégia ofensiva para proteger sua segurança econômica frente a Pequim.",
-  "corpo": [
-   "A União Europeia enfrenta o desafio de como responder ao avanço econômico da China, país que, segundo a análise publicada, adota políticas de caráter mercantilista. O argumento central é que Pequim busca poder e segurança por meio do comércio, o que pode afetar a independência de outras economias, inclusive as de alta renda.",
-   "Para descrever o modelo chinês, a análise aponta quatro traços. O primeiro é a poupança elevada, estimada pelo Fundo Monetário Internacional em cerca de 43% do PIB entre 2021 e 2026, resultado, segundo o texto, de políticas que restringem a renda das famílias e o consumo. O segundo é a ênfase na indústria, expressa na estratégia Made in China 2025, lançada em 2015 para tornar o país uma potência em setores de alta tecnologia.",
-   "O terceiro traço é o uso de instrumentos de apoio à indústria, como subsídios em dinheiro, benefícios fiscais, crédito subsidiado e terrenos a preços reduzidos. De acordo com o FMI, citado no texto, esses incentivos equivalem a algo entre 4% e 5% do PIB. A OCDE também avalia que os subsídios chineses superam os concedidos por outros países. O quarto traço é o domínio na produção de terras raras e minerais críticos, que, segundo a análise, Pequim já utilizou como instrumento de influência sobre outros países.",
-   "Diante desse quadro, o texto apresenta duas alternativas para a União Europeia. A primeira é defensiva, representada pelo instrumento ReadyEU proposto pela Comissão Europeia, que permitiria ao bloco reagir rapidamente a interferências externas em suas escolhas de política ou a ameaças a infraestruturas críticas, à saúde pública e ao abastecimento de bens essenciais. A segunda é ofensiva e exigiria definir de onde vêm as maiores ameaças à segurança econômica europeia e quais atividades são essenciais para sua prosperidade, como tecnologia digital, equipamentos militares, insumos industriais, produtos de saúde, painéis solares e baterias.",
-   "O autor ressalva que a União Europeia não deve imitar a China em tudo, já que o modelo chinês seria mais saudável com mais consumo interno e menos excesso de capacidade produtiva. Ainda assim, defende que o bloco formule uma visão de futuro seguro e próspero, o que, em sua avaliação, poderia permitir uma relação mais equilibrada com Pequim e uma parceria menos desigual com os Estados Unidos. O colunista afirma esperar que o bloco consiga isso, mas diz não acreditar que ele seja capaz de fazê-lo."
-  ],
-  "tags": [
-   "União Europeia",
-   "China",
-   "mercantilismo",
-   "economia"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "O que a Europa deve fazer em relação à China?",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/martinwolf/2026/12/o-que-a-europa-deve-fazer-em-relacao-a-china.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/hSP_Blk1V3kdH-15XkQ05o56of8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/lulag20.jpg?itok=9UqRnCMs",
-   "credito": "© Canal Gov / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-16T20:44:11+00:00"
- },
- {
-  "id": "5de9830865",
-  "slug": "pouso-alegre-empata-em-1-a-1-com-o-capivariano-em-amistoso-de-preparac-5de983",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Pouso Alegre empata em 1 a 1 com o Capivariano em amistoso de preparação",
-  "linha_fina": "Gol de Lailton garantiu o empate fora de casa, em mais um teste para a temporada de 2027 e o Campeonato Mineiro.",
-  "corpo": [
-   "O Pouso Alegre empatou por 1 a 1 com o Capivariano em amistoso disputado no Oscar Inn, em Águas Lindóia (SP). A partida foi dividida em três tempos de 40 minutos e fez parte da preparação da equipe para a temporada de 2027. O gol do Pousão foi marcado pelo zagueiro Lailton.",
-   "O adversário disputa a elite do futebol paulista e encerrou a primeira fase do Campeonato Paulista de 2026 em sétimo lugar.",
-   "Este foi o segundo amistoso do Pouso Alegre na preparação para o Campeonato Mineiro. No primeiro teste, a equipe venceu o Itapirense por 3 a 0, em Borda da Mata (MG).",
-   "Com o elenco montado, o clube contratou 24 jogadores para disputar três competições em 2027: o Campeonato Mineiro, a Copa do Brasil e a Série D do Campeonato Brasileiro. A estreia oficial será contra o América, no dia 6 de janeiro, às 19h, no estádio Manduzão, em Pouso Alegre (MG), pelo Campeonato Mineiro."
-  ],
-  "tags": [
-   "Pouso Alegre",
-   "Capivariano",
-   "amistoso",
-   "Campeonato Mineiro"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Pouso Alegre empata com Capivariano em amistoso de preparação para o Campeonato Mineiro de 2027",
-    "url": "https://ge.globo.com/mg/sul-de-minas/futebol/noticia/2026/12/16/pouso-alegre-empata-com-capivariano-em-amistoso-de-preparacao-para-o-campeonato-mineiro-de-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Hed1AUJf3SFKHUZd2uimYM0Hy30=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51010540632_b66349fe91_k.jpg?itok=UChHA4s2",
-   "credito": "© Estevão Germano / América / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-16T20:44:16+00:00"
- },
- {
-  "id": "4bbb45438d",
-  "slug": "alerj-aprova-reajuste-de-salario-do-governador-do-rj-e-de-secretarios-4bbb45",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Alerj aprova reajuste de salário do governador do RJ e de secretários",
-  "linha_fina": "Projeto eleva vencimento do chefe do Executivo de R$ 21 mil para R$ 36 mil; governador eleito diz que abrirá mão do novo valor.",
-  "corpo": [
-   "A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou nesta quarta-feira (16) o reajuste dos salários do governador, do vice-governador e dos secretários estaduais. Pelo texto, o chefe do Executivo passará a receber R$ 36 mil, ante os atuais R$ 21 mil.",
-   "O projeto também eleva o salário do vice-governador de R$ 18,4 mil para R$ 34 mil, um aumento de 84%, e o dos secretários, de R$ 18,4 mil para R$ 30 mil, alta de 63%.",
-   "O governador eleito, Douglas Ruas (PL), afirmou que abrirá mão do novo vencimento e continuará recebendo o subsídio pago aos policiais civis, carreira de origem dele, que gira em torno de R$ 14 mil. Ruas é também presidente da Alerj, mas não presidiu a sessão em que a proposta foi votada.",
-   "Os defensores da medida argumentam que a remuneração da cúpula do Executivo está congelada desde 2015 e que os reajustes acumulados ficaram abaixo da inflação do período, de 89,56%. Um estudo da comissão responsável também aponta que os subsídios desses cargos são os menores da região Sudeste.",
-   "Durante a sessão, o deputado Guilherme Delaroli (PL), que presidiu a votação, disse que é difícil atrair técnicos qualificados para pastas sensíveis com a remuneração atual, que acaba perdendo profissionais para a iniciativa privada. O debate começou na semana anterior, na reunião do colégio de líderes, quando Ruas afirmou a deputados que os salários têm sido um entrave na escolha de novos secretários.",
-   "Como exemplo, o governador eleito citou o futuro secretário de Educação, Anderfábio Oliveira dos Santos, ex-diretor de Educação do Paraná, e disse que a remuneração também impediu a vinda de Roni Miranda Vieira, ex-secretário estadual, para o governo."
-  ],
-  "tags": [
-   "Alerj",
-   "Douglas Ruas",
-   "salário governador",
-   "Rio de Janeiro"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Alerj aprova aumento de salário de governador do RJ e secretários",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alerj-aprova-aumento-de-salario-de-governador-do-rj-e-secretarios.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/fcOEpwyy1z1yRcejfbvsHFUmU5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1052401-1%20-%20ebc_01.11.2016-3842.jpg?itok=Buj-u365",
-   "credito": "© Tomaz Silva/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-16T20:44:21+00:00"
- },
- {
-  "id": "fc29678a3c",
-  "slug": "ministerio-da-saude-e-anvisa-negociam-com-laboratorio-japones-nova-vac-fc2967",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Ministério da Saúde e Anvisa negociam com laboratório japonês nova vacina contra mpox",
-  "linha_fina": "Pasta busca ampliar doses diante da escassez global do imunizante, enquanto a Opas não recomenda vacinação em massa da população geral.",
-  "corpo": [
-   "O Ministério da Saúde e a Anvisa iniciaram conversas com o laboratório japonês KM Biologics, responsável pela vacina LC16m8 contra a mpox. A informação foi confirmada à Folha por Eder Gatti, diretor do Programa Nacional de Imunizações (PNI) da pasta.",
-   "Segundo Gatti, a LC16m8, produzida com vírus vivo atenuado, foi incluída pela Organização Mundial da Saúde (OMS) na lista de uso emergencial em novembro de 2024, para aplicação em dose única em pessoas a partir de um ano, na República Democrática do Congo. O imunizante ainda não possui pré-qualificação da OMS, mas conta com estudo de eficácia. \"Nosso esforço para conseguir mais vacinas é intenso\", afirmou o diretor, ao explicar que a pasta também esgota as possibilidades de oferta com o laboratório dinamarquês. Ele disse que já houve reuniões com representantes do laboratório japonês e que a Anvisa definiu as etapas necessárias.",
-   "O cenário de alta de casos, sobretudo em São Paulo e no Rio de Janeiro, reacendeu o debate sobre a vacinação em massa. Gatti afirmou que há escassez global de doses e que existe apenas um produtor pré-qualificado pela OMS. Atualmente, o SUS utiliza a MVA-BN, da farmacêutica dinamarquesa Bavarian Nordic, que tem pré-qualificação da OMS, mas, segundo o diretor, a oferta do fornecedor é restrita. Ele disse que, caso a negociação tenha êxito, será possível trazer mais doses e ampliar a imunização.",
-   "Pelos critérios do PNI, a vacina é direcionada a pessoas de 18 anos ou mais com maior risco de exposição ou de desenvolver formas graves da doença, como profissionais de laboratório que manipulam amostras, pessoas com imunodeficiência, pessoas vivendo com HIV ou Aids, usuários de PrEP e contatos de médio ou alto risco de casos suspeitos ou confirmados. O imunizante não está disponível na rede privada.",
-   "A Opas (Organização Pan-Americana da Saúde) orienta que, fora das regiões onde a doença é endêmica, a vacinação não é indicada para a população em geral, mas para grupos de risco e contatos próximos. Gatti também reforçou que a vacina não dispensa cuidados individuais, como higiene, atenção à pele e observação de lesões, além de prudência nos contatos íntimos, pois a mpox é transmissível."
-  ],
-  "tags": [
-   "mpox",
-   "vacina",
-   "Ministério da Saúde",
-   "Anvisa"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Ministério da Saúde e Anvisa conversam com laboratório japonês para adquirir mais uma vacina contra mpox",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ministerio-da-saude-e-anvisa-conversam-com-laboratorio-japones-para-adquirir-vacina-contra-mpox.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/HfF5ucxnEMfC7MEj1_N73T-aK20=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/02/vue-face-du-controle-medical-pour-concept-covid19_23-2148777437.jpg?itok=Tb97uamj",
-   "credito": "© AfricaCDC/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-16T20:44:26+00:00"
- },
- {
-  "id": "e4d73617a8",
-  "slug": "escala-5x2-o-que-muda-em-vale-transporte-vale-refeicao-e-ferias-e4d736",
-  "editoria": "brasil",
-  "modo": "original",
-  "titulo": "Escala 5x2: o que muda em vale-transporte, vale-refeição e férias",
-  "linha_fina": "Nova jornada vale desde quarta-feira (16). Redução de benefícios depende de contrato ou convenção, e o início das férias fica mais restrito.",
-  "corpo": [
-   "A mudança da escala 6x1 para a 5x2 passou a valer na quarta-feira (16) e altera a rotina de trabalhadores de vários setores. Entre as principais dúvidas estão o que acontece com os benefícios pagos hoje, como vale-transporte e vale-refeição, e como ficam as datas de início das férias.",
-   "No caso do vale-transporte, a advogada trabalhista e professora Aline Simonelli Moreira explica que o benefício se destina ao deslocamento entre casa e trabalho. Por isso, a empresa pode ajustar o número de passagens à nova rotina. Se o empregado passa a ir menos vezes ao local de trabalho, a quantidade fornecida pode cair na mesma proporção. A empresa, porém, deve cobrir todos os deslocamentos necessários, inclusive quando o funcionário for chamado em dias extras.",
-   "O desconto de até 6% do salário-base continua permitido, segundo a especialista. O valor descontado, no entanto, não pode superar o custo real do vale-transporte entregue e precisa respeitar condições mais vantajosas que existam em normas coletivas.",
-   "Já o vale-refeição e o vale-alimentação não são obrigatórios por uma regra geral. Eles dependem de convenção ou acordo coletivo, contrato de trabalho ou regulamento interno da empresa. Segundo Aline Moreira, se o benefício estiver expressamente ligado aos dias efetivamente trabalhados, a redução proporcional é possível. Se for um valor fixo por mês, independentemente dos dias trabalhados, um corte unilateral pode ser considerado alteração contratual lesiva. A advogada ressalta que a periodicidade dos depósitos, sozinha, não define a questão: é preciso olhar as regras que criaram o benefício.",
-   "Pela mesma lógica, a empresa não pode trocar um pagamento mensal fixo por um valor diário se isso causar prejuízo financeiro ao empregado. Quem recebe, por exemplo, R$ 30 por dia trabalhado pode ter o total mensal reduzido ao trabalhar menos dias, desde que esse seja o critério da concessão.",
-   "Nas férias, o direito a até 30 dias remunerados após cada 12 meses de trabalho não muda, e o descanso deve ser concedido nos 12 meses seguintes. O que muda é o calendário. O artigo 134 da CLT, incluído pela reforma trabalhista de 2017, proíbe que as férias comecem nos dois dias anteriores a um feriado ou a um repouso semanal remunerado. Com dois dias de folga por semana, mais datas ficam bloqueadas. O Ministério do Trabalho e Emprego divulgou exemplos: quem folga aos sábados e domingos não pode começar as férias na quinta nem na sexta e tem como opção de segunda a quarta. Para quem descansa às quartas e aos domingos, segunda, terça, sexta e sábado ficam fora.",
-   "Há pontos ainda em aberto. A advogada Andrea Sucupira avalia que, no caso de quem folga às quartas e aos domingos, só a quinta-feira restaria como opção na semana. Essa leitura leva em conta também um precedente normativo do TST. Advogadas ouvidas pela reportagem apontam que empresas pequenas e operações que exigem cobertura contínua podem ter mais dificuldade para organizar as férias, sobretudo em meses com feriado e em férias coletivas. Quanto aos próximos passos, o material disponível informa apenas que a nova escala já está em vigor e não detalha regras de transição. Na prática, a redução ou não dos benefícios dependerá do que cada contrato ou norma coletiva prevê."
-  ],
-  "tags": [
-   "escala 5x2",
-   "vale-transporte",
-   "férias",
-   "direito do trabalho"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Vale-refeição e vale-transporte podem aumentar ou diminuir com escala 5×2?",
-    "url": "https://www.folhavitoria.com.br/economia/vale-refeicao-e-vale-transporte-podem-aumentar-ou-diminuir-com-escala-5x2/"
-   },
-   {
-    "nome": "A Gazeta",
-    "titulo": "Escala 5x2 pode mudar início das férias dos trabalhadores; entenda",
-    "url": "https://www.agazeta.com.br/brasil/escala-5x2-pode-mudar-inicio-das-ferias-dos-trabalhadores-entenda-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/RGDzMHo4ZMxYc85lhs7GTva-YGY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb4108.jpg?itok=N65C5QHK",
-   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-16T20:44:43+00:00"
- },
- {
-  "id": "0efe926a15",
-  "slug": "camara-aprova-reajuste-e-reestruturacao-das-carreiras-da-defensoria-pu-0efe92",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova reajuste e reestruturação das carreiras da Defensoria Pública da União",
-  "linha_fina": "Proposta aumenta a remuneração de servidores, reajusta gratificações e cria 91 cargos em comissão; texto segue para o Senado.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou projeto de lei que reajusta a remuneração dos servidores do plano de carreiras e cargos de provimento efetivo da Defensoria Pública da União. Pelo texto, a proposta seguirá agora para análise do Senado.",
-   "O Projeto de Lei 6275/26 foi enviado pela defensora pública-geral federal, Tarcijany Linhares Aguiar Machado, e recebeu parecer favorável do relator, deputado Defensor Stélio Dener (União-RR).",
-   "Além do reajuste salarial, a proposta atualiza os valores das gratificações de desempenho pagas aos cargos de nível superior e de nível intermediário. Os cargos em comissão do órgão também terão suas gratificações reajustadas.",
-   "Outra medida prevista é a criação de 91 cargos em comissão no quadro permanente de pessoal da Defensoria Pública da União."
-  ],
-  "tags": [
-   "Defensoria Pública da União",
-   "Câmara dos Deputados",
-   "reajuste salarial",
-   "servidores públicos"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara aprova projeto que reestrutura carreiras da Defensoria Pública da União",
-    "url": "https://www.camara.leg.br/noticias/1330406-camara-aprova-projeto-que-reestrutura-carreiras-da-defensoria-publica-da-uniao"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216155533044-768x473.jpg",
-   "credito": "Kayo Magalhães/Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-16T19:43:15+00:00"
- },
- {
-  "id": "b43e188db2",
-  "slug": "sp-confirma-segunda-morte-por-mpox-em-2026-vitima-e-homem-de-41-anos-b43e18",
-  "editoria": "ciencia-saude",
-  "modo": "oficial",
-  "titulo": "SP confirma segunda morte por mpox em 2026; vítima é homem de 41 anos",
-  "linha_fina": "Paciente de Mogi Guaçu tinha doença autoimune prévia e não viajou ao exterior; análises identificaram o subclado Ib do vírus.",
-  "corpo": [
-   "A Secretaria estadual da Saúde de São Paulo confirmou nesta quarta-feira (16) a segunda morte por mpox registrada no estado em 2026. A vítima é um homem de 41 anos, morador de Mogi Guaçu, que tinha uma doença autoimune preexistente e não havia viajado ao exterior. Ele foi internado em um hospital particular em 5 de dezembro e morreu no sábado (12).",
-   "Dias antes, na segunda-feira (14), a pasta já havia confirmado o primeiro óbito pela doença no ano: um homem de 30 anos, morador da capital paulista, sem imunossupressão e com histórico de viagem ao exterior, que morreu em 11 de dezembro. Segundo a Secretaria, as análises laboratoriais das amostras dos dois pacientes identificaram o subclado Ib do vírus.",
-   "No plano nacional, o Ministério da Saúde informou na terça-feira (15) que o Brasil chegou a 2.932 casos confirmados de mpox em 2026 e, somados os 97 casos prováveis, pode já ter ultrapassado 3 mil. No estado de São Paulo, dos 932 casos confirmados neste ano, cerca de 58,7% correspondem ao subclado Ib. Em anos anteriores, o estado registrou 4.283 casos e 3 óbitos em 2022, 150 casos sem mortes em 2023, 1.134 casos sem mortes em 2024 e 423 casos sem mortes em 2025.",
-   "A Organização Mundial da Saúde (OMS) classifica o vírus em dois grupos genéticos, os clados I e II, e associa historicamente o clado I a formas mais graves da doença. Ainda segundo o órgão, a maioria das pessoas se recupera entre duas e quatro semanas, e o tratamento concentra-se no controle dos sintomas e na prevenção de complicações. Regiane de Paula, coordenadora de Vigilância em Saúde da secretaria, orientou que a população procure atendimento ao notar os primeiros sinais.",
-   "A transmissão ocorre principalmente pelo contato direto com lesões na pele, mucosas e secreções de pessoas infectadas, inclusive em relações sexuais, além do compartilhamento de objetos contaminados, como roupas de cama e toalhas. Os sintomas incluem lesões na pele e nas mucosas, inclusive na região genital, febre, fraqueza, inchaço dos linfonodos e dores musculares e de cabeça. A secretaria recomenda evitar contato próximo com ppessoas que apresentem sintomas suspeitos, não compartilhar objetos pessoais e higienizar as mãos com frequência.",
-   "A vacinação contra a mpox segue critérios do Programa Nacional de Imunizações e é destinada a grupos específicos, como pessoas que vivem com HIV/aids a partir dos 18 anos, usuários da profilaxia pré-exposição ao HIV (PrEP) e profissionais de laboratório que manipulam amostras do vírus, além de contatos de alto ou médio risco avaliados pela vigilância. O esquema tem duas doses com intervalo de 28 dias e está disponível nos serviços de atenção especializada em HIV/aids do estado e, na capital, no Centro de Referência e Treinamento IST/Aids-SP. A OMS não recomenda a vacinação em massa."
-  ],
-  "tags": [
-   "mpox",
-   "São Paulo",
-   "saúde pública",
-   "vacinação"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "São Paulo confirma segunda morte por mpox em 2026",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/1DSIFDgH0iaeyCnXXC-kSMLLK4g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/jfcrz_abr_2208220220.jpg?itok=qOeyFGms",
-   "credito": "© José Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-16T19:43:20+00:00"
- },
- {
-  "id": "566d37faf2",
-  "slug": "camara-aprova-projeto-que-regulamenta-negociacao-e-representacao-sindi-566d37",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova projeto que regulamenta negociação e representação sindical de servidores públicos",
-  "linha_fina": "Texto de autoria do Executivo cria rito permanente de negociação entre governo e entidades de servidores e segue agora para o Senado.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou o Projeto de Lei 1893/26, que estabelece regras para a negociação das relações de trabalho no setor público e para a representação sindical de servidores e empregados públicos. A proposta, de autoria do Poder Executivo, foi aprovada na forma de um substitutivo apresentado pelo deputado André Figueiredo (PDT-CE) e será enviada ao Senado.",
-   "Pelo texto, as normas valerão para os Poderes Executivo, Legislativo e Judiciário, na administração direta, autárquica e fundacional, além dos órgãos constitucionalmente autônomos da União, dos estados, do Distrito Federal e dos municípios. Estão incluídos os estatutários e os empregados públicos admitidos por concurso, inclusive aposentados. Ficam de fora os empregados das estatais e de pessoas jurídicas de direito privado da administração indireta, além de magistrados, membros do Ministério Público, dos tribunais de contas, defensores públicos e advogados públicos.",
-   "A negociação passará a ser estruturada e permanente, com pauta definida entre a administração e as entidades representativas. A abertura do processo caberá à administração, a partir de demanda de uma entidade representativa, e poderá envolver um ou mais órgãos. O projeto exige a presença de representantes com poderes para negociar, com propostas e contrapropostas escritas e fundamentadas. Entre os temas possíveis estão remuneração, reestruturação de carreiras, jornada, teletrabalho, saúde e segurança no trabalho, capacitação, condições de trabalho e prevenção ao assédio e a práticas antissindicais.",
-   "O texto garante ao menos uma negociação anual, em período a ser fixado em regulamento; enquanto ele não for editado, valerá o intervalo de janeiro a março. Os resultados ficam sujeitos à análise de mérito do chefe de cada poder ou órgão autônomo e da área jurídica. Havendo impasse relevante e persistente, as partes poderão, por consenso e de forma facultativa, escolher um mediador, que não será remunerado e cuja atuação não suspende as negociações, salvo acordo em contrário. A mediação não será condição para ações judiciais, greve ou outras formas de atuação sindical.",
-   "Na parte sindical, o projeto inclui federações, confederações e centrais, além de associações classistas, que só poderão participar se existirem há pelo menos dez anos e reunirem ao menos 25% dos integrantes da carreira representada. Também são alteradas regras do Estatuto do Servidor Federal (Lei 8.112/90): a licença para mandato sindical passa a poder ser remunerada, e o tempo de afastamento poderá contar para promoção por merecimento. Estados e municípios definirão essas regras em seus próprios regimes jurídicos, observada a Convenção 151 da OIT.",
-   "Se aprovada e sancionada, a nova norma entrará em vigor 90 dias após a publicação."
-  ],
-  "tags": [
-   "servidores públicos",
-   "negociação sindical",
-   "Câmara dos Deputados",
-   "PL 1893/26"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara aprova regulamentação de negociação trabalhista e representação sindical no setor público",
-    "url": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261215191918817-768x473.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-16T19:43:26+00:00"
- },
- {
-  "id": "48b2d331b2",
-  "slug": "camara-aprova-estatuto-do-aprendiz-e-texto-segue-para-sancao-de-lula-48b2d3",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova Estatuto do Aprendiz e texto segue para sanção de Lula",
-  "linha_fina": "Projeto unifica regras da aprendizagem profissional para adolescentes, jovens até 24 anos e pessoas com deficiência, com cotas para empresas.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei 6.461/2029, que institui o Estatuto do Aprendiz. A proposta segue agora para sanção do presidente Luiz Inácio Lula da Silva. O texto reúne em um único conjunto as regras sobre aprendizagem profissional voltadas a adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência, sem limite de idade.",
-   "O projeto altera três legislações: a Consolidação das Leis do Trabalho (CLT), a Lei do Trabalho Temporário e a Lei do Bolsa Família. Com as mudanças, a aprendizagem profissional passa a ser tratada como política pública de qualificação desses grupos.",
-   "Pelo texto, o contrato de aprendizagem não poderá durar mais de dois anos. O prazo pode ser estendido para pessoas com deficiência, quando houver justificativa ligada à condição, e para aprendizes matriculados em curso técnico de nível médio, caso em que o contrato poderá chegar a três anos. A proposta também admite contratos sucessivos, desde que vinculados a programas diferentes, em um mesmo estabelecimento ou em outros, observados os limites previstos.",
-   "A proposta obriga médias e grandes empresas a contratar aprendizes em percentual de no mínimo 5% e no máximo 15% de seus trabalhadores. O estatuto prevê regras especiais para alguns setores, como o de saúde e o de prestadoras de serviços a terceiros. Já empresas com menos de sete empregados terão contratação facultativa. União, estados, Distrito Federal e municípios também poderão contratar aprendizes, firmar parcerias para cumprimento alternativo da cota e criar incentivos, conforme regulamento específico.",
-   "Além dos estudantes da rede pública, o estatuto dá prioridade nas contratações a pessoas em situação de vulnerabilidade ou risco social. Entre elas estão jovens de famílias beneficiárias de programas de transferência de renda e inscritos no Cadastro Único, adolescentes em acolhimento institucional ou egressos dele, vítimas de trabalho infantil, de violência ou de maus-tratos. A prioridade alcança ainda adolescentes que cumprem ou cumpriram medidas socioeducativas e jovens que estão ou saíram do sistema prisional.",
-   "Os deputados mantiveram as alterações feitas pelo Senado, que já havia votado a matéria em dezembro. Uma delas exclui da base de cálculo da cota as funções incompatíveis com o trabalho de menores de 18 anos. A relatora, deputada Flávia Morais (MDB-GO), havia pedido a rejeição dessas mudanças, argumentando que elas desestruturam a arquitetura normativa do estatuto e reduzem de forma expressiva a base de cálculo da cota, prejudicando a inclusão produtiva de adolescentes, jovens e pessoas com deficiência.",
-   "Também foi mantida a multa administrativa por descumprimento da cota, fixada em R$ 1,5 mil. O valor é multiplicado pelo número de aprendizes que deixaram de ser contratados para atingir a cota mínima e pelo número de meses em que a cota ficou descumprida, com limite de cinco meses no mesmo auto de infração."
-  ],
-  "tags": [
-   "Estatuto do Aprendiz",
-   "aprendizagem profissional",
-   "Câmara dos Deputados",
-   "jovem aprendiz"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/cDCbl24Ks81tpkXbCGQS_EeFrCw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcmgo_abr_210620194930df.jpg?itok=90Kuxht_",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-16T19:43:32+00:00"
- },
- {
-  "id": "83cdfd6342",
-  "slug": "apostas-exclusivas-para-a-mega-da-virada-comecam-nesta-quarta-feira-83cdfd",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Apostas exclusivas para a Mega da Virada começam nesta quarta-feira",
-  "linha_fina": "Prêmio estimado em R$ 1 bilhão não acumula; apostas seguem até as 22h de 31 de dezembro.",
-  "corpo": [
-   "A partir desta quarta-feira (16), todas as apostas feitas na Mega-Sena passam a ser exclusivas para a Mega da Virada, cujo prêmio está previsto em R$ 1 bilhão.",
-   "Pela regra do concurso, o prêmio não acumula. Caso nenhum apostador acerte as seis dezenas da faixa principal, a quantia será dividida entre os que acertarem cinco números e, na sequência, entre os que acertarem quatro.",
-   "As apostas para a Mega da Virada 2026 podem ser feitas até as 22h do dia 31 de dezembro, nas lotéricas de todo o país, pelo Internet Banking, pelo aplicativo Loterias Caixa ou pelo portal Loterias Caixa. Cada aposta simples custa R$ 6.",
-   "Também é possível adquirir os Bolões Caixa de forma digital, até as 9h da data do sorteio, pelo site loteriaisonline.caixa.gov.br.",
-   "O sorteio está marcado para as 11h do dia 1º de janeiro de 2027, no Espaço da Sorte, em São Paulo (SP)."
-  ],
-  "tags": [
-   "Mega da Virada",
-   "Mega-Sena",
-   "loterias Caixa",
-   "prêmio"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/venda-exclusiva-para-o-premio-de-r-1-bi-da-mega-da-virada-comeca-hoje"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/fRIX3xs7XfNe9V9I7TWucL9LQM8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/31/pzzb6610.jpg?itok=pUxk24Pg",
-   "credito": "© Fabio Rodrigues-Pozzebom/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-16T19:43:34+00:00"
  }
 ]
