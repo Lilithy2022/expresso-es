@@ -1,5 +1,453 @@
 [
  {
+  "id": "622036a848",
+  "slug": "brasil-adere-a-carta-internacional-de-dados-abertos-e-passa-a-integrar-622036",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Brasil adere à Carta Internacional de Dados Abertos e passa a integrar grupo de 30 países",
+  "linha_fina": "Adesão amplia acesso a registros governamentais e prevê novas medidas para disponibilizar dados públicos com transparência.",
+  "corpo": [
+   "O Brasil aderiu à Carta Internacional de Dados Abertos, iniciativa que busca ampliar o acesso a registros governamentais e fortalecer ações de transparência pública. Com a decisão, o país se torna o 30º integrante formal da comunidade de nações e especialistas dedicados a melhorar a disponibilidade, o acesso, a qualidade e o reaproveitamento de dados, o que abre caminho para projetos de colaboração internacional entre governos e sociedade civil.",
+   "Segundo a Secretaria de Comunicação da Presidência da República, a adesão reforça o compromisso do governo federal com a Política de Dados Abertos, instituída pelo Decreto nº 8.777/2016. A medida também fortalece os mecanismos de transparência já existentes, como o Decreto nº 11.529/2023, a Lei de Acesso à Informação (LAI) e a Estratégia Federal de Governo Digital, instituída pelo Decreto nº 12.198/2024.",
+   "Para formalizar a entrada na Carta, o país precisou apresentar um plano de ação com as atividades que pretende executar para aprimorar sua política nacional. O documento atribui à Controladoria-Geral da União (CGU), por meio da Secretaria Nacional de Transparência e Acesso à Informação, a responsabilidade pela implementação das medidas.",
+   "Pelas diretrizes assumidas, a disponibilização de dados públicos deverá seguir princípios como a publicidade como regra geral e o sigilo como exceção, além de oportunidade, clareza, acessibilidade, comparabilidade e interoperabilidade. Os dados também devem contribuir para a governança, a participação social e o desenvolvimento inclusivo. As exceções se limitam às hipóteses legais de sigilo e restrição de acesso, reconhecidas pela própria Carta.",
+   "Ao comentar a iniciativa, o ministro da CGU, Vinicius Marques de Carvalho, afirmou que o objetivo é facilitar a reutilização dos dados por todos os setores da sociedade, o que, segundo ele, pode melhorar o acesso aos serviços públicos, o controle das contas públicas, a participação social, a ciência, a pesquisa e a inovação, além do desenvolvimento social e econômico do país."
+  ],
+  "tags": [
+   "dados abertos",
+   "transparência pública",
+   "CGU",
+   "governo federal"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Brasil adere à Carta Internacional de Dados Abertos",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/MeatcHPJJet2okJbfBtk3TpbtKY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2022-05-06t162338z_1_lynxnpei450rz_rtroptp_4_data-global-bis.jpg?itok=143d0QZ4",
+   "credito": "© KACPER PEMPEL / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-19T17:43:24+00:00"
+ },
+ {
+  "id": "ee0879dd3d",
+  "slug": "ferramenta-de-ia-chamada-artex-amplia-ataques-de-hackers-em-todo-o-mun-ee0879",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Ferramenta de IA chamada Artex amplia ataques de hackers em todo o mundo",
+  "linha_fina": "Especialistas em cibersegurança afirmam que a velocidade dos ataques aumentou nos últimos 30 dias, atingindo órgãos públicos, empresas e instituições financeiras.",
+  "corpo": [
+   "Organizações de diversos setores em todo o mundo foram alvo de ataques cibernéticos desde o início de novembro. Entre elas estão órgãos responsáveis por serviços públicos essenciais, como o Departamento de Trabalho e Pensões do Reino Unido, além de grandes marcas, empresas de turismo e transporte, instituições financeiras, de saúde e até companhias de cibersegurança. Os prejuízos variaram, com interrupção de serviços e roubo de dados das próprias organizações ou de seus fornecedores.",
+   "O jornalista de cibersegurança Patrick Gray, em seu podcast Risky Business, afirmou nunca ter visto algo semelhante em 25 anos de cobertura da área. Segundo especialistas, o principal fator por trás do aumento repentino é uma ferramenta de inteligência artificial chamada Artex, que permite a usuários com pouco conhecimento técnico transformar um chatbot em um sistema capaz de conduzir ataques automatizados de forma contínua.",
+   "A Artex foi disponibilizada na internet em julho de 2026 por um desenvolvedor identificado como Autumn-27, com o objetivo declarado de ajudar especialistas a reforçar a proteção de sistemas. Milhares de criminosos, porém, baixaram o programa para ataques reais. Depois que invasões a bancos sul-coreanos foram associadas à ferramenta, o criador a retirou do ar em outubro. A empresa chinesa para a qual ele trabalha passou a cobrar pelo acesso e a adotar controles de uso, mas versões funcionais seguem disponíveis gratuitamente, junto com outras ferramentas semelhantes, conhecidas como estruturas ofensivas baseadas em agentes de IA.",
+   "Segundo o presidente-executivo da empresa de cibersegurança Horizon3, Snehal Antani, a quantidade e a velocidade dos ataques cresceram de forma significativa nos últimos 30 dias, e ações que antes levavam dias ou semanas agora ocorrem em horas. Registros de conversas de um criminoso analisados pela empresa Have I Been Squatted mostram que ele deu apenas 166 instruções curtas, e os agentes de IA executaram mais de 120 mil ações. Os alvos incluíram organizações de três países, e uma universidade japonesa teve dados privados e senhas roubados.",
+   "Nem todos os ataques envolvem inteligência artificial. Algumas organizações afirmaram ter sido atingidas com auxílio de IA, mas isso não significa necessariamente o uso de ferramentas como a Artex. Parte da onda também corresponde a ataques de ransomware e extorsão que já são recorrentes. Ainda assim, especialistas apontam que a IA agrava o problema, com falhas de segurança sendo descobertas em programas de uso amplo em ritmo acelerado, o que dificulta a resposta das equipes de proteção.",
+   "Especialistas afirmam que as ferramentas de IA não criam métodos de ataque inéditos, mas tornam as ações mais rápidas e de maior alcance. As recomendações seguem sendo instalar atualizações de segurança, usar autenticação em múltiplos fatores, restringir acesso a sistemas sensíveis e monitorar atividades suspeitas. O chefe do Centro Nacional de Cibersegurança do Reino Unido avaliou que, no longo prazo, os benefícios da IA para a defesa devem superar os riscos, mas alertou para um \"período turbulento\". No curto e médio prazo, o vazamento de dados deve ampliar a população exposta a golpes e fraudes direcionados."
+  ],
+  "tags": [
+   "cibersegurança",
+   "inteligência artificial",
+   "ataques hackers",
+   "Artex"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
+    "url": "https://www.agazeta.com.br/mundo/como-ferramenta-de-ia-esta-turbinando-ataques-hackers-caos-na-ciberseguranca-chegou-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ftk9HnwUJ5bkPBbpQk24hhia3zE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/www_internetcodigo_binario_261120191188.jpg?itok=RqGelpsq",
+   "credito": "© Marcello Casal JrAgência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:43:30+00:00"
+ },
+ {
+  "id": "a5a8f71162",
+  "slug": "adolescente-suspeito-de-participar-de-homicidio-em-guriri-e-apreendido-a5a8f7",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Adolescente suspeito de participar de homicídio em Guriri é apreendido em São Mateus",
+  "linha_fina": "Jovem de 17 anos é apontado pela polícia como um dos envolvidos na morte de Rayane Costa Soares, de 24 anos, a mando de um homem ligado ao tráfico.",
+  "corpo": [
+   "Um adolescente de 17 anos foi apreendido na noite de quinta-feira (17), em uma barbearia de São Mateus, no Norte do Espírito Santo, suspeito de participação no homicídio de Rayane Costa Soares, de 24 anos. A prisão foi realizada pela Polícia Civil, por meio da Delegacia Especializada de Homicídios e Proteção à Pessoa (DHPP) de São Mateus, com apoio da Delegacia de Infrações Penais e Outras (Dipo), que cumpriram um mandado de busca e apreensão contra o jovem.",
+   "Natural de Rio Bananal, Rayane morreu na tarde de 18 de janeiro deste ano, no balneário de Guriri. Segundo a Polícia Civil, as investigações apontam que ela foi agredida com um instrumento contundente.",
+   "De acordo com a apuração da DHPP, três adolescentes, todos com 17 anos na época do crime, teriam participado do homicídio a mando de um homem ligado ao tráfico de drogas na região. Esse suspeito de ordenar o crime já está preso e deverá responder por homicídio qualificado na Justiça comum.",
+   "A polícia relaciona o caso ao possível desaparecimento de entorpecentes que pertenceriam ao suposto mandante. Segundo a investigação, o companheiro da vítima teria subtraído as drogas. Ainda conforme a polícia, ele e Rayane comercializavam entorpecentes para o investigado.",
+   "Após os procedimentos na unidade policial, o adolescente será encaminhado ao Instituto de Atendimento Socioeducativo do Espírito Santo (Iases), em Vitória, onde ficará à disposição da Justiça. A Polícia Civil informou que segue com as diligências para localizar e apreender os outros dois adolescentes investigados."
+  ],
+  "tags": [
+   "homicídio",
+   "São Mateus",
+   "Guriri",
+   "Polícia Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Adolescente suspeito de matar mulher a mando do tráfico é apreendido em São Mateus",
+    "url": "https://www.folhavitoria.com.br/policia/adolescente-suspeito-de-matar-mulher-a-mando-do-trafico-e-apreendido-em-sao-mateus/"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/WhatsApp%20Image%202024-10-21%20at%2017.08.02.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:43:33+00:00"
+ },
+ {
+  "id": "0f7777a83c",
+  "slug": "promotor-do-mpes-e-afastado-de-funcoes-por-decisao-do-tjes-0f7777",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Promotor do MPES é afastado de funções por decisão do TJES",
+  "linha_fina": "Investigado por ameaças e agressões contra uma ex-namorada, promotor também foi proibido de se aproximar de testemunhas.",
+  "corpo": [
+   "Um promotor do Ministério Público do Espírito Santo (MPES) foi afastado de suas funções por decisão da Justiça, que também o proibiu de se aproximar das testemunhas ouvidas na investigação. Além do afastamento, mandado de busca e apreensão foi cumprido pela segunda vez na residência do promotor, em Vila Velha.",
+   "A apuração teve início a partir de crimes previstos na Lei Maria da Penha, relacionados a supostas ameaças e agressões praticadas contra uma ex-namorada. Segundo o material apurado, a vítima chegou a gravar em vídeo situações de agressão física ocorridas após o término do relacionamento. Para preservar a identidade da vítima, o nome do profissional não foi divulgado.",
+   "Na primeira decisão judicial, no início de outubro, o promotor teve o celular apreendido e foi notificado sobre uma Medida Protetiva de Urgência. A investigação está sendo conduzida pela Subprocuradoria Judicial do próprio Ministério Público, e o afastamento foi determinado por decisão de um desembargador do Tribunal de Justiça do Espírito Santo (TJES).",
+   "Há informações de que, além da ameaça, outros crimes podem estar sendo apurados a partir das provas obtidas. O advogado do promotor não foi localizado, e o MPES também foi procurado, mas ainda não se manifestou sobre a decisão."
+  ],
+  "tags": [
+   "Ministério Público ES",
+   "promotor afastado",
+   "Lei Maria da Penha",
+   "TJES"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Investigado, promotor é afastado de suas funções por decisão da Justiça do ES",
+    "url": "https://www.agazeta.com.br/colunas/vilmara-fernandes/investigado-promotor-e-afastado-de-suas-funcoes-por-decisao-da-justica-do-es-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/HvmtZxQ-Vq84GL4rp6e2XQpyyAE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_mg_9847.jpg?itok=0Szz10Ws",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:43:36+00:00"
+ },
+ {
+  "id": "272996061e",
+  "slug": "tres-corridas-de-rua-vao-alterar-o-transito-de-vitoria-no-fim-de-seman-272996",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Três corridas de rua vão alterar o trânsito de Vitória no fim de semana",
+  "linha_fina": "Provas entre sexta-feira (18) e domingo (20) terão bloqueios no Centro, na Beira-Mar, em Bento Ferreira e em Camburi.",
+  "corpo": [
+   "Três corridas de rua vão provocar mudanças no trânsito de Vitória entre sexta-feira (18) e domingo (20). Segundo as informações divulgadas, haverá bloqueios no Centro, na Avenida Beira-Mar, em Bento Ferreira e na região de Camburi, além de restrições durante a montagem das estruturas de cada prova.",
+   "A primeira delas é a Corrida e Caminhada Natal de Encantos, promovida pela Prefeitura de Vitória, no sábado (19). A largada está marcada para as 20h, na Rua José Marcelino Duarte, em frente à Catedral Metropolitana, no Centro, e o percurso termina na Praça do Papa. Durante a prova, a Avenida Beira-Mar ficará interditada entre o início da Rua de Lazer e a Avenida Leitão da Silva. Os participantes passarão pela Rua Pedro Palácios, pelo Palácio Anchieta, pelo Viaduto Caramuru, pelo Parque Moscoso e pela Rua 23 de Maio, entre outros trechos. Como alternativas para motoristas, foram indicadas as Avenidas Princesa Isabel e Vitória.",
+   "No domingo (20), a 1ª Corrida Oficial do Vitória Futebol Clube provocará bloqueios na Avenida Amenóphis de Assis, com interdição total das 5h às 12h. Também haverá bloqueio completo no sentido Centro da Avenida Marechal Mascarenhas de Moraes, entre as avenidas Leitão da Silva e Paulino Muller, das 5h50 às 7h30, além de interdições parciais nas ruas Joubert de Barros, Chafic Murad e Professora Emília Franklin Mululo. A montagem da estrutura começa ao meio-dia de sábado, com reserva de estacionamento nos dois sentidos.",
+   "Já o Circuito das Estações – Etapa Verão também ocorrerá no domingo e afetará Camburi. Metade do estacionamento do segundo bolsão ficará bloqueada a partir das 14h de sexta-feira, e a interdição total começa às 16h de sábado, seguindo até as 14h de domingo. Na Avenida Dante Michelini, no sentido Camburi, o trecho entre a Avenida Anísio Fernandes Coelho e a Rua Gelú Vervloet dos Santos ficará totalmente fechado das 5h às 8h de domingo. Avenidas Saturnino de Britto e Américo Buaiz terão bloqueios parciais entre o Píer de Iemanjá e a Praça da Ciência no mesmo horário, e a ciclofaixa ficará suspensa no trecho da prova.",
+   "A orientação aos condutores é evitar as ruas do Centro durante a corrida de sábado, planejar os deslocamentos com antecedência e respeitar a sinalização, os limites de velocidade e as equipes que atuarão nos locais."
+  ],
+  "tags": [
+   "corridas de rua",
+   "trânsito Vitória",
+   "interdições",
+   "Camburi"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Três corridas de rua interditam vias de Vitória neste fim de semana; veja mudanças no trânsito",
+    "url": "https://www.folhavitoria.com.br/transito/tres-corridas-de-rua-interditam-vias-de-vitoria-neste-fim-de-semana-veja-mudancas-no-transito/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/03/24/145605/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:43:40+00:00"
+ },
+ {
+  "id": "93376f18ef",
+  "slug": "cariacica-cria-grupo-de-trabalho-para-transformar-guarda-municipal-em-93376f",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Cariacica cria grupo de trabalho para transformar Guarda Municipal em Polícia Municipal",
+  "linha_fina": "Prefeitura anuncia comissão e envio de proposta de alteração da Lei Orgânica à Câmara de Vereadores.",
+  "corpo": [
+   "A Prefeitura de Cariacica anunciou novos passos para transformar a Guarda Municipal em Polícia Municipal. Segundo o prefeito Euclério Sampaio, será criado um grupo de trabalho para conduzir o processo, e a administração encaminhará à Câmara de Vereadores uma proposta de alteração da Lei Orgânica do município. O anúncio foi feito nesta quarta-feira (16), por meio das redes sociais, em vídeo gravado ao lado da vice-prefeita, Shymenne de Castro, e do secretário municipal de Recursos Humanos, Fernando Macarineli.",
+   "De acordo com Euclério, a formação do grupo e o envio da proposta ao Legislativo são os primeiros passos para viabilizar a mudança. A gestão afirma que conduzirá o processo com planejamento, segurança jurídica e responsabilidade fiscal, além de valorizar os profissionais que atuam na Guarda.",
+   "Na gravação, a vice-prefeita afirmou que a iniciativa busca fortalecer a segurança pública no município e ampliar a proteção à população. A prefeitura também destacou que a proposta pretende reforçar a atuação preventiva dos agentes e proporcionar mais tranquilidade aos moradores.",
+   "A alteração da Lei Orgânica ainda depende de análise e tramitação pelos vereadores. Já a criação do grupo de trabalho deverá definir as etapas necessárias para a implementação da mudança. A reportagem procurou a Prefeitura de Cariacica para atualizações sobre a proposta, mas ainda não obteve retorno."
+  ],
+  "tags": [
+   "Cariacica",
+   "Guarda Municipal",
+   "Polícia Municipal",
+   "segurança pública"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Cariacica cria grupo de trabalho para transformar Guarda Municipal em Polícia Municipal",
+    "url": "https://www.folhavitoria.com.br/politica/cariacica-cria-grupo-de-trabalho-para-transformar-guarda-municipal-em-policia-municipal/"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/DHPP%20CARIACICA%20nova.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Olga Samara Gomes / Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:43:44+00:00"
+ },
+ {
+  "id": "07a3f2779c",
+  "slug": "produtora-garante-show-de-shakira-no-es-apesar-de-impasses-em-outras-c-07a3f2",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Produtora garante show de Shakira no ES apesar de impasses em outras cidades",
+  "linha_fina": "Fênix Entertainment mantém apresentação em Cariacica em 3 de janeiro, enquanto órgãos de defesa do consumidor acompanham a situação dos ingressos.",
+  "corpo": [
+   "A produtora internacional Fênix Entertainment afirmou que o show da cantora colombiana Shakira no dia 3 de janeiro, em Cariacica, na Grande Vitória, está mantido. A informação consta de comunicado divulgado na noite de sexta-feira (18). Na mesma nota, a empresa anunciou o cancelamento da apresentação prevista para 31 de dezembro, em Balneário Camboriú (SC), e disse que as demais datas da turnê no Brasil seguem confirmadas.",
+   "Segundo a Fênix, o cancelamento em Santa Catarina decorre de descumprimentos contratuais e de problemas operacionais e de produção entre as organizações locais responsáveis pelo evento. A empresa declarou que as dificuldades não envolveram a cantora nem a própria produtora. Além de Cariacica, estão previstas apresentações em Salvador, no dia 6 de janeiro, na Arena Fonte Nova, e em Fortaleza, no dia 9 de janeiro, na Arena Castelão. A produtora informou que, junto aos parceiros locais, deve anunciar em breve a retomada da venda de ingressos para as demais datas.",
+   "No Espírito Santo, a situação ainda gera incerteza. O Ministério Público do Espírito Santo (MPES) notificou sete empresas apontadas como envolvidas na organização, produção ou comercialização do espetáculo, entre elas BOOA Produções e Eventos, SOLUS Representações e Eventos, DMDL, KALOR, VIVA E., Fênix Entertainment e Fever. O prazo para esclarecimentos é de 48 horas, e os órgãos pediram informações sobre a situação do evento, mudanças na estrutura empresarial e procedimentos de devolução de valores em caso de cancelamento, adiamento ou mudança de local.",
+   "Na mesma sexta-feira, o Procon-ES participou de reunião no Ministério da Justiça e Segurança Pública, em Brasília, sobre o impasse. A Secretaria Nacional do Consumidor notificou três empresas da turnê e deu prazo de 24 horas para apresentação de documentos sobre a realização dos eventos, a venda de ingressos e possíveis reembolsos. A Secretaria de Estado da Segurança Pública e Defesa Social cancelou as tratativas para o planejamento de segurança após a empresa inicialmente responsável informar que não integra mais a organização.",
+   "O show capixaba está previsto para o Estádio Estadual Kleber Andrade, em Cariacica. A venda de ingressos foi suspensa e a reserva do estádio foi cancelada após a saída das produtoras capixabas BOOA e SOLUS da organização. A Secretaria de Estado de Esportes e Lazer informou que novos pedidos de reserva para a data serão analisados individualmente."
+  ],
+  "tags": [
+   "Shakira",
+   "Cariacica",
+   "Kleber Andrade",
+   "show"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Produtora internacional garante show da Shakira no ES, apesar de impasses",
+    "url": "https://www.agazeta.com.br/es/cotidiano/produtora-internacional-garante-show-da-shakira-no-es-apesar-de-impasses-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/mEBPrnu_TP0BSlLnH0IsH2tlHwM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/04/03-05-2025_-_drone_-_show_lady_gaga_-_foto_fabio_motta_2.jpg?itok=ZGb5q2bC",
+   "credito": "© Fabio Motta/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:43:48+00:00"
+ },
+ {
+  "id": "3ab51e29f0",
+  "slug": "estudante-de-agronomia-morre-apos-carro-capotar-na-br-070-em-goias-3ab51e",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Estudante de agronomia morre após carro capotar na BR-070, em Goiás",
+  "linha_fina": "Angel Caroline Borges Leite, de 21 anos, morreu em acidente na madrugada deste sábado na zona rural de Jussara.",
+  "corpo": [
+   "A estudante de agronomia Angel Caroline Borges Leite, de 21 anos, morreu após o carro em que viajava capotar na BR-070, na zona rural de Jussara, na região oeste de Goiás. O acidente ocorreu na madrugada deste sábado (19), por volta das 2h, segundo a família.",
+   "Moradora de Novo Brasil, a jovem trabalhava como assistente de sala de aula na prefeitura do município. Ela seguia para Montes Claros, no norte de Minas Gerais, acompanhada de um casal de amigos.",
+   "O material disponível não informa as causas do acidente nem o estado de saúde dos ocupantes que sobreviveram."
+  ],
+  "tags": [
+   "BR-070",
+   "Jussara",
+   "acidente de trânsito",
+   "Novo Brasil"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Estudante de agronomia morre após carro capotar na BR-070",
+    "url": "https://g1.globo.com/go/goias/transito/noticia/2026/12/19/estudante-de-agronomia-morre-apos-carro-capotar-na-br-070.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/7UW3g5NFZIGc1LBIi2mRNL8pLUw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_campus_da_universidade_federal_rural_do_rio_de_janeiro060220_6440.jpg?itok=pMvna0xM",
+   "credito": "© Fernando Frazão / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:43:51+00:00"
+ },
+ {
+  "id": "b95f2c6dab",
+  "slug": "fast-acerta-contratacao-do-atacante-marcos-vinicius-para-o-amazonense-b95f2c",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Fast acerta contratação do atacante Marcos Vinicius para o Amazonense 2027",
+  "linha_fina": "Jogador de 21 anos vem do Capivariano-SP; equipe estreia no Estadual em 9 de janeiro, contra o Nacional-AM.",
+  "corpo": [
+   "O Fast acertou a contratação do atacante Marcos Vinicius, de 21 anos, para a disputa do Campeonato Amazonense de 2027. O jogador até então defendia o Capivariano, do interior de São Paulo, e foi anunciado como mais um reforço da equipe para a temporada.",
+   "O Estadual será a única competição disputada pelo clube no calendário do próximo ano. A estreia está marcada para 9 de janeiro, contra o Nacional-AM, em partida de abertura da competição. A partida também marca o retorno do Tricolor de Aço à primeira divisão estadual, após cinco temporadas fora dela.",
+   "Revelado pelas categorias de base do São Gotardo, em Minas Gerais, o atacante também passou pela base do Athletico-PR. Em sua trajetória profissional, atuou no futebol paulista, pelo Catanduva, e no goiano, com passagens por Grêmio Anápolis e Inhumas. Ele também jogou no exterior, pelo OshMU Aldier, do Quirguistão, e pelo FC Sellier & Bellot Vlašim, da República Tcheca."
+  ],
+  "tags": [
+   "Fast",
+   "Marcos Vinicius",
+   "Amazonense 2027",
+   "futebol amazonense"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Fast acerta com atacante Marcos Vinicius para o Campeonato Amazonense 2027",
+    "url": "https://ge.globo.com/am/futebol/times/fast/noticia/2026/12/19/fast-acerta-com-atacante-marcos-vinicius-para-o-campeonato-amazonense-2027.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/4ljIZeTKrsNhmgoRMcRbNppx33E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/luizao_20_anos_sp_para_west_ham.jpg?itok=-kLsQqZH",
+   "credito": "© Rubens Chiri / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:43:57+00:00"
+ },
+ {
+  "id": "e5c5245454",
+  "slug": "lula-sanciona-lei-que-protege-rouanet-de-cortes-do-plano-moretti-e5c524",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Lula sanciona lei que protege Rouanet de cortes do plano Moretti",
+  "linha_fina": "Lei Complementar 242 garante benefícios tributários ao fomento cultural e a outras áreas, deixando de fora do ajuste fiscal aprovado pela Câmara.",
+  "corpo": [
+   "O presidente Luiz Inácio Lula da Silva (PT) sancionou, na última sexta-feira (18), a Lei Complementar nº 242, que prevê benefícios tributários para o fomento cultural e também para as Parcerias para o Desenvolvimento Produtivo (PDP) do Sistema Único de Saúde (SUS) e para a Copa do Mundo Feminina da Fifa de 2027. Com a medida, mecanismos como a Lei Rouanet e a Lei do Audiovisual não sofrerão cortes ligados ao pacote de ajuste fiscal conhecido como plano Moretti, aprovado pela Câmara dos Deputados no fim de novembro.",
+   "Antes mesmo da aprovação do pacote, representantes do mercado cultural já vinham se mobilizando para tirar o setor do alcance do plano. Segundo as projeções citadas, a Rouanet poderia sofrer impacto de cerca de R$ 700 milhões no ano seguinte. A preocupação se apoia no desempenho recente da lei: em 2025, a captação somou R$ 3,4 bilhões, um aumento de R$ 370 milhões em relação ao ano anterior, recorde para o mecanismo.",
+   "A Lei Rouanet permite que pessoas jurídicas deduzam até 4% do imposto de renda devido com patrocínios a projetos culturais. Esse limite já vem sendo reduzido: uma diminuição de 10% foi aprovada por lei complementar no ano passado, passando o teto de 4% para 3,6%. O plano Moretti previa dobrar esse corte para 20%, o que levaria o percentual a 3,2%.",
+   "Para especialistas, a Rouanet atende às condições previstas para ficar fora do corte, já que possui teto global pré-aprovado na Lei Orçamentária Anual e os projetos precisam ser aprovados previamente no Ministério da Cultura. Com a sanção da Lei Complementar 242, a proteção ao mecanismo passa a estar formalizada na legislação."
+  ],
+  "tags": [
+   "Lei Rouanet",
+   "plano Moretti",
+   "Lula",
+   "incentivo cultural"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Lula blinda Rouanet de ajuste do plano Moretti com sanção de lei complementar",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lula-blinda-rouanet-de-ajuste-do-plano-moretti-com-sancao-de-lei-complementar.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/MY5OU0AXdSoIw3vZo66QB0JsKhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb0284.jpg?itok=eaMnlM47",
+   "credito": "© Antônio Cruz/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:44:03+00:00"
+ },
+ {
+  "id": "696b8a91f6",
+  "slug": "lula-aposta-em-nomes-fora-da-esquerda-mas-deve-ampliar-numero-de-petis-696b8a",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Lula aposta em nomes fora da esquerda, mas deve ampliar número de petistas no novo governo",
+  "linha_fina": "Presidente confirmou Trabuco na Fazenda e Alckmin na Segurança Pública, e a expectativa é de até 15 ministros do PT na próxima gestão.",
+  "corpo": [
+   "O presidente Luiz Inácio Lula da Silva (PT) confirmou Luiz Carlos Trabuco como ministro da Fazenda e Geraldo Alckmin (PSB) como responsável pela Segurança Pública. A escolha de nomes fora do campo da esquerda marca a formação do próximo governo, que, segundo a reportagem apurou, deve ter mais petistas no primeiro escalão do que o atual, iniciado em 2023.",
+   "Até o momento, além de Alckmin e Trabuco, foram anunciados formalmente Márcio Elias Rosa, para a Defesa, e Alexandre Padilha, que permanece na Saúde. Já estão definidos os nomes de Camilo Santana para a Casa Civil, Gleisi Hoffmann para o Desenvolvimento Social, Rafael Fonteles para a Educação e Benedita da Silva para a nova pasta voltada aos idosos. Luiz Marinho deve seguir no Trabalho. Outros nove petistas são citados como mais cotados para assumir pastas, o que levaria o total a cerca de 15.",
+   "Essa ampliação, porém, não deve significar necessariamente mais influência do partido. A Fazenda, que foi comandada por Fernando Haddad durante boa parte do mandato atual, e a Secretaria de Relações Institucionais, responsável pela articulação política, devem ficar com outros nomes. A articulação deve ser entregue ao deputado federal Isnaldo Bulhões (MDB-AL), enquanto três petistas ocuparam a pasta nos últimos anos: Alexandre Padilha, Gleisi Hoffmann e José Guimarães.",
+   "Parte das escolhas está ligada à disputa pela sucessão presidencial. Segundo a reportagem, Camilo Santana ganhou espaço ao atuar como coordenador da campanha no segundo turno; Gleisi recusou o convite para a Secom e preferiu o ministério que opera o Bolsa Família; Rafael Fonteles, reeleito governador do Piauí, deve renunciar ao mandato para assumir a Educação; e Rui Costa, senador eleito, deve ser levado para Minas e Energia. Haddad, apontado como possível sucessor de Lula, decidiu ficar fora do governo, e petistas avaliam que ele pode voltar em uma eventual reforma ministerial.",
+   "Geraldo Alckmin, que será vice-presidente e ministro da Segurança Pública, também é citado como possível sucessor de Lula, mas o PT nunca apoiou um candidato de outra legenda à Presidência. Lula disputou neste ano aquela que deve ser sua última eleição e, em 2030, o partido precisará escolher um novo nome."
+  ],
+  "tags": [
+   "Lula",
+   "ministérios",
+   "PT",
+   "governo federal"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Lula acena para fora da esquerda com Trabuco e Alckmin, mas deve ter mais petistas em novo governo",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-acena-para-fora-da-esquerda-com-trabuco-e-alckmin-mas-deve-ter-mais-petistas-em-novo-governo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Gppki81ziaIkI5KEyWz9zc4Xj1c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/55658423199-64cb95626f-k.jpg?itok=xBvXKgRO",
+   "credito": "© Edílson Rodrigues/Agência Senado / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:44:10+00:00"
+ },
+ {
+  "id": "f82bbc8fd4",
+  "slug": "taiwan-rebate-trump-e-nega-que-chips-avancados-sejam-fabricados-na-chi-f82bbc",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Taiwan rebate Trump e nega que chips avançados sejam fabricados na China",
+  "linha_fina": "Governo taiwanês afirma que a declaração do presidente norte-americano é falsa, em meio a novos controles de exportação dos EUA.",
+  "corpo": [
+   "O governo de Taiwan rejeitou neste sábado (19) declarações do presidente dos Estados Unidos, Donald Trump, segundo as quais chips avançados produzidos na ilha seriam \"fabricados na China\". Em nota, o Ministério das Relações Exteriores taiwanês classificou a informação como falsa.",
+   "Trump fez a afirmação na sexta-feira (18), a jornalistas, ao tratar dos controles norte-americanos à exportação de semicondutores avançados. Segundo ele, os chips são fabricados no país sobre o qual todos falam e, mais precisamente, em Taiwan, para depois dizer que seriam fabricados na China. A fala ocorreu um dia depois de o secretário de Comércio dos EUA, Howard Lutnick, ser criticado por senadores por causa dos esforços para impedir que chips da Nvidia chegassem à China.",
+   "Em resposta, o Ministério das Relações Exteriores de Taiwan afirmou que o selo \"fabricado em Taiwan\" reflete a trajetória de longo prazo da ilha em capacidades tecnológicas, sua alta qualidade e sua reputação internacional em confiabilidade e segurança. A pasta disse que seguirá reforçando o diálogo com Washington e com países de posição semelhante para esclarecer a contribuição taiwanesa às cadeias de suprimento da indústria de alta tecnologia.",
+   "O contexto envolve a Nvidia, cujos semicondutores são fabricados em Taiwan e montados em servidores destinados a centros de dados em todo o mundo. No mês passado, os EUA, principal aliado de Taiwan em segurança e seu maior fornecedor de armas, reforçaram os controles de exportação depois que o CEO da empresa, Jensen Huang, admitiu ter mantido um relacionamento amoroso com uma suposta espiã chinesa. O episódio levou a companhia a ser questionada sobre a possibilidade de seus chips terem sido contrabandeados para a China. Lutnick negou ter sido negligente em relação à segurança nacional, diante de críticas de que Washington demorou a reforçar os controles.",
+   "Também na sexta-feira, o Departamento de Comércio dos EUA incluiu dez empresas e duas pessoas de Taiwan em sua Lista de Entidades sujeitas a controles de exportação. O Ministério da Economia taiwanês disse que algumas dessas entidades já foram indiciadas na ilha e que continuará trabalhando com os Estados Unidos para combater o transbordo ilegal de produtos. Pequim, que considera Taiwan parte de seu território e não descarta tomá-la pela força, não é citada nas declarações sobre a origem dos chips."
+  ],
+  "tags": [
+   "Taiwan",
+   "Donald Trump",
+   "semicondutores",
+   "Nvidia"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Taiwan rebate falas de Trump sobre chips 'fabricados na China'",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/taiwan-rebate-falas-de-trump-sobre-chips-fabricados-na-china.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/iVY0jYaETraOVXF1ejVd6T5tSKg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/02/donald_trump_2.jpg?itok=nY-EM158",
+   "credito": "© JONATHAN ERNST / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:44:17+00:00"
+ },
+ {
+  "id": "62b89de991",
+  "slug": "duas-decadas-apos-inicio-da-guerra-as-drogas-mexico-mantem-militares-n-62b89d",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Duas décadas após início da guerra às drogas, México mantém militares nas ruas",
+  "linha_fina": "Iniciada em 2006 por Felipe Calderón, ofensiva contra cartéis seguiu sob diferentes governos, com presença militar permanente e mudanças nas organizações criminosas.",
+  "corpo": [
+   "Vinte anos após o envio de milhares de militares e policiais federais a Michoacán, em dezembro de 2006, o México mantém as Forças Armadas envolvidas no combate ao crime organizado. A ofensiva, que ficou conhecida como guerra contra as drogas, foi lançada pelo então recém-empossado presidente Felipe Calderón, depois de o governador do estado pedir ajuda federal. A medida veio poucos meses após um episódio de grande violência em Uruapan, onde integrantes de um cartel deixaram cinco cabeças humanas na pista de dança de uma discoteca.",
+   "Desde o início, a intervenção teve escala inédita, já que o Exército atuava em operações antidrogas, mas passou a orientar a política de segurança do país com o objetivo de desarticular os cartéis. Segundo o material consultado, a fragmentação das organizações e as disputas por territórios e sucessão internas elevaram os índices de homicídios: os registros do Inegi saltaram de 8.867, em 2007, para 27.213, em 2011. Desde 2006, o país soma mais de meio milhão de homicídios e mais de 130 mil pessoas desaparecidas ou não localizadas.",
+   "Os governos seguintes mantiveram a presença militar com abordagens distintas. Enrique Peña Nieto prometeu reduzir a violência, mas conservou as Forças Armadas na segurança pública, e seu mandato foi marcado pelo desaparecimento de 43 estudantes de Ayotzinapa, caso que revelou colaboração entre criminosos e agentes do Estado. Já Andrés Manuel López Obrador adotou o lema \"abraços, não tiros\", declarou encerrada a guerra e criou a Guarda Nacional, depois incorporada à estrutura da Defesa. Durante seu governo, os homicídios recuaram, mas seguiram em patamar elevado.",
+   "As organizações criminosas também se transformaram, diversificando receitas com extorsão de produtores agrícolas, roubo de combustível e controle de economias locais. Segundo um estudo da Universidade de Towson, citado no material, foram identificados cerca de 220 incidentes envolvendo drones entre 2021 e 2025, usados para vigilância, transporte de drogas e ataques.",
+   "A atual presidente, Claudia Sheinbaum, em exercício desde 2024, manteve a Guarda Nacional militarizada e os programas sociais da gestão anterior, mas reforçou inteligência, investigação criminal e coordenação entre instituições. Em fevereiro, uma operação com apoio de inteligência americana resultou na morte de El Mencho, líder do cartel Jalisco Nueva Generación, e desencadeou ataques em diferentes regiões. Segundo o governo, a média diária de homicídios dolosos caiu de 86,9, em setembro de 2024, para 42,2, em novembro de 2026, número que ainda deve ser confrontado com registros consolidados."
+  ],
+  "tags": [
+   "guerra às drogas",
+   "México",
+   "cartéis",
+   "segurança pública"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Vinte anos depois, México mantém militares na guerra contra as drogas",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/vinte-anos-depois-mexico-mantem-militares-na-guerra-contra-as-drogas.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/0yJ3pyYK8Tp2IrlZXaEs4Kndk8o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/55715586571_6ff0fa0c8a_6k.jpg?itok=fH7s1Tdv",
+   "credito": "© Cadu Gomes/VPR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T17:44:24+00:00"
+ },
+ {
   "id": "cb6d8f5278",
   "slug": "grupo-suspeito-de-movimentar-r-10-milhoes-e-alvo-de-operacao-no-norte-cb6d8f",
   "editoria": "interior",
@@ -20622,456 +21070,5 @@
   },
   "publicado_em": "2026-12-17T22:43:53+00:00",
   "sem_foto_ok": true
- },
- {
-  "id": "d4452c7703",
-  "slug": "anthropic-lanca-catalogo-de-hipoteses-biologicas-geradas-por-ia-e-ofer-d4452c",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Anthropic lança catálogo de hipóteses biológicas geradas por IA e oferece bolsas de até US$ 100 milhões",
-  "linha_fina": "Projeto Claude Conjectures reúne centenas de candidatos a pesquisas identificados por agentes de IA a partir de dados genômicos públicos.",
-  "corpo": [
-   "A empresa de inteligência artificial Anthropic apresentou nesta quinta-feira (17) o Claude Conjectures, um catálogo aberto com várias centenas de candidatos a pesquisas biológicas. A iniciativa oferece até US$ 100 milhões (cerca de R$ 567 milhões) em bolsas para que cientistas testem essas hipóteses em laboratório.",
-   "Segundo a companhia, a equipe de biologia molecular passou os últimos dois meses utilizando milhares de agentes do modelo Claude para examinar dados genômicos de acesso público. O trabalho reduziu dezenas de milhares de pistas a um conjunto de conjecturas, termo usado para designar hipóteses que ainda não foram confirmadas por experimentos.",
-   "Os temas listados vão de micro-organismos a animais. Entre eles estão códigos genéticos não convencionais, editores genéticos de ocorrência natural, um gene do cérebro humano pouco estudado e possíveis receptores de odor em tubarões. Um artigo complementar apresenta evidências laboratoriais preliminares para quatro das conjecturas, entre elas uma nova família de enzimas de corte de DNA guiadas por RNA.",
-   "De acordo com as regras divulgadas, projetos acadêmicos ou sem fins lucrativos aceitos receberão inicialmente US$ 120 mil (cerca de R$ 680 mil) em dinheiro e US$ 100 mil (cerca de R$ 567 mil) em créditos de uso do Claude. As avaliações começam a partir de janeiro.",
-   "A empresa também abriu o código-fonte do VIA-align, ferramenta para comparar formas de proteínas, e disponibilizou uma versão pública de seu banco de dados de proteínas e DNA na forma de um conector para o Claude. A própria Anthropic advertiu que algumas das conjecturas \"sem dúvida se provarão falsas\", enquanto outras podem já ser conhecidas pela comunidade científica."
-  ],
-  "tags": [
-   "Anthropic",
-   "inteligência artificial",
-   "biologia molecular",
-   "genômica"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Anthropic oferece até US$ 100 mi em bolsas para cientistas testarem hipóteses biológicas",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-oferece-ate-us-100-mi-em-bolsas-para-cientistas-testarem-hipoteses-biologicas.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/IzTMnMWfA40g5mC79IVh3NZJhhg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/14/brasil_pode_se_tornar_um_grande_celeiro_de_aplicacoes_diz_presidente_do_porto_digital02.jpg?itok=HWI3R8Ah",
-   "credito": "© ARQUIVO/Lorena Valentin/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T22:44:00+00:00"
- },
- {
-  "id": "2d51d08a4a",
-  "slug": "lateral-rai-lopes-sofre-edema-muscular-na-coxa-e-inicia-tratamento-no-2d51d0",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Lateral Raí Lopes sofre edema muscular na coxa e inicia tratamento no CRB",
-  "linha_fina": "Jogador se reapresentou na última terça-feira, mas exames identificaram lesão na parte posterior da coxa; ele seguirá com o departamento médico.",
-  "corpo": [
-   "O Clube de Regatas Brasil informou na noite desta quinta-feira que o lateral-esquerdo Raí Lopes apresentou edema muscular na parte posterior da coxa após a realização de exames. Segundo a nota oficial do clube, o atleta foi encaminhado ao Departamento Médico e só iniciará a pré-temporada após concluir o tratamento.",
-   "O jogador havia se apresentado ao CRB na última terça-feira, dia em que o elenco começou a pré-temporada no Ninho do Galo. Antes de acertar com o clube alagoano, Raí atuava no Sport, de Pernambuco. Em 2026, ele disputou apenas oito partidas pela equipe pernambucana.",
-   "O clube não divulgou prazo para a recuperação do atleta."
-  ],
-  "tags": [
-   "CRB",
-   "Raí Lopes",
-   "pré-temporada",
-   "lesão muscular"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Reforço do CRB apresenta edema muscular na coxa e vai passar por tratamento",
-    "url": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/17/reforco-do-crb-apresenta-edema-muscular-na-coxa-e-vai-passar-por-tratamento.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T22:44:03+00:00"
- },
- {
-  "id": "d685047d1f",
-  "slug": "hungria-e-eleita-pais-do-ano-de-2026-pela-revista-the-economist-d68504",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Hungria é eleita país do ano de 2026 pela revista The Economist",
-  "linha_fina": "Premiação destaca a saída de Viktor Orbán do poder após 16 anos e os esforços do sucessor, Péter Magyar, para recuperar instituições democráticas.",
-  "corpo": [
-   "A Hungria foi escolhida país do ano de 2026 pela revista britânica The Economist, que premiou o país pelo avanço político registrado nos últimos 12 meses. A escolha reconhece a derrota do ex-primeiro-ministro Viktor Orbán, que deixou o governo após 16 anos no comando do país, e o trabalho de seu sucessor, Péter Magyar, na recuperação das instituições democráticas húngaras.",
-   "Segundo a publicação, durante o período em que esteve no poder, Orbán enfraqueceu instituições democráticas, restringiu a liberdade de imprensa e favoreceu aliados políticos. A revista também apontou que o ex-premiê criou obstáculos a medidas europeias contra a Rússia e manteve proximidade com movimentos populistas de direita, incluindo aliados do presidente americano Donald Trump.",
-   "Já o governo de Magyar, de centro-direita, foi elogiado pela The Economist por medidas como o combate à corrupção, mudanças nas regras de contratos públicos e a retirada de restrições à liberdade de imprensa e à autonomia acadêmica. O novo governo também busca restabelecer o acesso a recursos da União Europeia.",
-   "Ao justificar a escolha, a revista afirmou que, mesmo após uma década e meia de avanço do autoritarismo, os eleitores conseguiram reafirmar seu poder e restaurar um governo voltado à população. A premiação existe desde 2013 e, em 2025, foi concedida à Síria após a queda do regime de Bashar al-Assad. Além da Hungria, Venezuela, Nepal, Canadá e Sérvia também disputaram o título, mas, segundo a publicação, nenhum deles apresentou uma transformação tão significativa quanto a húngara."
-  ],
-  "tags": [
-   "Hungria",
-   "Péter Magyar",
-   "Viktor Orbán",
-   "The Economist"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Após queda de Orbán, Hungria é escolhida país do ano pela The Economist",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/17/apos-queda-de-orban-hungria-e-escolhida-pais-do-ano-pela-the-economist.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/4Jn7fdVQGbQikf4NEPrTcSeuwnE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51887342994_032a224ca4_5k.jpg?itok=dJQ3H7W3",
-   "credito": "© Isac Nobrega/PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T22:44:07+00:00"
- },
- {
-  "id": "237a686137",
-  "slug": "receita-retem-carga-de-6-7-milhoes-de-cigarros-em-guarapari-237a68",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Receita retém carga de 6,7 milhões de cigarros em Guarapari",
-  "linha_fina": "Caminhão foi parado pela PRF; notas fiscais não tiveram entrada comprovada e empresa emissora foi intimada.",
-  "corpo": [
-   "Uma carga com 670 caixas de cigarros, equivalente a 335 mil maços ou 6,7 milhões de unidades, foi apreendida em Guarapari pela Polícia Rodoviária Federal (PRF). A fiscalização ocorreu em um caminhão que transportava os produtos.",
-   "Segundo a PRF, o motorista disse que havia carregado a mercadoria em Itaboraí, no Rio de Janeiro, e que o destino final seria Belém, no Pará. O condutor apresentou documentação fiscal, mas os policiais identificaram inconsistências nos papéis e acionaram a Receita Federal. Por determinação do órgão, o veículo e toda a carga foram levados à unidade da Receita em Vila Velha para análise.",
-   "Em contato com a reportagem, a Receita Federal informou que, em uma análise preliminar, não foram encontrados documentos fiscais que comprovem a entrada das mercadorias no estabelecimento emissor da nota de saída. Segundo o órgão, a situação levanta suspeita de aquisição ilícita dos produtos.",
-   "O caminhão e a carga seguirão retidos até a conclusão da investigação. A empresa responsável pela emissão da nota fiscal também foi intimada a prestar esclarecimentos sobre a origem das mercadorias e a apresentar documentos que justifiquem o estoque disponível para venda."
-  ],
-  "tags": [
-   "Receita Federal",
-   "PRF",
-   "cigarros",
-   "Guarapari"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Carga com 6,7 milhões de cigarros é retida pela Receita em Guarapari",
-    "url": "https://www.agazeta.com.br/es/policia/carga-com-6-7-milhoes-de-cigarros-e-retida-pela-receita-em-guarapari-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://sefaz.es.gov.br/media/Not%C3%ADcias/WhatsApp%20Image%202026-02-19%20at%2014.20.43.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=9ILl4Pk%2Fk5wjGBMh7DNpxCvxIaWLbZrLyX6muGCg39k%3D",
-   "credito": "SEFAZ-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:50:45+00:00"
- },
- {
-  "id": "591bfc04d3",
-  "slug": "dois-suspeitos-sao-presos-por-roubo-de-cordoes-de-ouro-de-pai-e-filho-591bfc",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Dois suspeitos são presos por roubo de cordões de ouro de pai e filho na Serra",
-  "linha_fina": "Polícia Civil cumpriu a Operação Último Elo e apreendeu munição, celulares e drogas nas casas dos investigados.",
-  "corpo": [
-   "Dois homens, de 28 e 31 anos, foram presos pela Polícia Civil durante a Operação Último Elo, deflagrada nesta quinta-feira (17), na Serra. Eles são investigados pelo roubo de cordões de ouro de um pai e seu filho. Também foi cumprido um mandado de busca e apreensão domiciliar na ação.",
-   "O crime aconteceu em 28 de setembro, no bairro Novo Horizonte, quando a vítima e o filho caminhavam por uma rua. Segundo a investigação, um dos suspeitos desceu de um Fiat Argo cinza, usando capacete e armado com um revólver, e levou os cordões e um celular. Em seguida, ele voltou ao veículo, conduzido pelo comparsa, e os dois fugiram. O carro foi localizado pela polícia no mesmo dia. Os cordões foram avaliados em cerca de R$ 80 mil e R$ 20 mil. O celular foi recuperado pela própria vítima.",
-   "De acordo com o delegado Ygor Yuri Roza Pereira, titular do 12º Distrito Policial da Serra, na casa do suspeito de 31 anos foram apreendidos uma munição calibre .38, três celulares, cordões, relógios, R$ 1.089 em dinheiro e materiais comumente usados para embalar drogas. Ele foi autuado em flagrante por posse irregular de munição. Na residência do suspeito de 28 anos, foram encontrados cerca de 100 gramas de substâncias análogas a entorpecentes, uma balança e um celular, e ele foi autuado por tráfico de drogas. O delegado afirmou que o material será analisado para verificar possível ligação com outras atividades criminosas.",
-   "A Polícia Civil informou que não divulgará outros detalhes da operação, já que o processo tramita em segredo de Justiça. A defesa dos investigados não foi localizada, e o espaço segue aberto para manifestação."
-  ],
-  "tags": [
-   "Operação Último Elo",
-   "roubo de cordões",
-   "Serra",
-   "Polícia Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Presos suspeitos de roubar cordões de ouro de pai e filho na Serra",
-    "url": "https://www.agazeta.com.br/es/policia/presos-suspeitos-de-roubar-cordoes-de-ouro-de-pai-e-filho-na-serra-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2026/WhatsApp%20Image%202026-03-27%20at%2012.58.55.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:50:49+00:00"
- },
- {
-  "id": "5b60b5aa0a",
-  "slug": "mercado-imobiliario-capixaba-ajusta-estrategia-para-2027-com-juros-alt-5b60b5",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Mercado imobiliário capixaba ajusta estratégia para 2027 com juros altos e custos em alta",
-  "linha_fina": "Construtora GS prevê VGV de R$ 500 milhões em 2027 e 2028, com lançamentos em Linhares e Vila Velha; custos de terreno, material e mão de obra pressionam margens.",
-  "corpo": [
-   "O mercado imobiliário do Espírito Santo deve seguir com lançamentos em 2027, mas com incorporadoras mais seletivas diante de um cenário econômico mais adverso, segundo análise publicada sobre as perspectivas do setor no estado.",
-   "A GS Construtora prevê valor geral de vendas (VGV) de R$ 500 milhões para 2027 e 2028. A empresa possui dez terrenos próprios em Vitória, Vila Velha e Linhares e prepara dois lançamentos para o próximo ano. Em Linhares, no Norte capixaba, está planejado um empreendimento comercial com 230 salas distribuídas em uma torre de 20 andares, em terreno de 2.512 metros quadrados, com valor estimado entre R$ 130 milhões e R$ 150 milhões. A escolha do município, segundo a construtora, considera a demanda dos setores de saúde, agronegócio e petróleo e gás, além de possíveis efeitos dos investimentos industriais de Aracruz sobre a economia regional.",
-   "Em Vila Velha, o próximo lançamento será no bairro Parque das Castanheiras, com 80% das unidades no formato quarto e sala e 20% de estúdios. A estimativa de preços a partir de R$ 600 mil para imóveis de 25 metros quadrados equivale a R$ 24 mil por metro quadrado. Segundo a reportagem, a procura é impulsionada pela rentabilidade de aluguéis de curta temporada, como os feitos por meio do Airbnb.",
-   "Eduardo Soares, diretor da construtora, afirmou que a alta dos preços de terrenos, materiais e mão de obra dificulta a projeção de rentabilidade dos empreendimentos. Ele também avaliou que os juros elevados devem estimular a busca por fontes alternativas de financiamento, como fundos de investimento.",
-   "A conjuntura combina forças opostas: de um lado, investimentos industriais e em infraestrutura podem ampliar a demanda por imóveis em regiões específicas; de outro, juros altos, restrição ao crédito e incertezas da economia nacional tendem a limitar o ritmo de vendas e pressionar as margens das incorporadoras. A tendência é de diferenças de desempenho entre regiões e segmentos do mercado capixaba."
-  ],
-  "tags": [
-   "mercado imobiliário",
-   "Espírito Santo",
-   "GS Construtora",
-   "Linhares"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Na ponta dos cascos: mercado capixaba de imóveis ajusta estratégia diante de 2027",
-    "url": "https://www.folhavitoria.com.br/economia/na-ponta-dos-cascos-mercado-capixaba-de-imoveis-ajusta-estrategia-diante-de-2027/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2024/07/03/131392/normal@2x.jpg",
-   "credito": "Jansen Lube / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T22:46:46+00:00",
-  "_aviso": 145,
-  "_aviso_em": "2026-12-17T21:56:53+00:00",
-  "_aviso_fechado": true
- },
- {
-  "id": "09cc36263b",
-  "slug": "operacoes-natal-e-verao-terao-1-500-agentes-em-reforco-no-es-09cc36",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Operações Natal e Verão terão 1.500 agentes em reforço no ES",
-  "linha_fina": "Policiamento será ampliado em 30 municípios, com foco em comércio, praias e rodovias até fevereiro de 2027.",
-  "corpo": [
-   "Quem fizer compras de fim de ano ou passar as férias no litoral do Espírito Santo deverá encontrar mais policiamento nas ruas, praias e estradas. As Operações Natal e Verão 2026-2027 vão colocar 1.500 agentes de segurança em atividade no período de maior movimentação de pessoas no Estado.",
-   "O reforço abrange 30 municípios capixabas das regiões Metropolitana, Sul, Norte, Serrana e Noroeste, com ênfase em áreas comerciais, balneários, pontos turísticos e rodovias.",
-   "A Operação Natal, conduzida pela Polícia Militar, começou no último dia 7 e segue até 25 de dezembro. Em seguida, a Operação Verão, com a PMES e outros órgãos estaduais, vai de 26 de dezembro a 14 de fevereiro de 2027.",
-   "A Polícia Rodoviária Federal fiscalizará as rodovias federais até 14 de fevereiro, em três fases: Natal e Ano Novo, até 3 de janeiro; Férias Escolares, de 4 a 31 de janeiro; e Carnaval, de 1º a 14 de fevereiro. Já a Capitania dos Portos, da Marinha do Brasil, iniciou nesta quarta-feira (16) inspeções no litoral e nas águas internas, com término previsto para 10 de março.",
-   "Durante as compras natalinas, a Polícia Militar reforçará o patrulhamento a pé e motorizado em polos de comércio popular, shoppings e vias de grande circulação de pedestres. Também atuarão a polícia montada e equipes aéreas do Núcleo de Operações e Transporte Aéreo (Notaer), que mantém monitoramento preventivo da orla durante todo o verão.",
-   "No litoral, o Corpo de Bombeiros instalou pontos de apoio para orientar banhistas e prevenir afogamentos, com equipes de resgate que contam com botes, motos aquáticas, quadriciclos e mergulhadores, atuando em conjunto com os guarda-vidas municipais. A corporação também fiscalizará eventos e shows para coibir festas clandestinas. A Capitania dos Portos mobilizará 121 militares, duas lanchas, sete botes, cinco motos aquáticas e dois drones para inspecionar 411 quilômetros de litoral.",
-   "Nas estradas, o Detran-ES, com a Polícia Militar e as guardas municipais, fará blitze da Lei Seca e fiscalizará o transporte turístico e os motociclistas, com monitoramento integrado pelo Cerco Inteligente. A Polícia Civil manterá plantões de 24 horas nas Delegacias Regionais da faixa litorânea, e 14 Guardas Civis Municipais atuarão de forma integrada em praias, áreas comerciais e cachoeiras."
-  ],
-  "tags": [
-   "Operação Verão",
-   "Operação Natal",
-   "segurança pública",
-   "litoral capixaba"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Operação Natal e Verão: o que muda nas praias, comércio e estradas do ES",
-    "url": "https://www.agazeta.com.br/es/cotidiano/operacao-natal-e-verao-o-que-muda-nas-praias-comercio-e-estradas-do-es-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/v5BCFJkDZzYA9SDKnIy8Zy4aTwY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_policia_rodoviaria_federal_operacao_finados_2021031120214322.jpeg?itok=8H4QQmfR",
-   "credito": "© Polícia Rodoviária Federal / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:50:58+00:00"
- },
- {
-  "id": "59f7a8e2a9",
-  "slug": "direita-brasileira-ainda-nao-tem-um-equivalente-a-charlie-kirk-diz-ana-59f7a8",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Direita brasileira ainda não tem um equivalente a Charlie Kirk, diz análise",
-  "linha_fina": "Texto avalia que a ausência de lideranças estruturadas e de presença cultural enfraquece o campo conservador no país, em comparação com os EUA.",
-  "corpo": [
-   "Um texto de opinião publicado pelo Folha Vitória afirma que a direita brasileira ainda não possui uma liderança com o perfil de Charlie Kirk, comentarista norte-americano apontado como símbolo do conservadorismo jovem nos Estados Unidos. Segundo o autor, Kirk atuava sobretudo como operador político, com foco na formação de base por meio de debates em universidades e na disputa de espaços culturais.",
-   "O argumento central é que, no Brasil, nomes conhecidos do campo conservador, citados no texto como Danilo Gentili, Monark e Allan dos Santos, conseguem mobilizar bolhas de seguidores, mas não construíram movimentos estruturados. Para o autor, a influência desses nomes depende da audiência que já possuem, e não de um ecossistema político capaz de sustentá-los em momentos de crise.",
-   "O texto também contrasta a organização da esquerda, que, segundo o autor, tem forte presença nas universidades e no meio artístico, com influência em novelas, música e cinema. Já a direita, de acordo com a análise, carece de jovens lideranças, de capilaridade acadêmica e de atuação cultural consistente, restando vozes mais barulhentas.",
-   "Ao final, o autor sugere que a ausência de um nome como Kirk pode representar uma oportunidade para uma direita menos reativa e mais institucional, voltada à formação de pessoas e ideias. O material não traz dados de pesquisa que comprovem as avaliações apresentadas, que refletem a opinião do autor."
-  ],
-  "tags": [
-   "direita brasileira",
-   "Charlie Kirk",
-   "conservadorismo",
-   "política"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "A falta de um “Kirk” na direita brasileira",
-    "url": "https://www.folhavitoria.com.br/politica/a-falta-de-um-kirk-na-direita-brasileira/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/iPY5ydVMBEuOwnuXwzjEYj4amkQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/07/pint9549_1.jpg?itok=yu8JNm2v",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:51:01+00:00"
- },
- {
-  "id": "1ece4aecd9",
-  "slug": "estrada-de-ferro-vitoria-a-minas-reune-roteiros-culturais-para-ferias-1ece4a",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Estrada de Ferro Vitória a Minas reúne roteiros culturais para férias entre ES e MG",
-  "linha_fina": "Trajeto de 664 quilômetros liga Belo Horizonte à Grande Vitória e passa por atrações culturais nas duas capitais.",
-  "corpo": [
-   "A Estrada de Ferro Vitória a Minas, operada pela Vale, oferece uma alternativa para quem quer conhecer novos lugares nas férias sem percorrer grandes distâncias. O trajeto de 664 quilômetros liga Belo Horizonte à Região Metropolitana da Grande Vitória e combina paisagens, história e cultura. A empresa informa que a linha é a única de passageiros de longa distância com circulação diária no Brasil.",
-   "Os viajantes podem escolher entre as classes Econômica e Executiva. Horários, valores e disponibilidade de assentos podem ser consultados no site oficial da Vale, onde também é possível comprar as passagens. Nos meses de dezembro, janeiro e julho, há ainda a opção do Trem Noturno de Férias, com os mesmos preços praticados nas viagens diurnas.",
-   "Em Vitória, a 36ª Bienal de São Paulo está em itinerância no Cais das Artes, na Praia do Suá, com obras de 14 artistas, com entrada gratuita e visitação prevista até 17 de janeiro de 2027. No Museu Capixaba do Negro (Mucane), a Mostra Turmalina reúne trabalhos de 12 fotógrafas negras até a próxima terça-feira (22). Também no Cais das Artes, a exposição audiovisual ENTRECAMPOS, do Museu Vale, tem abertura prevista para esta quinta-feira (17), às 19h, e ficará disponível até 14 de março de 2027, de quinta a domingo, das 10h às 18h.",
-   "Em Belo Horizonte, o Mercado Central, inaugurado em 1929 no Centro, reúne estabelecimentos com queijos, doces, cafés, artesanato e pratos típicos da culinária mineira. Na Praça da Liberdade, o Museu Minas Gerais Vale foi reaberto ao público no dia 9 de dezembro, após dois anos de revitalização, conservação e melhorias de acessibilidade. A entrada é gratuita, e o espaço funciona às terças, quartas, sextas e sábados, das 10h às 18h, e às quintas, das 12h às 21h. Já o Centro de Arte Popular Cemig, no bairro Lourdes, reúne peças de cerâmica, madeira, tecidos e fibras, também com entrada gratuita."
-  ],
-  "tags": [
-   "Estrada de Ferro Vitória a Minas",
-   "turismo",
-   "Belo Horizonte",
-   "Vitória"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Férias sobre trilhos: saiba o que fazer depois de pegar a estrada de Ferro que conecta Vitória a Minas",
-    "url": "https://www.agazeta.com.br/hz/turismo/ferias-sobre-trilhos-saiba-o-que-fazer-depois-de-pegar-a-estrada-de-ferro-que-conecta-vitoria-a-minas-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://ape.es.gov.br/media/Noticias/Velhas%2009-05-2016/jm199.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=HBgA4yDidfarJCQCf85PMb9l9UFnILxB1ObnTxeJFkM%3D",
-   "credito": "APE-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:51:05+00:00"
- },
- {
-  "id": "1d5c977e1c",
-  "slug": "america-rn-vence-o-riachuelo-por-3-a-0-em-jogo-treino-com-tres-gols-de-1d5c97",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "América-RN vence o Riachuelo por 3 a 0 em jogo-treino com três gols de Brandão",
-  "linha_fina": "Atacante marcou os três gols da partida realizada na Arena América, em Parnamirim, nesta quinta-feira.",
-  "corpo": [
-   "O América-RN venceu o Riachuelo por 3 a 0 na tarde desta quinta-feira, em jogo-treino disputado na Arena América, em Parnamirim. Todos os gols da partida foram marcados pelo atacante Brandão.",
-   "Quatro jogadores não participaram do trabalho. O lateral-esquerdo Rafinha fez tratamento preventivo, e o meia-atacante Galvan apresentou dores nas costas. O atacante Klayver segue em recuperação de um procedimento cirúrgico, e o volante Wallace Camilo foi liberado para resolver assuntos particulares.",
-   "Os próximos amistosos do América serão contra equipes profissionais da Paraíba, o Atlético Santa Rita e o Serra Branca, nos dias 23 e 30 de dezembro."
-  ],
-  "tags": [
-   "América-RN",
-   "Riachuelo",
-   "Brandão",
-   "jogo-treino"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Brandão marca três vezes e América-RN vence Riachuelo em jogo-treino",
-    "url": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/17/brandao-marca-tres-vezes-e-america-rn-vence-riachuelo-em-jogo-treino.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Tm2YDR61zGYChHXEDxGXlraDNv0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/15/treino_selecao.jpg?itok=IwSe4AiU",
-   "credito": "© CAEAN COUTO / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:51:08+00:00"
- },
- {
-  "id": "c62a45ad5d",
-  "slug": "ethel-caterham-britanica-considerada-a-pessoa-mais-velha-do-mundo-morr-c62a45",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Ethel Caterham, britânica considerada a pessoa mais velha do mundo, morre aos 117 anos",
-  "linha_fina": "Morte ocorreu em casa de repouso em Surrey, na Inglaterra; título passa para a americana Naomi Whitehead, de 116 anos.",
-  "corpo": [
-   "A britânica Ethel Caterham, detentora do título de pessoa mais velha do mundo, morreu no último dia 10, aos 117 anos e 111 dias. Segundo a LongeviQuest, organização que verifica e documenta a idade das pessoas mais velhas do planeta, ela morreu tranquilamente enquanto dormia, na casa de repouso onde vivia, em Surrey, no sul da Inglaterra.",
-   "De acordo com a mesma organização, Caterham ocupava a décima posição entre as pessoas mais velhas já registradas e era a britânica mais longeva da história. Em pronunciamento divulgado no sábado (12), as três netas afirmaram que ela foi uma figura inspiradora e que sua presença deixará saudades em todos que conviveram com ela.",
-   "Nascida em 21 de agosto de 1909, Caterham foi a penúltima de oito irmãos e viveu parte da vida no exterior. Aos 18 anos, começou a trabalhar como babá de uma família britânica na Índia. Em 1931, conheceu o marido, Norman, tenente-coronel do Exército britânico, com quem se casou em 1933; ele morreu em 1976. O casal morou em Salisbury, no sudoeste da Inglaterra, e depois em Gibraltar e em Hong Kong, onde ela fundou uma escola de educação infantil. O casal teve duas filhas, ambas mortas antes da mãe.",
-   "Caterham esteve entre as pessoas mais velhas a sobreviver à Covid-19, após contrair o vírus em 2020, aos 110 anos. Em setembro de 2025, pouco depois de completar 116 anos, recebeu em sua casa de repouso a visita do rei Charles 3º, que segurou sua mão ao se apresentar.",
-   "Com a morte de Caterham, o título de pessoa viva mais velha do mundo passa para Naomi Whitehead, americana de 116 anos que vive em Greenville, na Pensilvânia, segundo o Gerontology Research Group. Nascida em 26 de setembro de 1910, Whitehead é a primeira americana a ocupar o posto em uma década. Antes de Caterham, o título pertencia à freira brasileira Inah Canabarro Lucas, que morreu em abril de 2025, aos 116 anos."
-  ],
-  "tags": [
-   "Ethel Caterham",
-   "pessoa mais velha do mundo",
-   "longevidade",
-   "Reino Unido"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Mulher mais velha do mundo morre aos 117 anos no Reino Unido",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/mulher-mais-velha-do-mundo-morre-aos-117-anos-no-reino-unido.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/3RPi53KmDvP9szRCfgMMJnCRxMA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcmgo_abr_070820180689.jpg?itok=xs6Q6Z9Z",
-   "credito": "© Marcelo Camargo/Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:51:14+00:00"
- },
- {
-  "id": "96f66bdff3",
-  "slug": "justica-argentina-libera-cristina-kirchner-da-tornozeleira-e-flexibili-96f66b",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Justiça argentina libera Cristina Kirchner da tornozeleira e flexibiliza visitas",
-  "linha_fina": "Decisão da Câmara Federal de Cassação Penal atende pedido da defesa da ex-presidente, que cumpre prisão domiciliar em Buenos Aires.",
-  "corpo": [
-   "A Justiça da Argentina decidiu nesta quinta-feira (17) desobrigar a ex-presidente Cristina Kirchner do uso de tornozeleira eletrônica e ampliar a flexibilidade para o recebimento de visitas em sua residência, no sul de Buenos Aires, onde cumpre prisão domiciliar.",
-   "A medida foi tomada por dois dos três juízes da quarta sala da Câmara Federal de Cassação Penal, instância abaixo apenas da Suprema Corte. Segundo os magistrados, a tranquilidade da vizinhança foi preservada durante as visitas e a tornozeleira não é necessária no caso de Cristina, por se tratar de pessoa de conhecimento público que conta com escolta policial 24 horas por dia.",
-   "O pedido foi apresentado pelo advogado Carlos Beraldi, que argumentou que a ex-presidente cumpriu todas as obrigações impostas desde junho de 2025, quando começou a cumprir uma pena de seis anos de prisão em um caso de desvio de recursos públicos na construção de uma rodovia. Para a defesa, a manutenção do monitoramento eletrônico seria uma punição desnecessária e estigmatizante. Beraldi também sustentou que o imóvel está sob custódia permanente de forças federais, o que, em sua avaliação, afasta riscos de fuga.",
-   "Até a decisão, as visitas precisavam de autorização judicial e obedeciam a limites de duração e de frequência semanal na maioria dos casos. Com a mudança, essas restrições foram suspensas, conforme o pedido da defesa.",
-   "Um dos magistrados que votaram contra a medida afirmou que a prisão domiciliar exige controle jurisdicional adequado, sobretudo em crimes de corrupção de significativa gravidade institucional, e que as regras de conduta visam garantir que a pena mantenha seu caráter punitivo.",
-   "Cristina nega envolvimento no caso e afirma que a condenação é resultado de perseguição política. Inelegível em razão da mesma condenação, ela se apresenta como potencial candidata às eleições presidenciais do ano que vem e recebe com frequência dirigentes políticos em seu apartamento. Em julho deste ano, ao recorrer à ONU para recuperar seus direitos políticos, ela afirmou em carta que o objetivo da condenação é tirá-la da vida pública."
-  ],
-  "tags": [
-   "Cristina Kirchner",
-   "Argentina",
-   "prisão domiciliar",
-   "Justiça"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Justiça da Argentina libera Cristina Kirchner de tornozeleira eletrônica e flexibiliza visitas",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/justica-da-argentina-libera-cristina-kirchner-de-tornozeleira-eletronica-e-flexibiliza-visitas.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/4oALiIJToj_jZ7TaOPwlkJbgwu4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1079861-vacampt_07062017_vac_3844.jpg?itok=32alItmW",
-   "credito": "© Valter Campanato/Arquivo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:51:20+00:00"
- },
- {
-  "id": "784009bd7f",
-  "slug": "empresario-citado-em-investigacao-de-fraudes-em-canoas-e-amigo-de-flav-784009",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Empresário citado em investigação de fraudes em Canoas é amigo de Flávio Bolsonaro",
-  "linha_fina": "Claudio Vitti, dono da Associação Saúde em Movimento, não foi alvo da operação, mas a entidade é citada em esquema com contratos da prefeitura.",
-  "corpo": [
-   "O empresário Claudio Vitti, dono da Associação Saúde em Movimento (ASM), é amigo do senador Flávio Bolsonaro (PL) e estava ainda mais próximo dele durante a campanha eleitoral, segundo a reportagem. A proximidade, de acordo com o texto, vinha provocando preocupação entre dirigentes de partidos aliados.",
-   "A entidade aparece citada em uma investigação conduzida pela Polícia Civil e pelo Ministério Público do Rio Grande do Sul, que apura fraudes na prefeitura de Canoas, na Região Metropolitana de Porto Alegre. A apuração resultou no afastamento do prefeito da cidade nesta quarta-feira (16). Vitti não foi alvo da operação. Segundo o Ministério Público, a ASM mantinha contratos com a prefeitura, nos quais foram identificados pagamentos por serviços e materiais não entregues ou superfaturados.",
-   "A associação também já era alvo de apurações em outros estados envolvendo contratos públicos. No Rio de Janeiro, houve pedido de anulação de contrato. No Distrito Federal, o Tribunal de Contas suspendeu pagamentos. Órgãos de controle da Bahia e do Tocantins acompanhavam a execução de serviços de saúde prestados pela entidade.",
-   "O Painel, da Folha, tentou contato com Claudio Vitti, mas não obteve resposta."
-  ],
-  "tags": [
-   "Canoas",
-   "Flávio Bolsonaro",
-   "Associação Saúde em Movimento",
-   "fraudes em contratos"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Dono de empresa citada em investigação de desvios é amigo de Flávio Bolsonaro",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dono-de-empresa-citada-em-investigacao-de-desvios-e-amigo-de-flavio-bolsonaro.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/eweEob1eB9IVZSZBiDPecR6xKvs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/pint3110.jpg.jpg?itok=vl-Ny9z9",
-   "credito": "© Paulo Pinto/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T21:51:24+00:00"
  }
 ]
