@@ -1,5 +1,374 @@
 [
  {
+  "id": "b0e447a680",
+  "slug": "inmet-emite-alerta-laranja-para-tempestades-no-parana-santa-catarina-s-b0e447",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Inmet emite alerta laranja para tempestades no Paraná, Santa Catarina, São Paulo e Mato Grosso do Sul",
+  "linha_fina": "Aviso vale até as 23h59 deste sábado e prevê chuva de até 100 mm, ventos fortes e queda de granizo nas áreas indicadas.",
+  "corpo": [
+   "O Instituto Nacional de Meteorologia (Inmet) colocou quatro estados em alerta laranja para tempestades neste sábado (19). Estão na lista o Paraná, partes de Santa Catarina, o sul de São Paulo e o sul de Mato Grosso do Sul. O aviso tem validade até as 23h59.",
+   "Segundo o instituto, todo o território paranaense, a porção sul paulista e sul-mato-grossense e as regiões leste e sul catarinenses podem registrar chuvas de até 100 milímetros, ventos de 60 a 100 km/h e queda de granizo. O Inmet aponta risco de falta de energia elétrica, danos em lavouras, quedas de árvores e alagamentos.",
+   "O alerta laranja é o nível intermediário na escala do Inmet, que tem três graus: amarelo, para perigo potencial; laranja, para perigo; e vermelho, para grande perigo. A orientação às populações das áreas afetadas é acompanhar com regularidade as atualizações sobre as condições do tempo.",
+   "Na capital paulista, o Centro de Gerenciamento de Emergências (CGE) da Prefeitura informou que a combinação de calor e umidade, somada a áreas de instabilidade vindas do interior, deve provocar pancadas de chuva de moderada a forte intensidade entre o meio da tarde e o início da noite. Há potencial para a formação de alagamentos.",
+   "Dados do banco de informações meteorológicas do CGE indicam que, até o momento, dezembro acumulou 205,8 mm de chuva na cidade. O volume está cerca de 11,8% acima dos 184 mm esperados para o mês inteiro."
+  ],
+  "tags": [
+   "Inmet",
+   "alerta laranja",
+   "tempestades",
+   "chuva"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Inmet emite alerta laranja para tempestades em quatro estados",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/NiI4KALELCK-IpxJGu55SBoFqKA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/_mg_0086.jpg?itok=_t9rdoH6",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-19T14:43:21+00:00"
+ },
+ {
+  "id": "fe8c2b0449",
+  "slug": "vitoria-va-a-conquista-o-titulo-geral-do-estadual-de-va-a-2026-fe8c2b",
+  "editoria": "esporte-es",
+  "modo": "resumo",
+  "titulo": "Vitória Va'a conquista o título geral do Estadual de Va'a 2026",
+  "linha_fina": "Clube de Camburi soma 11.412 pontos e interrompe sequência de três títulos da Trip Canoa no ranking capixaba.",
+  "corpo": [
+   "A Vitória Va'a é a campeã geral do Campeonato Estadual de Va'a 2026, no Espírito Santo. Com 11.412 pontos, o clube voltou ao topo do ranking e interrompeu a sequência de três títulos consecutivos da Trip Canoa, que ficou em segundo lugar com 11.226,5 pontos.",
+   "A Almah Va'a aparece em terceiro, com 8.155 pontos. Completam o top 5 a RemarVix, com 2.516,5 pontos, e o Mahina Paddle Club, com 2.219 pontos.",
+   "Fundada pelo carioca Carlos Segundo Aires na praia de Camburi, em Vitória, a equipe completa 18 anos em janeiro de 2027. Ex-remador do Botafogo, Carlão se mudou para o Espírito Santo após o casamento e começou a praticar o esporte na região.",
+   "Segundo o clube, a Vitória Va'a encerrou a temporada com 21 títulos em categorias do Estadual, além do troféu geral. Fora do estado, a equipe também somou resultados em competições nacionais e no Pan-Americano, incluindo o título de José Carlos Villar na categoria 70+.",
+   "Entre os destaques individuais, a remadora Thassia Marques, natural de Guarapari, ficou em quarto lugar na Te Aito, disputada no Taiti, e venceu mais uma vez a categoria V1 Open no estado. Já Davi Menegardo Nascimento, de 15 anos, conquistou três títulos estaduais na categoria júnior e a medalha de ouro na OC6 Júnior no Pan-Americano, disputado em Porto Seguro (BA)."
+  ],
+  "tags": [
+   "canoa havaiana",
+   "Vitória Va'a",
+   "Estadual de Va'a",
+   "esporte capixaba"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Vitória Va’a é campeã estadual de canoa havaiana; confira o ranking",
+    "url": "https://www.folhavitoria.com.br/esportes/vitoria-vaa-e-campea-estadual-de-canoa-havaiana-veja-o-ranking/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/05/30/146845/normal@2x.jpg",
+   "credito": "Leonardo Duarte / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T14:43:24+00:00"
+ },
+ {
+  "id": "ce2673f34d",
+  "slug": "pazolini-evita-opinar-sobre-entrada-do-republicanos-no-governo-lula-e-ce2673",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Pazolini evita opinar sobre entrada do Republicanos no governo Lula e delega decisão ao partido",
+  "linha_fina": "Governador eleito do Espírito Santo se diz alinhado à decisão da direção nacional da legenda, em contraste com a posição de Tarcísio de Freitas.",
+  "corpo": [
+   "O governador eleito do Espírito Santo, Lorenzo Pazolini (Republicanos), não se manifestou contra nem a favor da possível participação de seu partido no primeiro escalão do governo do presidente Lula. Questionado na sexta-feira (18), em entrevista coletiva após ser diplomado pelo Tribunal Regional Eleitoral (TRE-ES), ele afirmou que o assunto cabe ao presidente nacional da legenda, Marcos Pereira, e ao presidente estadual, Erick Musso.",
+   "Pazolini declarou que respeitará a decisão de Marcos Pereira e dos dirigentes locais, e disse que sua atribuição é governar o Espírito Santo. Erick Musso, por sua vez, afirmou que é preciso aguardar a decisão da presidência nacional do partido.",
+   "A posição de Pazolini contrasta com a do governador de São Paulo, Tarcísio de Freitas, também do Republicanos, que se disse \"absolutamente contra\" a legenda assumir uma pasta no governo federal. Ambos apoiaram o senador Flávio Bolsonaro (PL) na disputa pela Presidência em 2026.",
+   "O contexto envolve o convite feito pelo presidente Lula a Marcos Pereira para comandar o Ministério de Portos e Aeroportos. Pereira recusou o convite, mas pode indicar outro nome da sigla para a função. Segundo a reportagem, o Republicanos já esteve à frente da pasta entre setembro de 2023 e 31 de março de 2026, com Silvio Costa Filho."
+  ],
+  "tags": [
+   "Lorenzo Pazolini",
+   "Republicanos",
+   "governo Lula",
+   "Tarcísio de Freitas"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Pazolini não segue Tarcísio e evita criticar Republicanos no governo Lula",
+    "url": "https://www.agazeta.com.br/colunas/leticia-goncalves/pazolini-nao-segue-tarcisio-e-evita-criticar-republicanos-no-governo-lula-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/eAGKleLvORzlB4vZTF8PDYe7eoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/12/sbt_2_copy.jpg?itok=1_7bpvmE",
+   "credito": "© Frame/ Canal GOV / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T14:43:28+00:00"
+ },
+ {
+  "id": "bd48082bd7",
+  "slug": "feira-de-antiguidades-reune-22-expositores-na-praca-getulio-vargas-em-bd4808",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Feira de Antiguidades reúne 22 expositores na Praça Getúlio Vargas, em Vitória",
+  "linha_fina": "Evento gratuito neste sábado (19) traz objetos de colecionismo e gastronomia ao Centro Histórico da capital capixaba.",
+  "corpo": [
+   "A Praça Getúlio Vargas, no Centro Histórico de Vitória, recebe neste sábado (19) uma Feira de Antiguidades com 22 expositores. O evento acontece das 9h às 16h, ao ar livre, e a entrada é gratuita.",
+   "A feira reunirá discos de vinil, porcelanas, relógios, moedas, móveis antigos, selos, peças de decoração e artigos vintage. Também haverá opções gastronômicas, como pastéis, caldo de cana, bolos, salgados assados e pães, produzidos por mulheres que participaram de cursos de qualificação oferecidos pela Prefeitura de Vitória. Segundo a administração municipal, a participação delas busca abrir oportunidades de geração de renda para pequenos negócios.",
+   "A iniciativa é promovida pela Secretaria Municipal de Cultura (Semc) e foi criada em setembro de 2026, durante as comemorações pelos 475 anos de Vitória. Segundo a pasta, a proposta dá continuidade à Feira de Antiguidades da Rua da Lama, no bairro Jardim da Penha, realizada há três anos. O evento será realizado todo terceiro sábado do mês.",
+   "Ao comentar a iniciativa, o secretário municipal de Cultura, Edu Henning, afirmou que a ação busca aproximar a população das histórias ligadas aos objetos antigos e estimular a ocupação dos espaços públicos. \"A Feira de Antiguidades é uma oportunidade de aproximar pessoas, valorizar a memória e reconhecer a riqueza cultural que existe nos objetos\", disse."
+  ],
+  "tags": [
+   "Feira de Antiguidades",
+   "Praça Getúlio Vargas",
+   "Centro Histórico de Vitória",
+   "Semc"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Feira de Antiguidades reúne 22 expositores no Centro de Vitória neste sábado",
+    "url": "https://www.folhavitoria.com.br/agenda-de-eventos/feira-de-antiguidades-reune-22-expositores-no-centro-de-vitoria-neste-sabado/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/16/151004/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T14:43:31+00:00"
+ },
+ {
+  "id": "9ac6688ff6",
+  "slug": "loja-solidaria-vende-artesanato-de-associacoes-do-interior-capixaba-at-9ac668",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Loja solidária vende artesanato de associações do interior capixaba até 24 de dezembro",
+  "linha_fina": "Peças bordadas, em crochê e de decoração, a partir de R$ 15, financiam obras sociais em dez municípios da região serrana.",
+  "corpo": [
+   "Uma loja solidária com peças produzidas por voluntárias de associações da região serrana do Espírito Santo está instalada no Shopping Vitória até o dia 24 de dezembro. A iniciativa é do Instituto Jutta Batista da Silva (IJBS), que mantém também uma loja permanente em Pedra Azul, em Domingos Martins.",
+   "Entre os produtos estão bordados feitos à mão, toalhas, caminhos de mesa, artigos de decoração, peças em crochê e trabalhos de costura. Os preços começam em R$ 15. Como o artesanato é feito manualmente, o estoque de cada item é limitado.",
+   "Segundo a gerente-geral do instituto, Renata Carnieli do Nascimento, cada peça traz uma etiqueta que informa, no verso, a associação e o município de origem. O dinheiro das vendas é repassado às voluntárias, que destinam os recursos a uma obra social de sua cidade, como um hospital, uma Pestalozzi ou uma Apae. Em Venda Nova do Imigrante, por exemplo, a renda ajuda o Hospital Padre Máximo.",
+   "O instituto presta assessoria a 21 associações voluntárias de 11 municípios da região serrana. Dessas, 19 desenvolvem trabalhos artesanais e comercializam os produtos nas duas lojas. As peças vêm de Afonso Cláudio, Alfredo Chaves, Conceição do Castelo, Domingos Martins, Marechal Floriano, Vargem Alta, Santa Leopoldina, Santa Maria de Jetibá, Santa Teresa e Venda Nova do Imigrante.",
+   "A loja do Shopping Vitória fica no 1º piso, próximo à Padaria Monza, no acesso F. A unidade de Pedra Azul fica na Rota do Lagarto, no Quadrado São Paulinho. Mais informações podem ser obtidas no Instagram @datuttemani."
+  ],
+  "tags": [
+   "artesanato solidário",
+   "Natal",
+   "Shopping Vitória",
+   "região serrana"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Presentes de Natal a partir de R$ 15 ajudam a transformar vidas em 10 cidades do ES",
+    "url": "https://www.folhavitoria.com.br/economia/presentes-de-natal-a-partir-de-r-15-ajudam-a-transformar-vidas-em-10-cidades-do-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/img/comum-brasao-facebook.png",
+   "credito": "André Sobral / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T14:43:35+00:00"
+ },
+ {
+  "id": "32403843bc",
+  "slug": "gabriel-medina-busca-o-tetracampeonato-mundial-da-wsl-entenda-o-cenari-324038",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Gabriel Medina busca o tetracampeonato mundial da WSL; entenda o cenário",
+  "linha_fina": "Surfista brasileiro pode garantir o quarto título mundial neste sábado, em Pipeline, com vitória nas quartas de final.",
+  "corpo": [
+   "O surfista Gabriel Medina pode conquistar neste sábado (19) o tetracampeonato da World Surf League (WSL). Campeão em 2014, 2018 e 2021, o paulista de 32 anos está a uma bateria de chegar ao quarto título mundial.",
+   "A decisão acontece nas ondas de Pipeline, no Havaí. A chamada para as quartas de final masculinas está marcada para as 14h30, e Medina competirá logo no primeiro confronto da fase. As disputas serão transmitidas ao vivo pelo SporTV 3, pela GeTV e pelo Globoplay.",
+   "Caso vença o australiano Ethan Ewing nas quartas, Medina garante matematicamente o quarto título da carreira na WSL. Se for derrotado, a decisão segue em aberto para outros dois concorrentes da última etapa da temporada: o brasileiro Ítalo Ferreira e o americano Griffin Colapinto.",
+   "Pelos cenários divulgados, se Medina for eliminado nas quartas ainda pode ser campeão, desde que Ferreira ou Colapinto não vençam a etapa. Já Ferreira e Colapinto só levam o título se vencerem a etapa e Medina for eliminado nas quartas de final."
+  ],
+  "tags": [
+   "Gabriel Medina",
+   "World Surf League",
+   "Pipeline",
+   "surfe"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Gabriel Medina busca o tetracampeonato mundial da WSL; entenda o cenário",
+    "url": "https://www.folhavitoria.com.br/esportes/gabriel-medina-busca-o-tetracampeonato-mundial-da-wsl-entenda-o-cenario/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/hvGwYBIAI-rgh8LWZ9ifqjSdG_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/20/131964192_195356572246421_4041551241036531149_n.jpg?itok=dfXUYK1F",
+   "credito": "© Brent Bielmann/WSL / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T14:43:37+00:00"
+ },
+ {
+  "id": "cbcd2535e3",
+  "slug": "itabaiana-apresenta-elenco-de-28-jogadores-para-a-temporada-2027-cbcd25",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Itabaiana apresenta elenco de 28 jogadores para a temporada 2027",
+  "linha_fina": "Clube fez noite de lançamento com novos uniformes, comissão técnica liderada por Gabriel Teixeira e acordos de patrocínio.",
+  "corpo": [
+   "O Itabaiana apresentou à torcida, na última sexta-feira (18), o elenco que disputará a temporada 2027. Ao todo, 28 jogadores compõem o grupo, em uma renovação praticamente completa do plantel. O evento aconteceu na cidade e reuniu torcedores para a apresentação.",
+   "Durante a noite, também foi apresentada a nova comissão técnica, comandada por Gabriel Teixeira. Foram divulgados os uniformes 1 e 2 da temporada, com o tema \"Ceboleiro de Coração\", que já estão à venda, e assinados acordos de patrocínio.",
+   "Em discurso, o presidente do clube, Wilson Mendonça, classificou a noite como especial para os itabaianenses e afirmou que o ano de 2027 reserva \"muita coisa boa\". Ele agradeceu o público presente.",
+   "Os uniformes têm preços diferentes conforme o tipo de pagamento e o perfil do comprador. À vista, custam R$ 160 para não sócios, R$ 145 para sócios Bronze, Feminino ou Prata e R$ 135 para sócios Ouro. No cartão de crédito, os valores são R$ 179, R$ 160 e R$ 150, respectivamente.",
+   "Para 2027, o Itabaiana volta à Série D após dois anos na terceira divisão nacional. O clube também disputará o Campeonato Sergipano e a Copa do Brasil, na qual entra na segunda fase.",
+   "O elenco inclui goleiros, zagueiros, laterais, volantes, meias e atacantes. Entre os nomes listados estão André Penalva, Gui Campana, Índio e Yan Philippe. Alguns jogadores, como Alan, Matheus Bocão, Dudu, Cal, Matheus Cajueiro, Marcel, Vitinho e William Guilherme, são oriundos das categorias de base."
+  ],
+  "tags": [
+   "Itabaiana",
+   "temporada 2027",
+   "elenco",
+   "Série D"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Com festa para a torcida, Itabaiana apresenta elenco da temporada 2027",
+    "url": "https://ge.globo.com/se/futebol/times/itabaiana/noticia/2026/12/19/com-festa-para-a-torcida-itabaiana-apresenta-elenco-da-temporada-2027.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-19T14:43:42+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "0867cd2c2d",
+  "slug": "renfe-empresa-ferroviaria-publica-da-espanha-sofre-ciberataque-que-exp-0867cd",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Renfe, empresa ferroviária pública da Espanha, sofre ciberataque que expõe dados de usuários",
+  "linha_fina": "Companhia diz que dados de contato e senhas do programa de fidelidade foram acessados, mas não informa quantas pessoas foram afetadas.",
+  "corpo": [
+   "A Renfe, empresa ferroviária pública da Espanha, informou neste sábado (19) que sofreu um ciberataque que comprometeu informações pessoais de alguns de seus usuários. Em nota à imprensa, a companhia afirmou que um incidente de cibersegurança afetou determinados sistemas de informação. Não foi divulgado quantas pessoas foram atingidas.",
+   "Segundo a empresa, a invasão ocorreu por meio de acesso não autorizado a sistemas corporativos por terceiros. A Renfe detectou o problema em 14 de dezembro, mas investigações posteriores indicaram que o incidente teria começado em 11 de dezembro. Os dados acessados incluem endereços de e-mail, números de telefone e senhas de acesso ao programa de fidelidade. Ainda de acordo com a nota, dados de cartões bancários e números de documentos oficiais de identidade não foram afetados.",
+   "A companhia afirmou que, ao tomar conhecimento do caso, adotou medidas para limitar o acesso detectado e segue trabalhando com especialistas externos para determinar com precisão a extensão do incidente. Como precaução, a empresa recomendou que os clientes alterem suas senhas e fiquem atentos a qualquer atividade incomum em suas contas nos próximos dias.",
+   "O episódio ocorre em meio a uma onda de ataques e invasões recentes contra empresas e órgãos espanhóis. Entre eles, o sistema da plataforma de pagamentos Redsys foi afetado em 30 de novembro, data da chamada \"Cyber Monday\", com, segundo a companhia, cerca de 500 mil cartões potencialmente comprometidos. Também houve invasões não autorizadas à agência tributária espanhola. Segundo a reportagem, esses incidentes não parecem, a princípio, coordenados entre si.",
+   "Na Europa, o cenário de alerta também inclui ataques contra freezers de supermercados em vários países em outubro e novembro, além de uma campanha de ciberataques assistidos por inteligência artificial contra o braço executivo da União Europeia, também em outubro."
+  ],
+  "tags": [
+   "Renfe",
+   "ciberataque",
+   "Espanha",
+   "dados pessoais"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Ataque cibernético atinge dados de passageiros da empresa pública de trens da Espanha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/ataque-cibernetico-atinge-dados-de-passageiros-da-empresa-publica-de-trens-da-espanha.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/aBRAkQvDNg4RIHy0hFVppN94t9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/2017-05-17t130902z_1_lynxnped4g0y5_rtroptp_4_cyber-attack.jpg?itok=MO3W2Cg8",
+   "credito": "© KACPER PEMPEL / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T14:43:49+00:00"
+ },
+ {
+  "id": "c12ebc7a1e",
+  "slug": "skydance-fecha-parceria-com-xbox-para-filme-de-halo-e-serie-de-warcraf-c12ebc",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Skydance fecha parceria com Xbox para filme de Halo e série de Warcraft",
+  "linha_fina": "A produtora desenvolverá um longa-metragem baseado em Halo e uma série de TV inspirada em Warcraft, em colaboração direta com a fabricante do console.",
+  "corpo": [
+   "A produtora Skydance anunciou nesta sexta-feira (18) uma parceria com a Xbox para desenvolver duas novas adaptações de franquias de videogames. Pelo acordo, Halo ganhará um longa-metragem para o cinema, enquanto Warcraft será transformada em uma série de televisão. Os dois projetos serão produzidos em colaboração direta com a Xbox.",
+   "Ainda não há equipe criativa anunciada para o filme de Halo. Já a série de Warcraft tem nomes de destaque na produção executiva: Jonathan Nolan, Lisa Joy e Athena Wickham, da Kilter Films, mesmo trio responsável por Fallout, série da Amazon também baseada em um jogo.",
+   "Em nota, o presidente da Skydance, David Ellison, afirmou que as franquias representam mundos extraordinários sustentados por comunidades dedicadas e que o compromisso é trabalhar de perto com os criadores por trás delas. A CEO do Xbox, Asha Sharma, disse que as adaptações buscam manter fidelidade ao material original e contar com equipes que compreendam o que torna essas franquias especiais.",
+   "O acordo amplia a aposta da Skydance em adaptações de games. Após adquirir a Paramount Pictures, o estúdio confirmou a produção de um filme de Call of Duty, propriedade da Activision, dirigido por Peter Berg, com roteiro dele em parceria com Taylor Sheridan, com estreia marcada para 30 de junho de 2028. Com a recente compra da Warner Bros. Pictures, a Skydance também garantiu a sequência de Um Filme Minecraft, prevista para 23 de julho de 2027.",
+   "Halo já teve uma adaptação para a televisão, com Pablo Schreiber no papel de Master Chief. Warcraft, por sua vez, chegou aos cinemas com o filme Warcraft - O Primeiro Encontro de Dois Mundos, lançado em 2016 e dirigido por Duncan Jones."
+  ],
+  "tags": [
+   "Skydance",
+   "Xbox",
+   "Halo",
+   "Warcraft"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Skydance fecha acordo com Xbox para adaptar 'Halo' no cinema e 'Warcraft' na TV",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/skydance-fecha-acordo-com-xbox-para-adaptar-halo-no-cinema-e-warcraft-na-tv.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-19T14:43:53+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "51ee6339d2",
+  "slug": "na-europa-partidos-de-ultradireita-avancam-e-alguns-ja-governam-veja-c-51ee63",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Na Europa, partidos de ultradireita avançam e alguns já governam; veja casos",
+  "linha_fina": "Enquanto a AfD segue isolada na Alemanha, legendas semelhantes ganharam espaço em países como Áustria, Itália, Suécia e Espanha.",
+  "corpo": [
+   "Partidos de ultradireita têm ampliado sua presença política em diferentes países europeus, em contraste com a Alemanha, onde a Alternativa para a Alemanha (AfD), classificada como de extrema direita em diretórios estaduais, permanece isolada no cenário nacional. Todas as legendas com representação no Parlamento federal alemão rejeitam qualquer colaboração com a sigla, e alguns políticos defendem até sua proibição.",
+   "Em outros países, não há barreiras semelhantes. Na Áustria, o Partido da Liberdade (FPÖ), fundado em 1955 por ex-nazistas e com décadas de tradição, formou coalizão com o conservador Partido Popular Austríaco em 2000, o que gerou reação dos demais membros da União Europeia, que reduziram temporariamente os contatos com Viena. Atualmente, o FPÖ, liderado por Herbert Kickl, participa de cinco dos nove governos estaduais e foi o partido mais votado nas eleições parlamentares de setembro de 2024, embora tenha ficado de fora de uma coalizão nacional.",
+   "Na França, Marine Le Pen, do Reunião Nacional, disputará a eleição presidencial pela quarta vez em abril, após perder duas vezes para Emmanuel Macron no segundo turno. Segundo observadores, suas chances são maiores desta vez. A legenda afastou-se de posições antissemitas e racistas da antiga Frente Nacional e defende benefícios sociais generosos, embora críticos a acusem de moderação apenas eleitoral.",
+   "Na Itália, a primeira-ministra Giorgia Meloni lidera o Irmãos da Itália, sucessor do neofascista Movimento Social Italiano, e governa desde 2022. Meloni, que já manifestou admiração por Mussolini, adotou posturas mais moderadas no governo e apoia integralmente a Ucrânia na guerra contra a Rússia. Na Espanha, o Vox, fundado em 2013, chegou a 16% dos votos nas eleições parlamentares antecipadas de novembro de 2026, ficando em terceiro lugar, e busca formar governo com o Partido Popular.",
+   "Na Suécia, os Democratas Suecos, que tiveram origem em movimento neonazista nos anos 1980, tornaram-se a segunda maior força do país nas eleições de 2022. Desde então, partidos de centro-direita abandonaram o cordão sanitário e passaram a contar com seu apoio para formar coalizões. No Reino Unido, o Reform UK, liderado por Nigel Farage, concentrou sua agenda na imigração após a saída do bloco europeu."
+  ],
+  "tags": [
+   "ultradireita",
+   "Europa",
+   "AfD",
+   "populismo"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Muito além da AfD na Alemanha: onde a ultradireita avança na Europa",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/19/muito-alem-da-afd-na-alemanha-onde-a-ultradireita-avanca-na-europa.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/dSk2l9h77uNkmHo-QROSRXrEdiQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/05807402.jpg?itok=HQw-4-xk",
+   "credito": "© Agência Lusa - FACUNDO ARRIZABALAGA / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-19T14:43:59+00:00"
+ },
+ {
+  "id": "5ff7719203",
+  "slug": "fabricio-carpinejar-analisa-apego-ao-celular-e-nostalgia-em-livro-e-en-5ff771",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Fabrício Carpinejar analisa apego ao celular e nostalgia em livro e entrevista",
+  "linha_fina": "Escritor lança 'No meu tempo, eu era melhor' e diz que a vida planejada e a dependência digital empobreceram relações e a memória.",
+  "corpo": [
+   "O escritor gaúcho Fabrício Carpinejar, de 54 anos, lançou o livro 'No meu tempo, eu era melhor', publicado pela editora Record, em que revisita objetos e hábitos de outras décadas para discutir a nostalgia. Em entrevista à BBC News Brasil, ele afirmou que o interesse atual por itens como fitas cassete, vitrolas e câmeras analógicas tem relação com a perda de experiências imprevisíveis no dia a dia.",
+   "Para Carpinejar, a nostalgia não deve ser vista como uma idealização do passado. Segundo ele, a vida atual está tão planejada que o acaso praticamente desapareceu, deixando pouco material para histórias do cotidiano. Ele também avaliou que parte da busca por objetos antigos reflete a vontade de sentir a passagem do tempo e de ter companhia em momentos de solidão, lembrando que ruídos e imperfeições desses aparelhos oferecem essa sensação.",
+   "Na entrevista, o escritor criticou o apego ao celular, que, em sua visão, se intensificou durante a pandemia e não foi revertido com o fim das restrições. Ele citou pessoas que sentem mais a perda do aparelho do que o fim de um relacionamento e defendeu práticas como a leitura, o silêncio e as caminhadas sem fones como formas de recuperar a atenção ao entorno e às relações pessoais.",
+   "Carpinejar também comentou o uso das redes sociais, que, segundo ele, ajudaram a ampliar seu alcance e a aproximá-lo de leitores, mas não podem substituir vínculos familiares e de amizade. O escritor, que é filho dos poetas Maria Carpi e Carlos Nejar, tem mais de 50 livros publicados e cerca de 4,6 milhões de seguidores no Instagram."
+  ],
+  "tags": [
+   "Fabrício Carpinejar",
+   "nostalgia",
+   "celular",
+   "literatura"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Fabrício Carpinejar: 'Há pessoas mais casadas com o celular do que com o outro, sentem mais a perda dele do que o fim do relacionamento'",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/fabricio-carpinejar-ha-pessoas-mais-casadas-com-o-celular-do-que-com-o-outro-sentem-mais-a-perda-dele-do-que-o-fim-do-relacionamento.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-19T14:44:04+00:00",
+  "sem_foto_ok": true
+ },
+ {
   "id": "c091faeda3",
   "slug": "finep-abre-edital-de-r-50-milhoes-para-tecnologias-em-cooperativas-de-c091fa",
   "editoria": "ciencia-saude",
@@ -339,7 +708,12 @@
     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-mata-familia-em-gaza-israel-diz-ter-atingido-terrorista-do-hamas.shtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Xac9TP152Gj1RcqX0N3sM5oqBzQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2023-10-19t055205z_1574591874_rc2hv3aqwjn3_rtrmadp_3_israel-palestinians.jpg?itok=xuDNL6mv",
+   "credito": "© MOHAMMED SALEM / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-19T13:50:47+00:00",
   "sem_foto_ok": true
  },
@@ -501,7 +875,12 @@
     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/cGk5YMUGlxGm5ppuG-qNdCr6BgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_161019904.jpg?itok=tBq8bfjS",
+   "credito": "© Marcello Casal Jr/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-19T13:51:12+00:00",
   "sem_foto_ok": true
  },
@@ -770,7 +1149,12 @@
     "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/ituano/noticia/2026/12/19/ituano-oficializa-a-chegada-do-zagueiro-jhonnathan-ex-santos-e-chapecoense.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/4ljIZeTKrsNhmgoRMcRbNppx33E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/luizao_20_anos_sp_para_west_ham.jpg?itok=-kLsQqZH",
+   "credito": "© Rubens Chiri / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-19T12:43:52+00:00",
   "sem_foto_ok": true
  },
@@ -20732,391 +21116,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-17T20:44:02+00:00"
- },
- {
-  "id": "4f911f976b",
-  "slug": "preco-do-cafe-conilon-cai-15-em-menos-de-um-mes-e-fica-abaixo-dos-r-80-4f911f",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Preço do café conilon cai 15% em menos de um mês e fica abaixo dos R$ 800",
-  "linha_fina": "Saca de 60 quilos chegou a R$ 765 nesta quinta-feira (17), menor valor desde o primeiro trimestre de 2024, segundo a Cooabriel.",
-  "corpo": [
-   "O preço do café conilon, principal produto do agronegócio do Espírito Santo, registrou forte queda nas últimas semanas. Segundo a Cooabriel, a saca de 60 quilos do tipo 7 era negociada a R$ 765 nesta quinta-feira (17), uma redução de 15% em menos de um mês e o menor patamar desde o primeiro trimestre de 2024.",
-   "No início do ano, a saca superava os R$ 1,2 mil. Desde fevereiro, porém, poucas semanas ficaram acima de R$ 1 mil. Entre meados de novembro e agora, a cotação, que vinha oscilando entre R$ 830 e R$ 1 mil ao longo de 2026, passou a cair de forma mais intensa.",
-   "A atividade é a principal fonte de renda de mais de 50 mil propriedades capixabas, sobretudo nas regiões Norte e Noroeste. Segundo a consultoria Stonex, o estado deve colher 18,9 milhões de sacas na próxima safra, cerca de 70% da produção nacional da espécie. Com a saca a R$ 1,2 mil, o valor da safra seria de R$ 22,6 bilhões; a R$ 765, cairia para R$ 14,4 bilhões, uma diferença de R$ 8,2 bilhões.",
-   "O secretário estadual da Agricultura, Enio Bergoli, atribuiu a queda a fatores como a previsão do Departamento de Agricultura dos Estados Unidos (USDA) de elevação de 6,1% na safra mundial de café, a entrada do Vietnã, principal concorrente, na plenitude da colheita e a posição vendida de grandes fundos, que apostam na queda dos preços. Ele afirmou que o conilon vem caindo mais que o arábica.",
-   "Ainda segundo Bergoli, os preços atuais já pressionam as margens dos produtores, cujo custo médio de produção em uma lavoura capixaba com boa produtividade gira em torno de R$ 600 por saca. Ele afirmou que a evolução dependerá do clima, especialmente do El Niño no período de formação do fruto, e recomendou cautela na venda, restrita ao necessário para despesas essenciais, como o pagamento de parcelas de crédito.",
-   "A colheita do conilon começa em abril, e a do arábica, em meados de maio. Com a alta registrada nos últimos anos, os produtores ampliaram o uso de crédito no estado, e a queda atual pode elevar a inadimplência, avaliam os bancos."
-  ],
-  "tags": [
-   "café conilon",
-   "Espírito Santo",
-   "preço da saca",
-   "agronegócio"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Preço do café conilon cai 15% em menos de um mês vai abaixo dos R$ 800",
-    "url": "https://www.agazeta.com.br/colunas/abdo-filho/preco-do-cafe-conilon-cai-15-em-menos-de-um-mes-vai-abaixo-dos-r-800-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://planejamento.es.gov.br/media/Not%C3%ADcias/Caf%C3%A9%20conilon.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=XHm3ipdyEXw%2B1IFi5SLXbNt9p35HelGPoOwZl%2FYcNno%3D",
-   "credito": "Vports / PLANEJAMENTO-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T20:44:07+00:00"
- },
- {
-  "id": "aa35a7fdf9",
-  "slug": "greve-de-garis-em-guarapari-chega-ao-fim-apos-pagamento-de-verbas-trab-aa35a7",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Greve de garis em Guarapari chega ao fim após pagamento de verbas trabalhistas",
-  "linha_fina": "Paralisação da limpeza urbana, que deixou ruas sem coleta por mais de uma semana, termina após a prefeitura quitar valores devidos; sindicato aponta descumprimento de decisão judicial.",
-  "corpo": [
-   "A greve dos trabalhadores da limpeza urbana de Guarapari chegou ao fim nesta quarta-feira (16), após a Prefeitura realizar o pagamento dos valores destinados à quitação das verbas trabalhistas dos funcionários envolvidos na paralisação. Cerca de 80 garis aderiram ao movimento, que começou após atrasos nos salários e no tíquete-alimentação.",
-   "Durante a paralisação, ruas de diferentes bairros ficaram por mais de uma semana sem coleta de lixo, o que provocou acúmulo de resíduos, mau cheiro e reclamações de moradores e turistas. Segundo a administração municipal, o pagamento foi feito por via judicial, com destinação específica às obrigações trabalhistas, e não foi repassado livremente à empresa responsável pelo serviço.",
-   "O impasse envolve a Companhia de Melhoramentos e Desenvolvimento Urbano de Guarapari (Codeg), responsável pelo repasse dos recursos à empresa Limpar Ambiental, contratada para a limpeza urbana. Na última sexta-feira, a prefeitura informou ter pago a Codeg, que deveria transferir o dinheiro à prestadora; a Limpar Ambiental afirmou não ter recebido os valores. Na segunda-feira (14), a administração municipal disse que a empresa não cumprira determinações judiciais relacionadas aos salários e benefícios, e que o prazo de 48 horas fixado pela Justiça havia terminado sem pagamentos nem retomada da coleta.",
-   "Já o Sindilimpe-ES afirma que, apesar da regularização dos pagamentos, a Prefeitura não cumpriu uma determinação judicial de 11 de dezembro, que previa depósito em conta judicial, e que o município repassou o dinheiro diretamente à Limpar Ambiental. A entidade informou que uma audiência está marcada para esta quinta-feira (17), às 12h30, na Justiça do Trabalho, para discutir pedidos de multa à Codeg, à prefeitura e à empresa pelos atrasos recorrentes, além das verbas rescisórias, já que o contrato será encerrado em 3 de janeiro de 2027 e os funcionários cumprem aviso prévio.",
-   "A empresa apresentou uma reivindicação financeira de aproximadamente R$ 5 milhões. A prefeitura esclarece que o pagamento desta quarta-feira se refere apenas às verbas trabalhistas e informou ter instaurado uma sindicância para analisar os valores reivindicados, verificar a documentação e apurar eventuais divergências. As diferenças entre o montante pedido pela empresa e os créditos efetivamente devidos ainda não foram apuradas."
-  ],
-  "tags": [
-   "Guarapari",
-   "greve garis",
-   "limpeza urbana",
-   "verbas trabalhistas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Greve dos garis chega ao fim em Guarapari após pagamento de verbas trabalhistas",
-    "url": "https://www.folhavitoria.com.br/cotidiano/greve-dos-garis-chega-ao-fim-em-guarapari-apos-pagamento-de-verbas-trabalhistas/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/71Rl07y5aL74MlPdKPTj2Q5VZQI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/trbr0341.jpg?itok=F_INQ7nX",
-   "credito": "Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T20:44:11+00:00"
- },
- {
-  "id": "fe270bb80e",
-  "slug": "axia-ex-eletrobras-e-alvo-de-acao-de-r-56-milhoes-apos-queda-de-torre-fe270b",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Axia, ex-Eletrobras, é alvo de ação de R$ 56 milhões após queda de torre que matou seis trabalhadores",
-  "linha_fina": "Sindicatos pedem indenização e paralisação da obra em Bocaiúva (MG), onde a estrutura ruiu com trabalhadores a cerca de 35 metros de altura.",
-  "corpo": [
-   "Dois sindicatos ajuizaram uma ação civil coletiva contra a Axia Energia, antiga Eletrobras, pela queda de uma torre de linha de transmissão em Bocaiúva, no norte de Minas Gerais, que resultou na morte de seis trabalhadores e deixou outros dois feridos. Os autores são o Sindefurnas (Sindicato dos Eletricitários de Furnas e DME) e o Sindieletro-MG. Eles reivindicam R$ 56 milhões em indenizações por danos morais e dano-morte às famílias das vítimas.",
-   "A ação foi protocolada nesta quarta-feira (16) na 1ª Vara do Trabalho de Montes Claros (MG). O processo também inclui as construtoras Elastri e Engeform, que integram o consórcio CCEE, responsável pela obra. Segundo a petição, o acidente ocorreu no dia 9, durante a montagem da torre da linha entre as subestações Janaúba 6 e Presidente Juscelino. A estrutura, que não estava energizada, desabou com os trabalhadores a cerca de 35 metros de altura.",
-   "Ainda não há conclusão sobre a causa da queda. A polícia investiga, entre outras hipóteses, tração indevida, falha estrutural e erro humano. Os sindicatos sustentam que a Axia deve responder pelo caso porque concluiu, oito dias antes do acidente, a incorporação da sociedade de propósito específico dona da concessão do empreendimento.",
-   "Além da indenização, a ação pede medidas de urgência: a paralisação da obra para preservar o local e as provas, a proibição de retomar a montagem até que as causas sejam identificadas e controladas, o pagamento de pensão provisória pela folha da companhia e o custeio de atendimento de saúde aos feridos e dos funerais das vítimas. Como precedente, o processo cita decisões favoráveis da Justiça do Trabalho da 3ª Região em ação dos mesmos sindicatos contra a Vale após a tragédia de Brumadinho (MG).",
-   "Procurada, a Axia Energia não comentou o caso. O consórcio CCEE afirmou não ter sido notificado judicialmente até o momento e disse que, se formalmente notificado, tratará do assunto na esfera competente. A entidade também sustentou que os sindicatos autores não são representantes da categoria profissional envolvida na obra e reafirmou colaboração com as autoridades responsáveis pelas investigações e assistência às famílias das vítimas.",
-   "O advogado Maximiliano Garcez, que representa os sindicatos, afirmou que o caso guarda semelhanças com o rompimento da barragem da Vale em Brumadinho e que as entidades pretendem atuar no Brasil e no exterior para buscar justiça às famílias e aos sobreviventes e evitar novas tragédias."
-  ],
-  "tags": [
-   "Axia Energia",
-   "Bocaiúva",
-   "acidente de trabalho",
-   "Sindefurnas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Axia, ex-Eletrobras, é alvo de ação de R$ 56 milhões por queda de torre com mortes",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/axia-ex-eletrobras-e-alvo-de-acao-de-r-56-milhoes-por-queda-de-torre-com-mortes.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/V71R6tPOGGPBOqlCZFUVu-3J3LQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/07/09/bombeiros_tst_1.jpeg?itok=vTxDa8MD",
-   "credito": "© CBMDF/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T20:44:18+00:00"
- },
- {
-  "id": "9e650c8520",
-  "slug": "produtor-rural-de-tarilandia-recebe-seguro-de-vida-apos-acidente-de-mo-9e650c",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Produtor rural de Tarilândia recebe seguro de vida após acidente de moto e cobre despesas médicas",
-  "linha_fina": "Leonardo Santos Silva, cooperado da CrediSIS JiCred, ficou com sequelas após colisão e usou a indenização para custear cirurgias e exames.",
-  "corpo": [
-   "Leonardo Santos Silva, produtor rural de Tarilândia, distrito de Jaru, na região Central de Rondônia, recebeu a indenização de um seguro de vida contratado antes de sofrer um grave acidente de moto. O recurso, segundo a reportagem, ajudou a pagar cirurgias, exames e outros cuidados durante a recuperação, período em que ele teve a capacidade de trabalho reduzida.",
-   "O acidente ocorreu quando Leonardo seguia de moto para resolver uma demanda relacionada a documentos da família. Após a colisão, foi socorrido e levado para atendimento médico em Jaru, onde precisou ser reanimado devido à gravidade dos ferimentos e à perda de sangue. Ele permaneceu sete dias em coma, passou 20 dias na Unidade de Terapia Intensiva (UTI) e ficou internado por quase dois meses. Sofreu fraturas na bacia e lesões que comprometeram os movimentos de uma das pernas e de um braço, e passou por fisioterapia para voltar a andar.",
-   "Antes do acidente, Leonardo havia contratado o seguro por orientação da equipe da CrediSIS JiCred em Tarilândia. Segundo o relato, ele não tinha experiência com esse tipo de proteção e acreditava que ela só seria usada em casos de morte. Após o ocorrido, foi informado sobre as coberturas da apólice e iniciou o processo de solicitação, com apoio da cooperativa na reunião de documentos e exames e laudos médicos.",
-   "Otelino Júnior, gerente de Agência da CrediSIS JiCred em Tarilândia, afirmou que o atendimento ao cooperado não termina na contratação de um produto financeiro e que o caso envolveu orientação e acompanhamento. Leonardo, por sua vez, disse que o benefício ajudou a cobrir parte das despesas e que pretende ampliar a proteção contratada. Ele também relatou que voltou gradualmente às atividades na propriedade da família, como o cuidado com a alimentação dos animais, e que segue em tratamento para recuperar os movimentos."
-  ],
-  "tags": [
-   "seguro de vida",
-   "CrediSIS",
-   "Tarilândia",
-   "cooperativismo"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Cooperado CrediSIS conta com apoio do seguro de vida após sofrer grave acidente",
-    "url": "https://g1.globo.com/ro/rondonia/especial-publicitario/credisis/credisis-nos-somos-cooperativa/noticia/2026/12/17/cooperado-credisis-conta-com-apoio-do-seguro-de-vida-apos-sofrer-grave-acidente.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/LCfBJH_h6Hcw1lXQu9q0aZei2Hc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51667339206_bdebf4a185_o.jpg?itok=F8S4avKd",
-   "credito": "© Wenderson Araujo/Trilux/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T20:44:23+00:00"
- },
- {
-  "id": "deb93a13d5",
-  "slug": "cbf-divulga-calendario-do-futebol-feminino-de-2027-com-datas-de-galvez-deb93a",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "CBF divulga calendário do futebol feminino de 2027 com datas de Galvez e Assermurb",
-  "linha_fina": "Galvez disputará a A3 e a Copa do Brasil Feminina, enquanto a Assermurb estará no Brasileiro Sub-20 em 2027.",
-  "corpo": [
-   "A Confederação Brasileira de Futebol (CBF) divulgou nesta quarta-feira (16) o calendário oficial do futebol feminino para 2027, com o período de disputa das competições nacionais. Entre as equipes do Acre já definidas para a temporada estão o Galvez e a Assermurb.",
-   "O Galvez, atual tricampeão acreano profissional, terá calendário duplo no cenário nacional. O clube disputará o Campeonato Brasileiro Feminino A3 entre 20 de março e 4 de setembro. Na sequência, sua participação na Copa do Brasil Feminina começa em 7 de abril e vai até 14 de novembro.",
-   "A Assermurb, campeã estadual sub-20, será a representante do Acre no Campeonato Brasileiro Feminino Sub-20. A competição de base está marcada para começar em 26 de agosto, com a final prevista para 18 de novembro.",
-   "As datas permitem que as equipes acreanas organizem sua preparação com antecedência para os desafios nacionais da próxima temporada."
-  ],
-  "tags": [
-   "CBF",
-   "futebol feminino",
-   "Galvez",
-   "Assermurb"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "CBF divulga calendário feminino de 2027; veja datas de Galvez e Assermurb em torneios nacionais",
-    "url": "https://ge.globo.com/ac/futebol/futebol-feminino/noticia/2026/12/17/cbf-divulga-calendario-feminino-de-2027-veja-datas-de-galvez-e-assermurb-em-torneios-nacionais.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Q0XabBHyp31SrVLQEjbZz7sTGQI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/15/red-bull-feminino.jpg?itok=2UQoGBFR",
-   "credito": "© Fernando Roberto/Red Bull Bragantino / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T20:44:27+00:00"
- },
- {
-  "id": "56e7e941bb",
-  "slug": "andre-sturm-rebate-walter-salles-e-defende-regulamentacao-do-streaming-56e7e9",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "André Sturm rebate Walter Salles e defende regulamentação do streaming no Brasil",
-  "linha_fina": "Presidente do Siaesp afirma que a lei aprovada pelo Congresso é fruto de negociação e injetará R$ 1,2 bilhão por ano no setor audiovisual.",
-  "corpo": [
-   "O presidente do Sindicato da Indústria Audiovisual do Estado de São Paulo (Siaesp), André Sturm, manifestou apoio ao projeto de regulamentação do streaming no Brasil, que aguarda sanção do presidente Lula. A posição foi apresentada em resposta a uma carta do cineasta Walter Salles, publicada pelo Painel nesta quarta-feira (16), na qual o diretor apontou distorções no texto que, segundo ele, prejudicariam o cinema nacional e deveriam ser corrigidas com urgência.",
-   "Na carta, Salles criticou a ausência de janelas de exclusividade para filmes exibidos nos cinemas e o percentual do faturamento das plataformas destinado a produções locais, considerado menor do que o adotado na França. Ele também classificou como manobra a possibilidade de capítulos de séries e novelas serem tratados como obras distintas e comparou a legislação brasileira com a de países europeus. Outros cineastas já haviam feito críticas ao texto.",
-   "Sturm, que foi secretário municipal de Cultura de São Paulo e atualmente dirige o Museu da Imagem e do Som (MIS), órgão do governo estadual, e preside o Cine Belas Artes, na capital, afirma que a regulamentação é resultado do trabalho conjunto entre Parlamento, setor audiovisual e governo, mas que tem sido alvo de ataques que considera equivocados. Segundo ele, apenas dois países, França e Itália, estabeleceram obrigação de investimento de 20% sobre o faturamento das plataformas, percentual que, de acordo com o dirigente, a Itália já reduziu para 16%. Nos demais países, afirma, a faixa vai de 1% a 5%, e a alíquota brasileira estaria em sintonia com esse padrão.",
-   "O dirigente também contesta a comparação com a França em relação às janelas de exibição. Para ele, o país europeu tem a janela de cinema mais longa do continente e uma legislação de proteção ao cinema desde 1946, o que torna a comparação inadequada. Sturm argumenta ainda que, na Itália, todo o recurso é investido diretamente pelas plataformas, e que na França 75% é aplicado diretamente em projetos escolhidos pelas empresas, diferentemente do modelo brasileiro.",
-   "Ao defender a aprovação do texto, Sturm afirma que a lei não é perfeita, mas que a democracia pressupõe negociação entre as partes, e que, após sua entrada em vigor, eventuais erros poderão ser corrigidos e a norma aprimorada. Segundo ele, a legislação deverá injetar R$ 1,2 bilhão por ano no setor, valor que, em sua avaliação, não pode ser descartado."
-  ],
-  "tags": [
-   "streaming",
-   "regulamentação audiovisual",
-   "Walter Salles",
-   "André Sturm"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Cineasta André Sturm rebate Walter Salles e defende nova regulamentação do streaming no Brasil",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/cineasta-andre-sturm-rebate-walter-salles-e-defende-nova-regulamentacao-do-streaming-no-brasil.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/8xTi8yIHg3759Sm-DvPxG7DGGPM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/03/pint3526.jpg?itok=ktIwYk6K",
-   "credito": "© SP. Foto Paulo Pinto/Agencia Bra / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T20:44:33+00:00"
- },
- {
-  "id": "79656f1ae5",
-  "slug": "transmissao-sustentada-da-mpox-explica-surtos-anuais-no-brasil-aponta-79656f",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Transmissão sustentada da mpox explica surtos anuais no Brasil, aponta estudo",
-  "linha_fina": "Pesquisa publicada na Royal Society Open Science analisa 14,5 mil casos entre 2022 e 2025 e identifica concentração no Sudeste e aumento de incidência no DF e no Amazonas.",
-  "corpo": [
-   "Um estudo publicado em outubro na revista Royal Society Open Science atribui a recorrência anual da mpox no Brasil a um cenário de transmissão sustentada do vírus. Segundo o Ministério da Saúde, o país confirmou 3 mil casos e quatro mortes pela doença em 2026 até 15 de dezembro, o quinto ano consecutivo de combate ao vírus desde o primeiro surto internacional, em 2022.",
-   "Coautor da pesquisa, o biólogo Walter Orlando Beys da Silva, professor da Universidade Federal do Rio Grande do Sul (UFRGS), explica que o vírus já não depende apenas de introduções esporádicas ou picos isolados e passou a circular de forma contínua entre a população. Para ele, grandes centros urbanos, capitais e áreas densamente povoadas funcionam como pontos de entrada e aceleram a disseminação por redes sociais e sexuais mais amplas.",
-   "A equipe analisou 14,5 mil casos registrados entre 2022 e 2025. O Sudeste concentrou a maior parte dos registros, com São Paulo à frente (5.843 casos), seguido do Rio de Janeiro (1.968) e de Minas Gerais (848). Ao considerar o tamanho da população, o Distrito Federal e o Amazonas apresentaram taxas de incidência proporcionalmente mais altas. Os pesquisadores também identificaram coinfecção frequente com outras infecções sexualmente transmissíveis, com 47,1% de pessoas vivendo com HIV e 30,8% com sífilis. Homens representaram 93% dos casos, sobretudo nas faixas etárias de 30 a 39 anos e de 18 a 29 anos, e 69,1% dos casos foram associados a redes de homens que fazem sexo com outros homens.",
-   "Segundo o infectologista Thiago Zinsly Sampaio Camargo, do Einstein Hospital Israelita, a doença pode se manifestar com poucas lesões em locais pouco visíveis ou confundidas com outros problemas de pele, o que atrasa o diagnóstico e pode prolongar a transmissão. Os principais sintomas são pequenos caroços que evoluem para bolhas, podendo surgir também febre, dor no corpo, dor de cabeça e inchaço dos linfonodos. A confirmação é feita por teste de PCR, e a recomendação é procurar uma unidade de saúde diante de feridas sem causa clara, sobretudo após contato com caso suspeito ou confirmado.",
-   "Os especialistas também destacam a vacinação e a comunicação em saúde como medidas de prevenção. Pelo Sistema Único de Saúde, o esquema prevê duas doses com intervalo de 28 dias, em oferta escalonada conforme a disponibilidade de imunizantes em cada estado e município. Beys da Silva defende campanhas que evitem a culpabilização de grupos e a melhoria dos registros nas fichas de vigilância, o que, segundo ele, permitirá direcionar ações de forma mais precisa."
-  ],
-  "tags": [
-   "mpox",
-   "saúde pública",
-   "transmissão sustentada",
-   "vacinação"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Transmissão sustentada da mpox ajuda a explicar surtos anuais no Brasil",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/transmissao-sustentada-da-mpox-ajuda-a-explicar-surtos-anuais-no-brasil.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/HfF5ucxnEMfC7MEj1_N73T-aK20=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/02/vue-face-du-controle-medical-pour-concept-covid19_23-2148777437.jpg?itok=Tb97uamj",
-   "credito": "© AfricaCDC/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T20:44:39+00:00"
- },
- {
-  "id": "87df50407f",
-  "slug": "trump-minimiza-derrota-no-congresso-sobre-documentos-do-caso-epstein-87df50",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Trump minimiza derrota no Congresso sobre documentos do caso Epstein",
-  "linha_fina": "Presidente atribui a derrubada de seu veto ao receio de republicanos e diz não ter nada a esconder sobre os arquivos.",
-  "corpo": [
-   "O presidente dos Estados Unidos, Donald Trump, minimizou nesta quinta-feira (17) a derrota sofrida no Congresso, que derrubou seu veto a um projeto de lei que obriga o governo a divulgar mais documentos relacionados ao criminoso sexual Jeffrey Epstein. Em entrevista ao America Business Forum, ele afirmou que os parlamentares republicanos votaram contra sua decisão por medo de consequências políticas, já que poderiam ser acusados de proteger um criminoso sexual em futuras campanhas eleitorais.",
-   "A Câmara dos Representantes derrubou o veto por 415 votos a 5. Horas depois, o Senado confirmou a decisão por 98 votos a 1, e o projeto se tornou lei automaticamente, sem a assinatura do presidente. Trata-se da primeira derrubada de um veto presidencial no segundo mandato de Trump. Apenas seis republicanos votaram para manter o veto nas duas Casas: cinco deputados e um senador.",
-   "Ao comentar o resultado, Trump rejeitou a ideia de que estaria perdendo influência sobre os republicanos e descreveu a suposta insegurança dos congressistas com a expressão inglesa \"yips\", termo comum no golfe. Segundo ele, não sente o mesmo receio, porque \"não tem nada a esconder\". O presidente também reiterou que considera o projeto inconstitucional, pois, em sua avaliação, abriria caminho para que promotores estaduais e municipais processassem autoridades federais, incluindo integrantes do Congresso e do Departamento de Justiça.",
-   "De acordo com a nova legislação, vítimas de Epstein, parlamentares e autoridades estaduais poderão recorrer à Justiça para contestar a manutenção de documentos sob sigilo. Trump afirmou que sua decisão não teve relação com informações pessoais que poderiam aparecer nos arquivos e disse que a investigação consumiu o trabalho do Departamento de Justiça por quase um ano e meio. Segundo ele, teria sido politicamente mais fácil sancionar o projeto, mas vetou-o por considerar necessário proteger a Constituição."
-  ],
-  "tags": [
-   "Donald Trump",
-   "Jeffrey Epstein",
-   "Congresso dos EUA",
-   "veto presidencial"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Trump minimiza derrota no Congresso sobre caso Epstein e diz que republicanos tiveram medo de apoiar veto: 'Não tenho nada a esconder'",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/17/trump-minimiza-derrota-no-congresso-sobre-caso-epstein-e-diz-que-republicanos-tiveram-medo-de-apoiar-veto-nao-tenho-nada-a-esconder.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/D_of0KwxCo6mxrLpKxdK-hsQF3o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/08/hc0t_yywmaaedob.jpeg?itok=djPaH-lI",
-   "credito": "© White House/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-17T20:44:44+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "797acb425c",
-  "slug": "ministerio-da-saude-distribui-13-mil-doses-de-vacina-contra-mpox-a-18-797acb",
-  "editoria": "ciencia-saude",
-  "modo": "oficial",
-  "titulo": "Ministério da Saúde distribui 13 mil doses de vacina contra mpox a 18 estados",
-  "linha_fina": "Primeiro lote será enviado a partir desta sexta-feira; São Paulo, Rio de Janeiro e Ceará receberão a maior parte, de acordo com os casos confirmados.",
-  "corpo": [
-   "O Ministério da Saúde começa a distribuir nesta sexta-feira (18) um primeiro lote de 13.120 doses da vacina contra a mpox para 18 unidades da Federação. O envio faz parte de um total de 25 mil doses que a pasta anunciou para o país.",
-   "A distribuição segue o número de casos confirmados em cada estado. São Paulo e Rio de Janeiro devem receber 3 mil doses cada, e o Ceará, 1,5 mil. Segundo o ministério, esses três estados concentram 73,75% dos diagnósticos registrados no país em 2026.",
-   "A demanda pelo imunizante supera a oferta mundial, e o número de doses destinado a cada país tem sido limitado. Segundo o Ministério da Saúde, a Organização Pan-Americana da Saúde (Opas) conseguiu que o laboratório fabricante reservasse mais 127 mil doses para o Brasil. O governo federal informou que já manifestou interesse em comprar todo esse material, com previsão de chegada em janeiro de 2027. Neste ano, 23,3 mil doses já foram distribuídas no país.",
-   "A mpox é uma doença infecciosa causada por vírus, que costuma provocar lesões na pele e nas mucosas, além de febre e ínguas. A maioria dos casos é leve ou moderada, mas formas graves podem ocorrer, sobretudo em pessoas com baixa imunidade. A Organização Mundial da Saúde (OMS) não recomenda vacinação em massa, e sim a proteção de grupos vulneráveis, como pessoas vivendo com HIV com baixa contagem de CD4.",
-   "A partir desta quinta-feira (17), o ministério passou a recomendar que a vacinação desses grupos seja feita por via subcutânea, e não mais por via intradérmica.",
-   "O Brasil registra cerca de 3 mil casos de mpox em 2026 e cinco mortes causadas pela doença neste ano. O total de casos é o maior desde 2022, quando o vírus chegou ao país e provocou 10.591 casos e 14 mortes. A vacinação contra a mpox começou em 2023.",
-   "Além da imunização, o ministério orienta higienizar as mãos com água e sabão ou álcool em gel, não compartilhar objetos pessoais e evitar contato físico próximo com pessoas que apresentam lesões. Quem tiver lesões na pele, febre, dor de cabeça, dores no corpo, cansaço ou ínguas deve procurar atendimento médico."
-  ],
-  "tags": [
-   "mpox",
-   "vacina",
-   "Ministério da Saúde",
-   "saúde pública"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/f1_m8GMUYXBAdmENMW_vRO7-DAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/08/whatsapp_image_2026-11-08_at_18.05.58.jpeg?itok=4tiF0ppO",
-   "credito": "© MS/Divulgação / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-17T19:43:21+00:00"
- },
- {
-  "id": "48aaaf0e54",
-  "slug": "nova-maquete-do-congresso-passa-a-ser-exibida-na-camara-no-lugar-da-de-48aaaf",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Nova maquete do Congresso passa a ser exibida na Câmara no lugar da destruída em 8 de janeiro",
-  "linha_fina": "Réplica em três dimensões amplia a área representada, com a Praça dos Três Poderes e parte da Esplanada dos Ministérios, e integra o roteiro de visitação.",
-  "corpo": [
-   "A Câmara dos Deputados passou a expor uma nova maquete do Palácio do Congresso Nacional, no Salão Verde, em substituição à que foi destruída durante a invasão de 8 de janeiro de 2023. A inauguração integra as homenagens ao bicentenário da Casa, comemorado em 6 de maio.",
-   "Produzida a partir de um modelo em três dimensões, a nova peça tem alcance maior que a anterior. Além do Congresso e de seus anexos, reproduz a Praça dos Três Poderes e parte da Esplanada dos Ministérios. A maquete antiga mostrava apenas o Palácio do Congresso e os demais prédios da Câmara e do Senado.",
-   "O diretor-geral da Câmara, Guilherme Brandão, agradeceu ao presidente Hugo Motta pelo apoio à iniciativa e afirmou que a maquete oferece uma visão ampliada do projeto dos arquitetos Oscar Niemeyer e Lúcio Costa para a área. Ele destacou ainda que o Palácio do Congresso é o principal prédio público de Brasília em número de visitantes.",
-   "No mesmo espaço está em cartaz a exposição permanente \"Monumentais\", que trata da construção de Brasília e do Palácio do Congresso Nacional e leva o visitante aos anos que antecederam a inauguração da nova capital. A mostra foi aberta junto com a maquete.",
-   "Durante o evento também foi lançado o livro \"As Sedes do Parlamento Brasileiro: 1826–2026\", da Edições Câmara, escrito pelo historiador Douglas Liborio e pelos arquitetos Elcio Gomes e Fábio Chamon, servidores da Casa. Segundo Chamon, a obra analisa a história parlamentar tendo a arquitetura como ponto de partida e aborda os espaços que abrigaram a Câmara e o Senado, como os Paços do Império e os palácios Monroe e Tiradentes, no Rio de Janeiro, além de projetos que não saíram do papel. A publicação está à venda na livraria da Câmara e pode ser baixada gratuitamente nas plataformas Apple e Google e na Biblioteca Digital da Casa.",
-   "A maquete e a exposição fazem parte do roteiro oficial de visitação do Congresso Nacional. Em janeiro, as visitas ocorrem diariamente a partir do dia 8, com programação especial e mediante agendamento prévio. Informações sobre o Programa de Visitação Institucional podem ser obtidas no portal do Congresso."
-  ],
-  "tags": [
-   "Congresso Nacional",
-   "Câmara dos Deputados",
-   "Brasília",
-   "bicentenário"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Nova maquete do Congresso substitui a que foi quebrada no 8 de janeiro na Câmara",
-    "url": "https://www.camara.leg.br/noticias/1331108-nova-maquete-do-congresso-substitui-a-que-foi-quebrada-no-8-de-janeiro-na-camara"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/maquete-768x437.png",
-   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-17T19:43:26+00:00"
- },
- {
-  "id": "c96ee7423a",
-  "slug": "ccj-da-camara-aprova-acesso-gratuito-de-entregadores-de-aplicativos-a-c96ee7",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "CCJ da Câmara aprova acesso gratuito de entregadores de aplicativos a água e banheiros",
-  "linha_fina": "Projeto garante a trabalhadores de plataformas digitais uso de água potável e sanitários em estabelecimentos comerciais durante a jornada.",
-  "corpo": [
-   "A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou um projeto de lei que assegura a entregadores de aplicativos o acesso gratuito a água potável e sanitários em estabelecimentos comerciais. A medida vale durante o período de trabalho e também inclui o uso de vagas de estacionamento, desde que estejam disponíveis para clientes e funcionários. O texto proíbe ainda qualquer atitude que desrespeite esses profissionais ou dificulte o uso dessas facilidades.",
-   "O projeto segue agora para análise do Senado Federal, a não ser que seja apresentado pedido para votação também no Plenário da Câmara. A proposta original é de autoria da deputada Erika Kokay (PT-DF), registrada como PL 3683/24. Na CCJ, o relator, deputado Helder Salomão (PT-ES), recomendou a aprovação de um substitutivo que já havia sido acatado pela Comissão de Indústria, Comércio e Serviços.",
-   "O substitutivo reduziu as obrigações previstas para os estabelecimentos. Na versão inicial, negócios de médio e grande porte deveriam oferecer também chuveiros, internet sem fio, vestiários, espaços para refeições e estacionamento para bicicletas e motocicletas. Pelo texto aprovado, permanecem apenas a garantia de água potável e de sanitários masculinos e femininos. A multa por descumprimento foi limitada a R$ 10 mil.",
-   "Pelo texto, as regras não se aplicam a lojas que funcionam apenas para retirada de pedidos, nem nos casos em que houver inviabilidade operacional ou risco à segurança do negócio.",
-   "Ao defender a proposta, Helder Salomão afirmou que ela se fundamenta no princípio da dignidade da pessoa humana, no valor social do trabalho e no direito à saúde. Ele citou dados do IBGE segundo os quais cerca de 2,1 milhões de pessoas trabalham por meio de plataformas digitais no país, muitas vezes em jornadas que podem chegar a 12 horas diárias, expostas a intempéries e a condições precárias.",
-   "O relator também destacou as recusas arbitrárias de acesso a banheiros em estabelecimentos comerciais como uma das principais dificuldades enfrentadas pela categoria. Segundo ele, o objetivo é garantir condições mínimas para uma atividade que exige permanência prolongada em espaços públicos e deslocamentos constantes entre diferentes estabelecimentos."
-  ],
-  "tags": [
-   "entregadores",
-   "aplicativos",
-   "Câmara dos Deputados",
-   "CCJ"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão aprova acesso gratuito de entregadores de aplicativos a agua potável e sanitários",
-    "url": "https://www.camara.leg.br/noticias/1331051-comissao-aprova-acesso-gratuito-de-entregadores-de-aplicativos-a-agua-potavel-e-sanitarios"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216115606122-768x473.jpeg",
-   "credito": "Vinicius Loures / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-17T19:43:30+00:00"
  }
 ]
