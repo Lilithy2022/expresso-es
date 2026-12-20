@@ -1,5 +1,113 @@
 [
  {
+  "id": "b91b37d42a",
+  "slug": "homem-e-morto-a-tiros-em-conveniencia-em-pedra-preta-segunda-vitima-fi-b91b37",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Homem é morto a tiros em conveniência em Pedra Preta; segunda vítima fica ferida",
+  "linha_fina": "Dupla chegou de motocicleta, atirou contra os dois homens e fugiu; suspeitos não foram identificados e a Polícia Civil investiga o caso.",
+  "corpo": [
+   "Um homem identificado como Bruno Rodrigues Vieira, de 33 anos, foi morto a tiros em uma conveniência em Pedra Preta, no interior de Mato Grosso, na madrugada deste domingo (20). Um segundo homem, de 19 anos, que ainda não teve a identidade divulgada, foi baleado e levado ao Hospital Regional de Rondonópolis. Até a última atualização da reportagem, não havia informações sobre o estado de saúde dele.",
+   "Segundo a Polícia Militar, o crime ocorreu por volta das 2h18. Ao chegar ao local, a equipe encontrou Bruno caído nos fundos do estabelecimento, já atingido pelos disparos. Uma equipe especializada confirmou a morte.",
+   "De acordo com relatos de testemunhas prestados à polícia, dois suspeitos chegaram à conveniência em uma motocicleta. O passageiro desceu, entrou no estabelecimento e efetuou vários disparos contra os dois homens. Em seguida, voltou para a moto, e a dupla fugiu. Ainda segundo as testemunhas, o atirador vestia roupas escuras, incluindo jaqueta preta, e usava capacete, o que dificultou a obtenção de detalhes sobre sua aparência. Várias pessoas estavam no local no momento do ataque, mas nenhuma quis se identificar para prestar informações.",
+   "A área foi isolada para o trabalho da Perícia Oficial e Identificação Técnica (Politec). A Polícia Civil foi acionada e conduz as investigações para esclarecer a motivação do crime e identificar os responsáveis. Até o momento, os suspeitos não foram identificados."
+  ],
+  "tags": [
+   "Pedra Preta",
+   "homicídio",
+   "Mato Grosso",
+   "Polícia Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Dupla em moto invade conveniência e mata homem a tiros em MT; segunda vítima fica ferida",
+    "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/20/dupla-em-moto-invade-conveniencia-e-mata-homem-a-tiros-em-mt-segunda-vitima-fica-ferida.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1708534925934-cbdff25be22c?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8cG9saWNlJTIwY3JpbWUlMjBzY2VuZXxlbnwxfDB8fHwxNzk3NzcwNzQ1fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1708534925934-cbdff25be22c?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8cG9saWNlJTIwY3JpbWUlMjBzY2VuZXxlbnwxfDB8fHwxNzk3NzcwNzQ1fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Roman Rezor / Unsplash",
+   "autor": "Roman Rezor",
+   "autor_url": "https://unsplash.com/@therezor?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "a police car parked on the side of the road",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-20T12:43:23+00:00"
+ },
+ {
+  "id": "2c44c98ab5",
+  "slug": "megaconstelacao-de-1-milhao-de-satelites-preocupa-astronomos-e-especia-2c44c9",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Megaconstelação de 1 milhão de satélites preocupa astrônomos e especialistas",
+  "linha_fina": "Projeto da SpaceX, já aprovado pela FCC, pode alterar o céu noturno e dificultar pesquisas astronômicas e a exploração espacial.",
+  "corpo": [
+   "A SpaceX pretende colocar em órbita, até 2030, uma megaconstelação de cerca de 1 milhão de satélites, batizada de Starmind e voltada a funcionar como data centers de inteligência artificial. O plano, que depende de cerca de 10 mil voos anuais do foguete Starship, já foi aprovado pela Comissão Federal de Comunicações dos Estados Unidos (FCC), agência que regula as telecomunicações no país. O projeto é apontado como uma versão ampliada do Starlink, serviço de internet por satélite da mesma empresa, que já está em operação.",
+   "Entidades astronômicas reagiram com preocupação. A União Astronômica Internacional (IAU) classificou as consequências do projeto como catastróficas para a astronomia global e para a preservação do céu noturno. A Sociedade Astronômica Americana (AAS) pediu à FCC que barrasse a aprovação, sem sucesso. No último dia 7, a Sociedade Astronômica Brasileira divulgou uma carta aberta com possíveis impactos sobre pesquisas no país.",
+   "Segundo os astrônomos, o problema já existe com a atual constelação Starlink. Telescópios que observam o espaço profundo precisam permanecer apontados para um mesmo alvo por longos períodos, e satélites que cruzam o campo de visão acabam aparecendo nas imagens, fenômeno conhecido como \"foto bomba\". O Observatório Rubin, que faz varreduras sistemáticas do céu, registrou queda considerável de produtividade por causa de imagens afetadas pelos cerca de 11 mil satélites Starlink em órbita atualmente. O Observatório Europeu do Sul (ESO) publicou estudos segundo os quais, com cerca de 100 mil satélites, grandes observatórios terrestres seriam severamente comprometidos.",
+   "Um artigo do pesquisador Pedro Pallotta, do canal Space Orbit, ainda sem revisão por pares e publicado no repositório arXiv, estimou o efeito visual da futura constelação. Em regiões com baixa poluição luminosa, como a Chapada dos Veadeiros, seria possível ver a olho nu entre 6 mil e 75 mil satélites logo após o pôr do Sol, segundo o estudo.",
+   "Além da astronomia, especialistas apontam riscos para a própria exploração espacial. Controlar milhões de satélites para evitar colisões tende a se tornar cada vez mais difícil, e uma única falha poderia gerar detritos capazes de provocar uma reação em cadeia, com acúmulo de lixo espacial na órbita terrestre que dificultaria futuros lançamentos."
+  ],
+  "tags": [
+   "SpaceX",
+   "Starlink",
+   "astronomia",
+   "lixo espacial"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Os estragos de 1 milhão de satélites em órbita",
+    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/blogs/mensageiro-sideral/2026/12/os-estragos-de-1-milhao-de-satelites-em-orbita.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/133jOXmc3FNtq9HIyGeQlwR_wYA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/05/moon_nasa.jpg?itok=YT0Nl143",
+   "credito": "© Nasa/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-20T12:43:33+00:00"
+ },
+ {
+  "id": "343d2d60f3",
+  "slug": "trump-diz-que-relatorio-sobre-fraude-e-interferencia-eleitoral-foi-ent-343d2d",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Trump diz que relatório sobre fraude e interferência eleitoral foi entregue e está sob sigilo",
+  "linha_fina": "Presidente americano afirma que documento é abrangente, mas não divulga detalhes sobre conteúdo, escopo ou autoria.",
+  "corpo": [
+   "O presidente dos Estados Unidos, Donald Trump, afirmou neste domingo (20) que um relatório sobre fraude eleitoral e interferência estrangeira nas eleições do país foi entregue dentro do prazo. A informação foi divulgada em publicação feita por ele em sua rede social, a Truth Social.",
+   "Na mensagem, Trump descreveu o documento como abrangente e altamente preciso. Segundo ele, o material está temporariamente sob sigilo e terá o sigilo retirado no momento apropriado. Não foram apresentados detalhes sobre o conteúdo do relatório, seu escopo ou quem o elaborou.",
+   "A declaração foi repercutida pela agência Reuters. Até o momento, não há informações sobre quando o relatório será tornado público."
+  ],
+  "tags": [
+   "Donald Trump",
+   "Estados Unidos",
+   "fraude eleitoral",
+   "interferência eleitoral"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Trump diz que relatório sobre fraude e interferência eleitoral foi entregue e está sob sigilo",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/20/trump-diz-que-relatorio-sobre-fraude-e-interferencia-eleitoral-foi-entregue-e-esta-sob-sigilo.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/aY2ZlMrpLT4TVDFCNUWtrRknAoA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/02/2026-11-02t125500z_1_lynxnpema117h_rtroptp_4_usa-election-justice.jpg?itok=9yw3nkM1",
+   "credito": "© Alexander Drago / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-20T12:43:38+00:00"
+ },
+ {
   "id": "318629745f",
   "slug": "dados-do-enade-mostram-que-futuros-professores-vem-de-familias-de-rend-318629",
   "editoria": "brasil",
@@ -20993,112 +21101,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-18T14:44:25+00:00"
- },
- {
-  "id": "d75d5035b4",
-  "slug": "conselho-dos-estados-alemaes-aprova-estudo-para-possivel-proibicao-da-d75d50",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Conselho dos estados alemães aprova estudo para possível proibição da AfD",
-  "linha_fina": "Decisão do Bundesrat cria grupo de trabalho para avaliar banimento do partido de extrema direita, com votação dividida entre os governadores.",
-  "corpo": [
-   "Os estados da Alemanha decidiram, nesta sexta-feira (18), em Berlim, iniciar um estudo sobre a possibilidade de banir a AfD (Alternativa para a Alemanha), legenda de extrema direita do país. A medida foi aprovada pelo Bundesrat, a Câmara Alta do sistema político alemão, formada por representantes das 16 unidades federativas, incluindo os governadores.",
-   "A resolução prevê a criação de um grupo de trabalho, reunindo o governo federal e os estados, para levantar informações e avaliar se há condições para proibir o partido ou excluí-lo do financiamento público. A análise também deve abranger o porte de armas por filiados e a situação de membros que atuam no serviço público. Doze estados votaram a favor, dois se abstiveram e dois, Saxônia-Anhalt e Baviera, foram contra.",
-   "Na Saxônia-Anhalt, o governador Ulrich Siegmund, que é o primeiro político de extrema direita eleito para um cargo do tipo no país desde a era nazista, classificou a análise como um ataque à democracia. Já o secretário do Interior de Hamburgo, Andy Grote, cuja cidade-estado propôs a resolução, afirmou que a AfD forçou a discussão e que uma eleição democrática não transforma um extremista em democrata.",
-   "O governador da Baviera, Markus Söder, aliado do primeiro-ministro Friedrich Merz, tem a posição de que banir a AfD poderia transformar seus integrantes em mártires. O debate lembra o banimento do partido nazista em 1923, após o Putsch da Cervejaria, em Munique, episódio que, segundo a reportagem, deu projeção nacional a Adolf Hitler.",
-   "O ministro do Interior, Alexander Dobrindt, havia sugerido aguardar a conclusão do processo de classificação da AfD pelo serviço de proteção à Constituição, que monitora grupos suspeitos de subversão. Em cinco estados, o partido é classificado como de extrema direita, e vários integrantes são investigados por discurso de ódio e neonazismo. A legenda contesta a classificação federal na Justiça. Um primeiro relatório do grupo de trabalho está previsto para novembro de 2027, mas governadores afirmaram que não há prazo definido para a conclusão.",
-   "Na terça-feira, Siegmund anunciou a criação de um escritório para organizar a \"remigração\" na Saxônia-Anhalt, termo que, segundo a reportagem, é um eufemismo para deportações em massa."
-  ],
-  "tags": [
-   "AfD",
-   "Alemanha",
-   "extrema direita",
-   "Bundesrat"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Estados da Alemanha decidem estudar proibição da AfD",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/estados-da-alemanha-decidem-estudar-proibicao-da-afd.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/qT0CuHzci1pllRK5aDr-QXja_u8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/stf7.jpg?itok=HgK8MYTm",
-   "credito": "© Joedson Alves/Agencia Brasil / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-18T14:44:31+00:00"
- },
- {
-  "id": "7e3a4d7d7e",
-  "slug": "mais-medicos-abre-quase-800-vagas-em-588-cidades-com-bolsa-de-r-14-1-m-7e3a4d",
-  "editoria": "ciencia-saude",
-  "modo": "oficial",
-  "titulo": "Mais Médicos abre quase 800 vagas em 588 cidades com bolsa de R$ 14,1 mil",
-  "linha_fina": "Seleção do 46º ciclo do programa vai até 26 de dezembro, com vagas para brasileiros e estrangeiros em áreas remotas.",
-  "corpo": [
-   "O programa Mais Médicos, criado pelo governo federal para ampliar a presença de profissionais de medicina em regiões remotas e com pouca assistência, abriu inscrições para quase 800 vagas em 588 municípios de 26 estados. A bolsa formação paga aos médicos é de R$ 14,1 mil, valor bruto.",
-   "Podem concorrer tanto profissionais brasileiros quanto estrangeiros. As inscrições começaram na quinta-feira e seguem até 26 de dezembro, pela Plataforma de Gerenciamento de Programas de Provimento (PGP). O resultado final está previsto para 22 de fevereiro.",
-   "Segundo o Ministério da Saúde, 20% das vagas são reservadas a negros, quilombolas e indígenas, e há cota para pessoas com deficiência, cujo número varia conforme as vagas ofertadas em cada localidade. O Distrito Federal não será contemplado neste ciclo, por já ter todas as suas vagas preenchidas. Esta é a 46ª edição do programa, que inclui 19 Distritos Sanitários Especiais Indígenas.",
-   "A seleção prevê três perfis: médicos formados no Brasil ou com diploma revalidado e registro no Conselho Regional de Medicina; brasileiros formados no exterior e habilitados para exercer a profissão no país de formação; e estrangeiros formados no exterior, também habilitados no país de origem.",
-   "O programa se concentra na atenção primária à saúde e no atendimento a populações indígenas, pessoas em situação de rua e pessoas privadas de liberdade, em regiões com dificuldade de acesso a serviços de saúde e de fixação de profissionais. A participação não gera vínculo empregatício, e o profissional não recebe salário, mas uma bolsa formação, sujeita a desconto previdenciário. O período de participação é de 48 meses.",
-   "A jornada prevista é de 36 horas semanais de atividades assistenciais, somadas a 8 horas de atividades formativas no primeiro ciclo. Nos ciclos seguintes, a carga formativa cai para 4 horas semanais. O edital com o quantitativo de vagas por município está disponível para consulta."
-  ],
-  "tags": [
-   "Mais Médicos",
-   "seleção médicos",
-   "atenção primária",
-   "saúde pública"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/fBVRqkht4p75tGZWP6WZc1lDvwA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/_d6a1629.jpg?itok=ab3FgB4T",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-18T14:27:57+00:00"
- },
- {
-  "id": "6cac0d8cab",
-  "slug": "pazolini-escolhe-ex-prefeito-de-linhares-para-comandar-secretaria-do-r-6cac0d",
-  "editoria": "politica-es",
-  "modo": "resumo",
-  "titulo": "Pazolini escolhe ex-prefeito de Linhares para comandar Secretaria do Rio Doce",
-  "linha_fina": "Bruno Marianelli (PSD) assumirá a pasta responsável pela recuperação dos territórios atingidos pelo rompimento da barragem de Fundão.",
-  "corpo": [
-   "O governador eleito do Espírito Santo, Lorenzo Pazolini (Republicanos), anunciou nesta sexta-feira (18) que o ex-prefeito de Linhares Bruno Marianelli (PSD) será o secretário de Estado de Recuperação do Rio Doce (Serd) em sua gestão.",
-   "A pasta é responsável por conduzir as políticas públicas voltadas à recuperação ambiental, econômica e social dos territórios atingidos pelo rompimento da barragem de Fundão, em Mariana (MG), ocorrido em 2015. Segundo a equipe de Pazolini, um dos principais desafios da secretaria será aplicar adequadamente os recursos destinados a projetos e ações previstos no Acordo Judicial para Reparação Integral e Definitiva, homologado pelo Supremo Tribunal Federal (STF) em 2024.",
-   "O acordo prevê um aporte de R$ 167 bilhões em medidas reparatórias, indenizações e ações compensatórias. Desse total, R$ 100 bilhões serão pagos em parcelas anuais ao longo de 20 anos, sendo R$ 40 bilhões destinados à aplicação pelo Governo Federal e pelo Governo do Estado diretamente no território capixaba.",
-   "Ao comentar a escolha, Pazolini afirmou que o compromisso é assegurar que esses investimentos produzam resultados efetivos e duradouros para a população capixaba. Ele também ressaltou que a dimensão dos recursos e a complexidade das ações exigem planejamento, responsabilidade na gestão pública e interlocução permanente com os municípios e as comunidades atingidas.",
-   "Marianelli é graduado em Administração Pública pela Escola de Administração de Empresas de São Paulo da Fundação Getulio Vargas (Eaesp/FGV), com pós-graduação em Cooperativismo pela Universidade Federal do Espírito Santo (Ufes) e em Gestão de Projetos pela Fucape. Foi prefeito de Linhares entre 2022 e 2024, após ter sido eleito vice-prefeito em 2020 na chapa de Guerino Zanon (MDB). No município, também atuou à frente das secretarias de Finanças e de Planejamento em diferentes períodos.",
-   "Na esfera estadual, o futuro secretário foi diretor-geral da Assembleia Legislativa do Espírito Santo (Ales) entre 2007 e 2008 e diretor-presidente do Instituto de Previdência dos Servidores do Estado do Espírito Santo (IPAJM) entre 2015 e 2016. Produtor rural desde 1999, ele também conhece a realidade econômica, social e produtiva de Linhares, município que abriga a foz do Rio Doce e foi diretamente atingido pelo desastre."
-  ],
-  "tags": [
-   "Rio Doce",
-   "Bruno Marianelli",
-   "Lorenzo Pazolini",
-   "Linhares"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Pazolini anuncia ex-prefeito de Linhares para a Secretaria do Rio Doce",
-    "url": "https://www.agazeta.com.br/es/politica/pazolini-anuncia-ex-prefeito-de-linhares-para-a-secretaria-do-rio-doce-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/jc2ajgGT7S5ueNwQkccRZWlMWvA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/985339-aaa_capa_a_12246783_1172983862715170_6366649188678323083_n-002.jpg?itok=MbLlW7mR",
-   "credito": "© Secom/Governo do Espírito Santo / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-18T14:28:02+00:00"
  }
 ]
