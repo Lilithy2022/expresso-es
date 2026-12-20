@@ -1,5 +1,72 @@
 [
  {
+  "id": "e0b0fb2ba2",
+  "slug": "sv-living-tennis-experience-realiza-torneio-infantojuvenil-de-tenis-em-e0b0fb",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "SV Living Tennis Experience realiza torneio infantojuvenil de tênis em Vitória",
+  "linha_fina": "Evento do Shopping Vitória em parceria com a Escola Americana de Vitória reuniu crianças e adolescentes no Campus Aeroporto no último fim de semana.",
+  "corpo": [
+   "O projeto de experiências SV Living Tennis Experience, do Shopping Vitória, promoveu no último fim de semana um torneio infantojuvenil de tênis no Campus Aeroporto da Escola Americana de Vitória (EAV), em parceria com a instituição. A proposta uniu esporte e bem-estar.",
+   "As disputas individuais foram organizadas em duas categorias: Bola Vermelha, para crianças de 9 a 11 anos, e Bola Laranja, para adolescentes de 12 a 14 anos. Todos os inscritos receberam medalhas, e os vencedores foram premiados com troféus.",
+   "Atletas e familiares também participaram de um café da manhã especial e de uma atividade de pintura em aquarela ao vivo, oferecida pela clínica Tellur, de Ingrid Telles."
+  ],
+  "tags": [
+   "tênis",
+   "Vitória",
+   "Shopping Vitória",
+   "Escola Americana"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "SV Living Tennis Experience badala da Escola Americana Campus Aeroporto",
+    "url": "https://www.folhavitoria.com.br/social/sv-living-tennis-experience-badala-da-escola-americana-campus-aeroporto/"
+   }
+  ],
+  "imagem": {
+   "url": "https://sesport.es.gov.br/media/Galeria%20de%20Fotos/SaveClip.App_455877738_18363961618106878_3590312261463461589_n.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=jVYapQkgvzvZngc96X3sFu9CsgWoWQHmQZ6AZvHy9aA%3D",
+   "credito": "SESPORT-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-20T05:43:20+00:00"
+ },
+ {
+  "id": "6e6cb959b5",
+  "slug": "brb-da-expansao-nacional-a-crise-com-o-banco-master-e-tentativa-de-sal-6e6cb9",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "BRB: da expansão nacional à crise com o Banco Master e tentativa de salvamento",
+  "linha_fina": "Banco público do DF cresceu rapidamente entre 2019 e 2025, mas entrou em crise após operações com o Master e perdas bilionárias.",
+  "corpo": [
+   "O Banco de Brasília (BRB), instituição pública do Distrito Federal, passou por uma rápida expansão entre 2019 e 2025, deixando de atuar principalmente na capital para ter presença nacional, com milhões de clientes e crescimento da carteira de crédito e do patrimônio. Segundo a reportagem, o período de crescimento foi seguido pela maior crise da história do banco, ligada às operações com o Banco Master, que levantaram suspeitas de irregularidades, perdas bilionárias e questionamentos sobre a gestão.",
+   "Os números apresentados mostram a evolução do banco: o lucro líquido de 2019 foi de R$ 418 milhões, o maior da instituição até então, e em 2021 chegou a R$ 608 milhões, com 3,5 milhões de clientes. Em 2022, a base de clientes se aproximou de 7 milhões e os ativos somaram R$ 41,5 bilhões. Em 2024, a carteira de crédito ampliada atingiu R$ 43,1 bilhões. Também foram citadas parcerias de patrocínio, como o contrato com o Flamengo, que foi alvo de investigação do Tribunal de Contas do DF.",
+   "Em 2025, o conselho do BRB aprovou a compra de 58% do capital do Banco Master por cerca de R$ 2 bilhões. O negócio recebeu apoio do governo do DF, mas passou a ser questionado por órgãos de controle e pela Justiça. Em 3 de setembro, o Banco Central rejeitou a operação. A Polícia Federal, em investigações posteriores, apontou que a aproximação entre as instituições já ocorria em 2024 e relatou suspeitas de fraude, sem que houvesse conclusão definitiva sobre responsabilidades.",
+   "Em 2026, as ações do banco se desvalorizaram e a instituição precisa reforçar seu patrimônio. Segundo a reportagem, o governo federal e o governo do DF fecharam um acordo para tentar salvar o BRB, homologado pelo Supremo Tribunal Federal. A implementação do novo arranjo deve levar algumas semanas e avançar até 2027."
+  ],
+  "tags": [
+   "BRB",
+   "Banco Master",
+   "Distrito Federal",
+   "crise bancária"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
+    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/20/brb-da-expansao-ao-colapso-entenda-como-o-banco-do-df-cresceu-entrou-em-crise-e-agora-tenta-se-salvar.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/0e5mgXoG_kd_r1v3016XXJqrgf4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/pzzb3077.jpg?itok=XVr5d8bD",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-20T05:43:26+00:00"
+ },
+ {
   "id": "bf0868f761",
   "slug": "alan-adler-vence-emerson-apache-e-unifica-cinturoes-do-peso-pena-no-ju-bf0868",
   "editoria": "esportes",
@@ -484,7 +551,12 @@
     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/morre-milton-peracio-fundador-e-presidente-de-honra-da-grande-rio.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Cxz5AnJNSVvXEOq-EUTPefYLFyU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/04/04/da_esqueda_para_a_direita_-_carnavalesco_andre_rodrigues_milton_nascimento_e_o_carnavalesco_antonio_gonzaga.jpeg?itok=1HRKF_0l",
+   "credito": "© foto: arquivo pessoal / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-20T03:44:13+00:00",
   "sem_foto_ok": true
  },
@@ -1010,7 +1082,12 @@
     "url": "https://g1.globo.com/ac/acre/noticia/2026/12/19/roberto-vaz-nome-historico-do-jornalismo-no-acre-morre-aos-63-anos.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/7ekoYIzxWvfIcO1jcXAzMn_Gh84=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/02/29/aaa29022024-lula2337.jpg?itok=DxnH3nkq",
+   "credito": "© Lula Marques/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-20T01:43:53+00:00",
   "sem_foto_ok": true
  },
@@ -21004,71 +21081,5 @@
    "conferida": true
   },
   "publicado_em": "2026-12-18T09:43:59+00:00"
- },
- {
-  "id": "0b1e5e6cdf",
-  "slug": "policial-civil-e-preso-suspeito-de-repassar-informacoes-sigilosas-a-mi-0b1e5e",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Policial civil é preso suspeito de repassar informações sigilosas à milícia de Zinho",
-  "linha_fina": "Inspetor lotado na 36ª DP (Santa Cruz) é investigado por vazar dados de operações e ser informante do grupo que atua na Zona Oeste do Rio.",
-  "corpo": [
-   "Um policial civil foi preso na manhã desta sexta-feira (18), em uma operação conduzida pelo Ministério Público do Rio de Janeiro (MPRJ) em conjunto com a Corregedoria da Polícia Civil. Ele é suspeito de atuar como informante da milícia de Zinho, grupo que atua na Zona Oeste da capital fluminense. O inspetor foi detido na 36ª Delegacia de Polícia, em Santa Cruz, unidade onde está lotado.",
-   "Segundo as investigações, o servidor repassava ao grupo criminoso informações sigilosas, entre elas detalhes sobre investigações e diligências policiais, além de dados pessoais de agentes de segurança e de vítimas. Ainda conforme a apuração, ele teria compartilhado relatórios do Disque-Denúncia com a organização em pelo menos 29 ocasiões.",
-   "O policial foi denunciado pelo Grupo de Atuação Especializada em Segurança Pública (Gaesp) do MPRJ pelos crimes de organização criminosa, embaraço à investigação, corrupção passiva e falsidade ideológica. A ação busca apurar o grau de envolvimento do inspetor com a milícia."
-  ],
-  "tags": [
-   "milícia",
-   "Zinho",
-   "Polícia Civil",
-   "MPRJ"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "MPRJ e Corregedoria da Polícia Civil fazem operação contra agente preso por vazar informações para milícia de Zinho",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/operacao-policial-civil.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2025/WhatsApp%20Image%202025-08-15%20at%2016.44.55.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-18T09:44:03+00:00"
- },
- {
-  "id": "d00acc75ef",
-  "slug": "rodrigo-nestor-diz-que-prioriza-o-escudo-do-bahia-e-minimiza-a-camisa-d00acc",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Rodrigo Nestor diz que prioriza o escudo do Bahia e minimiza a camisa 10 após saída de Everton Ribeiro",
-  "linha_fina": "Meia, que foi titular em todas as partidas de linha do segundo semestre, afirma que quer ajudar o clube a conquistar objetivos com qualquer número.",
-  "corpo": [
-   "O meia Rodrigo Nestor afirmou que pouco se importa com a possibilidade de herdar a camisa 10 do Bahia, deixada sem dono após o fim do contrato de Everton Ribeiro. Em entrevista ao ge, ele disse que o que realmente deseja é vestir o escudo do clube e ajudar a equipe a alcançar seus objetivos, seja qual for a numeração.",
-   "Nestor destacou que a classificação direta para a fase de grupos da Libertadores foi uma conquista coletiva e que seu desempenho individual em 2026 também foi positivo. Ele atuou em 43 jogos, sendo 29 como titular, e terminou o ano com 4 gols e 7 assistências. Foi o único jogador de linha titular em todas as partidas do segundo semestre e dividiu a liderança em assistências com Everton Ribeiro.",
-   "Para 2027, o jogador disse que pretende aumentar seus números, mas afirmou que a prioridade é conquistar títulos. Ao comentar a saída de Everton Ribeiro, classificou o colega como um atleta humilde e de talento destacado, e afirmou ter aprendido observando-o. O meia tem contrato com o Bahia até dezembro de 2030 e se reapresenta ao elenco em 3 de janeiro para a pré-temporada em Manchester, na Inglaterra."
-  ],
-  "tags": [
-   "Rodrigo Nestor",
-   "Bahia",
-   "Libertadores",
-   "Everton Ribeiro"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Em alta, Rodrigo Nestor dispensa camisa dez e se declara ao Bahia: \"Quero ter o escudo no peito\"",
-    "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/18/em-alta-rodrigo-nestor-dispensa-camisa-dez-e-se-declara-ao-bahia-quero-ter-o-escudo-no-peito.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/vweJ2_2DepHE5pWCa2MVgpdph_Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/21/whatsapp_image_2025-06-21_at_16.11.26.jpeg?itok=7H3Ds7YX",
-   "credito": "© Lucas Merçon/Fluminense FC / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-18T09:44:08+00:00"
  }
 ]
