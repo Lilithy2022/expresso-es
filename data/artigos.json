@@ -1,5 +1,70 @@
 [
  {
+  "id": "47f477d221",
+  "slug": "track-field-inaugura-quinta-loja-em-vitoria-no-jardim-camburi-47f477",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Track & Field inaugura quinta loja em Vitória, no Jardim Camburi",
+  "linha_fina": "Unidade no bairro recebeu investimento de R$ 800 mil e é a segunda aberta pela marca na capital capixaba em 2026.",
+  "corpo": [
+   "A rede de sportwear Track & Field inaugurou sua quinta unidade em Vitória, no bairro Jardim Camburi, região que vem atraindo novas lojas e serviços. A abertura ocorreu em uma quinta-feira, com festa que contou com DJ, estação de ceviches, drinks sem álcool e sorvetes proteicos.",
+   "O investimento na operação foi de R$ 800 mil. Trata-se da segunda loja da marca inaugurada na capital em 2026. Até então, a empresa tinha presença na Praia do Canto e no Shopping Vitória.",
+   "Segundo a franqueada da marca em Vitória, Renata França, a loja pretende funcionar como um ponto de encontro e de formação de comunidade, além de um espaço de venda. O portfólio aposta em tecidos com tecnologias como Thermodry®, que favorece a respirabilidade, e UVTech®, com proteção contra os raios solares.",
+   "A chegada da marca acompanha a consolidação do chamado athleisure, tendência que leva peças esportivas para o cotidiano, fora da prática de exercícios. No mesmo bairro, a região já recebeu o primeiro estúdio de hot yoga da capital."
+  ],
+  "tags": [
+   "Track & Field",
+   "Jardim Camburi",
+   "Vitória",
+   "athleisure"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Depois das academias, grifes de sportwear apostam em Jardim Camburi",
+    "url": "https://www.folhavitoria.com.br/social/depois-das-academias-grifes-de-sportwear-apostam-em-jardim-camburi/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2016/01/20/48866/normal@2x.jpg",
+   "credito": "Wilbert Suave Silva / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-21T04:43:22+00:00"
+ },
+ {
+  "id": "c37c0857a8",
+  "slug": "manchester-united-chega-ao-natal-na-lanterna-da-premier-league-e-ampli-c37c08",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Manchester United chega ao Natal na lanterna da Premier League e amplia crise esportiva",
+  "linha_fina": "Derrota para o Arsenal por 3 a 2 deixa o clube na última colocação, pela primeira vez no período natalino desde 1936/37.",
+  "corpo": [
+   "O Manchester United ocupa a última posição da Premier League após a derrota por 3 a 2 para o Arsenal, neste domingo, na 16ª rodada do Campeonato Inglês. Com o resultado, o clube passa o Natal na lanterna pela primeira vez desde a temporada 1936/37, quando foi rebaixado. A equipe soma apenas duas vitórias em 16 jogos e agora aparece como candidata real ao rebaixamento.",
+   "A campanha fica muito abaixo das expectativas. Antes do início da temporada, o jornal The Guardian previa que o United terminaria em quinta colocação, depois do terceiro lugar obtido na edição anterior. Protestos de torcedores também se intensificaram; no dia 5 de dezembro, adeptos bloquearam o centro de treinamento e atrasaram em 95 minutos o jogo contra o Coventry. Torcedores se queixam dos proprietários e da diretoria, acusados de má gestão e de distanciamento da torcida.",
+   "Segundo o jornalista Alex Bysouth, da BBC, o clube está distante de rivais como o Arsenal, e a reformulação do elenco é necessária, embora difícil de executar. A equipe sofreu lesões no início da temporada, mas o especialista avalia que o risco de rebaixamento é real. Após quatro vitórias em 23 jogos, o treinador Michael Carrick foi demitido e substituído por Mauricio Pochettino, que ainda não conseguiu promover evolução.",
+   "Desde a saída de Sir Alex Ferguson, o clube trocou de comando 11 vezes antes da chegada do atual técnico. Nesse período, o United está entre os três clubes que mais investiram em reforços desde 2013, atrás apenas de Manchester City e Chelsea, com média de transferências entre as mais altas do período, segundo o site Transfermarkt. Para o ex-meia Anderson, em entrevista ao ge em 2024, o clube contratou mal e de forma desordenada. Já o ex-lateral Rafael apontou um ciclo considerado interminável, com pressão sobre treinadores e um ambiente desgastante.",
+   "O cenário é agravado pela situação financeira ligada à família Glazer, donos majoritários do clube. A compra de 2005, feita com dívida transferida ao próprio United, é apontada por torcedores e analistas como origem do endividamento. Segundo a BBC, até 2024 mais de 1,41 bilhão de euros haviam saído do clube para pagar juros e dividendos. Em 2024, o empresário Jim Ratcliffe, da INEOS, comprou cerca de 28% do clube e assumiu o controle das operações de futebol, enquanto os Glazers mantiveram quase 68% das ações."
+  ],
+  "tags": [
+   "Manchester United",
+   "Premier League",
+   "rebaixamento",
+   "Glazer"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Entenda como Manchester United foi de maior potência inglesa à lanterna da Premier League",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/21/entenda-como-manchester-united-foi-de-maior-potencia-inglesa-a-lanterna-da-premier-league.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-21T04:43:31+00:00",
+  "sem_foto_ok": true
+ },
+ {
   "id": "d246f8b17d",
   "slug": "leis-de-2026-ampliam-direitos-de-pessoas-com-deficiencia-mas-vetos-ger-d246f8",
   "editoria": "brasil",
@@ -2452,7 +2517,12 @@
     "url": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/20/tres-criancas-morrem-apos-carro-cair-em-acude-no-interior-do-ceara.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/YcX4s6n4IidkK9_0kNvSWO-8P9g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/21/captura_de_tela_2026-04-21_as_15.02.19.jpg?itok=hb2mIseA",
+   "credito": "© PRF/MG / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-20T22:52:52+00:00",
   "sem_foto_ok": true
  },
@@ -20998,76 +21068,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-19T02:56:19+00:00"
- },
- {
-  "id": "5dd947512b",
-  "slug": "boulos-deixa-o-psol-e-se-filia-ao-pt-diz-que-nao-atacara-o-antigo-part-5dd947",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Boulos deixa o PSOL e se filia ao PT; diz que não atacará o antigo partido",
-  "linha_fina": "Ministro da Secretaria-Geral afirma que só Lula pode falar sobre a composição do novo governo, que começa em janeiro.",
-  "corpo": [
-   "O ministro Guilherme Boulos, da Secretaria-Geral da Presidência, disse nesta sexta-feira (18) que não pretende atacar o PSOL, partido que deixa para se filiar ao PT. Segundo ele, a legenda o acolheu por oito anos e ele não quer desrespeitar essa trajetória. Boulos afirmou ainda que apenas o presidente Lula (PT) está autorizado a falar sobre a equipe do quarto mandato, que terá início em janeiro.",
-   "A filiação de Boulos e de integrantes da corrente Revolução Solidária, da qual ele fazia parte no PSOL, será formalizada ainda nesta sexta, em ato com Lula em São Bernardo do Campo (SP). Boulos concedeu entrevista a jornalistas após o Natal dos Catadores, evento realizado na zona norte de São Paulo que encerrou a 13ª ExpoCatadores e reuniu 11 ministros.",
-   "Ao explicar a mudança, o ministro afirmou que o grupo passou a entender que o PT representa a construção de uma esquerda popular. Ele defendeu uma atuação voltada a disputar maiorias na sociedade, incluindo diálogo com eleitores de periferia de perfil mais conservador, em contraposição a uma estratégia que se restringe a setores já alinhados. O debate, segundo Boulos, vinha sendo construído há anos e se concretizou com um convite de Lula.",
-   "A corrente já vinha divergindo do PSOL. Em março, o grupo ficou vencido na tentativa de formar uma federação com o PT. No início deste mês, lideranças como a presidente do partido, Paula Coradi, e Manuela D'Ávila lançaram um manifesto defendendo um PSOL aliado ao governo Lula, porém com autonomia política e programática.",
-   "Questionado sobre sua permanência na Secretaria-Geral, Boulos não respondeu diretamente. Como nota de contexto, a Folha informou que Lula já escolheu Boulos para seguir no cargo, mas adiou o anúncio dos ministros do PT. O presidente já confirmou os nomes de Luiz Carlos Trabuco, para a Fazenda, e de Geraldo Alckmin, para a nova pasta da Segurança Pública.",
-   "Com a migração, a bancada do PT na Câmara passará de 70 para 74 deputados. Trocam de partido Erika Hilton (SP), Natália Boulos (SP), mulher do ministro, Luciene Cavalcante (SP), Rick Azevedo (RJ) e Célia Xakriabá (MG), que não se reelegeu. O PSOL, que elegeu 14 deputados federais, ficará com 10. Segundo o material, um acordo com a direção do partido permitiu a saída sem perda de mandato."
-  ],
-  "tags": [
-   "Guilherme Boulos",
-   "PT",
-   "PSOL",
-   "Lula"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "De saída para o PT, Boulos diz que não atacará PSOL e que só Lula pode falar sobre novos ministros",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/de-saida-para-o-pt-boulos-diz-que-nao-atacara-psol-e-que-so-lula-pode-falar-sobre-novos-ministros.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/oNLgNdL1mrFOT9w3FYxHEBuYCW8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/04/boulos-guilherme_0.jpg?itok=AaAhn8b_",
-   "credito": "© Zeca Ribeiro/Câmara dos Deputados / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-19T02:56:25+00:00"
- },
- {
-  "id": "18725c0067",
-  "slug": "krill-antartico-a-pequena-criatura-que-sustenta-o-ecossistema-do-ocean-18725c",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Krill antártico: a pequena criatura que sustenta o ecossistema do oceano e ajuda a frear o carbono",
-  "linha_fina": "Espécie de poucos centímetros alimenta centenas de animais e participa de processo que leva carbono para as profundezas do mar.",
-  "corpo": [
-   "Pouco conhecido do público, o krill antártico, da espécie Euphausia superba, é considerado por especialistas um dos seres mais importantes do oceano Glacial Antártico. Pequeno crustáceo, com cerca de seis centímetros, ele vive em grandes grupos nas águas geladas que cercam o continente, podendo formar concentrações que se estendem por quilômetros e tingem áreas do mar de tons rosados.",
-   "Segundo as informações apresentadas, cerca de 200 espécies animais se alimentam do krill, entre elas a baleia-azul-antártica, o maior animal que já existiu, que pode engolir cerca de quatro toneladas do crustáceo por dia durante os cerca de cem dias de alimentação anual. A foca-caranguejeira também depende dele, com mais de 90% de sua dieta composta pela espécie. Pinguins, peixes, aves marinhas, lulas e medusas completam a lista de consumidores. Desde a década de 1970, o krill também é capturado pela indústria, usado na produção de alimentos para peixes e na extração de ômega-3 para suplementos.",
-   "A importância do animal também está ligada ao ciclo de carbono. Ao se alimentar do fitoplâncton, que absorve CO₂ na superfície, o krill incorpora parte desse carbono ao organismo. Suas fezes, que afundam rapidamente, levam o material para as profundezas do oceano, onde pode permanecer armazenado por longos períodos. Segundo os especialistas, esse processo, conhecido como bomba biológica de carbono, pode capturar tanto carbono quanto ecossistemas como pântanos, mangues e ervas marinhas.",
-   "Apesar de sua relevância, o krill ainda guarda muitos mistérios. Pesquisadores, como o ecologista marinho Simeon Hill, do Serviço Antártico Britânico, afirmam que seu comportamento pode mudar de forma inesperada à medida que novas observações são feitas. Não se sabe, por exemplo, quantos filhotes são gerados por ano nem por que os números populacionais variam tanto. O estudo da espécie exige navios preparados para condições extremas, equipamentos acústicos e ópticos e, em alguns casos, observação por satélite.",
-   "Compreender a biologia do krill é apontado como essencial para protegê-lo da pressão da pesca e das mudanças provocadas pelo aquecimento do oceano, já que a sobrevivência de grande parte da vida marinha antártica e o equilíbrio do clima global estão associados a essa pequena espécie."
-  ],
-  "tags": [
-   "krill antártico",
-   "oceano Antártico",
-   "bomba biológica de carbono",
-   "ecossistema marinho"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Por que o krill antártico é uma das criaturas mais importantes do planeta e muitos nem ouviram falar dele",
-    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/por-que-o-krill-antartico-e-uma-das-criaturas-mais-importantes-do-planeta-e-muitos-nem-ouviram-falar-dele.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/YQHOUkRrHLG_ouAI0Y01vrSiXW0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/oceano_2_0.jpg?itok=ge3wU4Qr",
-   "credito": "© Arquivo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-19T02:56:32+00:00"
  }
 ]
