@@ -1,5 +1,379 @@
 [
  {
+  "id": "aacc665e21",
+  "slug": "por-que-o-brasil-entrou-na-mira-dos-eua-na-importacao-de-chips-de-ia-d-aacc66",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Por que o Brasil entrou na mira dos EUA na importação de chips de IA da Nvidia",
+  "linha_fina": "Restrição americana inclui o país entre cinco destinos com risco de desvio de chips avançados; data center da ByteDance no Ceará é apontado como possível motivação.",
+  "corpo": [
+   "O Brasil passou a figurar, a partir de novembro, entre os cinco países cujas empresas precisarão de licença prévia do governo dos Estados Unidos para importar aceleradores de inteligência artificial de ponta da Nvidia, como as linhas H100, H200 e Blackwell. Além do Brasil, a lista inclui Indonésia, Singapura, Tailândia e Malásia. Cada pedido será analisado individualmente antes de ser autorizado ou negado.",
+   "A medida foi adotada após o episódio envolvendo Alice Huang, que representava nos EUA a empresa de Singapura Megaspeed, suspeita de revender processadores avançados da Nvidia de forma clandestina à China. O Escritório de Indústria e Segurança (BIS), ligado ao Departamento de Comércio americano, classifica os cinco países como \"destinos com risco inaceitável de desvio\". Segundo a norma, o temor oficial é de segurança nacional, pois a capacidade computacional poderia ser usada em atividades militares, de inteligência e em ciberataques. A restrição vale tanto para os chips físicos quanto para o uso remoto de data centers por empresas chinesas.",
+   "Consultorias de inteligência de mercado ouvidas pela reportagem, a Arizton Advisory & Intelligence e a Mordor Intelligence, afirmaram que empresas chinesas de fato usam infraestrutura computacional no exterior, mas disseram não encontrar evidências de que o Brasil seja um destino relevante para essa demanda. A Mordor contabiliza 153 data centers em operação no país, a maioria voltada a bancos, armazenamento de dados e sistemas de recomendação, que não usam os chips alvo da restrição.",
+   "Entre os projetos que podem demandar esses componentes está o data center que a ByteDance, dona do TikTok, constrói no Pecém, no Ceará. A primeira fase, prevista para 2027, terá 200 MW de capacidade. Em março, o The Wall Street Journal relatou que a empresa planejava usar chips avançados da Nvidia na Malásia de forma remota, o que a ByteDance não comentou. A empresa também não respondeu aos questionamentos sobre o projeto brasileiro. Já o governo federal anunciou em setembro o Redata, regime de incentivos fiscais para data centers voltados à exportação de serviços.",
+   "O Departamento de Comércio americano não respondeu aos questionamentos da reportagem. Até o momento, a China acusa Washington de ampliar indevidamente o conceito de segurança nacional para justificar controles comerciais. No mesmo contexto, o Congresso americano aprovou por unanimidade na segunda-feira (21/12) uma lei que endurece controles sobre equipamentos e exige o rastreamento de semicondutores."
+  ],
+  "tags": [
+   "Nvidia",
+   "inteligência artificial",
+   "chips",
+   "Brasil China"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
+    "url": "https://www.agazeta.com.br/mundo/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/GmyP4khoXLIQvl7EIFdX7b8bP9c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/toms7572.jpg?itok=iR4-LxPl",
+   "credito": "© Tomaz Silva/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T08:50:15+00:00"
+ },
+ {
+  "id": "a925504308",
+  "slug": "mulher-diz-ter-levado-voadora-apos-filmar-casal-agredindo-crianca-em-s-a92550",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Mulher diz ter levado voadora após filmar casal agredindo criança em shopping de SP",
+  "linha_fina": "Caso aconteceu no Brisamar Shopping, em São Vicente, e a Polícia Civil investiga para identificar os suspeitos.",
+  "corpo": [
+   "Uma mulher de 51 anos afirmou ter sido atingida por uma voadora depois de gravar um casal que agredia uma criança dentro do Brisamar Shopping, no Centro de São Vicente, no litoral paulista. O caso ocorreu por volta das 18h de domingo (20), segundo o relato divulgado pelo g1 nesta terça-feira (22), e a Polícia Civil realiza investigações para identificar os suspeitos.",
+   "De acordo com a vítima, que preferiu não se identificar, ela fazia compras de Natal quando ouviu gritos de uma criança de cerca de três anos. Ela afirmou ter visto um homem puxar o menino pela orelha e dar um soco em suas costas. Em seguida, uma mulher se aproximou gritando e também agrediu a criança com um objeto, que não foi identificado. Não há confirmação do grau de parentesco entre o casal e o menino.",
+   "Ao gravar a cena, a mulher relatou que a suspeita deixou a criança com o homem e a atingiu com uma voadora. Segundo ela, o golpe a derrubou, fazendo-a bater a cabeça, e a agressora ainda a atingiu com socos. A vítima disse ter ferimentos na cabeça e no pescoço, além de escoriações no braço e no joelho.",
+   "A mulher afirmou que foi socorrida por um bombeiro e pelo segurança do shopping, que a atenderam bem, mas criticou o fato de o casal ter deixado o local com a criança sem ser identificado e sem que a polícia fosse acionada pelo centro comercial. Ela registrou o caso por conta própria no 1º Distrito Policial de São Vicente na segunda-feira (21), e a ocorrência é investigada como lesão corporal. Em nota ao g1, o shopping afirmou que a vítima foi atendida e liberada para registrar o boletim de ocorrência."
+  ],
+  "tags": [
+   "São Vicente",
+   "violência infantil",
+   "Brisamar Shopping",
+   "lesão corporal"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Mulher leva voadora após filmar casal agredindo criança em shopping no litoral de SP; VÍDEO",
+    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/22/mulher-leva-voadora-apos-filmar-casal-agredindo-crianca-em-shopping-no-litoral-de-sp-video.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-22T08:50:20+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "b6109725e8",
+  "slug": "gremio-busca-meia-de-criacao-para-2027-apos-saida-de-quatro-jogadores-b61097",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Grêmio busca meia de criação para 2027 após saída de quatro jogadores da posição",
+  "linha_fina": "Clube tenta recompor setor enfraquecido com um jogador que atue perto dos atacantes e tenha faro de gol; Everton Ribeiro e Melk estão entre os nomes observados",
+  "corpo": [
+   "O Grêmio pretende preencher, para a temporada de 2027, uma lacuna antiga do elenco: a ausência de um meia de criação. Após se desfazer de quatro jogadores da posição ao longo deste ano, o clube passa a procurar um atleta que se aproxime dos atacantes e tenha facilidade para balançar as redes.",
+   "Entre os nomes considerados está Everton Ribeiro, que deixou o Bahia recentemente, e que foi procurado pelo técnico Renato Portaluppi. O meia Melk, do Ceará, também é acompanhado pelo departamento de futebol.",
+   "Atualmente, o principal meia do plantel é Filip Krovinovic, que chegou em julho por indicação do head scout Carlos Silva, ainda sob o comando de Luís Castro, treinador com quem já havia trabalhado no Rio Ave. Na época, a ideia era contar com um meia de criação, pedido da comissão anterior. Com Renato Portaluppi, porém, o estilo passou a priorizar a ligação direta, e Krovinovic perdeu espaço no time titular. Segundo o próprio jogador, o treinador o orientou a ficar mais próximo da área.",
+   "Na última temporada, a direção atual encerrou a relação com os meias herdados da gestão anterior: Cristaldo e William tiveram os contratos rescindidos, Monsalve foi emprestado ao Estudiantes até meados de 2027 e Gabriel Mec foi vendido ao Porto.",
+   "Nos bastidores, a busca é considerada difícil, tanto pelas características técnicas exigidas quanto pela limitação financeira. O clube quer atletas livres no mercado e precisa reduzir a folha salarial para 2027. Renato Portaluppi, que assumiu o time com a equipe próxima da zona de rebaixamento, adotou uma postura defensiva e pretende, na próxima temporada, implementar um esquema tático mais equilibrado."
+  ],
+  "tags": [
+   "Grêmio",
+   "Everton Ribeiro",
+   "Krovinovic",
+   "mercado da bola"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Grêmio busca reforço para a criação depois da saída de quatro meias em 2026",
+    "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/22/gremio-busca-reforco-para-a-criacao-depois-da-saida-de-quatro-meias-em-2026.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-22T08:50:25+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "5da47f9358",
+  "slug": "china-pede-que-eua-deixem-de-prejudicar-lacos-com-a-america-latina-apo-5da47f",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "China pede que EUA deixem de prejudicar laços com a América Latina após revogação de vistos",
+  "linha_fina": "Pequim critica sanções americanas contra nove cidadãos de quatro países do Caribe e da América Central, acusados de atuar em favor do Partido Comunista Chinês.",
+  "corpo": [
+   "A China pediu nesta terça-feira (22) que os Estados Unidos deixem de interferir na cooperação entre Pequim e os países da América Latina e do Caribe. A cobrança foi feita pelo porta-voz do Ministério das Relações Exteriores chinês, Guo Jiakin, em entrevista coletiva regular, após Washington revogar os vistos de nove cidadãos da região por supostas ligações com o Partido Comunista Chinês (PCC).",
+   "As restrições foram anunciadas na segunda-feira (21) pelo secretário de Estado americano, Marco Rubio, por meio de comunicado. Segundo o documento, os visados são cidadãos de Belize, Jamaica, Panamá e Trinidad e Tobago que, na avaliação de Washington, agiam em nome do PCC para prejudicar interesses de segurança nacional dos EUA. Entre os atingidos estão o ex-ministro panamenho de Energia Juan Manuel Urriola Tam e o ex-ministro trinitário da Segurança Nacional Fitzgerald Ethelbert Hinds. Na Jamaica, a medida atingiu o empresário Ziping Chen, acusado pelo governo americano de facilitar vínculos ilegais entre autoridades jamaicanas e entidades chinesas.",
+   "Em entrevista coletiva em Port of Spain, capital de Trinidad e Tobago, Hinds negou ter recebido qualquer tipo de suborno ao longo da carreira política. Ele disse ter sido informado sobre a revogação de seu visto, sem receber explicações, e pediu que Rubio ou outra pessoa com acesso à informação detalhe as acusações.",
+   "Na avaliação do governo chinês, a medida americana busca usar questões de segurança nacional como pretexto para acusações sem fundamento contra Pequim e o PCC. Guo afirmou que a cooperação da China com a região não tem cálculos geopolíticos, se baseia em benefício mútuo e não é direcionada a terceiros. Ele pediu que os EUA abandonem preconceitos ideológicos e atos de intimidação.",
+   "Rubio afirmou que o governo do presidente Donald Trump seguirá usando restrições e revogações de vistos para proteger a segurança nacional, fortalecer alianças e defender a estabilidade do hemisfério. O comunicado americano também diz que as medidas rejeitam tentativas de Pequim de coagir e corromper parceiros regionais."
+  ],
+  "tags": [
+   "China",
+   "Estados Unidos",
+   "América Latina",
+   "vistos"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "China adverte os EUA para que parem de prejudicar seus laços com a América Latina após revogação de vistos",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/22/china-adverte-os-eua-para-que-parem-de-prejudicar-seus-lacos-com-a-america-latina.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/6gR_LN0uqn18rJi4ONoSyMc41LQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/briefing-itamaraty_mcamgo_abr_16082023-4.jpg?itok=1AACeM2i",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T08:50:32+00:00"
+ },
+ {
+  "id": "ba11bcfc33",
+  "slug": "governo-fiscaliza-fim-da-escala-6x1-e-dara-dupla-visita-a-empresas-nos-ba11bc",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Governo fiscaliza fim da escala 6x1 e dará dupla visita a empresas nos primeiros 90 dias",
+  "linha_fina": "Auditores do Ministério do Trabalho começam a verificar o cumprimento da escala 5x2 e da jornada de 42 horas previstas na emenda 141.",
+  "corpo": [
+   "O Ministério do Trabalho e Emprego (MTE) passou a fiscalizar o cumprimento do fim da escala 6x1 nas empresas do país. Desde a quarta-feira (16), data em que a mudança entrou em vigor, as companhias devem seguir o que determina a emenda constitucional 141, que prevê a jornada semanal de no máximo 42 horas, com escala 5x2 e duas folgas remuneradas por semana, uma delas preferencialmente aos domingos.",
+   "Nos primeiros 90 dias, os auditores-fiscais adotarão o critério da dupla visita. A primeira fiscalização terá caráter orientador e dará à empresa prazo para se adequar. Caso a irregularidade persista, a companhia poderá ser autuada e responder a processo administrativo, que pode resultar em sanções, incluindo multa. O valor da penalidade não foi especificado.",
+   "A dupla visita não será aplicada quando a empresa tentar impedir ou dificultar a fiscalização, não apresentar registros solicitados ou quando houver indícios de fraude. Nesses casos, segundo o ministério, os auditores poderão lavrar a autuação imediatamente.",
+   "Na visita, os auditores verificarão a existência de escala de revezamento mensal onde há trabalho aos domingos, a concessão de duas folgas semanais ou média de duas no mês quando negociada com a categoria, a ausência de trabalhadores com mais de seis dias seguidos de jornada, o controle da jornada e o pagamento de horas extras, além da revisão dos fatores de risco à saúde quando a nova escala puder provocar adoecimentos. Categorias essenciais que trabalham aos domingos e feriados devem organizar revezamento e garantir folga compensatória; na ausência dela, as horas devem ser pagas em dobro.",
+   "Trabalhadores podem denunciar irregularidades pelo canal de denúncias da Secretaria de Inspeção do Trabalho, que exige conta no portal Gov.br, pelo telefone 158, procurando sindicatos ou o Ministério Público do Trabalho (MPT), que também recebe queixas por seu site. O Disque 100 e o Fala.BR são outras alternativas. Segundo a Central Única dos Trabalhadores (CUT), os sindicatos também estão abertos para receber queixas. O órgão prepara ainda uma cartilha com base na emenda, no decreto assinado pelo presidente Luiz Inácio Lula da Silva e pelo ministro do Trabalho, Luiz Marinho, e nas portarias que regulamentam descanso semanal remunerado e exceções para categorias especiais."
+  ],
+  "tags": [
+   "escala 6x1",
+   "Ministério do Trabalho",
+   "fiscalização trabalhista",
+   "jornada de trabalho"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Governo fiscaliza fim da escala 6x1 e orienta empresas nos primeiros 90 dias; entenda",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-fiscaliza-fim-da-escala-6x1-e-orienta-empresas-nos-primeiros-90-dias-entenda.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/xBgImOAlEQl_bLprN_mmkdtrDL8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/mcm_7925.jpg.jpg?itok=kXpuxbb8",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T08:50:38+00:00"
+ },
+ {
+  "id": "a871de56e4",
+  "slug": "paineis-medievais-saqueados-por-nazistas-serao-leiloados-em-nova-york-a871de",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Painéis medievais saqueados por nazistas serão leiloados em Nova York por cerca de US$ 1 milhão",
+  "linha_fina": "Obras de um mestre sienense do século 14 estavam catalogadas como peças do século 19 e foram identificadas após pesquisa de um especialista da Christie's.",
+  "corpo": [
+   "Dois painéis de madeira com cenas da Paixão de Cristo, atribuídos a um mestre sienense do século 14, serão leiloados pela Christie's em fevereiro, em Nova York. Segundo a casa de leilões, o conjunto pode alcançar cerca de US$ 1 milhão. As peças haviam sido apresentadas em um leilão na cidade alemã de Augsburg como obras do século 19, com estimativa inicial de 200 euros cada.",
+   "A identificação começou em junho, quando Oliver Rordorf, especialista em antigos mestres da Christie's, viu o catálogo do leilão alemão durante uma viagem a Londres. Ao pesquisar fotografias de pinturas da mesma época, ele encontrou um arquivo com imagens em preto e branco das obras, nas quais havia uma anotação no verso citando Harry Fuld e a atribuição a Barna da Siena. Após meses de estudos, especialistas concluíram que as peças foram criadas no século 14 e atribuíram os painéis a Andrea Vanni, pintor, político e diplomata sienense.",
+   "A pesquisa também revelou o histórico das obras. Pertencentes ao colecionador judeu Harry Fuld Sr., os painéis foram guardados pelo filho, Harry Fuld Jr., antes de ele deixar a Alemanha em 1937. Em 1943, as peças foram vendidas em leilão pelos nazistas. Com o nome de Fuld, Rordorf localizou o banco de dados do governo alemão sobre arte saqueada e encontrou os contatos do escritório que representa o espólio. Após o alerta, a casa de leilões alemã Kunstauktionshaus Georg Rehm retirou os painéis de sua programação.",
+   "Os atuais proprietários, um casal de idosos que esvaziava um apartamento, herdaram os painéis e não sabiam do valor nem da origem das obras, segundo seu advogado, Oliver Kautz. Pelo acordo entre as partes, parte dos recursos da venda será destinada à Magen David Adom UK, braço de arrecadação do serviço israelense de ambulâncias que herdou o espólio de Fuld Jr., morto em 1963. A organização ainda busca cerca de cem itens de Fuld confiscados pela Gestapo, afirma sua advogada, Imke Gielen.",
+   "Os detalhes financeiros do acordo não foram divulgados. O CEO da casa alemã, Christoph Neureuther, afirmou que gostaria de ter leiloado as peças em sua própria instituição, mas que o valor estimado está acima do que costuma tratar."
+  ],
+  "tags": [
+   "arte saqueada",
+   "nazismo",
+   "Christie's",
+   "leilão"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Obras-primas saqueadas por nazistas quase são vendidas por apenas R$ 1.200",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/obras-primas-saqueadas-por-nazistas-quase-sao-vendidas-por-apenas-r-1200.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-22T08:50:43+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "745df055bc",
+  "slug": "professor-morre-apos-discurso-em-formatura-de-escola-estadual-em-santo-745df0",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Professor morre após discurso em formatura de escola estadual em Santos",
+  "linha_fina": "João Gilberto Gonçalves Clementino sofreu parada cardíaca durante a cerimônia na Escola Estadual Olga Cury; vídeos mostram sua fala pouco antes do mal súbito.",
+  "corpo": [
+   "O professor João Gilberto Gonçalves Clementino morreu no sábado (19), após sofrer uma parada cardíaca durante a cerimônia de formatura da Escola Estadual Olga Cury, realizada no Centro de Convenções de Santos, no litoral paulista. Segundo informações apuradas pelo g1, ele havia sido escolhido como um dos paraninfos da turma do 3º ano da unidade, localizada no bairro Aparecida.",
+   "Vídeos obtidos pelo g1 mostram o docente discursando pouco antes de passar mal. Nas imagens, ele aparece emocionado e pediu desculpas antecipadamente caso chorasse durante a fala. No texto, falou sobre amor, sabedoria e felicidade como pilares da vida, dedicou trechos aos colegas, aos pais dos formandos e aos alunos, e expressou o desejo de reencontrá-los no futuro.",
+   "Após o início do mal súbito, pessoas presentes acionaram o Serviço de Atendimento Móvel de Urgência (Samu), que prestou o atendimento inicial e encaminhou o professor à Unidade de Pronto Atendimento (UPA). Ele não resistiu. Em nota, a Secretaria da Educação do Estado de São Paulo (Seduc-SP) lamentou o falecimento e manifestou solidariedade aos familiares e à comunidade escolar.",
+   "A formanda Júlia Fernandes Costa, que teve João Gilberto como professor durante um ano, afirmou que ele foi uma figura marcante para a turma, como mentor e amigo. Ela contou que os estudantes conversaram com o professor horas antes da cerimônia e que a notícia da morte foi recebida com choque ainda no dia da formatura."
+  ],
+  "tags": [
+   "Santos",
+   "Escola Olga Cury",
+   "formatura",
+   "professor"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Vídeo mostra professor em discurso de formatura pouco antes de morrer: 'Peço desculpas se eu chorar'",
+    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/22/video-mostra-professor-em-discurso-de-formatura-pouco-antes-de-morrer-peco-desculpas-se-eu-chorar.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://sedu.es.gov.br/media/Imagens/FB_IMG_1560207881237%281%29.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=eKTsKAanKY6L8ED2UwP5OUy8qqdP17TJd5mObYm82EQ%3D",
+   "credito": "Sedu-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T08:50:48+00:00"
+ },
+ {
+  "id": "0be6cd8e84",
+  "slug": "inter-promove-reformulacao-apos-rebaixamento-com-nove-saidas-de-jogado-0be6cd",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Inter promove reformulação após rebaixamento com nove saídas de jogadores",
+  "linha_fina": "Clube também troca integrantes da comissão técnica, da diretoria e da comunicação, enquanto negocia reforços sob restrições da Fifa.",
+  "corpo": [
+   "O Inter iniciou uma reformulação que vai além do elenco, após o rebaixamento para a Série B. Até o momento, nove jogadores deixam o clube, e outros sete integrantes da comissão técnica ou da diretoria também saem, segundo levantamento da reportagem.",
+   "Entre os atletas que deixam o Beira-Rio estão Rochet, Bruno Henrique, Thiago Maia e Ronaldo, que encerraram seus contratos. Félix Torres, Kayky e Alerrandro retornam, respectivamente, ao Corinthians, ao Bahia e ao CSKA, ao fim dos empréstimos. Já o volante Bruno Gomes foi acertado com o Bahia por cerca de R$ 26 milhões. Villagra, que atingiu a cláusula de compra obrigatória, não deve permanecer, pois o clube não tem recursos para arcar com o salário e o valor de aquisição; o Inter avalia agora se compra o jogador e busca um interessado ou se negocia diretamente com o CSKA.",
+   "A crise financeira, agravada pelo rebaixamento, deve levar a direção a reduzir a folha salarial. Os jogadores serão convocados para conhecer a nova realidade do clube e decidir entre aceitar uma adequação de salário ou buscar outro destino. Nesse contexto, o capitão Alan Patrick e Braian Aguirre, alvo de clubes argentinos, aparecem como possíveis saídas.",
+   "Na comissão técnica e na diretoria, o técnico Eduardo Baptista deixou o cargo, e o CEO Giovane Zanardo também sai. Fabinho Soldado deu lugar a Júlio Rondinelli como executivo, e Rodrigo Weber substituiu Renan Bloise na gerência de mercado. Pablo Fernandez foi desligado, Ricardo Colbachini retornou para o posto de auxiliar e o preparador de goleiros Rogério Maia foi demitido. Fábio Mahseredjian foi contratado como preparador físico. Na base, Jorge Macedo volta ao lugar de Carlos Noval, e a área de comunicação também passou por mudanças.",
+   "Por outro lado, a direção afirma ter 11 pré-acertos com reforços, entre eles o goleiro Tadeu, o lateral-esquerdo Djalma e o centroavante Pedro Raul. Para confirmar as contratações, porém, o clube precisa derrubar cinco transfer bans impostos pela Fifa por atrasos de pagamento, punição que impede o registro de novos jogadores."
+  ],
+  "tags": [
+   "Inter",
+   "Série B",
+   "reformulação",
+   "Fifa"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Inter acelera reformulação com saída de nove jogadores e trocas na comissão; veja nomes",
+    "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/22/inter-acelera-reformulacao-com-saida-de-nove-jogadores-e-trocas-na-comissao-veja-nomes.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/IEtFh7aq_hYt8XTKZrvP0w8osZM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/54718382412_053ac802c5_3k.jpg?itok=u7WFOfn1",
+   "credito": "© Henrique Lima/BFR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T08:50:53+00:00"
+ },
+ {
+  "id": "eb2b4151f7",
+  "slug": "como-lidar-com-parentes-de-quem-voce-nao-gosta-nas-festas-de-fim-de-an-eb2b41",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Como lidar com parentes de quem você não gosta nas festas de fim de ano",
+  "linha_fina": "Psicólogas e neurocientista orientam sobre limites, assuntos evitados e formas de manter a calma em encontros familiares no Natal e no Ano Novo.",
+  "corpo": [
+   "Com a chegada do Natal e do Ano Novo, muitas famílias se reúnem às vésperas das celebrações, e alguns convidados podem ser pessoas com quem a relação é difícil. Segundo especialistas ouvidas pela reportagem, o contexto de um ano eleitoral pode aumentar a tensão à mesa, sobretudo entre quem se desentendeu nas urnas.",
+   "A psicóloga Maria Tereza Maldonado, especializada em terapia de família, afirma que participar desses encontros não é obrigatório apenas por se tratar de parentes. Já a psicóloga clínica Cristiane Rayes, especialista em orientação familiar, recomenda avaliar os prós e contras antes de decidir. Para ela, quem vai à ceia contra a vontade tende a piorar o clima, por isso, se a escolha for não comparecer, o ideal é fazê-la de forma consciente.",
+   "Para quem decide participar, as especialistas sugerem combinar previamente quais temas ficarão de fora da conversa, como política e esportes, e manter a calma diante de perguntas incômodas. Maldonado orienta ainda a se aproximar de quem se quer bem e a cumprimentar com educação a pessoa com quem há atrito. Rayes destaca que estabelecer limites de contato, de assunto e de tempo de permanência deve ser feito de forma firme e educada, sem grosseria.",
+   "A neurocientista comportamental Bruna Dimantas, mestre em neurociência pelo London College, recomenda respirar fundo e lenta­mente, prática que, segundo ela, ajuda a reduzir a ansiedade, e desviar a atenção para outra atividade mental quando a situação ficar desconfortável. Para Rayes, o período também pode ser uma oportunidade para refletir sobre o ressentimento e avaliar se vale a pena mantê-lo."
+  ],
+  "tags": [
+   "Natal",
+   "Ano Novo",
+   "relações familiares",
+   "saúde mental"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Como lidar com alguém de quem você não gosta nas festas de Natal e Ano Novo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/como-lidar-com-alguem-de-quem-voce-nao-gosta-nas-festas-de-natal-e-ano-novo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/-HBWoxhtdBo9jpY6X0pHcvIGFuU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rj_secom_abr_311220182467.jpg?itok=uCPHLvPo",
+   "credito": "© Alexandre Macieira/SECOM / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T08:50:58+00:00"
+ },
+ {
+  "id": "3b68941aac",
+  "slug": "negociacao-em-genebra-aprova-acordo-sobre-armas-biologicas-apos-quatro-3b6894",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Negociação em Genebra aprova acordo sobre armas biológicas após quatro anos",
+  "linha_fina": "Relatório final do grupo de trabalho da convenção de 1972 foi aprovado por consenso na madrugada de sexta-feira, 11 de dezembro.",
+  "corpo": [
+   "Em Genebra, delegados de 189 países aprovaram por consenso, na madrugada de sábado, o relatório final de um grupo de trabalho que negocia a convenção sobre a proibição de armas biológicas e toxínicas, assinada em 1972. A sessão, presidida pelo embaixador brasileiro Frederico Meyer, avançou nos minutos finais de uma negociação que se arrastava por quatro anos e chegou a ser suspensa por algumas horas para ganhar tempo.",
+   "O acordo reabre o caminho para medidas de verificação, inclusive de caráter obrigatório, tema que havia fracassado em 2001 na mesma sede da ONU. Segundo o material, o avanço mais relevante foi a criação de dois mecanismos: um de assessoramento científico, voltado à prevenção, e outro de cooperação internacional, com fundo fiduciário para financiar projetos de uso pacífico das ciências da vida.",
+   "Ao comentar o resultado, o chanceler Mauro Vieira afirmou que a negociação demonstra que o multilateralismo pode gerar resultados concretos. O secretário-geral da ONU, António Guterres, classificou o acordo como uma oportunidade que se apresenta apenas uma vez por geração.",
+   "O texto também registra que o avanço da biotecnologia, acelerado pela inteligência artificial, aumentou a preocupação com o risco de ataques biológicos, e que o mecanismo de assessoramento científico exigiu que os governos concordassem em garantir a liberdade de cientistas divergirem."
+  ],
+  "tags": [
+   "armas biológicas",
+   "Genebra",
+   "desarmamento",
+   "ONU"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "O Brasil e o maior acordo contra as armas biológicas em meio século",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-brasil-e-o-maior-acordo-contra-as-armas-biologicas-em-meio-seculo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/VlJNOzlYX4QgOEwXayxosFUtXlg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/tratado_proibicao_armas_nucleares.jpg?itok=bu_ZuZu4",
+   "credito": "© Paola De Orte/Correspondente da Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T08:51:02+00:00"
+ },
+ {
+  "id": "c75b3ea082",
+  "slug": "empresa-dos-emirados-ligada-a-familia-trump-disputa-mina-de-ouro-na-ve-c75b3e",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Empresa dos Emirados ligada à família Trump disputa mina de ouro na Venezuela",
+  "linha_fina": "Gold Reserve processa International Resources Holding; intervenção da Casa Branca e do secretário Marco Rubio acirrou o conflito sobre o projeto Siembra Minera.",
+  "corpo": [
+   "Uma disputa dentro do governo de Donald Trump envolve o destino da jazida de ouro Siembra Minera, na Venezuela, controlada pelos Estados Unidos desde a captura de Nicolás Maduro em janeiro. A Gold Reserve, empresa norte-americana, move um processo de US$ 1,2 bilhão contra a International Resources Holding (IRH), companhia dos Emirados Árabes Unidos, que nega as alegações apresentadas na ação.",
+   "Segundo a ação, a IRH obteve ilegalmente direitos sobre o projeto e exigiu US$ 1,2 bilhão por uma participação de 20%. A Gold Reserve afirma ainda que a Casa Branca interveio indevidamente em favor da empresa dos Emirados. Pelo menos seis pessoas próximas ao assunto relataram à Reuters que o gabinete da então chefe de gabinete Susie Wiles pressionou uma empresa sediada nos Estados Unidos a aceitar um acordo que daria à companhia emiradense participação majoritária no projeto. Wiles deixou a Casa Branca em novembro e não se pronunciou.",
+   "Em 17 de setembro, em uma reunião reservada na Casa Branca, o secretário de Estado Marco Rubio pediu que o governo deixasse de interferir no projeto, argumentando que as ações poderiam sugerir o favorecimento de uma empresa ligada à família Trump. Segundo duas fontes, Rubio se concentrou em dois pontos: o pedido da Gold Reserve para que Michael Boulos, genro de Trump, defendesse seus interesses junto ao governo e a relação entre o xeque Tahnoon bin Zayed al-Nahyan, controlador da IRH, e negócios da família, como investimentos na empresa de criptomoedas World Liberty Financial e na Affinity Partners, de Jared Kushner. A Reuters não confirmou esses relatos de forma independente.",
+   "Desde a intervenção de Rubio, o avanço do acordo da IRH estaria paralisado. Fontes afirmaram que a empresa depende de uma licença do Escritório de Controle de Ativos Estrangeiros, do Departamento do Tesouro, que dificilmente seria concedida sem a aprovação de Rubio. A IRH afirmou ter fechado um acordo para a mina, sem especificar com qual parte, e disse aguardar a licença. A Gold Reserve, por meio de seu CEO, Paul Rivett, afirmou estar bem posicionada para conduzir o projeto à produção assim que o marco regulatório estiver definido. Boulos e a Casa Branca não responderam aos pedidos de comentário."
+  ],
+  "tags": [
+   "Venezuela",
+   "Donald Trump",
+   "mineração",
+   "Gold Reserve"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Empresa dos Emirados ligada à família Trump queria mina na Venezuela; ajuda da Casa Branca acirrou disputa",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/empresa-dos-emirados-ligada-a-familia-trump-queria-mina-na-venezuela-ajuda-da-casa-branca-acirrou-disputa.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1600363503477-a8d1d6d57dfc?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8Z29sZCUyMG1pbmV8ZW58MXwwfHx8MTc5NzkyOTcwMHww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1600363503477-a8d1d6d57dfc?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8Z29sZCUyMG1pbmV8ZW58MXwwfHx8MTc5NzkyOTcwMHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Albert Hyseni / Unsplash",
+   "autor": "Albert Hyseni",
+   "autor_url": "https://unsplash.com/@alberthyseni?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "white and black airplane on brown sand during daytime",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-22T08:51:09+00:00"
+ },
+ {
   "id": "0ed929a646",
   "slug": "mae-de-jovem-do-parana-desaparecido-na-ucrania-diz-que-filho-queria-vo-0ed929",
   "editoria": "brasil",
@@ -1672,7 +2046,12 @@
     "url": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/brk-ambiental/noticia/2026/12/22/aguas-dancantes-unem-tecnologia-e-inclusao-na-lagoa-de-imboassica.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/11/13/150231/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-22T03:43:43+00:00",
   "sem_foto_ok": true
  },
@@ -20641,387 +21020,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-20T08:44:02+00:00"
- },
- {
-  "id": "1ad5fd02e8",
-  "slug": "sao-paulo-intensifica-busca-por-reforcos-e-inicia-contatos-com-empresa-1ad5fd",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "São Paulo intensifica busca por reforços e inicia contatos com empresários e clubes",
-  "linha_fina": "Clube tenta fechar contratações antes da apresentação do elenco, marcada para 2 de janeiro, com o zagueiro Patrick entre os alvos.",
-  "corpo": [
-   "O São Paulo intensificou nos últimos dias a procura por reforços para a próxima temporada. Segundo a reportagem, o clube passou a abrir contatos com empresários e a transformar o interesse em tentativas concretas de contratação para o elenco que será comandado pelo técnico Rafael Guanaes.",
-   "A meta da diretoria é fechar novos jogadores antes da apresentação do grupo, prevista para 2 de janeiro, no CT da Barra Funda. Ainda de acordo com a apuração, a falta de tempo e de recursos financeiros é apontada como o principal obstáculo, mas o clube acredita que conseguirá acelerar as negociações.",
-   "Um dos nomes em análise é o zagueiro Patrick, do Novorizontino. O São Paulo manifestou ao clube do interior o interesse em contratá-lo e propôs pagar um valor ainda não definido em duas parcelas, uma em março e outra em junho. Não há acordo fechado, mas a expectativa é que o assunto seja resolvido no início da próxima semana, em reunião entre as partes.",
-   "Os movimentos devem incluir outras contratações, já que alguns atletas deixarão o elenco. Felipe Preis, Young, Jandrei, Matheus Belém, Tolói, Patryck Lanza, Iago, Cauã Lucca e Cauly já sabem que não seguirão no clube em 2027. Além disso, o futuro dos atacantes Lucas e Artur ainda é incerto. As saídas devem abrir espaço no orçamento e no elenco para novas chegadas.",
-   "Até o momento, o São Paulo não tem nenhum reforço anunciado para a próxima temporada. Com a aproximação do fim do ano, a tendência é que as negociações ganhem força nos próximos dias."
-  ],
-  "tags": [
-   "São Paulo",
-   "reforços",
-   "Patrick",
-   "mercado da bola"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "São Paulo vai ao mercado em busca de reforços e inicia contatos para contratar jogadores",
-    "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/20/sao-paulo-vai-ao-mercado-em-busca-de-reforcos-e-inicia-contatos-para-contratar-jogadores.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/4ljIZeTKrsNhmgoRMcRbNppx33E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/luizao_20_anos_sp_para_west_ham.jpg?itok=-kLsQqZH",
-   "credito": "© Rubens Chiri / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T08:44:06+00:00"
- },
- {
-  "id": "51d8db80a5",
-  "slug": "padarias-de-erechim-rs-apostam-em-sabores-como-nata-com-vinho-e-maracu-51d8db",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Padarias de Erechim (RS) apostam em sabores como nata com vinho e maracujá no panetone de Natal",
-  "linha_fina": "Produtores do Norte gaúcho testam receitas menos convencionais e buscam equilíbrio entre recheio e identidade artesanal do produto.",
-  "corpo": [
-   "Em Erechim, no Norte do Rio Grande do Sul, a produção de panetones para o Natal já ganhou ritmo nas padarias, com a aposta em combinações fora do tradicional. Além das receitas conhecidas, versões de nata com vinho, maracujá e morango estão entre as novidades que devem disputar espaço nas festas de fim de ano.",
-   "Em um supermercado da cidade, a fabricação artesanal soma mais de duas décadas. Segundo o padeiro Sadi Ianke, a casa produz panetone há mais de 27 anos. \"Faz mais de 27 anos que produzimos panetone. E o panetone é qualidade\", afirmou.",
-   "A proprietária do estabelecimento, Silvana Fávero, destacou que a nata com vinho é a principal novidade deste ano, e que outras opções, como maracujá, morango e napolitano, também estão em desenvolvimento. Antes de entrar na lista de produtos, as receitas passam por testes para equilibrar os ingredientes e preservar o sabor característico do panetone. Segundo Silvana, a essência é usada em quantidade menor, pois o excesso pode deixar o gosto intenso demais e encobrir os demais ingredientes.",
-   "O consumidor também influencia a escolha dos sabores. O cliente Felipe Martini afirmou que costuma experimentar diferentes versões do produto e que o período de fim de ano fica mais especial com o panetone."
-  ],
-  "tags": [
-   "panetone",
-   "Erechim",
-   "Natal",
-   "Rio Grande do Sul"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Produção de panetones no RS aposta em sabores de napolitano, maracujá e nata com vinho para o Natal",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/producao-de-panetones-no-rs-aposta-em-sabores-de-napolitano-maracuja-e-nata-com-vinho-para-o-natal.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Z4eLsTcZ_l8s4BnRBJ46WEX_Ugs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rov_abr_180920185540.jpg?itok=RGDOsI9X",
-   "credito": "© Rovena Rosa/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T08:44:10+00:00"
- },
- {
-  "id": "ea4f170c5d",
-  "slug": "ferroviaria-recebe-o-palmeiras-neste-domingo-na-final-do-paulistao-fem-ea4f17",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Ferroviária recebe o Palmeiras neste domingo na final do Paulistão Feminino",
-  "linha_fina": "Decisão de volta acontece às 15h30, na Arena da Fonte Luminosa, em Araraquara, após empate por 1 a 1 em Barueri.",
-  "corpo": [
-   "A Ferroviária e o Palmeiras se enfrentam neste domingo, às 15h30 (horário de Brasília), na Arena da Fonte Luminosa, em Araraquara (SP), pela partida de volta da final do Campeonato Paulista Feminino de 2026. A transmissão ao vivo será feita pelo sportv, além da Globo, YouTube/CazeTV, Record News e HBO Max.",
-   "O primeiro jogo da decisão, disputado em Barueri (SP) na última quarta-feira, terminou empatado em 1 a 1. Como a Ferroviária terminou a fase de classificação com a melhor campanha, a equipe do interior decide o título em casa. Em caso de nova igualdade no placar, a conquista será definida na disputa de pênaltis.",
-   "Na campanha da competição, a Ferroviária somou sete vitórias, dois empates e uma derrota. O Palmeiras, por sua vez, registrou seis triunfos, dois empates e duas derrotas. Para chegar à final, as Guerreiras Grenás passaram pelo Bragantino na semifinal, vencendo as duas partidas, por 1 a 0 fora de casa e por 2 a 0 na Fonte Luminosa. Já as Palestrinas superaram o São Paulo, perdendo por 1 a 0 na ida e vencendo por 1 a 0 na volta, com vitória nos pênaltis por 4 a 3.",
-   "O Palmeiras busca o quinto título estadual e o terceiro consecutivo. A Ferroviária tenta voltar a vencer a competição após 13 anos, já que sua última conquista foi em 2013. O clube do interior soma três taças do Paulistão em sua história.",
-   "A arbitragem será comandada pela árbitra Edina Alves Batista, auxiliada por Fabrini Bevilaqua Costa e Izabele de Oliveira. Ana Caroline D'eleuterio de Sousa Carvalho e Juliana Vicentin Esteves atuarão como quarta e quinta árbitras, e Daiane Muniz será a responsável pelo VAR."
-  ],
-  "tags": [
-   "Paulistão Feminino",
-   "Ferroviária",
-   "Palmeiras",
-   "final"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Palmeiras x Ferroviária na final do Paulistão Feminino: onde assistir ao vivo e horário",
-    "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/paulista-feminino/noticia/2026/12/20/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-onde-assistir-ao-vivo-e-horario.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/QvK3S9heGqo6TsHiLiEuXszU550=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2020-10-28_at_21.50.12.jpeg?itok=uZlz1YTC",
-   "credito": "© Fabio Menotti/Palmeiras/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T08:44:15+00:00"
- },
- {
-  "id": "1b4c3ba163",
-  "slug": "colunista-afirma-que-nao-e-otimista-com-o-futuro-do-brasil-no-fim-de-2-1b4c3b",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Colunista afirma que não é otimista com o futuro do Brasil no fim de 2025",
-  "linha_fina": "Em balanço de fim de ano, autor cita retração da economia, crise do Caso Master e déficit das estatais como motivos para seu pessimismo.",
-  "corpo": [
-   "Em balanço de fim de ano publicado em sua coluna, o articulista afirma que, pela primeira vez desde que começou a escrever sobre desenvolvimento, em julho de 2020, não se sente otimista em relação ao futuro do Brasil. Segundo ele, a postura realista diante dos problemas do país é reconhecê-los e atuar em cada esfera de responsabilidade.",
-   "O texto aponta a retração da economia, a inflação acima da meta e juros considerados insuportáveis como sinais de um cenário difícil. O autor avalia que o ajuste fiscal anunciado pelo governo é insuficiente. Ele também cita projeção da Confederação Nacional da Indústria, divulgada na semana anterior, de crescimento de apenas 0,5% do PIB no ano seguinte, com estagnação na indústria, queda de 1,3% no agronegócio e alta de 0,9% nos serviços.",
-   "No campo institucional, o colunista menciona o chamado Caso Master, que descreve como a maior fraude bancária da história do país, e critica a falta de consequências e de explicações. Também cita trocas de comando e atritos nas investigações envolvendo o Judiciário, a Polícia Federal e a Procuradoria-Geral da República.",
-   "Entre outros pontos, o autor critica os supersalários e privilégios de algumas categorias, a aprovação pelo Congresso do financiamento privado de campanhas, o déficit de R$ 9,45 bilhões das estatais federais até outubro, puxado pela crise dos Correios, e o aumento de ações na Justiça do Trabalho, que superaram 4,3 milhões no ano passado. Ele também cita auditoria do Tribunal de Contas da União sobre o Seguro-Defeso, segundo a qual 1,1 milhão de pessoas receberam o benefício em 2024, número que, segundo o texto, supera os 580 mil trabalhadores que se enquadrariam nos critérios apontados pela Pnad Contínua do IBGE.",
-   "O colunista conclui que o otimismo, nesse cenário, não resolve os problemas, e defende ação concreta para remover obstáculos ao desenvolvimento do país."
-  ],
-  "tags": [
-   "economia brasileira",
-   "Caso Master",
-   "ajuste fiscal",
-   "estatais"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Não dá para ser otimista no Brasil de hoje",
-    "url": "https://www.agazeta.com.br/colunas/leo-de-castro/nao-da-para-ser-otimista-no-brasil-de-hoje-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/1NJn9G2PoYXBvGMCP58KdHAie8c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20231025_150203.jpg?itok=GOvom9QM",
-   "credito": "© Rafa Neddermeyer/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T07:43:08+00:00"
- },
- {
-  "id": "ba8c8b4e65",
-  "slug": "presepio-com-pecas-animadas-vindas-da-italia-pode-ser-visitado-em-pont-ba8c8b",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Presépio com peças animadas vindas da Itália pode ser visitado em Ponta Grossa até janeiro",
-  "linha_fina": "A montagem, no Mosteiro dos Arautos do Evangelho, recebe visitas gratuitas aos fins de semana até 10 de janeiro de 2027.",
-  "corpo": [
-   "Um presépio com peças animadas trazidas da Itália pode ser visitado gratuitamente em Ponta Grossa, nos Campos Gerais do Paraná. A montagem, que reproduz o cenário do nascimento de Jesus, está instalada no Mosteiro dos Arautos do Evangelho, no Bairro Uvaranas.",
-   "Segundo o material divulgado, a atração é montada há 27 anos e recebeu cerca de 20 mil pessoas em 2025. Para o Natal de 2026, ela poderá ser visitada até 10 de janeiro de 2027. A visitação ao público começou em 6 de dezembro, enquanto o presépio já estava montado desde novembro, período em que recebeu somente escolas e grupos de catequese.",
-   "As visitas podem ser feitas aos sábados e domingos, das 15h às 21h. Além da montagem, o público pode percorrer o Caminho de Luz, um trajeto decorado para o período natalino, participar de visitas guiadas ao Mosteiro, conhecer uma área infantil e uma loja com produtos feitos no local, além de um espaço gastronômico que serve a tradicional pizza do Mosteiro.",
-   "A Diocese local descreve a obra como uma produção artística que combina cenografia, iluminação, sonorização e movimentos. Segundo a instituição, os religiosos e membros da comunidade se dedicam a cada ano à preparação do espaço. O Mosteiro fica na Avenida General Carlos Cavalcanti, nº 4199."
-  ],
-  "tags": [
-   "presépio",
-   "Ponta Grossa",
-   "Natal",
-   "Arautos do Evangelho"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "VÍDEO: presépio com peças animadas vindas da Itália recria cenário do nascimento de Jesus no Paraná",
-    "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/20/video-presepio-com-pecas-animadas-vindas-da-italia-recria-cenario-do-nascimento-de-jesus-no-parana.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/2vbRQRtxrXaWf0UcRKT5LQe9TaM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/23/presepio.jpeg?itok=JGJLHDIA",
-   "credito": "© Arte de Cora Azevedo/Arquivo Pessoal / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T07:43:12+00:00"
- },
- {
-  "id": "b08803909f",
-  "slug": "governo-lula-deve-repetir-regras-de-indulto-de-natal-e-incluir-restric-b08803",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Governo Lula deve repetir regras de indulto de Natal e incluir restrições da Lei Antifacção",
-  "linha_fina": "Decreto deve manter exclusão de condenados pelo 8 de janeiro e pela trama golpista e vetar benefício a integrantes de facções e milícias.",
-  "corpo": [
-   "O governo do presidente Luiz Inácio Lula da Silva (PT) deve publicar nos próximos dias o decreto de indulto natalino, seguindo, em linhas gerais, os termos do texto assinado em 2025. A principal diferença está na incorporação de novas restrições previstas na Lei Antifacção, aprovada neste ano para endurecer o combate às maiores organizações criminosas do país.",
-   "Pela proposta, ficam excluídos do perdão os condenados pelos atos de 8 de janeiro de 2023 e pela trama golpista de 2022, grupo que inclui o ex-presidente Jair Bolsonaro (PL). O texto também veta o benefício a pessoas condenadas por crimes contra instituições financeiras, por interromper o fluxo de transporte para dificultar a atuação do Estado ou intimidar a população, e por promover ou favorecer milícias, facções ou grupos paramilitares. Crimes de domínio social estruturado e de favorecimento a esse tipo de domínio, definidos pela nova lei, também entram na lista de vedações.",
-   "O indulto é um perdão coletivo de penas concedido pelo presidente da República, previsto na Constituição e tradicionalmente editado no fim do ano. Em 2019, o Supremo Tribunal Federal (STF) reconheceu que a atribuição é do chefe do Executivo. A definição dos critérios de quem pode ou não ser beneficiado é debatida pelo governo a cada edição.",
-   "Segundo o material analisado, o decreto pode alcançar condenados em regime aberto, em prisão domiciliar, em livramento condicional e pessoas que já tiveram a pena substituída por prestação de serviços à comunidade ou outras restrições de direitos. Entre as hipóteses previstas estão condenados a até oito anos por crimes sem violência, após o cumprimento de uma fração da pena, presos que já cumpriram longos períodos de reclusão e pessoas com doenças graves ou deficiência. Há regras específicas para gestantes de alto risco, mães e avós essenciais aos cuidados de crianças e adolescentes com deficiência de até 16 anos, além de idosos e pessoas em situação de vulnerabilidade.",
-   "Por outro lado, o texto mantém a vedação a quem fez delação premiada, a líderes de facções criminosas, a condenados por violência contra a mulher e por crimes contra crianças e adolescentes. Também estão excluídos os condenados por crimes hediondos, tortura, tráfico de drogas, terrorismo, racismo, lavagem de dinheiro, crimes contra o sistema financeiro, delitos sexuais e abuso de autoridade, além de crimes contra a administração pública, como peculato e corrupção passiva.",
-   "O material também registra que, nas últimas semanas, condenados pelos ataques de 8 de janeiro passaram a ter penas reduzidas com base na Lei da Dosimetria, que estabeleceu novos critérios para a aplicação de penas de prisão. Além disso, o presidente do Senado, Davi Alcolumbre (União Brasil-AP), chegou a discutir com aliados a proposta de um indulto que beneficiasse esses presos, mas a ideia não avançou."
-  ],
-  "tags": [
-   "indulto natalino",
-   "Lula",
-   "Lei Antifacção",
-   "8 de janeiro"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-repetir-regras-de-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/LbHDivQLyUUMs6Mjvr_RAxkawJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/55714804465_093e4c483b_o.jpg?itok=fZticW2E",
-   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T07:43:19+00:00"
- },
- {
-  "id": "019a21c883",
-  "slug": "bahia-pode-fazer-ate-73-jogos-em-2027-apos-temporada-com-menor-calenda-019a21",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Bahia pode fazer até 73 jogos em 2027, após temporada com menor calendário desde 2005",
-  "linha_fina": "Classificado para a fase de grupos da Libertadores, o Tricolor pode disputar 20 jogos a mais que em 2026, caso avance nas competições.",
-  "corpo": [
-   "Depois de uma temporada com o menor número de jogos desde 2005, o Bahia volta a ter a perspectiva de um calendário cheio em 2027. Classificado para a fase de grupos da Copa Libertadores, o clube pode entrar em campo até 73 vezes no próximo ano, 20 a mais do que os 53 disputados em 2026.",
-   "O número varia conforme o desempenho do Tricolor em cada torneio. Pelas projeções apresentadas, o time deve atuar entre 55 e 73 partidas em 2027. O cenário de maior número de jogos depende de uma eliminação na Libertadores seguida de uma campanha até a final da Copa Sul-Americana, caso o clube termine a fase de grupos na terceira colocação.",
-   "No Campeonato Baiano, a quantidade de partidas vai de nove, em caso de eliminação antes do mata-mata, a 11, se o clube chegar à final. O Brasileiro tem 38 rodadas, de 27 de janeiro a 1º de dezembro. Na Copa do Brasil, o número oscila entre dois e nove jogos, conforme a fase em que o Bahia for eliminado. Na Libertadores, a fase de grupos prevê seis partidas, com possibilidade de até 13 jogos caso o time chegue à final.",
-   "A preparação também já tem datas definidas. O grupo que disputará o Campeonato Baiano se reapresentou em 16 de dezembro. A equipe principal fará uma pré-temporada em Manchester, na Inglaterra, entre 5 e 18 de janeiro."
-  ],
-  "tags": [
-   "Bahia",
-   "calendário 2027",
-   "Libertadores",
-   "Campeonato Baiano"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Após temporada com menor calendário em 20 anos, Bahia pode fazer até 73 jogos em 2027",
-    "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/20/apos-temporada-com-menor-calendario-em-20-anos-bahia-pode-fazer-ate-73-jogos-em-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/DLEx2gmSVgiktNOTM5kxY8FdIFk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/15/55466580065_538718caf7_o.jpg?itok=s29ls4ms",
-   "credito": "© Marina Garcia/Fluminense FC / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T07:43:23+00:00"
- },
- {
-  "id": "b1fd201832",
-  "slug": "ex-servente-de-obras-se-forma-em-medicina-aos-41-anos-no-rio-grande-do-b1fd20",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Ex-servente de obras se forma em Medicina aos 41 anos no Rio Grande do Sul",
-  "linha_fina": "Roberto Luz, morador de Novo Hamburgo, concluiu o curso na Universidade Feevale após conciliar trabalho, família e estudos por anos.",
-  "corpo": [
-   "O médico Roberto Luz, de 41 anos, morador de Novo Hamburgo, no Vale do Sinos, se formou no curso de Medicina da Universidade Feevale neste sábado (12). Antes de ingressar na faculdade, ele trabalhou como servente de obras e, por mais de duas décadas, atuou na área da saúde.",
-   "O caminho até o diploma não foi linear. Luz começou a se aproximar da saúde ao cursar técnico em Enfermagem, concluído em 2005, custeado com trabalhos como servente de pedreiro e vendedor de livros. Depois, atuou por mais de 20 anos como técnico de enfermagem, no Serviço de Atendimento Móvel de Urgência (Samu) de Sapiranga e na rede municipal de Santa Maria do Herval. Ele ingressou na Medicina em 2020, com nota do Enem, aos 35 anos.",
-   "Segundo o relato do próprio formando, a dificuldade financeira foi o principal obstáculo. Como sua renda ultrapassava o limite de programas governamentais de apoio estudantil, ele recorreu a empréstimo consignado e financiamento bancário a cada semestre, chegou a considerar trancar o curso e passou a acumular trabalhos extras para pagar parte das mensalidades. Mais tarde, passou a contar com crédito educacional, que permitiu pagar metade do valor durante a graduação e o restante após a formatura.",
-   "O caso ocorre em um contexto de mudanças nos indicadores da educação superior no Rio Grande do Sul. Dados do Censo da Educação Superior, do Inep, mostram que a taxa de desistência passou de 12% em 2016 para 66% em 2025, enquanto a taxa de conclusão subiu de 1% em 2017 para 33% em 2025. Thalia Lopes, head de Relações Institucionais da Fundacred, afirmou que a renda das famílias está cada vez mais instável e que muitos estudantes ficam em uma situação financeira em que ultrapassam os limites dos programas governamentais, mas ainda não conseguem pagar a mensalidade.",
-   "Luz é o primeiro da família a obter um diploma de Ensino Superior. Ele pretende agora se especializar em medicina intensiva."
-  ],
-  "tags": [
-   "Roberto Luz",
-   "Medicina",
-   "Novo Hamburgo",
-   "Feevale"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Dos canteiros de obras ao jaleco: conheça a história do ex-servente de obras que virou médico aos 41 anos no RS",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/ex-servente-obras-medico-rs.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/WhatsApp%20Image%202021-10-18%20at%2013.56.39.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T07:43:28+00:00"
- },
- {
-  "id": "c0ff5ee5f4",
-  "slug": "savarino-e-o-vice-artilheiro-do-fluminense-e-do-maracana-em-2026-atras-c0ff5e",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Savarino é o vice-artilheiro do Fluminense e do Maracanã em 2026, atrás de Pedro",
-  "linha_fina": "Meia venezuelano marcou 12 gols na temporada, dez deles no Maracanã, e ficou atrás apenas do atacante do Flamengo na lista de artilheiros do estádio.",
-  "corpo": [
-   "O meia venezuelano Savarino, reforço do Fluminense em 2026, terminou a temporada como o segundo maior artilheiro do Maracanã no ano, com dez gols marcados no estádio. Ele só ficou atrás de Pedro, atacante do Flamengo, que balançou as redes 18 vezes no mesmo período.",
-   "Das 12 vezes em que Savarino marcou pelo Fluminense ao longo do ano, dez ocorreram no Maracanã e apenas duas fora de casa. Ele anotou gols em todas as competições disputadas pelo clube na temporada, entre elas o Campeonato Carioca, o Campeonato Brasileiro, a Copa do Brasil e a Copa Libertadores, além de um amistoso.",
-   "O jogador foi contratado pelo Fluminense em 22 de janeiro, vindo do Botafogo, e não participou da pré-temporada com o elenco tricolor. Inicialmente, era visto como alternativa a Lucho Acosta, mas passou a atuar como ponta, tanto pela direita quanto pela esquerda.",
-   "Em 2026, Savarino entrou em campo em 47 dos 66 jogos do Fluminense, com 12 gols e três assistências. Ao longo da temporada, enfrentou problemas físicos. Em 8 de outubro, na vitória por 4 a 0 sobre o Coritiba, pelo Campeonato Brasileiro, marcou três gols."
-  ],
-  "tags": [
-   "Savarino",
-   "Fluminense",
-   "Maracanã",
-   "artilharia"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Savarino, do Fluminense, é o vice-artilheiro do Maracanã em 2026, atrás de Pedro, do Flamengo; veja os gols",
-    "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/20/savarino-do-fluminense-e-o-vice-artilheiro-do-maracana-em-2026-atras-de-pedro-do-flamengo-veja-os-gols.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/w-MknGBHF0j6X56oliMQpgvXMCg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/29/fluminense_quebra_jejum_de_vitorias_sobre_o_botafogo_2_a_0.jpg?itok=ZMHYUt06",
-   "credito": "© MARCELO GONÇALVES / FLUMINENSE / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T07:43:32+00:00"
- },
- {
-  "id": "e31eb0e981",
-  "slug": "minas-gerais-registra-media-de-50-furtos-de-veiculos-por-dia-em-2026-e31eb0",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Minas Gerais registra média de 50 furtos de veículos por dia em 2026",
-  "linha_fina": "Dados do Observatório de Segurança Pública mostram queda de 16,2% no número de casos, mas vídeos de ações ousadas em BH e Betim chamam atenção.",
-  "corpo": [
-   "Minas Gerais teve, em média, 50 furtos de veículos por dia em 2026, segundo dados do Observatório de Segurança Pública. Entre janeiro e outubro deste ano, o estado registrou 17.128 furtos de veículos, o que representa uma redução de 16,2% em relação ao mesmo período de 2025, quando foram contabilizados 20.427 casos.",
-   "Os carros são o principal alvo dos criminosos, com 7.795 ocorrências no período. As motocicletas aparecem logo em seguida, com 7.441 registros.",
-   "Casos recentes na Grande Belo Horizonte mostram a ousadia dos autores. Em Betim, na Região Metropolitana, um carro estacionado no bairro Cidade Verde por volta das 7h40 foi levado por criminosos por volta de 12h. Segundo relato da proprietária, uma estudante que preferiu não se identificar por medo de represálias, um homem abriu a porta, destravou o capô, mexeu no motor e assumiu a direção em poucos minutos. As imagens do caso foram captadas em vídeo.",
-   "Em Belo Horizonte, no bairro Dom Joaquim, na Região Nordeste, uma motocicleta foi furtada de dentro de uma garagem na madrugada de 6 de dezembro. Segundo a vítima, Adeildo, dois homens chegaram de moto, romperam o cadeado do portão com um alicate e arrombaram uma segunda trava. A ação durou menos de cinco minutos e também foi registrada em vídeo. O veículo tinha rastreador, que indicou sua passagem pelo bairro Providência, onde a vítima encontrou apenas peças desmontadas e o aparelho jogado.",
-   "A Polícia Civil informou que apura as circunstâncias, a motivação e a autoria dos furtos citados, e que as diligências seguem em andamento. Até o momento, nenhum suspeito foi conduzido à delegacia."
-  ],
-  "tags": [
-   "furto de veículos",
-   "Minas Gerais",
-   "segurança pública",
-   "Belo Horizonte"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "MG tem média de mais de 50 furtos de veículos por dia, aponta Observatório de Segurança; vídeos mostram audácia de criminosos",
-    "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/20/mg-tem-media-de-mais-de-50-furtos-de-veiculos-por-dia-aponta-observatorio-de-seguranca-videos-mostram-audacia-de-criminosos.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/snt%202024.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T07:43:36+00:00"
- },
- {
-  "id": "f1e15edd34",
-  "slug": "flaco-lopez-tem-a-melhor-temporada-de-um-artilheiro-do-palmeiras-desde-f1e15e",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Flaco López tem a melhor temporada de um artilheiro do Palmeiras desde Barcos em 2012",
-  "linha_fina": "Argentino marcou 26 gols em 2026, igualou o segundo posto no ranking do Brasileirão e segue no clube até pelo menos a metade de 2027.",
-  "corpo": [
-   "O atacante argentino Flaco López encerrou a temporada de 2026 com 26 gols pelo Palmeiras, a melhor marca de um goleador do clube desde 2012, quando Hernán Barcos anotou 28 gols. Os números superam os da campanha anterior, quando Flaco marcou 25 vezes.",
-   "Pela terceira temporada seguida, o centroavante foi o artilheiro da equipe. Em 2024, havia balançado as redes 22 vezes. No cenário nacional, ele aparece empatado com Gabigol, do Santos, e Kaio Jorge, do Cruzeiro, na vice-liderança de gols do futebol brasileiro, atrás apenas de Pedro, do Flamengo, com 30 gols.",
-   "Segundo o levantamento citado na reportagem, Flaco foi o único jogador do país a chegar a dez gols em partidas de mata-mata ao longo do ano. Em entrevista na saída da Academia de Futebol, ele classificou a temporada como muito boa para si e destacou as conquistas coletivas. Ele também disputou sua primeira Copa do Mundo neste ano.",
-   "Com desempenho em alta, o jogador deve ser um dos mais procurados do elenco na próxima janela de transferências. Apesar das expectativas por sondagens, ele tem contrato até 2030 e não pretende deixar o clube neste momento. A diretoria planeja mantê-lo pelo menos até a metade de 2027 e só admite mudar essa posição diante de uma proposta considerada irrecusável.",
-   "Um estudo do Cies Football (Observatório do Futebol) aponta o atacante, de 26 anos, como o jogador mais valioso do futebol brasileiro, com valor estimado em 53,9 milhões de euros, o equivalente a R$ 335,7 milhões na conversão citada."
-  ],
-  "tags": [
-   "Flaco López",
-   "Palmeiras",
-   "Brasileirão",
-   "artilheiro"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Flaco tem melhor temporada de um artilheiro do Palmeiras desde o ano mágico de Barcos",
-    "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/20/flaco-tem-melhor-temporada-de-um-artilheiro-do-palmeiras-desde-o-ano-magico-de-barcos.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/QaGWBeyHYF_Ploqnxtj7_geXlcM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/flu_campeao_2023_estadual.jpg?itok=bP58hLCu",
-   "credito": "© Mailson Santana/Fluminense FC / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-20T07:43:41+00:00"
  }
 ]
