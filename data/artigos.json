@@ -1,5 +1,491 @@
 [
  {
+  "id": "cb029ec790",
+  "slug": "anac-reforca-fiscalizacao-em-19-aeroportos-ate-6-de-janeiro-cb029e",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "Anac reforça fiscalização em 19 aeroportos até 6 de janeiro",
+  "linha_fina": "Operação Fim de Ano verifica direitos dos passageiros, acessibilidade e qualidade dos serviços das companhias aéreas durante o pico de viagens.",
+  "corpo": [
+   "A Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 aeroportos do país até o dia 6 de janeiro, período em que os terminais brasileiros registram maior movimento por causa das festas de fim de ano.",
+   "A ação, batizada de Operação Fim de Ano, tem como objetivo verificar se as companhias aéreas cumprem as normas que asseguram os direitos dos passageiros, as condições de acessibilidade e a qualidade dos serviços prestados. Atrasos e cancelamentos de voos que afetem um grande número de pessoas serão notificados pelo órgão.",
+   "Segundo a agência, a fiscalização busca identificar práticas das empresas em desacordo com a regulamentação. Quando forem constatadas irregularidades, a Anac poderá adotar medidas preventivas, aplicar multas e outras sanções previstas nas normas do setor, informou o órgão em nota à imprensa.",
+   "De acordo com a Anac, em casos de atrasos e cancelamentos, as companhias devem manter os passageiros informados, prestar atendimento adequado e oferecer alternativas e assistência material. Essa assistência é gratuita e varia conforme o tempo de espera: para atrasos superiores a duas horas, a empresa deve fornecer alimentação; para esperas acima de quatro horas, deve oferecer hospedagem, quando houver necessidade de pernoite, além de transporte de ida e volta entre o aeroporto e o local de hospedagem.",
+   "Quem não tiver o problema resolvido diretamente com a companhia pode registrar reclamação na plataforma Anac Passageiro, onde também é possível consultar as regras do transporte aéreo. As empresas têm até 10 dias corridos para responder às manifestações, e a agência acompanha os registros para identificar possíveis descumprimentos da regulamentação."
+  ],
+  "tags": [
+   "Anac",
+   "aeroportos",
+   "passageiros",
+   "fiscalização"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/mgUs6U1bsRy5mvmwSTDBvG7Qk8k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6623.jpg.jpg?itok=iD9bi2Fm",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-22T23:44:01+00:00"
+ },
+ {
+  "id": "339bbe1c65",
+  "slug": "bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix-da-neon-339bbe",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "BC comunica exposição de dados de 471 mil chaves Pix da Neon",
+  "linha_fina": "Vazamento atingiu informações cadastrais de clientes da instituição de pagamento; senhas e saldos não foram expostos.",
+  "corpo": [
+   "O Banco Central (BC) informou nesta terça-feira (22) que 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos. Trata-se do sétimo incidente envolvendo o Pix em 2026 e do 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020.",
+   "Segundo a autarquia, a exposição ocorreu entre 1º de agosto e 27 de novembro e atingiu dados cadastrais como nome do usuário, CPF, instituição de relacionamento, número da agência, número e tipo da conta, estatísticas de fraude e a própria chave Pix. Informações protegidas pelo sigilo bancário, como saldos, senhas e extratos, não foram expostas.",
+   "De acordo com o BC, o problema decorreu de falhas pontuais nos sistemas da instituição de pagamento. Como se tratou de dados cadastrais, não houve impacto na movimentação de recursos. A autarquia afirmou que o caso não precisaria ser comunicado publicamente, em razão do baixo impacto potencial aos clientes, mas decidiu divulgá-lo por compromisso com a transparência.",
+   "Os clientes afetados serão avisados exclusivamente pelo aplicativo ou pelo internet banking da instituição. O BC pediu que os usuários desconsiderem mensagens de telefone, SMS, aplicativos de mensagens ou e-mail que tratem do assunto.",
+   "O órgão ressaltou que a exposição de dados não significa, necessariamente, que todas as informações tenham sido vazadas, mas que ficaram visíveis a terceiros por algum tempo e podem ter sido capturadas. O caso será investigado e poderão ser aplicadas sanções, que vão de multa à suspensão ou exclusão do sistema Pix, conforme a gravidade. Segundo o BC, em todos os 27 incidentes já registrados com chaves Pix foram expostas apenas informações cadastrais.",
+   "A Neon Pagamentos S.A. possui cerca de 27 milhões de clientes, segundo dados de novembro. A empresa atua como banco digital e é classificada pelo BC como instituição de pagamento, oferecendo conta digital, cartões, transferências e Pix. A reportagem tenta contato com a instituição para comentar o caso."
+  ],
+  "tags": [
+   "Pix",
+   "Banco Central",
+   "Neon",
+   "vazamento de dados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/wWDau0FcOoT_bnOAYd652LlLLxY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8274.jpg?itok=XSGCF7OS",
+   "credito": "© Bruno Peres/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-22T23:44:05+00:00"
+ },
+ {
+  "id": "9019c4a0f2",
+  "slug": "camara-analisa-projeto-que-institui-a-politica-nacional-das-artes-9019c4",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Câmara analisa projeto que institui a Política Nacional das Artes",
+  "linha_fina": "Proposta da deputada Laura Carneiro transforma em lei decreto do Executivo e reconhece 12 linguagens artísticas.",
+  "corpo": [
+   "Tramita na Câmara dos Deputados o Projeto de Lei 3668/26, que institui a Política Nacional das Artes (PNA). A proposta tem como objetivo ampliar o acesso da população às manifestações culturais e garantir direitos aos profissionais do setor.",
+   "A autora do texto, a deputada Laura Carneiro (PSD-RJ), afirmou que a iniciativa busca converter em lei as regras já estabelecidas pelo Decreto 12.916/26, que criou a política no âmbito do Poder Executivo. Segundo a parlamentar, a mudança garante estabilidade jurídica, perenidade e força institucional ao que ela chamou de marco regulatório histórico.",
+   "O projeto reconhece 12 linguagens artísticas: artes visuais, cinema, circo, dança, literatura, música, teatro, histórias em quadrinhos, artes digitais, fotografia, grafite e arquitetura e design. Entre as diretrizes, está a proteção dos agentes culturais e de seus ofícios, com o objetivo de assegurar direitos à seguridade social e condições dignas de trabalho. O texto também prevê a salvaguarda de acervos artísticos, a proteção dos direitos autorais e a valorização dos mestres das culturas tradicionais e populares.",
+   "De acordo com a proposta, a política será financiada por diferentes fontes. Entre elas estão dotações orçamentárias dos governos federal, estaduais e municipais; recursos de leis de fomento, como a Lei Rouanet (Lei 8.313/91) e a Lei Aldir Blanc (Lei 14.399/22); fundos setoriais, a exemplo da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine); e recursos privados sem incentivo fiscal, além de doações.",
+   "O projeto tramita em caráter conclusivo e será analisado pelas comissões de Cultura; de Finanças e Tributação; e de Constituição e Justiça e de Cidadania. Para se tornar lei, o texto precisa ser aprovado pela Câmara e também pelo Senado."
+  ],
+  "tags": [
+   "Política Nacional das Artes",
+   "Laura Carneiro",
+   "cultura",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Projeto transforma em lei a Política Nacional das Artes",
+    "url": "https://www.camara.leg.br/noticias/1314165-projeto-transforma-em-lei-a-politica-nacional-das-artes"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/10/img20260416115244267-768x473.jpg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-22T23:44:09+00:00"
+ },
+ {
+  "id": "92889d4976",
+  "slug": "projeto-de-lei-quer-reforcar-protecao-de-dados-de-aposentados-e-pensio-92889d",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Projeto de lei quer reforçar proteção de dados de aposentados e pensionistas",
+  "linha_fina": "Proposta da Câmara proíbe compartilhamento comercial de informações e exige consentimento específico para ofertas de crédito consignado.",
+  "corpo": [
+   "Tramita na Câmara dos Deputados o Projeto de Lei 3685/26, que cria regras especiais para a proteção dos dados pessoais de aposentados, pensionistas e demais beneficiários de prestações previdenciárias e assistenciais administradas pela União. A iniciativa tem como objetivo prevenir fraudes, assédio comercial e a contratação indevida de serviços financeiros.",
+   "A proposta foi apresentada pelos deputados Rogério Correia (PT-MG), Alencar Santana (PT-SP) e Paulo Pimenta (PT-RS). Pelo texto, passariam a ter proteção reforçada informações como o número e o valor do benefício, a margem consignável, o histórico de contratação de crédito, os dados bancários e o endereço, telefone e e-mail cadastrados. Esses dados só poderiam ser usados para pagamento do benefício, cumprimento de obrigações legais, prevenção de fraudes ou execução de contratos previamente firmados pelo titular.",
+   "Entre as restrições previstas, o projeto proíbe o compartilhamento de dados dos beneficiários, a título gratuito ou oneroso, com instituições financeiras, correspondentes bancários, empresas de telemarketing e plataformas digitais para fins comerciais. Autorizações genéricas em contratos de adesão deixariam de valer, sendo exigido consentimento específico, individualizado, destacado e revogável a qualquer momento. O texto também veda ofertas personalizadas de crédito consignado, cartão consignado ou cartão benefício geradas de forma automatizada, bem como sua exibição automática em aplicativos sem manifestação expressa do cidadão.",
+   "No campo da segurança, o projeto determina que os órgãos gestores dos benefícios adotem mecanismos como autenticação em múltiplos fatores, registro de acessos e monitoramento de acessos atípicos. Os beneficiários passariam a ser comunicados imediatamente sempre que houver consulta à margem consignável ou acesso aos seus dados, e poderiam bloquear essas consultas, impedir o compartilhamento para fins comerciais e contestar acessos indevidos por meio de uma ferramenta eletrônica. Na ausência de autorização válida, o uso das informações para ofertas de produtos financeiros seria presumido como prática abusiva. O texto ainda prevê responsabilidade solidária por danos entre quem compartilhou os dados irregularmente e a instituição que os utilizou, além do direito de pedir a nulidade de contratos decorrentes desse uso.",
+   "Os autores justificam a medida com a avaliação de que os mecanismos atuais não têm sido suficientes para evitar vazamentos e assédio comercial. Na justificativa do projeto, os deputados afirmam ser comum que aposentados e pensionistas passem a receber ligações, mensagens e ofertas de crédito logo após a concessão ou revisão de seus benefícios, o que indicaria a circulação indevida de informações como valor do benefício, margem consignável, telefone, endereço e dados bancários.",
+   "O projeto tramita em caráter conclusivo e será analisado pelas comissões de Defesa do Consumidor; de Previdência, Assistência Social, Infância, Adolescência e Família; de Finanças e Tributação; e de Constituição e Justiça e de Cidadania. Para virar lei, o texto ainda precisa ser aprovado pelos deputados e pelos senadores."
+  ],
+  "tags": [
+   "proteção de dados",
+   "aposentados",
+   "consignado",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Projeto reforça proteção de dados de aposentados e pensionistas",
+    "url": "https://www.camara.leg.br/noticias/1313775-projeto-reforca-protecao-de-dados-de-aposentados-e-pensionistas"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/10/img20251210205732699-768x473.jpg",
+   "credito": "Kayo Magalhães/Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:15+00:00"
+ },
+ {
+  "id": "33efacb3e5",
+  "slug": "projeto-amplia-incentivos-fiscais-para-pesquisa-e-inovacao-em-empresas-33efac",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Projeto amplia incentivos fiscais para pesquisa e inovação em empresas",
+  "linha_fina": "Proposta do deputado José Medeiros (PL-MT) inclui pequenos negócios e cooperativas e prevê deduções de até 300% em despesas com inovação.",
+  "corpo": [
+   "Tramita na Câmara dos Deputados o Projeto de Lei 2967/26, que amplia o acesso a incentivos fiscais voltados à pesquisa, ao desenvolvimento tecnológico e à inovação nas empresas. Pela proposta, microempresas, empresas de pequeno porte, startups, cooperativas e empresas tributadas pelo lucro presumido passariam a poder usufruir desses benefícios.",
+   "O texto também alcança empresas do Simples Nacional, empresas de base tecnológica certificadas, cooperativas agroindustriais, industriais e tecnológicas e consórcios empresariais dedicados à pesquisa e à inovação. Para empresas com receita bruta anual inferior a R$ 50 milhões, o Poder Executivo deverá criar um regime simplificado de comprovação das atividades de pesquisa, desenvolvimento e inovação. Empresas do Simples Nacional poderão converter os incentivos em crédito financeiro, conforme regulamentação futura.",
+   "Em relação às deduções, o projeto autoriza as beneficiárias a abater até 250% das despesas operacionais ligadas à pesquisa, ao desenvolvimento e à inovação tecnológica. O percentual pode chegar a 300% nos gastos com inovação em áreas como agronegócio, saúde, defesa nacional, transição energética, segurança alimentar e transformação digital da indústria nacional. Investimentos em universidades, institutos federais e centros de pesquisa públicos e privados credenciados também poderão ser incluídos.",
+   "A proposta dá prioridade às regiões Norte, Nordeste e Centro-Oeste, com incentivos adicionais. O texto também estabelece que os benefícios previstos em lei não poderão ser reduzidos por atos infralegais, isto é, normas administrativas de hierarquia inferior à lei. Além disso, cria o Programa Nacional de Interiorização da Inovação Tecnológica, voltado a estimular polos tecnológicos regionais, incubadoras, parques tecnológicos e cadeias produtivas estratégicas.",
+   "Autor da proposta, o deputado José Medeiros (PL-MT) afirmou que a falta de políticas efetivas de estímulo à inovação agrava a crise econômica e compromete a soberania nacional. Segundo ele, \"país sem domínio tecnológico torna-se economicamente subordinado, vulnerável e incapaz de competir globalmente\".",
+   "A tramitação ocorre em caráter conclusivo e o projeto será analisado pelas comissões de Integração Nacional e Desenvolvimento Regional; de Indústria, Comércio e Serviços; de Ciência, Tecnologia e Inovação; de Finanças e Tributação; e de Constituição e Justiça e de Cidadania. Para se tornar lei, a proposta ainda precisa ser aprovada pelo Senado."
+  ],
+  "tags": [
+   "inovação",
+   "incentivos fiscais",
+   "pesquisa e desenvolvimento",
+   "Câmara dos Deputados"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Projeto amplia incentivos fiscais para pesquisa e inovação em empresas",
+    "url": "https://www.camara.leg.br/noticias/1311412-projeto-amplia-incentivos-fiscais-para-pesquisa-e-inovacao-em-empresas"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/10/img20260224184029446-768x473.jpg",
+   "credito": "Kayo Magalhães/Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-22T23:44:20+00:00"
+ },
+ {
+  "id": "601e0a3a2f",
+  "slug": "brasil-e-eua-fecham-acordo-sobre-embaixadores-e-encerram-impasse-diplo-601e0a",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Brasil e EUA fecham acordo sobre embaixadores e encerram impasse diplomático",
+  "linha_fina": "Governo brasileiro concede agrément a Daniel Perez, e Washington restabelece visto da embaixadora Maria Luiza Viotti após quatro meses de tensão.",
+  "corpo": [
+   "Brasil e Estados Unidos chegaram a um acordo nesta terça-feira (22/12) para encerrar o impasse diplomático em torno da nomeação de embaixadores nos dois países. De acordo com os governos, o chanceler Mauro Vieira e o secretário de Estado americano, Marco Rubio, conversaram por telefone para selar a solução.",
+   "Pelo entendimento, o governo brasileiro concedeu o agrément, autorização necessária para que um diplomata exerça o cargo, ao indicado por Donald Trump para Brasília, o deputado estadual da Flórida Daniel Perez. Em contrapartida, os Estados Unidos restabeleceram o visto da embaixadora brasileira em Washington, Maria Luiza Viotti, que havia sido revogado em agosto.",
+   "O desentendimento começou naquele mês, quando o governo americano cancelou o visto de Viotti, alegando demora do Brasil em conceder o aval a Perez. A indicação dele havia sido feita pela Casa Branca em junho e aprovada pelo Senado dos EUA em agosto. Segundo apuração da BBC à época, o governo brasileiro não pretendia barrar o nome, mas Washington anunciou a indicação antes de solicitar formalmente o agrément, prática que foge ao protocolo diplomático.",
+   "Aos 38 anos, Perez preside desde 2024 a Câmara dos Representantes da Flórida. Republicano e aliado de Trump, é filho de imigrantes cubanos e costuma publicar apoio às pautas do presidente americano. Em janeiro deste ano, elogiou a operação militar americana na Venezuela que resultou na captura de Nicolás Maduro. Caso assuma, será o primeiro embaixador americano no Brasil desde a saída de Elizabeth Bagley, posto vago desde janeiro de 2025.",
+   "Em audiência no Senado dos EUA em julho, Perez destacou a importância estratégica do Brasil, citou suas reservas de minerais críticos e afirmou que pretende pressionar por eleições livres e liberdade de expressão no país. Também reconheceu defasagens na relação comercial em áreas como etanol, energia e infraestrutura. Viotti, por sua vez, foi a primeira mulher a ocupar a embaixada brasileira em Washington, cargo para o qual foi aprovada pelo Senado brasileiro em 2023."
+  ],
+  "tags": [
+   "Brasil",
+   "Estados Unidos",
+   "embaixadores",
+   "Daniel Perez"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+    "url": "https://www.agazeta.com.br/mundo/brasil-e-eua-chegam-a-acordo-sobre-embaixadores-e-dao-fim-a-guerra-fria-diplomatica-que-ja-durava-4-meses-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/23QNE4VWsgH7J7k7SF7J9XY20to=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53199257720_b5cd8af8cd_o.jpg?itok=O5K7m_cE",
+   "credito": "© Ricardo Stuckert/PR/ARQUIVO / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:29+00:00"
+ },
+ {
+  "id": "1fa02f8096",
+  "slug": "copa-gazetinha-chega-a-52a-edicao-em-2027-com-retomada-de-parceria-com-1fa02f",
+  "editoria": "esporte-es",
+  "modo": "resumo",
+  "titulo": "Copa Gazetinha chega à 52ª edição em 2027 com retomada de parceria com a Rede Gazeta",
+  "linha_fina": "Competição de base, criada em 1975, abre pré-inscrições para equipes que queiram participar da edição de 2027.",
+  "corpo": [
+   "A Copa Gazetinha, competição de futebol de base criada em 1975, chegará à sua 52ª edição em 2027. O evento retoma a parceria com a Rede Gazeta, que já foi berço do torneio. As categorias são destinadas a crianças e jovens dos 5 aos 17 anos.",
+   "O torneio nasceu como uma promoção do suplemento infantil do jornal A Gazeta, idealizada pelo jornalista José Antônio Nunes do Couto, conhecido como Janc. Na primeira edição, a disputa foi de beach soccer infanto-juvenil, e a competição migrou depois para os gramados.",
+   "Segundo Bruno Araújo, gerente de Projetos de Mídia e Eventos da Rede Gazeta, a empresa vê a parceria como uma forma de fortalecer um projeto que tem memória afetiva para muitos capixabas. Já Rodrigo do Couto, coordenador geral da Copa Gazetinha, destacou o papel social do torneio, ao exigir que os atletas comprovem que estão estudando.",
+   "Apesar da origem capixaba, a competição reúne equipes de estados vizinhos, como Minas Gerais, Bahia e Rio de Janeiro. O evento é dividido em uma fase classificatória e nas finais gerais de cada categoria, com calendário que ocupa grande parte do ano.",
+   "As pré-inscrições para equipes interessadas em participar da edição de 2027 já estão abertas e podem ser feitas no site oficial da competição. A solicitação de inscrição da equipe é gratuita, e a cobrança ocorre apenas na inscrição individual dos atletas das equipes aprovadas."
+  ],
+  "tags": [
+   "Copa Gazetinha",
+   "Rede Gazeta",
+   "futebol de base",
+   "pré-inscrições"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Copa Gazetinha chega à sua 52ª edição em 2027 e oficializa parceria com a Rede Gazeta",
+    "url": "https://www.agazeta.com.br/esportes/copa-gazetinha-chega-a-sua-52-edicao-em-2027-e-oficializa-parceria-com-a-rede-gazeta-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2022/12/17/108426/normal@2x.jpg",
+   "credito": "Elizabeth Nader / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:32+00:00"
+ },
+ {
+  "id": "1665144082",
+  "slug": "procon-es-notifica-empresas-e-cobra-reembolso-de-ingressos-para-show-d-166514",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Procon-ES notifica empresas e cobra reembolso de ingressos para show de Shakira",
+  "linha_fina": "Oito empresas têm 24 horas para explicar a realização do show previsto para janeiro de 2027 em Cariacica e apresentar plano de devolução.",
+  "corpo": [
+   "O Procon do Espírito Santo notificou oito empresas envolvidas na organização e na venda de ingressos para o show da cantora Shakira, previsto para 3 de janeiro de 2027, no Estádio Kleber Andrade, em Cariacica. As companhias têm 24 horas, contadas a partir do recebimento das notificações, para prestar esclarecimentos sobre a realização do evento e informar as medidas que serão adotadas para proteger os consumidores.",
+   "A decisão ocorre após uma sequência de mudanças na produção do espetáculo, entre elas a saída das produtoras locais BOOA e SOLUS e um pedido de cancelamento da autorização de uso do estádio. Entre as informações exigidas pelo órgão estão a identificação da empresa responsável pela produção local, a quantidade de ingressos vendidos e um plano de atendimento ao público. O Procon também cobra um cronograma para a devolução integral dos valores pagos, incluindo taxas de serviço e de conveniência, com prazos e formas de reembolso definidos.",
+   "A diretora-geral do órgão, Letícia Coelho Nogueira, participou na sexta-feira (18) de uma reunião no Ministério da Justiça e Segurança Pública, em Brasília, com representantes da Secretaria Nacional do Consumidor e de outros órgãos estaduais de defesa do consumidor, para discutir o impasse envolvendo os shows da cantora no país. Na terça-feira (22), em reunião virtual com o Procon-ES, a empresa Fatto Entretenimento informou que não participa da organização do espetáculo no Espírito Santo. Segundo o órgão, essa manifestação será considerada na apuração das responsabilidades das empresas envolvidas.",
+   "Letícia Coelho Nogueira afirmou que os consumidores precisam receber informações oficiais sobre a situação do evento e que problemas comerciais, contratuais ou operacionais entre as empresas não podem prejudicar quem comprou ingressos. A preocupação inclui pessoas que já fizeram gastos com passagens e hospedagens para acompanhar o show.",
+   "O Código de Defesa do Consumidor garante, em caso de cancelamento ou descumprimento da oferta, a restituição integral dos valores pagos, incluindo taxas de serviço, conveniência e administrativas, sem prejuízo de eventual reparação por perdas e danos. O Procon-ES orienta que os compradores solicitem esclarecimentos às empresas responsáveis e às plataformas de venda, guardem ingressos, comprovantes, notas fiscais, e-mails, capturas de tela e protocolos de atendimento, além de comprovantes de despesas relacionadas ao espetáculo.",
+   "Desde a saída das produtoras locais, o Folha Vitória tentou contato com a produção nacional da turnê e com a Fever, plataforma oficial de venda de ingressos, sem obter retorno. O espaço segue aberto para manifestação."
+  ],
+  "tags": [
+   "Shakira",
+   "Procon-ES",
+   "ingressos",
+   "reembolso"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Procon-ES notifica empresas e cobra reembolso de ingressos para show de Shakira",
+    "url": "https://www.folhavitoria.com.br/cotidiano/procon-es-notifica-empresas-e-cobra-reembolso-de-ingressos-para-show-de-shakira/"
+   }
+  ],
+  "imagem": {
+   "url": "https://sesp.es.gov.br/media/Noticias/WhatsApp%20Image%202019-07-30%20at%2017.54.20.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=axYXc%2F5Vxzu1%2B2nYL9nV4HxYvFA2nO0bgJnrDYzGeag%3D",
+   "credito": "Sesp-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:37+00:00"
+ },
+ {
+  "id": "6feb420403",
+  "slug": "robo-humanoide-passeia-sozinho-por-ruas-de-jardim-camburi-em-vitoria-6feb42",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Robô humanoide passeia sozinho por ruas de Jardim Camburi, em Vitória",
+  "linha_fina": "Equipamento da empresa capixaba Promofi chamou a atenção de moradores ao caminhar e acenar pela calçada no último domingo",
+  "corpo": [
+   "Moradores que circulavam por ruas de Jardim Camburi, em Vitória, no último domingo (20), se depararam com uma cena incomum: um robô humanoide caminhando sozinho pela calçada e acenando para as pessoas.",
+   "A empresária do setor de eventos Aline de Castro foi uma das testemunhas. Ela contou ao Folha Vitória que, por volta das 18h, saindo de um evento, viu o equipamento. Segundo ela, a impressão foi de que o robô parecia real e se movia como se tivesse vida própria.",
+   "O robô pertence à Promofi Inteligência em Eventos, empresa capixaba que atua com conectividade, tecnologia e robótica. De acordo com o CEO e gerente de projetos da companhia, Leonardo Paulo, o equipamento estava sendo usado em uma programação e saiu para uma caminhada pelo bairro porque precisava descarregar a bateria.",
+   "O modelo é o Booster K1 Education, desenvolvido por uma empresa chinesa parceira da Promofi. Ele tem cerca de 95 centímetros de altura e pesa aproximadamente 19 quilos, e, conforme Leonardo Paulo, consegue caminhar, dançar, cumprimentar pessoas e executar movimentos programados.",
+   "Fundada em agosto de 2018, a Promofi desenvolve soluções tecnológicas para eventos e também investe em robôs inteligentes. Segundo o executivo, a circulação do equipamento pelas ruas faz parte da proposta de aproximar a população dessa tecnologia e observar como o público reage a ela no cotidiano."
+  ],
+  "tags": [
+   "robô humanoide",
+   "Vitória",
+   "Jardim Camburi",
+   "Promofi"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Parece gente! Robô chama a atenção ao passear sozinho pelas ruas de Vitória",
+    "url": "https://www.folhavitoria.com.br/tecnologia/parece-gente-robo-chama-atencao-ao-passear-sozinho-pelas-ruas-de-vitoria/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Noticias/snt%202024.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:40+00:00"
+ },
+ {
+  "id": "d0d74e8a11",
+  "slug": "motorista-suspeito-de-causar-acidente-que-matou-passageiro-de-moto-e-p-d0d74e",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Motorista suspeito de causar acidente que matou passageiro de moto é preso em Castanhal",
+  "linha_fina": "Condutor de carro teria avançado o sinal vermelho e seguido na contramão antes de atingir a motocicleta no Centro da cidade, no Pará.",
+  "corpo": [
+   "Um homem foi preso nesta terça-feira (22) em Castanhal, no Pará, suspeito de provocar um acidente de trânsito que matou um passageiro de motocicleta e feriu o condutor do veículo. A colisão aconteceu por volta das 5h, no Centro da cidade, nas proximidades de um ponto de vans, no cruzamento da Avenida Maximino Porpino com a Rua Coronel Leal.",
+   "Segundo a Polícia, o motorista do carro foi autuado em flagrante por homicídio consumado com dolo eventual, quando o autor assume o risco de causar a morte, e por tentativa de homicídio. Ainda conforme a corporação, ele se recusou a realizar o teste de alcoolemia. De acordo com as informações apuradas, o carro trafegava na contramão, avançou o sinal vermelho e atingiu a moto, que seguia no sentido correto da via. Os dois ocupantes da motocicleta foram arremessados para a calçada de uma loja.",
+   "A vítima fatal foi identificada como Edinaldo de Oliveira Araújo, de 47 anos, que se dirigia ao trabalho e morreu no local. O condutor da moto, Abdias Coelho de Moraes, que atuava como mototaxista por aplicativo, sofreu ferimentos graves na perna direita e foi levado à Unidade de Pronto Atendimento (UPA) do município.",
+   "Imagens de câmeras de segurança mostram o motorista deixando o local a pé, sem prestar socorro às vítimas. Ele foi encaminhado à unidade prisional da Secretaria de Estado de Administração Penitenciária (Seap) em Castanhal, onde aguarda audiência de custódia.",
+   "Após o acidente, um grupo de motoristas de aplicativo esteve na UPA e no Instituto Médico Legal (IML) para prestar solidariedade às vítimas e tentar localizar familiares. A categoria afirma temer o risco de trabalhar na madrugada por causa da imprudência de motoristas."
+  ],
+  "tags": [
+   "Castanhal",
+   "acidente de trânsito",
+   "Polícia",
+   "mototaxista"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Suspeito de causar acidente que matou\npassageiro de moto é preso em Castanhal, no PA",
+    "url": "https://g1.globo.com/pa/para/noticia/2026/12/22/suspeito-de-causar-acidente-que-matou-passageiro-de-moto-e-preso-em-castanhal-no-pa.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/KwcBn_f48p5qEcqrCO6Xilf_TNA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/21/acidente_teofilo_otoni03.jpg?itok=H5sJ1k7I",
+   "credito": "© Corpo de bombeiros Militar/MG / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:45+00:00"
+ },
+ {
+  "id": "5b53db09f3",
+  "slug": "gilmar-mendes-critica-dallagnol-e-diz-que-acusadores-de-desafetos-agor-5b53db",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Gilmar Mendes critica Dallagnol e diz que acusadores de desafetos agora alegam perseguição",
+  "linha_fina": "Ministro do STF publicou no X críticas ao senador eleito, enquanto o TSE analisa se ele pode assumir o cargo.",
+  "corpo": [
+   "O ministro do Supremo Tribunal Federal Gilmar Mendes publicou, em seu perfil na rede social X, críticas ao senador eleito Deltan Dallagnol (Novo-PR). Na mensagem, o ministro afirmou ser irônico que pessoas que, segundo ele, distorceram a lei para punir desafetos agora aleguem ser alvo de perseguição. Para Gilmar, esses agentes usaram o processo penal como trampolim político e, ao serem chamados a prestar contas, passaram a adotar um discurso que classificou como farsesco.",
+   "As declarações ocorrem enquanto a Justiça decide se Dallagnol poderá tomar posse no Senado. Ele chegou a ser diplomado pelo Tribunal Regional Eleitoral do Paraná, apesar de uma liminar do ministro do STF Flávio Dino que impedia o ato. O julgamento no plenário do Tribunal Superior Eleitoral está suspenso após um pedido de vista do ministro André Mendonça.",
+   "Na publicação, Gilmar Mendes também fez referências à Operação Lava Jato, na qual Dallagnol atuou como procurador. Segundo o ministro, a operação teria atuado \"nas sombras do sistema de Justiça\", com prisões usadas para obter delações, denúncias sem individualização de condutas, abuso de conduções coercitivas e vazamentos seletivos à imprensa. Ele afirmou ainda que juízes e procuradores agiam em consórcio e que, com esse método, destruíram famílias e reputações.",
+   "O material não informa a posição de Deltan Dallagnol ou de sua defesa sobre as críticas do ministro."
+  ],
+  "tags": [
+   "Gilmar Mendes",
+   "Deltan Dallagnol",
+   "Lava Jato",
+   "STF"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Gilmar Mendes critica Dellagnol e diz que pessoas que distorceram a lei para punir desafetos agora dizem ser perseguidas",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-mendes-critica-dellagnol-e-diz-que-pessoas-que-distorceram-a-lei-para-punir-desafetos-agora-dizem-ser-perseguidas.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/JY0cz64PAYCf3ICN1ULUboU0JHE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tmazs_edit_07051807807.jpg?itok=VJEegjyN",
+   "credito": "© Tomaz Silva/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:50+00:00"
+ },
+ {
+  "id": "8ece5969a1",
+  "slug": "brasil-concede-agrement-a-embaixador-indicado-por-trump-e-encerra-impa-8ece59",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Brasil concede agrément a embaixador indicado por Trump e encerra impasse",
+  "linha_fina": "Após conversa entre os chanceleres Mauro Vieira e Marco Rubio, governo brasileiro aceita Daniel Perez e prevê retomada de negociações bilaterais.",
+  "corpo": [
+   "O governo do presidente Luiz Inácio Lula da Silva concedeu o agrément, aval formal do Estado brasileiro, a Daniel Perez, indicado pelo governo de Donald Trump para chefiar a embaixada dos Estados Unidos em Brasília. A informação foi divulgada nesta terça-feira (22) pelo Ministério das Relações Exteriores, que comunicou a decisão ao secretário de Estado americano, Marco Rubio, após contato telefônico com o chanceler Mauro Vieira. A medida encerra um impasse em torno do posto diplomático.",
+   "Segundo nota do Itamaraty, com a chegada de Perez ao Brasil serão iniciadas tratativas para regularizar a situação de vistos de outras autoridades brasileiras. O documento também cita a retomada de negociações em áreas de interesse mútuo, como comércio e cooperação no combate ao crime organizado transnacional.",
+   "De acordo com comunicado do Departamento de Estado americano, o Brasil se comprometeu a conceder o agrément e a emitir o visto para o diplomata. Em contrapartida, o governo Trump restabelecerá o visto diplomático da embaixadora brasileira em Washington, Maria Luiza Viotti. O comunicado não informou prazo para o cumprimento do acordo.",
+   "Os dois chanceleres também concordaram em trabalhar para aprofundar as relações comerciais entre os países, cooperar no combate à criminalidade transnacional e resolver outras pendências relacionadas à concessão de vistos diplomáticos."
+  ],
+  "tags": [
+   "Itamaraty",
+   "Daniel Perez",
+   "Mauro Vieira",
+   "Estados Unidos"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Governo Lula encerra impasse e aceita indicação de embaixador de Trump",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-encerra-impasse-e-aceita-indicacao-de-embaixador-de-trump.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/FML0yfP-A0y7xc20TRkpVF7YyFQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/18/1000005970.jpg?itok=j5qdulpV",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:55+00:00"
+ },
+ {
+  "id": "3c1327404b",
+  "slug": "juventude-desiste-da-contratacao-do-volante-julio-rezende-apos-exames-3c1327",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Juventude desiste da contratação do volante Júlio Rezende após exames",
+  "linha_fina": "Exames de pré-temporada identificaram lesão que levaria de 60 a 90 dias para recuperação; atleta havia se apresentado ao clube na terça-feira.",
+  "corpo": [
+   "O Juventude desistiu da contratação do volante Júlio Rezende, de 31 anos. A decisão foi tomada depois que os exames de pré-temporada identificaram uma lesão que demandaria entre 60 e 90 dias de recuperação. Segundo as informações divulgadas, o atleta chegou a se apresentar ao clube na última terça-feira, mas não chegará a assinar contrato.",
+   "A lesão foi sofrida durante a passagem de Rezende pelo Qingdao West Coast, clube chinês que ele defendeu na última temporada. A informação foi revelada inicialmente pelo site Pioneiro e confirmada pelo ge.",
+   "A contratação pelo Juventude havia sido encaminhada no início deste mês, período em que Rezende estava sem clube. Antes de atuar na China, ele passou cerca de quatro temporadas no Bahia, onde foi o atleta com mais tempo de jogo no período.",
+   "Revelado pelo Madureira, Rezende também tem passagens pela Portuguesa-RJ, Resende, Azuriz e Goiás."
+  ],
+  "tags": [
+   "Juventude",
+   "Júlio Rezende",
+   "contratação",
+   "futebol"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Juventude desiste da contratação do volante Rezende, ex-Bahia; entenda",
+    "url": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/22/juventude-desiste-da-contratacao-do-volante-rezende-ex-bahia-entenda.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/og0YfmyapeSnR4eoJPXQ6WLJsFc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52229275602_5abe243d80_o.jpg?itok=URgyGC4Y",
+   "credito": "© Flamengo/Marcelo Cortes / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:44:59+00:00"
+ },
+ {
+  "id": "79524c4b65",
+  "slug": "bc-e-cvm-passam-a-atuar-em-conjunto-na-supervisao-de-ativos-tokenizado-79524c",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "BC e CVM passam a atuar em conjunto na supervisão de ativos tokenizados",
+  "linha_fina": "Acordo prevê troca de informações técnicas e participação de técnicos do Banco Central nos testes do Programa Piloto DLT da CVM.",
+  "corpo": [
+   "O Banco Central e a Comissão de Valores Mobiliários (CVM) anunciaram nesta terça-feira (22) que vão coordenar ações de regulação e supervisão de ativos tokenizados e criptoativos. Pelo acordo, as duas instituições passam a compartilhar informações técnicas sobre o tema.",
+   "Pelo entendimento, o Banco Central vai indicar técnicos para acompanhar, na condição de observadores, os ambientes de experimentação aprovados no Programa Piloto DLT da CVM, voltado a testes de operações com valores mobiliários. Segundo a autarquia, esses representantes também terão acesso aos documentos recebidos e produzidos pelas equipes técnicas da comissão envolvidas nos trabalhos.",
+   "O programa permite testar operações com valores mobiliários em redes de tecnologia de registro distribuído, conhecidas pela sigla DLT, nas quais as informações sobre transações são registradas e compartilhadas entre os participantes. A tokenização, por sua vez, consiste na representação digital de ativos ou direitos por meio dessa tecnologia, de modo que a titularidade ou os direitos associados a um bem possam ser registrados digitalmente nessas redes.",
+   "Em nota, o Banco Central afirma que a aproximação busca ampliar o conhecimento das duas instituições sobre a tokenização e seus possíveis efeitos sobre o sistema financeiro e o mercado de capitais, além de permitir uma atuação regulatória coordenada. A autarquia ressalta que a cooperação respeitará as competências legais e regulatórias de cada órgão, e que a participação de seus técnicos nos testes servirá para avaliar aspectos da tokenização dentro de sua esfera de atuação."
+  ],
+  "tags": [
+   "Banco Central",
+   "CVM",
+   "tokenização",
+   "criptoativos"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-e-cvm-vao-atuar-em-conjunto-na-supervisao-de-ativos-tokenizados.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/SgnUFMdRtJPNTHPG5q90__2MSS4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/11/0d4a1789.jpg?itok=9dpF2vXe",
+   "credito": "© Antonio Cruz/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-22T23:45:04+00:00"
+ },
+ {
   "id": "1b88d444c4",
   "slug": "governo-do-es-cancela-reserva-do-kleber-andrade-para-show-de-shakira-e-1b88d4",
   "editoria": "grande-vitoria",
@@ -20455,490 +20941,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-21T02:56:09+00:00"
- },
- {
-  "id": "ee5b9a3017",
-  "slug": "defesa-civil-de-macae-alerta-para-chuva-forte-raios-e-rajadas-de-vento-ee5b9a",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Defesa Civil de Macaé alerta para chuva forte, raios e rajadas de vento",
-  "linha_fina": "Previsão é válida da tarde deste domingo até a madrugada de segunda-feira; órgão orienta cuidados em casa e na rua.",
-  "corpo": [
-   "A Defesa Civil de Macaé, no Norte Fluminense, emitiu um comunicado sobre a possibilidade de pancadas de chuva de intensidade moderada a forte, acompanhadas de raios e rajadas de vento, entre a tarde deste domingo (20) e a manhã desta segunda-feira (21). Segundo o órgão, a atuação de áreas de instabilidade, somada à disponibilidade de calor, favorece a ocorrência das chuvas no município.",
-   "De acordo com o Instituto Nacional de Meteorologia (Inmet), são esperados acumulados de 20 a 30 milímetros por hora, podendo superar 50 milímetros por dia, além de ventos com velocidade superior a 40 km/h. A previsão vale das 17h deste domingo até as 6h de segunda-feira.",
-   "Diante do cenário, a Defesa Civil recomenda que a população adote medidas preventivas. Dentro de casa, o órgão orienta fechar portas, janelas e cortinas, evitar deixar objetos em locais altos ou que possam ser arrastados pelo vento e, em caso de falta de energia, usar lanternas em vez de velas, por causa do risco de incêndio.",
-   "Na rua, a recomendação é evitar áreas alagadas e não atravessar vias com correnteza, não se abrigar sob árvores, estruturas metálicas ou próximo a postes, e evitar atividades ao ar livre durante raios e ventos fortes. O órgão também pede que a população não permaneça em piscinas, rios, lagos ou áreas próximas à água, mantenha distância de fios elétricos rompidos e não estacione veículos perto de árvores, placas ou torres.",
-   "Em caso de emergência, a população pode acionar a Defesa Civil pelo telefone 199 ou pelo WhatsApp (22) 99103-4275."
-  ],
-  "tags": [
-   "Macaé",
-   "Defesa Civil",
-   "chuva",
-   "previsão do tempo"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Defesa Civil alerta para possibilidade de chuva moderada a forte, raios e rajadas de vento em Macaé",
-    "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/20/defesa-civil-alerta-para-possibilidade-de-chuva-moderada-a-forte-raios-e-rajadas-de-vento-em-macae.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/26dz8pyMFd5cdetLTOBY5WCSy6M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/11/elnino.jpg?itok=B4HsRG0K",
-   "credito": "© SECOM/SC / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:02+00:00"
- },
- {
-  "id": "7b5439f8a9",
-  "slug": "lira-busca-espaco-no-senado-apos-protagonismo-na-camara-e-e-cortejado-7b5439",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Lira busca espaço no Senado após protagonismo na Câmara e é cortejado por candidatos à presidência da Casa",
-  "linha_fina": "Deputado, que presidiu a Câmara entre 2021 e 2025, assume mandato de senador no próximo ano e enfrenta perda de influência, enquanto candidatos disputam seu apoio.",
-  "corpo": [
-   "Arthur Lira (PP-AL) tem buscado se posicionar no Senado, Casa para a qual assumirá um mandato a partir do ano que vem. Ele deixa para trás seis anos de protagonismo como deputado federal, sendo que, entre 2021 e 2025, presidiu a Câmara dos Deputados. Segundo a reportagem, Lira desconversa sobre seus planos de curto prazo na nova Casa.",
-   "Aliados do parlamentar afirmam que ele está ciente de uma provável perda de influência no início do mandato, além de uma disputa mais acirrada por espaço com colegas de peso, como ex-ministros e ex-governadores. Segundo relatos de participantes de um almoço com atuais e futuros senadores do PP realizado há cerca de três semanas, Lira comparou as dinâmicas das duas Casas. Ele afirmou que, na Câmara, a palavra do líder do partido costuma valer para os demais deputados, enquanto no Senado cada assunto precisa ser discutido individualmente com os 81 senadores, o que enfraquece os grupos. Ele também reclamou da negociação do PP com o governo federal, que resultou na indicação dos ministros dos Esportes e da Indústria e na perda do comando da Caixa Econômica Federal.",
-   "Políticos ouvidos sob reserva descrevem Lira como determinado, habilidoso e cumpridor de acordos, o que, a médio prazo, poderia transformá-lo em um fiel da balança entre o bolsonarismo e a base do governo Lula no Senado. Como outros senadores do centrão, ele é cortejado pelos três candidatos à presidência da Casa. Segundo relatos, a senadora Tereza Cristina (PP-MS) queria que Lira coordenasse sua campanha, o que não ocorreu. Já no PL, integrantes da bancada aconselharam o senador Rogério Marinho (PL-RN) a buscar o apoio explícito do ex-presidente da Câmara, embora o voto de Lira seja dado como certo, até o momento, ao atual presidente, Davi Alcolumbre (União Brasil-AP).",
-   "Lira não esconde o desejo de presidir a Comissão de Constituição e Justiça (CCJ), mas reconhece, segundo relatos, que provavelmente não terá força para chegar ao cargo no ano que vem. Senadores afirmam que ele, por ser recém-chegado, precisará superar a resistência de parlamentares que enfrentaram os anos de atrito com o ex-presidente do Senado Rodrigo Pacheco, hoje ministro do Tribunal de Contas da União. Um dos críticos ao modelo de atuação da Câmara nos últimos anos, o senador Alessandro Vieira (MDB-SE) afirmou que os ritos seguem com os mesmos problemas, o que será verificado agora por Lira. \"Ele vai começar uma jornada diferente, mas tem experiência e deve se adaptar rápido\", disse o parlamentar."
-  ],
-  "tags": [
-   "Arthur Lira",
-   "Senado",
-   "Câmara dos Deputados",
-   "presidência do Senado"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Lira tenta se reposicionar no Senado após protagonismo na Câmara e é cortejado por candidatos",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lira-tenta-se-reposicionar-no-senado-apos-protagonismo-na-camara-e-e-cortejado-por-candidatos.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216104837157-768x473.jpg",
-   "credito": "Marina Ramos / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:09+00:00"
- },
- {
-  "id": "598cc7126b",
-  "slug": "agu-pede-ao-stf-adiamento-da-reforma-tributaria-para-1o-de-marco-598cc7",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "AGU pede ao STF adiamento da reforma tributária para 1º de março",
-  "linha_fina": "Pedido foi entregue ao ministro Dias Toffoli, relator das ações, enquanto ministros abrem mão de férias do recesso; especialistas divergem sobre a legalidade do acordo.",
-  "corpo": [
-   "A Advocacia-Geral da União entregou na noite deste sábado (19) ao ministro do Supremo Tribunal Federal Dias Toffoli uma proposta para postergar a entrada em vigor da reforma tributária, de 1º de janeiro para 1º de março. Toffoli é relator das ações que pedem o adiamento. Segundo a AGU, a análise só cumpre sua finalidade se a decisão for tomada até 31 de dezembro, por isso pede uma decisão individual com eficácia imediata, submetida depois a referendo do plenário, de preferência em sessão virtual extraordinária.",
-   "A possibilidade de uma decisão nos próximos dias decorre da decisão de alguns ministros do STF de abrir mão de férias durante o recesso do Judiciário, situação inédita nesse período. Enquanto parte dos integrantes da Corte manterá a rotina de trabalho, outros atuarão apenas na apreciação de processos urgentes. O tribunal já negou um pedido de urgência para adiar a mudança, mas ainda não analisou o mérito da questão.",
-   "A medida divide especialistas. O professor da FGV Direito SP Eurico Marcos Diniz de Santi, um dos autores da proposta que deu origem à reforma, afirma que o adiamento, se desejado, deveria ser feito por emenda constitucional, e não por acordo homologado pelo Supremo. Já o tributarista Heleno Torres, professor titular de Direito Financeiro da USP, avalia que o texto constitucional não fixa uma data para a mudança e que acordos desse tipo são frequentes na história do STF. Breno Vasconcelos, professor do Insper, também questiona a forma escolhida e sustenta que alterar o calendário constitucional cabe ao Congresso.",
-   "Do ponto de vista prático, consultores afirmam que o adiamento alivia a maioria dos contribuintes, mas gera custos para empresas que já adaptaram sistemas, contratos e tabelas de preços ao novo regime. Ex-secretário da reforma, Bernard Appy defende uma prorrogação de três a seis meses, por considerar que os dois meses propostos são insuficientes para testes e para a publicação de normas adicionais, sobretudo para contribuintes de menor porte."
-  ],
-  "tags": [
-   "reforma tributária",
-   "STF",
-   "AGU",
-   "Dias Toffoli"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/yv7nekcHRSnPjGVI_BZ4Xr_XZ6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/07/0d9a7633_1.jpg?itok=huNFWthf",
-   "credito": "© José Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:14+00:00"
- },
- {
-  "id": "425932963e",
-  "slug": "especialistas-veem-caminhos-conhecidos-para-areas-alagadas-mas-falta-d-425932",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Especialistas veem caminhos conhecidos para áreas alagadas, mas falta decisão política",
-  "linha_fina": "Experiências na Holanda, na Dinamarca e no Senegal mostram que a adaptação às chuvas intensas já é possível, segundo o material analisado.",
-  "corpo": [
-   "Não existe uma solução mágica para escoar rapidamente áreas alagadas, mas o conhecimento científico acumulado e experiências concretas de adaptação já indicam caminhos. Segundo o material analisado, o que ainda falta é decisão política para colocá-los em prática.",
-   "Na Holanda, o programa Ruimte voor de Rivier, o Espaço para o Rio, foi criado depois das enchentes de 1993 e 1995, quando 250 mil pessoas foram retiradas de suas casas de forma preventiva. Em Nijmegen, um dique foi recuado 350 metros e um canal de três quilômetros foi escavado para ampliar a área de escoamento do rio Waal; nas cheias, até um terço das águas passa pelo novo trajeto. Em abril de 2025 foi lançada uma nova etapa, com horizonte de planejamento no século 22.",
-   "Em Copenhague, uma chuva que equivale à média de dois meses caiu em poucas horas em julho de 2011, e as seguradoras receberam cerca de 90 mil pedidos de indenização. Pesquisa da Universidade de Copenhague apontou que o aquecimento global havia duplicado a probabilidade de eventos desse tipo. O plano de adaptação da cidade prevê cerca de 300 intervenções, entre elas ruas redesenhadas para conduzir o excesso de água e praças e parques que funcionam como áreas de retenção. Uma mudança na legislação permitiu financiar parte das obras com recursos das contas de água.",
-   "No Senegal, entre 2012 e 2020, foram implantados mais de 50 quilômetros de canais de drenagem e 21 reservatórios, com capacidade para 700 mil metros cúbicos de água, na periferia de Dacar. Segundo o Banco Mundial, o programa protegeu 167 mil pessoas contra enchentes. Novas inundações em 2020 mostraram, porém, que as obras eram insuficientes, e a segunda etapa passou a incluir a preservação de áreas naturalmente inundáveis, ameaçadas pela expansão imobiliária.",
-   "O material também defende que a adaptação climática envolva rever parâmetros de engenharia e decisões econômicas, além de enfrentar desigualdades sociais e raciais. Em artigo de 2024, Mariana Belmont apresenta o conceito de adaptação climática antirracista, formulado pela Rede por Adaptação Antirracista, que prevê investimentos prioritários em territórios historicamente desassistidos e a participação dos moradores na elaboração das políticas. Dados citados no texto indicam que, no Brasil, 68,5% das 49 milhões de pessoas sem descarte adequado de esgoto em 2022 eram pretas ou pardas.",
-   "O Painel Intergovernamental sobre Mudanças Climáticas da ONU alerta há mais de três décadas para alterações nos regimes de chuva decorrentes do aquecimento global, e seu relatório de 2001 tratou de impactos, adaptação e vulnerabilidade. Segundo o material, há pelo menos 25 anos os caminhos para a adaptação estão documentados."
-  ],
-  "tags": [
-   "mudanças climáticas",
-   "enchentes",
-   "adaptação climática",
-   "gestão de águas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Não há solução mágica para áreas alagadas, mas há conhecimento científico, e falta decisão política",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/bianca-santana/2026/12/nao-ha-solucao-magica-para-areas-alagadas-mas-ha-conhecimento-cientifico-e-falta-decisao-politica.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.alegre.es.gov.br/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-01-at-11.21.58.jpeg",
-   "credito": "SCOS / ALEGRE-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:23+00:00"
- },
- {
-  "id": "d6028629ef",
-  "slug": "trt-10-mantem-condenacao-da-caixa-por-morte-de-ex-diretor-em-2022-d60286",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "TRT-10 mantém condenação da Caixa por morte de ex-diretor em 2022",
-  "linha_fina": "Tribunal manteve valor fixado em primeira instância; família pediu R$ 40,2 milhões e a defesa pretende recorrer ao TST.",
-  "corpo": [
-   "O Tribunal Regional do Trabalho da 10ª Região (TRT-10) manteve a decisão que condena a Caixa Econômica Federal a indenizar a família de Sérgio Batista, ex-diretor do banco que morreu por suicídio em 2022. Segundo pessoas a par do processo, o julgamento ocorreu no último dia 10 e preservou o valor definido na primeira instância. A informação foi publicada pela Folha de S.Paulo.",
-   "Funcionário de carreira da Caixa, Sérgio já havia atuado como assessor de três presidentes do banco. Desde março de 2022, ocupava a Diretoria de Controles Internos e Integridade, área responsável por receber denúncias e encaminhá-las à corregedoria.",
-   "A família pleiteia R$ 40,2 milhões. A cifra mantida pelo tribunal não alcança o montante solicitado, mas está entre as maiores indenizações da Justiça trabalhista. A decisão ainda pode ser contestada por meio de recurso. O advogado de Edneide, viúva do ex-diretor, Roberto Caldas, afirmou que levará o caso ao Tribunal Superior do Trabalho (TST) e disse que a defesa recorrerá em busca da condenação máxima.",
-   "Como a Folha já havia revelado em 2024, a Justiça tem enquadrado o caso como acidente de trabalho. Procurada, a Caixa informou não poder se manifestar sobre o processo, que tramita em segredo de Justiça. Em 2024, ao ser questionado sobre a morte de Sérgio, o banco afirmou ter fortalecido seu sistema de governança para investigar denúncias e proteger denunciantes e colaboradores. A instituição também declarou ter adotado diferentes medidas de combate ao assédio moral e sexual após denúncias contra a gestão anterior, no governo de Jair Bolsonaro."
-  ],
-  "tags": [
-   "Caixa Econômica Federal",
-   "TRT-10",
-   "indenização",
-   "acidente de trabalho"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Tribunal condena Caixa a indenizar família de diretor que cometeu suicídio",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunal-condena-caixa-a-indenizar-familia-de-diretor-que-cometeu-suicidio.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/jXJUmAlregnWrTqECYnz0VOTpKY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/destaques2_750002_100514_142944.jpg?itok=gNfF8kKq",
-   "credito": "© Divulgação/Corinthians / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:34+00:00"
- },
- {
-  "id": "3e771a2133",
-  "slug": "ciberataques-ganham-forca-com-ia-e-gasto-com-seguranca-digital-deve-ch-3e771a",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Ciberataques ganham força com IA e gasto com segurança digital deve chegar a R$ 30 bi em 2027",
-  "linha_fina": "Especialistas apontam que criminosos usam IA para explorar falhas em vários sistemas ao mesmo tempo, enquanto projeções indicam alta de 15,6% nos investimentos em proteção.",
-  "corpo": [
-   "O uso de inteligência artificial por quadrilhas acelerou os ataques cibernéticos contra empresas, permitindo que um único criminoso busque e explore falhas em diferentes sistemas simultaneamente, segundo executivos dos setores bancário e de segurança digital. A digitalização de atividades como controle de estoques, pagamento de salários e integração entre empresas, bancos e fornecedores também amplia a exposição e os efeitos das invasões.",
-   "Projeções da Brasscom, associação do setor de tecnologia, com base em dados da consultoria IDC, indicam que o gasto com segurança digital no Brasil deve atingir R$ 29,6 bilhões em 2027, alta de 15,6% em relação ao previsto para este ano. Entre 2026 e 2029, o crescimento acumulado deve ser de 49%. Já o Instituto Nacional de Combate ao Cibercrime e Terrorismo estima que incidentes de segurança podem custar até R$ 45,8 bilhões por ano a empresas, entidades sem fins lucrativos e órgãos públicos, incluindo despesas de recuperação de sistemas e perda de receita.",
-   "Entre os casos citados estão o ataque de novembro à rede da administração do porto de Santos (SP), que atrasou atracação e saída de navios. Segundo terminais e profissionais do setor, os prejuízos superariam R$ 100 milhões, mas a Autoridade Portuária de Santos afirmou que o porto continuou operando e não registrou perdas financeiras. Em outubro, hackers assumiram o controle de sistemas de refrigeração de centenas de supermercados na França, e uma loja da rede Intermarché relatou temperaturas de até 80°C em algumas geladeiras, o que danificou equipamentos e alimentos.",
-   "Para especialistas, a falha humana também pesa. O delegado Paulo Eduardo Barbosa, da Divisão de Crimes Cibernéticos da Polícia Civil de São Paulo, afirmou que quadrilhas têm aliciado funcionários para facilitar o acesso a sistemas e que a falta de treinamento leva colaboradores a digitar senhas em páginas falsas. Ele também relatou que investigadores dependem de autorização judicial para usar determinados recursos de IA, enquanto os criminosos testam novas ferramentas assim que surgem. Já Wilder Martins, diretor de segurança da informação da EXA, alertou que invasores podem extorquir empresas apenas com cópias de dados, sem bloquear arquivos, e que a cadeia de fornecedores precisa ser monitorada.",
-   "Do lado da defesa, equipes de segurança passaram a usar IA para encontrar e corrigir falhas antes dos atacantes. Em outubro, empresas do setor relataram ter identificado, com essa tecnologia, brechas que haviam passado despercebidas por anos na linguagem PHP. Em dezembro, Anthropic e OpenAI informaram que, em testes com modelos ainda não lançados, encontraram fragilidades em bases matemáticas de métodos de criptografia, mas afirmaram que não há ameaça imediata aos usuários. Para a CNI, as pequenas e médias empresas são o grupo mais vulnerável e o maior desafio na preparação contra ataques."
-  ],
-  "tags": [
-   "ciberataques",
-   "inteligência artificial",
-   "segurança digital",
-   "Brasil"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Ciberataques disparam, e gasto com segurança digital deve chegar a R$ 30 bi no Brasil em 2027",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/ciberataques-disparam-e-gasto-com-seguranca-digital-deve-chegar-a-r-30-bi-no-brasil-em-2027.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/aBRAkQvDNg4RIHy0hFVppN94t9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/2017-05-17t130902z_1_lynxnped4g0y5_rtroptp_4_cyber-attack.jpg?itok=MO3W2Cg8",
-   "credito": "© KACPER PEMPEL / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:40+00:00"
- },
- {
-  "id": "c616162252",
-  "slug": "autora-sul-africana-diz-que-medo-feminino-e-produzido-para-controlar-m-c61616",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Autora sul-africana diz que medo feminino é produzido para controlar mulheres",
-  "linha_fina": "Pumla Dineo Gqola, em entrevista à Folha, descreve a 'fábrica do medo' e defende romper o isolamento das vítimas e responsabilizar agressores.",
-  "corpo": [
-   "A escritora sul-africana Pumla Dineo Gqola afirmou, em entrevista à Folha, que o medo vivido por mulheres não é apenas uma emoção individual, mas um mecanismo social que as mantém restritas a determinados espaços. Ela chama esse processo de 'fábrica do medo feminino', conceito que dá título a seu livro, lançado agora no Brasil em coedição da Zahar e do Sesc.",
-   "Segundo a autora, o medo funciona como forma de controle: ensina mulheres a calcular cada passo para evitar assédio, ameaça, agressão, estupro ou morte, e as empurra para o espaço doméstico. Para ela, mesmo em democracias, com direitos e impostos pagos, a mulher atacada em espaço público costuma ser responsabilizada pela própria agressão, como se tivesse se colocado em risco.",
-   "Gqola também relaciona a violência à presença feminina em espaços de poder historicamente masculinos, como a política. Ela cita o caso da deputada federal eleita Ana Elisa (PT-MG), que expôs nas redes sociais as ameaças de estupro e de morte que recebeu. Na avaliação da autora, a intimidação faz parte de um sistema que pune mulheres que ultrapassam o papel que lhes foi atribuído.",
-   "Ao tratar de responsabilização, a escritora afirma que homens podem se imaginar distantes dos agressores, enquanto mulheres não têm esse privilégio. Ela defende romper o isolamento das vítimas, deslocar o peso do medo para os agressores e cobrar que quem pratica a violência seja responsabilizado."
-  ],
-  "tags": [
-   "violência de gênero",
-   "Pumla Dineo Gqola",
-   "medo feminino",
-   "Ana Elisa"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "'Fábrica' do medo feminino pune mulheres que desafiam o poder, diz autora",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/fabrica-do-medo-feminino-pune-mulheres-que-desafiam-o-poder-diz-autora.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/9kopxocVkB2Ob1ZSOG5bibOfwcI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/09_07_2020_teletrabalho-5.jpg?itok=CZgq2M7Z",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:45+00:00"
- },
- {
-  "id": "6442fc2bef",
-  "slug": "governo-de-sp-decreta-intervencao-de-180-dias-na-viamobilidade-apos-fa-6442fc",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Governo de SP decreta intervenção de 180 dias na ViaMobilidade após falhas nas linhas 8 e 9",
-  "linha_fina": "Concessionária que opera as linhas 8-Diamante e 9-Esmeralda enfrenta alta de 50% nas ocorrências em 2026 e multas recordes da Artesp.",
-  "corpo": [
-   "O governo de São Paulo decretou intervenção por 180 dias na concessão das linhas 8-Diamante e 9-Esmeralda, operadas pela ViaMobilidade, após uma semana de falhas consecutivas que deixaram passageiros caminhando pelos trilhos. A medida foi anunciada na terça-feira (15) pelo governador Tarcísio de Freitas, que afirmou que o período servirá para diagnóstico, elaboração de um plano de ação e avaliação da permanência da concessionária. Caso os problemas não sejam sanados, o estado poderá abrir processo de caducidade, que implica o encerramento do contrato por descumprimento.",
-   "As falhas começaram na segunda-feira (14). No fim da tarde, o rompimento de um cabo da rede aérea interrompeu a circulação na Linha 9-Esmeralda entre as estações Ceasa e Morumbi, e usuários seguiram a pé pela via férrea. Por volta das 21h, outro rompimento paralisou a Linha 8-Diamante; segundo a concessionária, um raio também atingiu postes do sistema. Juntas, as duas linhas transportam mais de 1,1 milhão de pessoas por dia. A Linha 8 tem mais de 40 quilômetros entre seis municípios da Grande São Paulo e a região da Luz, com 500 mil usuários diários, e a Linha 9 percorre 31 quilômetros do extremo sul da capital até Osasco, com 600 mil passageiros por dia.",
-   "A ViaMobilidade atribuiu a demora nos reparos noturnos à chuva, o que prolongou a lotação nas plataformas. Passageiros relataram exaustão e problemas de saúde após longas esperas. O acúmulo de falhas, segundo a reportagem, vem desde o início do ano, com um descarrilamento que paralisou a Linha 9 por mais de sete horas em abril e episódios de passageiros deixando trens pelas janelas da Linha 8 em novembro. As ocorrências cresceram 50% em 2026, passando de 60 para 90 casos, concentradas sobretudo no período da manhã.",
-   "Especialistas e autoridades analisam as causas. O diretor da FGV Transportes, Marcus Quintella, destacou a reincidência dos episódios como o ponto mais grave. Já o promotor de Justiça Silvio Marques apontou a perda de equipes experientes após a concessão como fator central, afirmando que, quando a operação era estatal, os problemas eram resolvidos com mais rapidez. Pela Agência de Transporte do Estado de São Paulo (Artesp), foram abertos 108 processos sancionatórios contra a concessionária em 2026, quatro vezes mais que os 27 de 2025. Segundo o órgão, R$ 179 milhões em multas já foram convertidos em investimentos e outros R$ 730 milhões ainda podem ser cobrados.",
-   "Em nota, a ViaMobilidade lamentou os transtornos, reconheceu a necessidade de melhorar o serviço e defendeu a qualificação de sua equipe. A empresa afirmou que 80% dos processos abertos pela Artesp tratam de ajustes em plataformas e que o regulamento prevê devolução ou substituição do bilhete em emergências, dizendo ainda discutir novos procedimentos com o estado. O promotor defendeu ressarcimento direto aos usuários afetados, enquanto a Artesp disse ver com bons olhos a proposta e prevê lançar em janeiro um canal para centralizar informações em tempo real sobre as linhas."
-  ],
-  "tags": [
-   "ViaMobilidade",
-   "trens São Paulo",
-   "intervenção",
-   "Linha 9-Esmeralda"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Problemas recorrentes nos trens de SP levam a intervenção contra concessionária",
-    "url": "https://g1.globo.com/fantastico/noticia/2026/12/20/problemas-recorrentes-nos-trens-de-sp-levam-a-intervencao-contra-concessionaria.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Jfc3WsYm667sRYquLwZnGWil3PE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8379.jpg?itok=lARhVhwm",
-   "credito": "© Rovena Rosa/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:52+00:00"
- },
- {
-  "id": "e810152021",
-  "slug": "inqueritos-sobre-lulinha-e-flavio-bolsonaro-no-stf-devem-seguir-ate-20-e81015",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Inquéritos sobre Lulinha e Flávio Bolsonaro no STF devem seguir até 2027 com pendências",
-  "linha_fina": "Apurações envolvendo os filhos do presidente Lula e do ex-presidente Jair Bolsonaro seguem sem conclusão, com análise de celulares e cooperação internacional pendentes.",
-  "corpo": [
-   "As investigações que tramitam no Supremo Tribunal Federal (STF) sobre suspeitas de irregularidades envolvendo Fábio Luís Lula da Silva, o Lulinha, filho do presidente Lula, e o senador Flávio Bolsonaro (PL-RJ) devem chegar a 2027 com pendências e sem conclusão definida, segundo pessoas que acompanham os casos.",
-   "Lulinha é alvo de três inquéritos na corte: dois com o ministro André Mendonça e um com o ministro Flávio Dino. Embora os investigados não tenham foro especial no STF, a tendência é que os processos permaneçam no tribunal, em razão de menções a autoridades com essa prerrogativa nos materiais analisados. A lobista Roberta Luchsinger, apontada como uma das figuras centrais das apurações, afirmou em entrevista à CNN Brasil, em outubro, que ela e Lulinha se reuniam com regularidade com ministros do governo federal. Lulinha nega ter cometido irregularidades.",
-   "Entre as pendências, está a análise de celulares apreendidos pela Polícia Federal, cujos resultados podem embasar novas provas e eventuais operações. Em 11 de novembro, Mendonça concedeu mais 60 dias para a conclusão das diligências, prazo que pode ser prorrogado. A Procuradoria-Geral da República e a defesa de Lulinha defendem que os autos sejam enviados à primeira instância, pedido que ainda não foi apreciado. O advogado Guilherme Suguimori afirmou que não há justificativa para o STF manter o caso.",
-   "Flávio Bolsonaro responde a dois inquéritos. Um apura suspeita de corrupção e lavagem de dinheiro relacionada a recursos supostamente destinados ao filme sobre Jair Bolsonaro, intitulado \"Dark Horse\", e está sob relatoria de Mendonça. Segundo as apurações, a Polícia ainda mapeia o dinheiro enviado aos Estados Unidos a pedido do senador. A cooperação com autoridades americanas é considerada a etapa mais difícil e pode ser afetada pelo governo Donald Trump.",
-   "O outro inquérito, sob relatoria de Alexandre de Moraes, investiga eventual lavagem de dinheiro com bets envolvendo o advogado Willer Tomaz, amigo de Flávio. Houve discussões sobre uma possível delação premiada de um ex-servidor do Superior Tribunal de Justiça, preso sob suspeita de repassar informações sigilosas sobre processos a Tomaz, mas não há garantia de que um acordo seja fechado. A defesa de Flávio não se manifestou até a publicação. O senador negou irregularidades, afirmou que o filme foi custeado com recursos privados e disse que sua relação com Tomaz é apenas de amizade."
-  ],
-  "tags": [
-   "Lulinha",
-   "Flávio Bolsonaro",
-   "STF",
-   "Polícia Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Inquéritos de Lulinha e Flávio no STF chegam a 2027 com pendências e conclusão indefinida",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/inqueritos-de-lulinha-e-flavio-no-stf-chegam-a-2027-com-pendencias-e-conclusao-indefinida.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Yr-N7dpTC99Az4BBY8ykROl9mXI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/25/0d4a6224.jpg?itok=5dIkLSxN",
-   "credito": "© Joédson Alves/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T02:43:58+00:00"
- },
- {
-  "id": "58c6e43e13",
-  "slug": "carro-oficial-da-prefeita-de-aracaju-e-alvo-de-disparos-ninguem-ficou-58c6e4",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Carro oficial da prefeita de Aracaju é alvo de disparos; ninguém ficou ferido",
-  "linha_fina": "Emília Corrêa estava no veículo, que foi atingido por tiros no bairro Siqueira Campos; força-tarefa investiga o caso.",
-  "corpo": [
-   "O carro que conduzia a prefeita de Aracaju, Emília Corrêa, foi alvo de disparos de arma de fogo na noite deste domingo (20), no bairro Siqueira Campos, na capital sergipana. A gestora voltava de um compromisso institucional no bairro América, onde havia participado do desfile \"A Luz do Natal\".",
-   "Em nota, a assessoria da prefeitura informou que Emília Corrêa não ficou ferida, está bem e segue em segurança. A mesma nota afirma que o veículo oficial, que fica à disposição da gestora, é blindado. O caso foi comunicado às autoridades policiais, que deverão apurar as circunstâncias do ocorrido.",
-   "A Secretaria da Segurança Pública de Sergipe (SSP) informou que já iniciou diligências e formou uma força-tarefa para investigar o episódio. A equipe reúne unidades especializadas das polícias Civil, Militar e Científica, entre elas o Departamento de Homicídios e Proteção à Pessoa (DHPP), o Centro de Operações Policiais Especiais (Cope) e a Coordenadoria-Geral de Perícias (Cogerp).",
-   "Um representante da prefeitura registrou boletim de ocorrência, e o veículo passa por perícia no DHPP."
-  ],
-  "tags": [
-   "Aracaju",
-   "Emília Corrêa",
-   "segurança pública",
-   "Sergipe"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Carro em que estava a prefeita de Aracaju é alvo de tiros",
-    "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/20/carro-em-que-estava-a-prefeita-de-aracaju-e-alvo-de-tiros.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/P9S8icmAqX09ETqV6z2OExHVu38=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/06/emilialuiroberto.jpg?itok=lX0EF03N",
-   "credito": "© César de Oliveira/Câmara Municipal de Aracaju e PDT/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T01:43:16+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "08eec29835",
-  "slug": "patrick-teixeira-nocauteia-binho-de-jesus-no-fms-fight-night-13-em-sao-08eec2",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Patrick Teixeira nocauteia Binho de Jesus no FMS Fight Night 13, em São Paulo",
-  "linha_fina": "Ex-campeão mundial da WBO venceu no terceiro round, no Mercadão de São Paulo, e sinalizou interesse em luta com Esquiva Falcão.",
-  "corpo": [
-   "O ex-campeão mundial dos médios-ligeiros da WBO Patrick Teixeira venceu Carmelito \"Binho\" de Jesus por nocaute aos 2min17s do terceiro round, na luta principal do FMS Fight Night 13, realizado no Mercadão de São Paulo. O duelo foi disputado no peso meio-pesado, até 70,3 kg, neste domingo.",
-   "Aos 36 anos, Patrick dominou a luta do início ao fim, controlando a distância com sua maior envergadura e apoiado em volume de golpes. No segundo round, Binho ganhou espaço e conectou cruzados, mas Patrick respondeu com ganchos na linha de cintura. No terceiro, pressionou o adversário, encurralou-o e emendou sequências de golpes cruzados até que Binho se dobrou, levando o árbitro a encerrar a luta.",
-   "Com a vitória, Patrick chega a 37 triunfos e cinco derrotas na carreira, sendo 28 por nocaute. Após o combate, ele sinalizou aceitar uma luta com Esquiva Falcão, medalha de prata nos Jogos Olímpicos. O combate foi sua primeira atuação em quase um ano e meio.",
-   "No mesmo evento, Luiz \"Bolinha\" Oliveira nocauteou Felipe Mendes aos 2min39s do quarto round, na categoria peso-super-pena, até 63,5 kg. Neto do medalhista olímpico Servílio de Oliveira, o lutador de 25 anos chegou à segunda vitória como profissional, ambas por nocaute."
-  ],
-  "tags": [
-   "Patrick Teixeira",
-   "FMS Fight Night",
-   "boxe",
-   "Mercadão de SP"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Ex-campeão mundial, Patrick Teixeira nocauteia no FMS Fight Night 13, no Mercadão de SP",
-    "url": "https://ge.globo.com/combate/noticia/2026/12/20/ex-campeao-mundial-patrick-teixeira-nocauteia-no-fms-fight-night-13-no-mercadao-de-sp.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/o_leSzeYKfgZ3JwlFrLY_7-Yogg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/patrick_teixeira_boxe.jpg?itok=r_tD6Ilt",
-   "credito": "© Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T01:43:21+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "5b6906aa73",
-  "slug": "temporal-derruba-arvores-e-fiacao-interdita-estrada-e-afeta-abastecime-5b6906",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Temporal derruba árvores e fiação, interdita estrada e afeta abastecimento de água em Nova Friburgo",
-  "linha_fina": "Ventos fortes no domingo interromperam energia em unidades de abastecimento, que passaram a operar com geradores; moradores pedem uso consciente da água.",
-  "corpo": [
-   "Os fortes ventos registrados na tarde deste domingo (20), em Nova Friburgo, na Região Serrana do Rio de Janeiro, derrubaram árvores e fiações e deixaram um trecho da Estrada Lumiar-Mury completamente interditado. Imagens divulgadas pelo Instituto Friburgo Solidário mostram a obstrução da via após o incidente, registrado por volta das 17h49.",
-   "Além dos danos na estrada, o temporal provocou queda de energia elétrica em unidades de abastecimento de água do município. Segundo comunicado da concessionária Águas de Nova Friburgo, parte dessas unidades passou a funcionar com o auxílio de geradores, situação que pode comprometer a distribuição de água em diferentes localidades.",
-   "Em nota, a concessionária orientou os moradores a fazerem uso consciente da água até que as condições de abastecimento sejam normalizadas. A empresa divulgou uma lista de bairros e localidades que podem ser afetados, entre eles Conselheiro, São Geraldo, Centro, Rio Torto, Mury, Perissê, Ouro Preto e Lumiar, entre outros.",
-   "O município também está entre os 17 do estado do Rio de Janeiro que receberam alertas severos de chuvas intensas neste domingo. De acordo com boletim da Defesa Civil atualizado às 16h30, foi emitido um alerta severo para cada um dos municípios, com base em informações do Cemaden-RJ. Até aquele horário, sirenes de aviso de chuva haviam sido acionadas em Teresópolis, Barra do Piraí e Magé."
-  ],
-  "tags": [
-   "Nova Friburgo",
-   "temporal",
-   "abastecimento de água",
-   "Defesa Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Temporal derruba árvores, interdita estrada, causa queda de energia e afeta sistema de distribuição de água em Nova Friburgo",
-    "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/20/temporal-derruba-arvores-interdita-estrada-causa-queda-de-energia-e-afeta-sistema-de-distribuicao-de-agua-em-nova-friburgo.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/wd0mQ-sbSszF_rzMm3BIvNDido4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ffraz_chuva_rio_de_janeiro_2209201810.jpg?itok=JP9dXG02",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T01:43:25+00:00"
- },
- {
-  "id": "17b24ba83b",
-  "slug": "zagueiro-iverton-se-recupera-de-lesao-grave-e-segue-no-amazonas-para-2-17b24b",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Zagueiro Iverton se recupera de lesão grave e segue no Amazonas para 2027",
-  "linha_fina": "Defensor de 25 anos voltou aos trabalhos com o elenco e fica à disposição de Aderbal Lana para a temporada com quatro competições.",
-  "corpo": [
-   "O zagueiro Iverton, de 25 anos, está recuperado de uma grave lesão, retornou aos trabalhos com o elenco do Amazonas e permanecerá no clube para a temporada de 2027. Natural de Manaus, o defensor de 1,91 m chegou à Onça-pintada em 2025 e atuou na campanha da Série B do Campeonato Brasileiro.",
-   "Em declaração ao clube, Iverton afirmou que volta motivado após um longo período de recuperação, que, segundo ele, exigiu dedicação, paciência e trabalho. Disse ainda estar feliz com o retorno e esperar ajudar a equipe a alcançar grandes objetivos no próximo ano.",
-   "Com a recuperação, o jogador passa a ser mais uma alternativa para o técnico Aderbal Lana na composição da defesa. A equipe disputou a Série C em 2026 e enfrentará em 2027 o Campeonato Amazonense, a Copa Norte, a Copa do Brasil e novamente a Terceira Divisão nacional.",
-   "O clube enfrenta restrições para contratar novos jogadores: a Fifa impôs 16 transfer bans, conforme atualização divulgada em 19 de dezembro. Diante disso, o retorno de Iverton é visto como reforço possível sem a chegada de atletas do mercado. A estreia no Campeonato Amazonense está marcada para 9 de janeiro, contra o Itacoatiara."
-  ],
-  "tags": [
-   "Amazonas",
-   "Iverton",
-   "Aderbal Lana",
-   "Campeonato Amazonense"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "\"Volto muito motivado\", diz Iverton após superar lesão e seguir no Amazonas",
-    "url": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/20/volto-muito-motivado-diz-iverton-apos-superar-lesao-e-seguir-no-amazonas.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/vYl73qoJnJ9XdiAVfanDaWOTKmY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/05102020primeiro_treino_da_selecao_brasileira_na_granja_comarycbffutebol1373_0.jpg?itok=Adl_zXHz",
-   "credito": "© Lucas Figueiredo/CBF / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T01:43:29+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "9f98e7febc",
-  "slug": "homem-e-morto-a-facadas-apos-desentendimento-no-transito-em-sao-sebast-9f98e7",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Homem é morto a facadas após desentendimento no trânsito em São Sebastião da Boa Vista",
-  "linha_fina": "Suspeito está foragido e teve prisão preventiva decretada; polícia investiga o caso após análise de imagens de câmeras de segurança.",
-  "corpo": [
-   "Um homem foi morto a golpes de faca no último sábado (19), em São Sebastião da Boa Vista, no Marajó. Segundo a polícia, o suspeito está foragido, e a Justiça já decretou sua prisão preventiva.",
-   "De acordo com as informações apuradas, o crime aconteceu por volta das 2h30, após um desentendimento no trânsito. A vítima pilotava uma motocicleta e se afastava de um grupo quando uma pessoa a derrubou do veículo. Em seguida, outra pessoa se aproximou e desferiu vários golpes de faca. A vítima foi encaminhada para atendimento médico, mas não resistiu aos ferimentos.",
-   "A Delegacia de São Sebastião da Boa Vista investiga as circunstâncias da morte, causada por golpe de arma branca. Um homem chegou a ser contido por populares e levado à unidade policial, mas foi liberado após imagens de câmeras de segurança indicarem que outra pessoa era a suspeita.",
-   "Conforme a polícia, diligências seguem em andamento e testemunhas estão sendo ouvidas para identificar o autor do crime. Informações que possam ajudar na apuração podem ser repassadas de forma anônima pelo telefone 181."
-  ],
-  "tags": [
-   "São Sebastião da Boa Vista",
-   "Marajó",
-   "homicídio",
-   "polícia civil"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Homem é morto a facadas em São Sebastião da Boa Vista, no Marajó",
-    "url": "https://g1.globo.com/pa/para/noticia/2026/12/20/homem-e-morto-a-facadas-em-sao-sebastiao-da-boa-vista-no-marajo.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2021/WhatsApp%20Image%202021-06-15%20at%2016.52.42.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T01:43:33+00:00"
  }
 ]
