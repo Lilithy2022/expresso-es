@@ -1,5 +1,378 @@
 [
  {
+  "id": "4be357b665",
+  "slug": "casa-de-tres-andares-desaba-em-franco-da-rocha-apos-chuvas-na-grande-s-4be357",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Casa de três andares desaba em Franco da Rocha após chuvas na Grande SP",
+  "linha_fina": "Adolescente de 17 anos foi resgatada com vida; bombeiros buscam os pais e a avó, que estariam no imóvel durante o desabamento.",
+  "corpo": [
+   "Uma casa de três andares desabou na madrugada desta quarta-feira (23), no município de Franco da Rocha, na Grande São Paulo, em meio às chuvas que atingem a região. O imóvel fica no bairro Jardim Cruzeiro.",
+   "Uma adolescente de 17 anos foi retirada com vida dos escombros e recebeu atendimento do Serviço de Atendimento Móvel de Urgência (Samu), sendo encaminhada ao Pronto-Socorro Municipal. Até o momento, o estado de saúde dela não foi detalhado pelas autoridades.",
+   "Segundo as informações disponíveis, os pais da jovem e a avó dela estariam no imóvel no momento do desabamento. Com o apoio de cães farejadores, os bombeiros seguem as buscas pelas três pessoas, que ainda não haviam sido localizadas.",
+   "A ocorrência se soma a um dia de temporal na capital paulista e na região metropolitana. De acordo com o Corpo de Bombeiros, na terça-feira (22) foram atendidos pelo menos sete chamados para desabamentos e/ou deslizamentos, além de oito ocorrências de alagamentos e enchentes."
+  ],
+  "tags": [
+   "Franco da Rocha",
+   "desabamento",
+   "chuvas",
+   "Grande São Paulo"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Casa de três andares desaba na Grande São Paulo",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T10:57:33+00:00"
+ },
+ {
+  "id": "f7b1cf3202",
+  "slug": "morre-clint-eastwood-ator-e-diretor-que-marcou-o-cinema-americano-aos-f7b1cf",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Morre Clint Eastwood, ator e diretor que marcou o cinema americano, aos 96 anos",
+  "linha_fina": "Astro de faroestes e de filmes como Perseguidor Implacável, ele morreu em seu rancho na Califórnia e deixa oito filhos",
+  "corpo": [
+   "O ator e diretor Clint Eastwood morreu na terça-feira, 22 de dezembro, aos 96 anos, em seu rancho em Carmel, na Califórnia. Segundo comunicado de seu representante, ele morreu pacificamente, em meio às colinas da região. Eastwood deixa oito filhos, nove netos e a irmã, Jeanne Bernhardt.",
+   "Conhecido por personagens silenciosos e moralmente ambíguos, Eastwood ficou associado ao papel do pistoleiro sem nome nos faroestes italianos de baixo orçamento dirigidos por Sergio Leone, nos anos 1960. Mais tarde, como o policial Harry Callahan, da série Perseguidor Implacável, passou a representar um agente que desrespeitava a burocracia para enfrentar criminosos. Ao longo de sete décadas de carreira, foi considerado um dos maiores pistoleiros do cinema desde John Wayne.",
+   "Como diretor, Eastwood esteve à frente de filmes como Os Imperdoáveis, Sobre Meninos e Lobos, Menina de Ouro e Cartas de Iwo Jima. Por Os Imperdoáveis, recebeu em 1993 os Oscars de Melhor Filme e Melhor Diretor; em 2005, repetiu as duas estatuetas com Menina de Ouro. Também ganhou o Globo de Ouro de Melhor Diretor por Bird, em 1989. Embora indicado a Melhor Ator por Os Imperdoáveis e Menina de Ouro, nunca venceu na categoria de interpretação.",
+   "Nascido em São Francisco, em 31 de maio de 1930, Eastwood começou a trabalhar cedo como salva-vidas e em outras funções antes de ser convocado para o Exército durante a Guerra da Coreia. Foi contratado pela Universal Pictures após chamar a atenção de um executivo do estúdio, e ganhou projeção como o vaqueiro Rowdy Yates na série Couro Cru, exibida ao longo de oito temporadas. Em 1964, o convite de Sergio Leone para o filme Por um Punhado de Dólares marcou sua transição para o papel de anti-herói."
+  ],
+  "tags": [
+   "Clint Eastwood",
+   "morte",
+   "cinema americano",
+   "Hollywood"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano",
+    "url": "https://www.agazeta.com.br/mundo/os-melhores-filmes-de-clint-eastwood-o-estranho-sem-nome-que-se-tornou-gigante-do-cinema-americano-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/eIVyop2F7BhAaccDCYqUxk6MZo8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/loredo.jpg?itok=Yfd7f7hR",
+   "credito": "© SBT/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T10:57:37+00:00"
+ },
+ {
+  "id": "9051e4e995",
+  "slug": "jogadores-do-futebol-brasileiro-mostram-destinos-de-ferias-apos-o-bras-9051e4",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Jogadores do futebol brasileiro mostram destinos de férias após o Brasileirão",
+  "linha_fina": "De safáris na Tanzânia a parques da Disney, atletas publicaram viagens nas redes sociais ao longo de dezembro.",
+  "corpo": [
+   "Ao longo de dezembro, depois do encerramento do Campeonato Brasileiro, jogadores de diferentes clubes compartilharam nas redes sociais os destinos escolhidos para descansar. As viagens passaram por praias do Nordeste, pelo Caribe, por Paris e por parques temáticos nos Estados Unidos.",
+   "O volante Fred Rodrigues, do Atlético-MG, viajou com a esposa para a região do Kilimanjaro, na Tanzânia, onde combinou dias de praia com safáris. Nas publicações, ele aparece ao lado de girafas, leões, elefantes e zebras. Já o atacante Bruno Henrique, do Flamengo, passou as férias com a esposa e os filhos na ilha francesa de São Bartolomeu, no Caribe, enquanto Guga Rodrigues, do Fluminense, escolheu as ilhas de San Andrés, na Colômbia.",
+   "No Brasil, Gabigol, do Santos, esteve em Trancoso, na Bahia, com família e amigos. Philippe Coutinho comemorou em Fernando de Noronha, em Pernambuco, o aniversário de seis anos do filho. Saúl Ñíguez, do Flamengo, esteve em Arraial d'Ajuda, também na Bahia, e Carlos Vinícius, recém-contratado pelo Vasco, descansou em Maracaípe, em Pernambuco.",
+   "Orlando, nos Estados Unidos, foi um dos destinos mais procurados. Lucas Paquetá e Pedro, do Flamengo, Rodinei, do Santos, Gustavo Scarpa, do Atlético-MG, Matheus Pereira, do Cruzeiro, e Matheus França, do Corinthians, estiveram nos parques da Disney. Aproveitando a estadia na cidade, Willian Arão, Rodinei, Bruno Henrique e Everton Ribeiro assistiram à partida da NBA entre Orlando Magic e Philadelphia 76ers, disputada na segunda-feira (14).",
+   "Neymar viajou aos Emirados Árabes Unidos, onde visitou o Museu de História Natural de Abu Dhabi e assistiu ao GP de Fórmula 1 vencido por Max Verstappen. Já Giorgian de Arrascaeta, do Flamengo, publicou um momento em um fliperama, e Vitor Roque, do Palmeiras, andou a cavalo com a família no Texas e passou um período no Haras Roque, em Minas Gerais. Léo Pereira, do Flamengo, visitou o Haras KJ, em Gravatá, Pernambuco, pertencente a Kaio Jorge, do Cruzeiro."
+  ],
+  "tags": [
+   "futebol brasileiro",
+   "férias",
+   "jogadores",
+   "Brasileirão"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Abu Dhabi, Disney e safári: veja os destinos de férias dos jogadores",
+    "url": "https://ge.globo.com/futebol/noticia/2026/12/23/abu-dhabi-disney-e-safari-veja-os-destinos-de-ferias-dos-jogadores.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-23T10:57:45+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "4a31d62f0d",
+  "slug": "arrecadacao-com-tributacao-de-dividendos-deve-ficar-abaixo-de-30-da-es-4a31d6",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Arrecadação com tributação de dividendos deve ficar abaixo de 30% da estimativa inicial",
+  "linha_fina": "Levantamento da Finance Consultoria, com base em dados da Receita Federal, projeta cerca de R$ 8,8 bilhões em 2026, ante R$ 29,9 bilhões previstos inicialmente.",
+  "corpo": [
+   "A arrecadação com a tributação de lucros e dividendos em 2026 não deve alcançar nem 30% da estimativa original do governo federal, segundo estudo elaborado pelo economista José Roberto Afonso e outros pesquisadores da Finance Consultoria com base em dados da Receita Federal. A projeção do levantamento é de cerca de R$ 8,8 bilhões ao fim do ano, ante os R$ 29,9 bilhões inicialmente previstos pelo fisco.",
+   "A simulação analisou o recolhimento do Imposto de Renda Retido na Fonte (IRRF) sobre lucros e dividendos entre janeiro e outubro de 2026. Até novembro, a arrecadação somou R$ 7,397 bilhões, o equivalente a 70,4% da meta revisada pelo governo em setembro, de R$ 10,5 bilhões. Para atingir esse valor, seria necessário arrecadar outros R$ 3,1 bilhões em dezembro, quase três vezes o total registrado em novembro, quando a receita com o tributo chegou a R$ 1,037 bilhão.",
+   "A tributação foi instituída pela Lei nº 15.270, de 2025, no âmbito da reforma do Imposto de Renda. A norma prevê retenção de 10% sobre lucros e dividendos pagos a uma mesma pessoa física residente no Brasil por uma mesma empresa, quando o valor ultrapassa R$ 50 mil por mês. A medida também alcança remessas de dividendos ao exterior. Dos R$ 7,397 bilhões arrecadados até novembro, R$ 4,702 bilhões vieram de pagamentos a residentes e R$ 2,695 bilhões de remessas ao exterior.",
+   "Segundo o estudo, pouco mais de 11 mil empresas recolheram mensalmente o imposto sobre dividendos pagos a residentes até outubro, além de cerca de 500 companhias responsáveis pelas remessas ao exterior. O levantamento ressalta que não é possível saber quantas empresas de cada regime tributário fizeram o recolhimento, já que a Receita não disponibilizou essa informação. Na estimativa original, empresas do Simples Nacional e do Lucro Presumido responderiam por cerca de 70% da retenção sobre dividendos pagos a residentes, e as do Lucro Real pelos 30% restantes.",
+   "A Receita Federal atribui parte da frustração à mudança na forma de distribuição de resultados. Em informações divulgadas em dezembro, o chefe do Centro de Estudos Tributários e Aduaneiros do órgão, Claudemir Malaquias, afirmou que empresas passaram a recorrer mais aos Juros sobre Capital Próprio (JCP) em substituição aos dividendos, e que a arrecadação de Imposto de Renda sobre JCP cresceu 36% em 2026. Já a Finance aponta, entre as possíveis reações dos contribuintes, a multiplicação de empresas e sócios, a manutenção de lucros dentro das pessoas jurídicas e a transferência de despesas pessoais para o caixa das companhias. A Receita afirmou, em nota, que o comportamento dos agentes econômicos diante da nova legislação resultou em arrecadação inferior à projetada, motivo pelo qual as previsões foram revisadas nos dois últimos bimestres do ano.",
+   "Por setor, os serviços financeiros lideraram a arrecadação entre janeiro e outubro, com R$ 1,18 bilhão, ou 18,6% do total. Em número de empresas pagadoras, a saúde ficou em primeiro lugar, com 7.055 companhias, quase 20% das 35.369 identificadas pela Receita, mas respondeu por apenas 6,3% dos valores, R$ 403,7 milhões. O estudo também avalia a hipótese de que empresas estariam acumulando lucros para distribuí-los no fim do ano, mas afirma que os dados disponíveis não mostram sinais claros desse movimento e que a análise exige cautela."
+  ],
+  "tags": [
+   "dividendos",
+   "Receita Federal",
+   "Imposto de Renda",
+   "arrecadação"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/tributacao-sobre-dividendos-nao-deve-alcancar-nem-30-da-estimativa-inicial-mostra-levantamento.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/edXhlA_iXSD5sD95m2wU72O5eS8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220048_1.jpg?itok=H30i3fvq",
+   "credito": "© José Cruz/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T10:57:54+00:00"
+ },
+ {
+  "id": "19648b7cef",
+  "slug": "casa-do-papai-noel-em-santarem-recebe-ultima-noite-de-visitas-com-papa-19648b",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Casa do Papai Noel em Santarém recebe última noite de visitas com Papai Noel nesta quarta",
+  "linha_fina": "Atendimento gratuito vai das 18h às 22h na Praça Barão de Santarém, antes do fechamento temporário para o Natal.",
+  "corpo": [
+   "A Casa do Papai Noel, instalada na Praça Barão de Santarém, no Centro de Santarém, oeste do Pará, promove nesta quarta-feira (23) a última oportunidade para o público encontrar o Papai Noel no local. O atendimento é gratuito e acontece em horário especial, das 18h às 22h.",
+   "Após a despedida do bom velhinho, o espaço interno fecha temporariamente para as celebrações natalinas, nos dias 24 e 25 de dezembro. A reabertura está prevista para o sábado (26), quando o local volta a receber visitantes até 30 de dezembro. Nesse período, a estrutura funciona sem a presença do Papai Noel, com as salas temáticas disponíveis para fotos e circulação.",
+   "A partir de 31 de dezembro, o interior da casa será fechado em definitivo. Já a estrutura luminosa e os cenários montados na área externa da praça seguem acessíveis ao público até 6 de janeiro, Dia de Reis.",
+   "A atração integra a programação Natal de Encantos, organizada pela Prefeitura de Santarém por meio da Secretaria Municipal de Trabalho e Assistência Social (Semtras)."
+  ],
+  "tags": [
+   "Santarém",
+   "Papai Noel",
+   "Natal de Encantos",
+   "Praça Barão de Santarém"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Casa do Papai Noel em Santarém tem última noite de visitas nesta quarta",
+    "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/23/casa-do-papai-noel-em-santarem-tem-ultima-noite-de-visitas-nesta-quarta.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/22/151164/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T10:57:57+00:00"
+ },
+ {
+  "id": "8ff743b33a",
+  "slug": "brasil-sobe-ao-podio-15-vezes-em-2026-e-fica-em-17o-em-quadro-hipoteti-8ff743",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Brasil sobe ao pódio 15 vezes em 2026 e fica em 17º em quadro hipotético de medalhas",
+  "linha_fina": "Levantamento considera Mundiais e eventos equivalentes dos esportes olímpicos de verão; país teve cinco campeões mundiais na temporada.",
+  "corpo": [
+   "O Brasil conquistou 15 medalhas em grandes competições dos esportes olímpicos de verão ao longo de 2026, segundo levantamento que considera Mundiais e eventos de importância equivalente. Na metade final do ciclo que leva aos Jogos de Los Angeles, em 2028, o país teve cinco atletas no topo de suas categorias na temporada.",
+   "Os títulos mundiais foram conquistados por Gabriel Medina, no surfe, e Rebeca Andrade, na ginástica. Outros três campeões aparecem na lista: Maria Clara Pacheco, no taekwondo, Alison dos Santos, no atletismo, e a dupla Rebecca e Carol, no vôlei de praia.",
+   "Como nem todas as modalidades realizaram Mundiais em 2026, foram usados parâmetros alternativos. No vôlei, a principal referência foi a Liga das Nações; no vôlei de praia, o Circuito Mundial; no atletismo, o ranking mundial, com os três primeiros de cada prova; no tênis de mesa, o Finals, no torneio de duplas mistas; e no taekwondo, o Grand Prix Finals. Os Campeonatos Mundiais dessas modalidades são realizados em anos ímpares, e o próximo ocorrerá em 2027.",
+   "No quadro hipotético somando todos esses eventos, o Brasil ficou em 17º lugar. A colocação supera a de 2024, quando o país foi 20º nos Jogos, mas fica atrás da 16ª posição de um cenário hipotético de 2025.",
+   "Além das medalhas, o país esteve perto do pódio em 27 oportunidades, com atletas entre o quarto e o oitavo lugar. Yago Dora, no surfe, disputou o título mundial até o último dia e terminou em quarto. O skate colocou seis atletas nas finais do Mundial, e Gui Khury subiu ao pódio. Na ginástica rítmica, a equipe brasileira conquistou dois ouros nos Mundiais, mas essas provas não distribuem medalhas nos Jogos, onde vale apenas a soma geral das notas, em que a equipe faturou o bronze.",
+   "Algumas modalidades não tiveram eventos de tamanha importância em 2026 e ficaram fora da lista, caso do boxe, do futebol feminino, do basquete masculino e do handebol."
+  ],
+  "tags": [
+   "Brasil",
+   "medalhas",
+   "Mundiais",
+   "esportes olímpicos"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Brasil vai ao pódio 15 vezes em Mundiais e termina 2026 em 17º no \"ranking olímpico\"; veja medalhas",
+    "url": "https://ge.globo.com/olimpiadas/blogs/brasil-em-los-angeles/noticia/2026/12/23/brasil-vai-ao-podio-15-vezes-em-mundiais-e-termina-2026-em-17o-no-ranking-olimpico-veja-medalhas.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/09owHv5yDfpcu5utTVUGyfaQHhY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/08-_adria_tocha_paralimpica_rio_2016_-_joinville.jpg?itok=42kExA5B",
+   "credito": "© Arquivo pessoal / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T10:58:02+00:00"
+ },
+ {
+  "id": "762718fcb5",
+  "slug": "trabalhadores-tem-direitos-especificos-em-feriados-de-fim-de-ano-762718",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Trabalhadores têm direitos específicos em feriados de fim de ano",
+  "linha_fina": "Escala, compensação e folga variam conforme a categoria e as regras de jornada; empresas que não compensarem podem ser denunciadas",
+  "corpo": [
+   "Com a chegada do Natal e do Ano-Novo, nem todos os trabalhadores terão folga. Segundo as regras descritas no material, profissionais de categorias consideradas essenciais, como comércio e serviços, saúde, limpeza, transporte e comunicação, podem ser escalados para trabalhar em feriados. Para os demais, apenas 25 de dezembro e 1º de janeiro são feriados nacionais, enquanto nos dias 24 e 31 de dezembro a empresa privada pode exigir expediente normal.",
+   "Quem trabalha em feriados tem direito a compensação, cujo formato varia conforme a convenção ou o acordo coletivo firmado entre sindicatos de trabalhadores e de empresas. De acordo com a legislação, todo trabalho nesses dias exige folga compensatória ou pagamento em dobro. Também existe a opção de banco de horas, que deve ser utilizado dentro de um prazo definido pela lei ou pela negociação. Para servidores federais, as vésperas dos feriados de fim de ano em 2025 são ponto facultativo após as 13h, conforme a portaria 11.460/2025 do Ministério da Gestão e da Inovação em Serviços Públicos. Estados e municípios definem regras próprias.",
+   "Para a advogada Rosiley Jovita Silva Cucatti, sócia-fundadora da Jovita Advocacia, a convocação de profissionais de categorias essenciais é uma decisão da empresa, que deve observar as regras aplicáveis. \"A escolha é da empresa, respeitada a convenção coletiva\", afirmou. Segundo ela, quem foi escalado regularmente não pode faltar apenas por ser feriado, sob risco de desconto e punição. Já na escala 12x36, os feriados são considerados compensados no salário, conforme a CLT.",
+   "Com o fim da escala 6x1, a jornada máxima passou de 44 para 42 horas semanais desde 16 de dezembro, com duas folgas remuneradas por semana. As regras para feriados não mudaram: as vésperas seguem como dias úteis e a compensação é a mesma. Quando o feriado cai em dia já previsto como folga, em regra não há descanso extra nem pagamento em dobro, mas a advogada alerta que a empresa não pode alterar a escala para fazer a folga coincidir com o feriado.",
+   "Quem não receber a compensação deve verificar se a convenção coletiva ainda prevê prazo para ela, guardar escala, registro de ponto, mensagens de convocação e holerite, e solicitar o descanso por escrito ao setor de recursos humanos. Não havendo solução, o trabalhador pode procurar o sindicato, denunciar ao Ministério do Trabalho e Emprego (MTE) ou ao Ministério Público do Trabalho (MPT), ou recorrer à Justiça."
+  ],
+  "tags": [
+   "direitos trabalhistas",
+   "feriado de Natal",
+   "Ano-Novo",
+   "escala 6x1"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Veja quais são os direitos dos trabalhadores no Natal e no Ano-novo",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-quais-sao-os-direitos-dos-trabalhadores-no-natal-e-no-ano-novo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/YcSD2SuzLlhjmMWeXZXtsHxPiyE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_1086.jpg?itok=vDoqhmDh",
+   "credito": "© Joédson Alves/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T10:58:08+00:00"
+ },
+ {
+  "id": "43180b0965",
+  "slug": "homem-morre-de-mpox-em-goias-paciente-vivia-com-hiv-e-nao-era-vacinado-43180b",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Homem morre de mpox em Goiás; paciente vivia com HIV e não era vacinado",
+  "linha_fina": "Secretaria estadual confirma a primeira morte pela doença no estado; vítima tinha 32 anos e morava em Rio Verde.",
+  "corpo": [
+   "A Secretaria de Estado da Saúde de Goiás (SES-GO) confirmou a primeira morte por mpox no estado. A vítima é um homem de 32 anos, morador de Rio Verde, no sudoeste goiano, que estava internado no Hospital Estadual de Doenças Tropicais Dr. Anuar Auad (HDT), em Goiânia.",
+   "Segundo a superintendente de Vigilância Epidemiológica da SES-GO, Cristina Laval, o paciente vivia com HIV havia algum tempo e tinha o sistema imunológico comprometido, condição que levou ao desenvolvimento da forma grave da doença. Ele também não havia sido vacinado contra a mpox.",
+   "A pasta destacou que a maioria dos pacientes com mpox apresenta melhora e se recupera, mas pessoas com imunossupressão avançada têm maior risco de complicações.",
+   "Em Rio Verde, a Secretaria Municipal de Saúde notificou 17 casos suspeitos, segundo a TV Anhanguera: três foram confirmados, três descartados, dois tiveram resultado positivo para varicela e nove aguardavam exames. No estado, o balanço divulgado pela SES-GO na terça-feira (22) apontava 41 casos confirmados e 26 em investigação.",
+   "A vacina contra a mpox é oferecida pelo Sistema Único de Saúde (SUS) a grupos prioritários, entre eles pessoas que vivem com HIV, usuários de profilaxia pré-exposição (PrEP), profissionais de laboratório que manipulam o vírus e contatos de pacientes confirmados. Em Goiás, o esquema tem duas doses, com intervalo de 28 dias. A transmissão ocorre principalmente por contato direto com lesões na pele, mucosas e secreções. A orientação oficial, em caso de suspeita, é evitar contato próximo com outras pessoas e procurar uma unidade de saúde para avaliação e testagem."
+  ],
+  "tags": [
+   "mpox",
+   "Goiás",
+   "HIV",
+   "vacinação"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Morte por mpox em Goiás: homem vivia com HIV e não tinha se vacinado contra doença, diz superintendente",
+    "url": "https://g1.globo.com/go/goias/noticia/2026/12/23/morte-por-mpox-em-goias-homem-vivia-com-hiv-e-nao-tinha-se-vacinado-contra-doenca-diz-superintendente.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/I1XK0QgzMj1lE71Ob2o8Y_7ynTk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/08/02/mpox_fique_atento_aos_sinais.jpg?itok=mWsdwFXo",
+   "credito": "© Arte Ministério da Saúde / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T10:58:13+00:00"
+ },
+ {
+  "id": "af56a4226d",
+  "slug": "brasilia-recebe-o-franca-nesta-quarta-pelo-nbb-veja-onde-assistir-e-ho-af56a4",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Brasília recebe o Franca nesta quarta pelo NBB; veja onde assistir e horário",
+  "linha_fina": "Partida acontece às 21h no ginásio Nilson Nelson e será transmitida ao vivo pelo sportv.",
+  "corpo": [
+   "O Brasília recebe o Sesi Franca nesta quarta-feira, às 21h, no ginásio Nilson Nelson, em Brasília, em jogo válido pelo Novo Basquete Brasil (NBB). A partida será transmitida ao vivo pelo sportv.",
+   "O time paulista ocupa a quarta colocação da competição e vive fase de ascensão. A equipe soma nove vitórias seguidas no campeonato e tem 78,6% de aproveitamento, posição próxima de Unifacisa, terceiro colocado, e Mogi, vice-líder. Na última rodada, o Franca venceu o lanterna Basquete Cearense no Pedrocão.",
+   "Sobre a sequência, o técnico Helinho Garcia afirmou que a equipe tem experimentado crescimento, mas que o foco está no próximo jogo para manter a evolução.",
+   "Já o Brasília ocupa a nona posição, com sete vitórias e sete derrotas. A equipe do Distrito Federal vem de dois resultados negativos, diante de Pinheiros e Bauru."
+  ],
+  "tags": [
+   "NBB",
+   "Brasília",
+   "Franca",
+   "basquete"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Brasília x Franca pelo NBB: veja onde assistir ao vivo e horário",
+    "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/23/brasilia-x-franca-pelo-nbb-veja-onde-assistir-ao-vivo-e-horario.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T10:58:16+00:00"
+ },
+ {
+  "id": "66aba4fe1f",
+  "slug": "cortes-na-ajuda-externa-dos-eua-deixam-mortes-evitaveis-no-sudao-do-su-66aba4",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Cortes na ajuda externa dos EUA deixam mortes evitáveis no Sudão do Sul",
+  "linha_fina": "Jornalista relata fechamento de clínicas, falta de remédios e mortes de mães e bebês após a redução do financiamento americano na região.",
+  "corpo": [
+   "Relatos colhidos no Sudão do Sul atribuem a mortes de mães, bebês e crianças ao fechamento de unidades de saúde financiadas por programas americanos de ajuda internacional. Segundo a reportagem, a suspensão desse financiamento, decidida pelo governo do presidente Donald Trump e acompanhada do desmonte da Agência dos Estados Unidos para o Desenvolvimento Internacional (Usaid), deixou centros de saúde sem médicos, medicamentos e insumos básicos na região.",
+   "Em Halbul, no noroeste do país, uma clínica que antes era mantida com recursos americanos e do Fundo de População das Nações Unidas (UNFPA) fechou após o corte de verbas. Moradores afirmam que, desde então, mulheres passaram a dar à luz em casa sem assistência. Lual Garang disse que a esposa, de 21 anos, morreu no parto, junto com o filho, e afirmou que ela teria sobrevivido se a unidade estivesse funcionando. Outra moradora, Angelina Awich, relatou a morte da filha adolescente, de 15 anos, que teve hemorragia após dar à luz em casa. A reportagem contabilizou pelo menos duas mulheres e sete bebês mortos em decorrência do fechamento dessa clínica, número que, segundo o próprio texto, é incompleto.",
+   "Em outra frente, a reportagem menciona a interrupção de tratamentos contra o HIV. Uma voluntária que atende órfãos com Aids informou os nomes de oito crianças que recebiam antirretrovirais em um hospital de Juba e que morreram desde então. Agentes comunitários que levavam os medicamentos até essas crianças foram demitidos. Em Gabat, uma clínica pública visitada pela reportagem estava sem aspirina, antibióticos, mosquiteiros, água e eletricidade, e funcionava com 10 dos 23 profissionais previstos, pois os salários estavam atrasados desde março. Já a organização Action Against Hunger afirmou que os cortes reduziram pela metade seu orçamento no país e a obrigaram a fechar 38 centros de nutrição, deixando cerca de 35 mil crianças com desnutrição aguda grave sem atendimento.",
+   "O contexto inclui estimativas de impacto em escala global. Um estudo da Universidade de Boston apontou 780 mil mortes no primeiro ano dos cortes, em sua maioria de crianças, mas o próprio levantamento é considerado incerto. Outra pesquisa, publicada na revista The Lancet, projetou cerca de 3,1 milhões de mortes de crianças menores de cinco anos durante o segundo mandato de Trump. Segundo a reportagem, um documento do Departamento de Estado estimou em US$ 6,4 bilhões o custo do fechamento da Usaid, e o governo informou ao Congresso que seriam necessários US$ 19 bilhões para encerrar os contratos, valor que também seria incompleto.",
+   "Em nota de posicionamento, o empresário Elon Musk, responsável pelos cortes, afirmou que nenhuma criança morreu com o fechamento da agência; a reportagem não detalha outras manifestações do governo sobre os dados de mortalidade citados. Os democratas, segundo o texto, criticaram as medidas. A reportagem não informa se há previsão de restabelecimento dos programas."
+  ],
+  "tags": [
+   "Sudão do Sul",
+   "Usaid",
+   "ajuda internacional",
+   "saúde pública"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Como o homem mais rico do mundo destruiu o futuro das crianças mais pobres do mundo",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/como-o-homem-mais-rico-do-mundo-destruiu-o-futuro-das-criancas-mais-pobres-do-mundo.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-23T10:58:24+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "b374f3324c",
+  "slug": "volei-sao-jose-recebe-o-suzano-em-jogo-que-define-confrontos-da-copa-b-b374f3",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Vôlei São José recebe o Suzano em jogo que define confrontos da Copa Brasil",
+  "linha_fina": "Equipe de São José dos Campos enfrenta o rival na última rodada do primeiro turno da Superliga Masculina, com vaga direta em jogo decisivo em jogo.",
+  "corpo": [
+   "O Vôlei São José encerra o primeiro turno da Superliga Masculina nesta quarta-feira, 23, quando recebe o Suzano, às 18h30, na Farma Conde Arena. A partida será transmitida ao vivo pelo Sportv 2.",
+   "Os ingressos custam R$ 30 para a arquibancada, R$ 40 para o setor de frisas e R$ 80 para as cadeiras dentro da quadra. A meia-entrada solidária, de R$ 15, está disponível mediante a doação de um quilo de alimento.",
+   "O resultado do confronto terá peso na definição dos duelos da Copa Brasil, que reunirá os oito primeiros colocados ao fim do primeiro turno. As duas equipes estão separadas por apenas um ponto na tabela: o São José aparece em sexto lugar, com 15 pontos, e o Suzano em sétimo, com 14.",
+   "Caso vença, o São José garante a sexta colocação e enfrentará o terceiro colocado nas quartas de final da Copa Brasil. Em caso de derrota, a equipe cai para o sétimo lugar e terá como adversário o segundo colocado."
+  ],
+  "tags": [
+   "Vôlei São José",
+   "Suzano",
+   "Superliga Masculina",
+   "Copa Brasil"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Vôlei São José encara Suzano em jogo para definir confronto na Copa Brasil",
+    "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/volei/noticia/2026/12/23/volei-sao-jose-encara-suzano-em-jogo-para-definir-confronto-na-copa-brasil.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/74nvTpDV05XgqRiT2gHd2QTQn38=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51701358843_a551be9455_o.jpg?itok=1bSQM-7m",
+   "credito": "© Marcelo Cortes / Flamengo / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T10:58:32+00:00"
+ },
+ {
   "id": "9326bdf0ce",
   "slug": "rodoviaria-do-rio-preve-mais-de-865-mil-passageiros-no-fim-de-ano-9326bd",
   "editoria": "economia",
@@ -299,7 +672,12 @@
     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/23/idolo-do-manchester-united-pede-saida-de-bruno-fernandes-para-real-madrid-ou-barcelona-nao-e-um-lider.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/OdBPwnLeLJzgfyo2RdYad15txF4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2021-02-28t124047z_607999658_up1eh2s0z7zs3_rtrmadp_3_soccer-england-lei-ars-report.jpg?itok=asSQ2vDa",
+   "credito": "© MICHAEL REGAN / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-23T10:44:07+00:00",
   "sem_foto_ok": true
  },
@@ -432,7 +810,12 @@
     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/23/apos-fracasso-com-a-italia-gattuso-e-campeao-e-desabafa-nunca-tive-medo-de-trabalhar-duro.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/0UMe_UdY34ZYVyaKHG4pPl1DDCQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/923425-%20maracana_argentina_alemanha-3571.jpg?itok=XzIxmY6P",
+   "credito": "© 13 20:21:39 / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-23T10:44:27+00:00",
   "sem_foto_ok": true
  },
@@ -20669,386 +21052,5 @@
    "ilustrativa": false
   },
   "publicado_em": "2026-12-21T14:43:46+00:00"
- },
- {
-  "id": "24a50f2ecd",
-  "slug": "almoco-do-sad-em-itarare-celebra-convivio-e-autonomia-de-idosos-e-pess-24a50f",
-  "editoria": "grande-vitoria",
-  "modo": "oficial",
-  "titulo": "Almoço do SAD em Itararé celebra convívio e autonomia de idosos e pessoas com deficiência",
-  "linha_fina": "Serviço de proteção social domiciliar reuniu atendidos em Consolação e Itararé para celebrar vínculos construídos ao longo do acompanhamento.",
-  "corpo": [
-   "Idosos e pessoas com deficiência atendidos pelo Serviço de Proteção Social Básica no Domicílio (SAD) se reuniram em um almoço compartilhado de fim de ano na manhã desta quinta-feira (17), em Vitória. A confraternização foi promovida pelo serviço, vinculado ao Centro de Referência de Assistência Social (Cras) Itararé, e celebrou a convivência e os laços criados durante o acompanhamento no território.",
-   "Entre os participantes estava Dilcenir da Penha Melo Cordeiro, de 73 anos, moradora de Consolação. Segundo o relato da própria idosa, quando a equipe chegou à sua casa ela estava desanimada e sem vontade de sair. Hoje, ela voltou a fazer passeios em grupo e a visitar o Convento da Penha, local que não frequentava havia oito anos. Ela atribui a mudança ao serviço.",
-   "Outros atendidos também relataram melhora após o acompanhamento. Marcia Regina Nascimento Lyrio, de 67 anos, moradora de Consolação, disse que o contato com a equipe a ajudou a superar um período de tristeza e a voltar a frequentar espaços da cidade. Terezinha das Graças Santos Passos, de 65 anos, também de Consolação, afirmou que passava os dias dentro de casa antes de ser incluída no serviço. Já Marta dos Santos, de 73 anos, moradora de Itararé, contou que foi convidada pela equipe quando vivia sozinha e triste, e que desde então participa de passeios regulares.",
-   "A participação em atividades também foi destacada por Ildete Maria de Jesus, de 80 anos, moradora de Consolação, que convive com limitações de visão e de mobilidade, e por José Amâncio, de 62 anos, morador de Itararé, que animou o encontro ao falar sobre a disposição para dançar forró.",
-   "Para a coordenadora do Cras Itararé, Soraia Assis, a iniciativa fortalece a autonomia desse público e mostra o alcance da proteção social básica. Já a secretária de Assistência Social, Carla Scardua, afirmou que o SAD leva a política pública às casas das pessoas que mais precisam, com o objetivo de romper o isolamento e garantir o direito à convivência familiar e comunitária."
-  ],
-  "tags": [
-   "assistência social",
-   "idosos",
-   "pessoas com deficiência",
-   "Itararé"
-  ],
-  "fontes": [
-   {
-    "nome": "Prefeitura de Vitória",
-    "titulo": "Almoço celebra fortalecimento de vínculos e direito à convivência no território de Itararé",
-    "url": "https://www.vitoria.es.gov.br/noticia/almoco-celebra-fortalecimento-de-vinculos-e-direito-a-convivencia-no-territorio-de-itarare-58031"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/21/151103/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-21T14:43:51+00:00"
- },
- {
-  "id": "912ed43022",
-  "slug": "celebracao-de-fim-de-ano-no-centro-bela-vista-reune-cerca-de-180-famil-912ed4",
-  "editoria": "grande-vitoria",
-  "modo": "oficial",
-  "titulo": "Celebração de fim de ano no Centro Bela Vista reúne cerca de 180 famílias em Vitória",
-  "linha_fina": "Encontro promovido com o Banco de Alimentos Herbert de Souza integrou assistência social e segurança alimentar, com entrega de 360 quilos de alimentos.",
-  "corpo": [
-   "Cerca de 180 pessoas atendidas pelo Centro de Convivência Bela Vista, em Vitória, participaram na noite da última quinta-feira (17) de uma celebração de fim de ano que uniu convivência comunitária e acesso à alimentação. A ação de Educação Alimentar e Nutricional foi realizada pela equipe do Banco de Alimentos Herbert de Souza em parceria com o serviço socioassistencial.",
-   "O encontro teve como tema \"Alimentação, ciclos e afetos\" e incentivou os participantes a relembrar histórias ligadas à mesa e à vida em família. Avós, mães e netos trocaram experiências de forma espontânea. Entre os relatos, o tradicional franguinho de domingo foi citado como símbolo de união familiar, e a conversa também serviu para apresentar aos moradores o trabalho desenvolvido pelo Banco de Alimentos.",
-   "Ao fim da roda de conversa, a equipe entregou kits de alimentos às famílias, somando 360 quilos. A distribuição também incluiu chocolates doados pelo programa Mesa Brasil, repassados pelo equipamento municipal.",
-   "O coordenador do Centro de Convivência Bela Vista, David Freitas, destacou a atuação integrada das equipes no território. Segundo ele, levar orientação e cuidado alimentar até os moradores aproxima os serviços públicos da realidade das famílias e fortalece a rede de proteção social construída com a comunidade.",
-   "A gerente de Segurança Alimentar e Nutricional, Roseane Fernandes, afirmou que o trabalho conjunto permite que as políticas públicas cheguem de maneira acolhedora a quem mais precisa. Para ela, tratar da alimentação vai além da nutrição e envolve memória, pertencimento e o acesso regular aos alimentos como direito social.",
-   "A secretária de Assistência Social, Carla Scardua, disse que iniciativas como essa reafirmam o compromisso da gestão municipal com a proteção social integral. \"Quando unimos a política de Assistência Social e a de Segurança Alimentar e Nutricional dentro dos nossos centros de convivência, asseguramos que o cuidado chegue de forma completa às famílias\", afirmou."
-  ],
-  "tags": [
-   "Centro Bela Vista",
-   "segurança alimentar",
-   "assistência social",
-   "Vitória"
-  ],
-  "fontes": [
-   {
-    "nome": "Prefeitura de Vitória",
-    "titulo": "Encontro no Centro de Convivência Bela Vista une garantia do direito à alimentação e fortalecimento",
-    "url": "https://www.vitoria.es.gov.br/noticia/encontro-no-centro-de-convivencia-bela-vista-une-garantia-do-direito-a-alimentacao-e-fortalecimento-58030"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/img/comum-brasao-facebook.png",
-   "credito": "Prefeitura de Vitória",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-21T14:43:56+00:00"
- },
- {
-  "id": "b295e04a32",
-  "slug": "supercombo-marca-show-da-turne-caranguejo-em-vitoria-para-janeiro-de-2-b295e0",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Supercombo marca show da turnê Caranguejo em Vitória para janeiro de 2027",
-  "linha_fina": "Banda capixaba se apresenta no Teatro Glória, no Centro Cultural Sesc Glória, em apresentação que promove o sétimo álbum de estúdio do grupo.",
-  "corpo": [
-   "A banda capixaba Supercombo vai se apresentar em Vitória no dia 9 de janeiro de 2027, um sábado, às 20h, no Teatro Glória, do Centro Cultural Sesc Glória, no Centro da capital. O show integra a turnê Caranguejo e foi anunciado como a primeira atração musical do projeto Grandes Espetáculos do Sesc Espírito Santo em 2027.",
-   "A apresentação promove o sétimo álbum de estúdio do grupo, lançado em duas partes. A primeira, com sete faixas, saiu em agosto de 2025, entre elas “A Transmissão”, “Piseiro Black Sabbath” e “Hoje Eu Tô Zen”. A segunda parte, com oito músicas inéditas, chegou em abril deste ano, completando o projeto com 15 faixas. Segundo os integrantes, o título do disco faz referência à ideia de algo “duro por fora e mole por dentro”. O rock alternativo e o indie são os eixos do trabalho, que também dialoga com o pop e a música urbana.",
-   "Os ingressos já estão à venda pelo site Let's Events, a partir de R$ 50, no valor de meia-entrada.",
-   "Formada em 2007, em Vitória, a Supercombo é composta atualmente por Leo Ramos (voz e guitarra), Carol Navarro (baixo e voz), Paulo Vaz (teclados) e André Dea (bateria). Ao longo da trajetória, o grupo ficou conhecido por músicas como “Piloto Automático”, “Amianto” e “Sol da Manhã”, além de participações em importantes festivais da música brasileira.",
-   "Em 2026, o novo álbum já foi apresentado em palcos de destaque. A banda tocou no Santa Bárbara Rock Fest, em agosto, e no Rock in Rio, em setembro, quando se apresentou no Palco Supernova. O grupo também participou do projeto WE4Sessions, com releituras de músicas do disco em arranjos que incluíram instrumentos de cordas, percussão e vocais de apoio."
-  ],
-  "tags": [
-   "Supercombo",
-   "Caranguejo",
-   "Teatro Glória",
-   "Sesc Espírito Santo"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Banda capixaba Supercombo anuncia show da turnê “Caranguejo” em Vitória em janeiro",
-    "url": "https://www.agazeta.com.br/hz/cultura/banda-capixaba-supercombo-anuncia-show-da-turne-caranguejo-em-vitoria-em-janeiro-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://fames.es.gov.br/media/Atividades/maturidade.png?width=600&height=600&rmode=max&format=jpg&quality=50&token=xtTEM69RTpQN6YMfo89WYdPEwp3lK8EdAn707BT1Ke4%3D",
-   "credito": "FAMES-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:00+00:00"
- },
- {
-  "id": "0c6bbd132f",
-  "slug": "homem-de-57-anos-e-preso-apos-agredir-filha-e-nora-em-vila-velha-0c6bbd",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Homem de 57 anos é preso após agredir filha e nora em Vila Velha",
-  "linha_fina": "Suspeito foi autuado em flagrante por lesão corporal e ameaça, com enquadramento na Lei Maria da Penha, após desentendimento familiar no bairro Vila Garrido.",
-  "corpo": [
-   "Um homem de 57 anos foi preso em flagrante no bairro Vila Garrido, em Vila Velha, na Grande Vitória, suspeito de agredir fisicamente duas mulheres durante um desentendimento familiar. As vítimas são a filha do suspeito e a esposa dela.",
-   "A Polícia Militar foi acionada via Ciodes por volta das 19h24 de domingo (20) para atender a uma ocorrência na Rua Ângelo Frasson. No local, os policiais conversaram com uma das vítimas, que relatou ter sido agredida pelo sogro após uma discussão.",
-   "Segundo o relato da vítima, a nora do suspeito recebeu um tapa no rosto e sofreu outras agressões físicas. Durante a confusão, a filha do homem tentou intervir para defender a esposa e também foi agredida pelo pai, de acordo com as informações divulgadas pelo g1 ES.",
-   "O agressor e as vítimas foram levados pelos policiais à 2ª Delegacia Regional de Vila Velha. O homem foi autuado em flagrante, sem direito a fiança, e em seguida encaminhado ao presídio.",
-   "Ele vai responder pelos crimes de lesão corporal contra a mulher por razões da condição do sexo feminino, em duas ocorrências, e de ameaça, também em duas ocorrências, com enquadramento na Lei Maria da Penha (Lei nº 11.340/2006)."
-  ],
-  "tags": [
-   "Vila Velha",
-   "Lei Maria da Penha",
-   "violência doméstica",
-   "Polícia Militar"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Homem é preso após agredir a filha e a nora em Vila Velha",
-    "url": "https://www.agazeta.com.br/es/policia/homem-e-preso-apos-agredir-a-filha-e-a-nora-em-vila-velha-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/WhatsApp%20Image%202024-07-09%20at%2018.34.28.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:02+00:00"
- },
- {
-  "id": "7035c96f80",
-  "slug": "calendario-de-feriados-do-es-em-2027-tem-16-datas-e-possibilidades-de-7035c9",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Calendário de feriados do ES em 2027 tem 16 datas e possibilidades de folga prolongada",
-  "linha_fina": "Além dos feriados nacionais e estaduais, algumas datas caem em segundas e sextas-feiras, favorecendo fins de semana prolongados.",
-  "corpo": [
-   "O calendário de 2027 já pode ser organizado por quem costuma planejar o ano com antecedência. No Espírito Santo, serão 16 feriados entre nacionais e estaduais, além de datas municipais que podem alterar o funcionamento de serviços e repartições públicas.",
-   "Entre as datas do calendário capixaba estão o Dia de Nossa Senhora da Penha, em 13 de abril, e o Dia da Colonização do Solo Espírito-santense, em 23 de maio. O Carnaval será nos dias 8 e 9 de fevereiro, a Paixão de Cristo em 26 de março e o Natal em 25 de dezembro, que cai em um sábado.",
-   "Algumas datas favorecem folgas prolongadas. A Confraternização Universal, em 1º de janeiro, cai em uma sexta-feira, o que pode gerar três dias seguidos de descanso para quem não trabalha aos fins de semana. A Paixão de Cristo, em 26 de março, também ocorre em uma sexta-feira, e a Proclamação da República, em 15 de novembro, em uma segunda-feira, ambas permitindo fins de semana prolongados.",
-   "Feriados em terças e quintas-feiras, como a Independência do Brasil, Nossa Senhora Aparecida, Finados e Corpus Christi, podem abrir possibilidade de emenda, a depender da organização de cada empresa ou órgão público.",
-   "O Dia do Servidor Público, celebrado em 28 de outubro, também consta no calendário, mas é ponto facultativo na área pública e não feriado nacional. Assim, a suspensão do expediente depende das regras definidas por cada órgão."
-  ],
-  "tags": [
-   "feriados 2027",
-   "Espírito Santo",
-   "calendário",
-   "feriados prolongados"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Vai dar para emendar? Confira as datas dos feriados de 2027 no ES",
-    "url": "https://www.folhavitoria.com.br/cotidiano/vai-dar-para-emendar-confira-as-datas-dos-feriados-de-2027-no-es/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/YcSD2SuzLlhjmMWeXZXtsHxPiyE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_1086.jpg?itok=vDoqhmDh",
-   "credito": "© Joédson Alves/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:06+00:00"
- },
- {
-  "id": "8bc9074c85",
-  "slug": "homem-e-filha-de-6-anos-escapam-de-ataque-a-tiros-em-sao-mateus-8bc907",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Homem e filha de 6 anos escapam de ataque a tiros em São Mateus",
-  "linha_fina": "Pai e criança foram alvos de disparos após tentativa de abordagem no bairro Seac; ninguém ficou ferido e suspeitos fugiram",
-  "corpo": [
-   "Um homem de 34 anos e a filha, de 6, escaparam ilesos de uma sequência de tiros no bairro Seac, em São Mateus, no Norte do Espírito Santo, na noite de sábado (19). Segundo a Polícia Militar, a vítima relatou que três suspeitos estavam parados em uma esquina e tentaram abordar o veículo enquanto ele manobrava na rua.",
-   "De acordo com o relato, um dos suspeitos, armado, efetuou vários disparos, e três deles atingiram a lateral do carro. Após o ataque, a vítima parou o veículo e os três suspeitos fugiram. Policiais fizeram buscas na região, mas ninguém foi localizado.",
-   "A Polícia Civil informou, em nota, que o caso é investigado pela Delegacia Especializada de Homicídios e Proteção à Pessoa (DHPP) de São Mateus e que, até o momento, nenhum suspeito foi detido."
-  ],
-  "tags": [
-   "São Mateus",
-   "tiroteio",
-   "Polícia Militar",
-   "segurança pública"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Homem e filha de 6 anos escapam de ataque a tiros em São Mateus",
-    "url": "https://www.agazeta.com.br/agora/homem-e-filha-de-6-anos-escapam-de-ataque-a-tiros-em-sao-mateus-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pm.es.gov.br/media/Acesso%20Rapido/c.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=0j%2FV3Zf%2BxZAC4MMhTUPjpWGhdkBNha1S2m8epxCdGkU%3D",
-   "credito": "PMES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:08+00:00"
- },
- {
-  "id": "b577e5e025",
-  "slug": "helena-lidera-ranking-de-nomes-de-bebes-no-espirito-santo-em-2026-b577e5",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Helena lidera ranking de nomes de bebês no Espírito Santo em 2026",
-  "linha_fina": "Dados da Arpen-Brasil apontam Helena, Cecília e Aurora entre as meninas mais registradas e Miguel, Ravi e Theo entre os meninos no estado.",
-  "corpo": [
-   "Helena é o nome de bebê mais registrado no Espírito Santo em 2026, com 880 registros de nascimento, segundo levantamento da Associação Nacional dos Registradores de Pessoas Naturais (Arpen-Brasil), com base no Portal da Transparência do Registro Civil. Cecília aparece em seguida, com 719 registros, e Aurora completa o pódio feminino, com 674.",
-   "Entre as meninas, Maitê (534) e Laura (527) vêm logo depois, seguidas por Alice (412), Isis (387), Maria Cecília (365), Antonella (348) e Olívia (340), que formam o top 10 estadual.",
-   "Na lista masculina, Miguel lidera com 608 registros, à frente de Ravi (549) e Theo (538). Benício (489) e Arthur (478) também aparecem entre os nomes mais escolhidos, seguidos por Davi (467), Heitor (430), Gael (427), Bernardo (426) e Levi (423).",
-   "No cenário nacional, Helena também encabeça o ranking pelo terceiro ano consecutivo, com 28.430 registros. Cecília ocupa a segunda posição, com 21.246, seguida por Miguel (20.831), Maria Cecília (19.090) e Aurora (18.731).",
-   "Segundo Fabiana Aurich, presidente do Sindicato dos Notários e Registradores do Espírito Santo (Sinoreg/ES), os dados refletem a convivência de diferentes referências culturais nas escolhas feitas pelas famílias."
-  ],
-  "tags": [
-   "nomes de bebês",
-   "Espírito Santo",
-   "registro civil",
-   "Helena"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Helena, Miguel ou Cecília? Veja os nomes de bebês mais escolhidos no ES em 2026",
-    "url": "https://www.folhavitoria.com.br/cotidiano/helena-miguel-ou-cecilia-veja-os-nomes-de-bebes-mais-escolhidos-no-es-em-2026/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/EYCtJc6Dc8k5vwM5aJytjrIMg8s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2022-04-30_at_5.06.33_pm.jpeg?itok=ASORainp",
-   "credito": "© Arquivo pessoal / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:11+00:00"
- },
- {
-  "id": "38e1ccd591",
-  "slug": "caxias-recebe-o-mogi-pelo-nbb-nesta-segunda-feira-veja-horario-e-onde-38e1cc",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Caxias recebe o Mogi pelo NBB nesta segunda-feira; veja horário e onde assistir",
-  "linha_fina": "Partida válida pela 14ª rodada da fase regular acontece às 19h30 no Centro Esportivo Sesi, em Caxias do Sul, com transmissão no YouTube do NBB.",
-  "corpo": [
-   "O Caxias Basquete recebe o Mogi Basquete nesta segunda-feira (21), às 19h30, no Centro Esportivo Sesi, em Caxias do Sul (RS). O confronto vale pela 14ª rodada da fase regular do NBB 2026/27 e será transmitido ao vivo pelo canal oficial da competição no YouTube.",
-   "A equipe gaúcha chega em boa fase. Após vencer o São José por 95 a 74, em casa, somou a segunda vitória seguida e busca subir na classificação. Atualmente, o Caxias ocupa a 15ª posição, com quatro triunfos em 14 jogos disputados, o que representa aproveitamento de 28,6%.",
-   "Já o Mogi vem de um resultado de destaque: venceu o líder Minas por 91 a 83 na última rodada. Com a vitória, a equipe paulista reassumiu a vice-liderança e ficou a apenas uma vitória de igualar a campanha dos mineiros.",
-   "A partida também marca a sequência de jogos fora de casa do Mogi, que enfrentará o Caxias como visitante pela terceira vez consecutiva. Nas duas partidas anteriores, além do Minas, a equipe venceu o Cruzeiro por 89 a 75."
-  ],
-  "tags": [
-   "NBB",
-   "Caxias Basquete",
-   "Mogi Basquete",
-   "basquete"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Caxias x Mogi pelo NBB: horário e onde assistir ao vivo",
-    "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/21/caxias-x-mogi-pelo-nbb-horario-e-onde-assistir-ao-vivo.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/4NiEFvWupbMHIykfopF2nkWLUp8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/18/large.jpeg?itok=Q1KvTSnm",
-   "credito": "© TV Brasil / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:16+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "cb7a4ae2a9",
-  "slug": "veja-o-que-abre-e-o-que-fecha-em-fortaleza-no-feriado-de-natal-cb7a4a",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Veja o que abre e o que fecha em Fortaleza no feriado de Natal",
-  "linha_fina": "Shoppings, bancos, metrô e VLTs terão horários alterados na véspera e no dia 25 de dezembro.",
-  "corpo": [
-   "Em razão do feriado de Natal, celebrado na sexta-feira (25) em todo o país, o funcionamento de diversos estabelecimentos de Fortaleza será alterado. Na data, as agências bancárias permanecerão fechadas, segundo informou o Sindicato dos Bancários do Ceará, e não haverá circulação de trens em nenhuma das linhas sobre trilhos.",
-   "Nos shoppings da capital, a regra geral para o dia 25 é o fechamento das lojas e quiosques. No Shopping Benfica, Shopping Del Paseo e RioMar, por exemplo, as lojas não abrirão, enquanto praças de alimentação e áreas de lazer de alguns empreendimentos funcionarão de forma facultativa. No North Shopping Fortaleza, a praça de alimentação funcionará das 10h às 22h, e no Grand Shopping, das 11h às 22h. Já o Centro Fashion, no bairro Jacarecanga, ficará fechado no feriado e abrirá das 9h às 18h na véspera, quarta-feira (24).",
-   "Na quinta-feira (24), véspera do feriado, a maior parte dos shoppings encerrará as atividades mais cedo, em geral às 18h. Já a Associação Cearense de Supermercados (Acesu) informou que os supermercados seguirão seus horários habituais no dia 25, mas orientou os consumidores a confirmarem o funcionamento de cada estabelecimento antes de sair de casa.",
-   "No transporte sobre trilhos, a Metrofor informou que as linhas de metrô e VLTs operarão em horário reduzido nos dias 24 e 31 de dezembro. Na véspera de Natal, a Linha Sul funciona das 5h30 às 18h48, a Linha Nordeste das 5h30 às 18h10, a Linha Oeste das 5h30 às 18h15 e o Ramal Aeroporto das 7h às 16h45. Os VLTs de Sobral e do Cariri também terão horários próprios. O embarque de bicicletas nas Linhas Sul e Nordeste será permitido das 9h às 15h nesses dias."
-  ],
-  "tags": [
-   "Natal",
-   "Fortaleza",
-   "feriado",
-   "comércio"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Veja o que abre e o que fecha em Fortaleza no Natal, 25 de dezembro",
-    "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/21/veja-o-que-abre-e-o-que-fecha-em-fortaleza-no-natal-25-de-dezembro.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://sesp.es.gov.br/media/Fotos/20180927_095242-1.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=axYXc%2F5Vxzu1%2B2nYL9nV4HxYvFA2nO0bgJnrDYzGeag%3D",
-   "credito": "Sesp-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:21+00:00"
- },
- {
-  "id": "1b837e0439",
-  "slug": "como-a-perdigao-criou-o-chester-o-superfrango-que-virou-simbolo-do-nat-1b837e",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Como a Perdigão criou o Chester, o superfrango que virou símbolo do Natal brasileiro",
-  "linha_fina": "Desenvolvido nos anos 1980 por técnicos da empresa para competir com o peru, o frango segue como tradição das ceias de fim de ano, cercado de mistério.",
-  "corpo": [
-   "O Chester, superfrango desenvolvido pela Perdigão para disputar com o peru o mercado de festas de fim de ano, completa décadas como um dos símbolos natalinos do país. A ave foi lançada no mercado brasileiro em 1982, após um trabalho de seleção genética iniciado no início da década anterior.",
-   "Segundo o relato do veterinário Edésio Jacó Brandalise, um dos diretores técnicos da empresa, a equipe buscou nos Estados Unidos uma linhagem com grande proporção de carne no peito e nas coxas. Entre 1979 e 1980, ele fez ao menos quatro viagens ao país em busca de material genético. Foram importados ovos em número estimado entre 3.000 e 5.500, que originaram nove linhagens especiais. Ao longo de três gerações, técnicos realizaram cruzamentos e ajustes na alimentação até chegar ao resultado desejado.",
-   "De acordo com o mesmo relato, enquanto um frango comum tem cerca de 40% do peso nessas partes, o Chester chega a 70%, e é abatido com mais de 4 kg, contra cerca de 1,5 kg de um frango convencional. Os ovos foram incubados em Videira (SC), e as aves criadas em uma granja em Tangará. O abate, que inicialmente ocorria aos 90 dias, passou a ser feito aos 65 dias para reduzir custos. Também foram desenvolvidas rações específicas, com reforço de cálcio e fósforo para sustentar o peso.",
-   "A empresa fez do segredo parte da estratégia de marketing. O nome deriva do inglês 'chest', referência ao peito, e a propaganda da época ficou conhecida por um bordão em latim macarrônico. Até hoje, o animal raramente é exibido ao público, o que alimentou lendas e brincadeiras. Segundo Brandalise, a ave é abatida o ano todo, mas comercializada apenas no fim do ano, por decisão comercial.",
-   "Especialistas ouvidos pela reportagem avaliam que o produto se firmou por ser mais barato de produzir que o peru e por ocupar um espaço intermediário na mesa dos brasileiros. Para a historiadora Camila Landi, trata-se de um frango doméstico obtido por melhoramento genético convencional, e não de uma espécie diferente ou de um animal transgênico. Em 2020, a Perdigão, atualmente parte do conglomerado MBRF, divulgou uma foto da ave para marcar 40 anos da chegada das matrizes ao país, mas declinou pedido de novas imagens feito pela reportagem."
-  ],
-  "tags": [
-   "Chester",
-   "Perdigão",
-   "ceia de Natal",
-   "frango"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "A incrível história do Chester, invenção natalina do Brasil",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/a-incrivel-historia-do-chester-invencao-natalina-do-brasil.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/qzcWFwRgm5xLkcohuKWnryPssh0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_0183.jpg?itok=vDVVF8aM",
-   "credito": "© Rovena Rosa/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:29+00:00"
- },
- {
-  "id": "80ad8bbf89",
-  "slug": "libano-prende-ex-chefe-do-exercito-por-explosao-no-porto-de-beirute-80ad8b",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Líbano prende ex-chefe do Exército por explosão no porto de Beirute",
-  "linha_fina": "Juiz encarregado do caso ordena detenção de generais, ex-ministros e um ex-diretor de segurança, as primeiras prisões de alto escalão ligadas à tragédia de 2020.",
-  "corpo": [
-   "O ex-comandante do Exército libanês, general Jean Kahwaji, foi preso nesta segunda-feira (21), juntamente com outros oficiais de alto escalão, em conexão com a explosão que atingiu o porto de Beirute em 4 de agosto de 2020. Segundo uma fonte judicial ouvida pela agência AFP, as detenções ocorreram quando os envolvidos compareciam ao tribunal. São as primeiras prisões de alto nível relacionadas ao episódio, até então sem qualquer responsabilização formal.",
-   "Além de Kahwaji, foram detidos o ex-chefe de inteligência Camille Daher e outros seis generais das Forças Armadas e de órgãos de segurança. O juiz Tarek Bitar também expediu mandados de prisão contra três ex-ministros. Abbas Ibrahim, ex-diretor-geral da Segurança Geral, foi detido em um hospital. A mesma fonte afirmou que o ex-primeiro-ministro Hassan Diab, que havia sido convocado na semana anterior, também teve sua prisão determinada.",
-   "A explosão, uma das maiores detonações não nucleares já registradas, deixou 220 mortos e mais de 6.500 feridos, além de destruição em grande parte da capital. Segundo as autoridades, o desastre foi provocado por um incêndio em um armazém onde toneladas de nitrato de amônio, um fertilizante, estavam armazenadas de forma inadequada havia anos, mesmo após alertas enviados a autoridades de alto escalão.",
-   "A investigação enfrentou obstáculos políticos e judiciais desde o início. O Hezbollah, grupo apoiado pelo Irã, e outros atores acusaram Bitar de parcialidade e defenderam sua destituição, enquanto autoridades citadas no processo abriram ações para dificultar o trabalho. Em janeiro de 2023, o magistrado precisou suspender as apurações. Elas foram retomadas no ano passado, após mudanças no equilíbrio de poder no país decorrentes de um conflito entre Israel e o Hezbollah, e o juiz concluiu a investigação em março.",
-   "Familiares das vítimas acompanham o caso com cobrança por justiça. A advogada Cécile Roukoz, que perdeu um irmão na explosão e atua na defesa das famílias, afirmou que as medidas agora adotadas deveriam ter ocorrido havia muito tempo. William Noun, cujo irmão, um bombeiro, morreu na tragédia, escreveu nas redes sociais que a justiça começa a alcançar os responsáveis. Até esta segunda-feira, ninguém havia sido punido pelo desastre."
-  ],
-  "tags": [
-   "Líbano",
-   "explosão Beirute",
-   "Justiça",
-   "Hezbollah"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Líbano prende ex-chefe do Exército por megaexplosão em Beirute em 2020; premiê também deve ser detido",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/libano-prende-ex-chefe-do-exercito-e-generais-por-megaexplosao-no-porto-de-beirute-em-2020.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/gTcGAPgyswu9lKF3YhmiOtgCTVU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/styles/1200x0/public?itok=TnPHaVfP",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:44:36+00:00"
  }
 ]
