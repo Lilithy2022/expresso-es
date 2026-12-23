@@ -1,5 +1,413 @@
 [
  {
+  "id": "0f7f76f0d2",
+  "slug": "policia-investiga-morte-de-homem-apos-abordagem-da-gcm-em-sao-paulo-0f7f76",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Polícia investiga morte de homem após abordagem da GCM em São Paulo",
+  "linha_fina": "Carlos Antonio da Silva, de 38 anos, passou mal depois de ser atingido por spray de pimenta e algemado por guardas municipais no terminal de Pinheiros.",
+  "corpo": [
+   "A Polícia Civil de São Paulo investiga a morte de um homem de 38 anos ocorrida após uma abordagem da Guarda Civil Metropolitana (GCM) na capital paulista, na terça-feira (22). O caso é tratado pelo Distrito Policial de Pinheiros (14ª DP) como morte suspeita.",
+   "Segundo o boletim de ocorrência, funcionários do terminal multimodal de Pinheiros, na zona oeste, acionaram a GCM para lidar com Carlos Antonio da Silva, que estaria alterado mentalmente e circulando pela área destinada à passagem de ônibus. Ao chegarem ao local, os agentes usaram spray de pimenta contra o homem e o algemaram.",
+   "Depois da abordagem, Carlos Antonio passou mal. Ele foi atendido inicialmente por um funcionário do metrô e, em seguida, pelo Serviço de Atendimento Móvel de Urgência (Samu), mas não resistiu.",
+   "A autoridade policial afirma que, por enquanto, não é possível estabelecer uma relação direta entre o uso do spray de pimenta e a morte. Por isso, a investigação segue aberta para apurar as causas do óbito.",
+   "A Polícia Civil acionou a perícia, requisitou exames ao Instituto de Criminalística e encaminhou o corpo para necropsia no Instituto Médico Legal (IML). As imagens das câmeras de segurança do terminal também foram requisitadas para análise."
+  ],
+  "tags": [
+   "Guarda Civil Metropolitana",
+   "São Paulo",
+   "Polícia Civil",
+   "abordagem policial"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T11:43:13+00:00"
+ },
+ {
+  "id": "061bc640b3",
+  "slug": "compositor-de-boas-festas-assis-valente-teve-vida-marcada-por-solidao-061bc6",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Compositor de 'Boas Festas', Assis Valente teve vida marcada por solidão e dívidas",
+  "linha_fina": "Clássico natalino brasileiro foi escrito em 1932 por um autor que enfrentou depressão, dívidas e abandono familiar ao longo da vida.",
+  "corpo": [
+   "Um dos clássicos natalinos mais conhecidos do país, a canção 'Boas Festas' nasceu em 24 de dezembro de 1932, em um quarto de pensão em Niterói, onde o compositor Assis Valente passava mais uma data sozinho e deprimido. Segundo o jornalista Gonçalo Junior, autor da biografia 'Quem Samba Tem Alegria', ao ver a ilustração de uma folhinha de calendário, o compositor escreveu a letra, inspirada na infância difícil e solitária que tivera.",
+   "A música foi gravada em 1933 por Carlos Galhardo, com acompanhamento da Orquestra Diabos do Céu, dirigida por Pixinguinha, e lançada em disco da RCA Victor em dezembro daquele ano. Pesquisadoras e músicos ouvidos pela BBC News Brasil destacam que, antes dela, as canções natalinas cantadas no país costumavam ser importadas, e que a obra criou uma identidade musical brasileira para a data. A gravadora, segundo a professora Maria Tereza Gonzaga, duvidava que o público aceitaria a canção, por considerar que o Natal é uma época feliz.",
+   "O sucesso foi tão grande que 1934 se tornou o ano mais importante da carreira de Assis Valente, cujas composições foram gravadas por nomes como Carmen Miranda, que lançou nove criações dele naquele ano. Nascido por volta de 1908, segundo a pesquisa de Gonçalo Junior, Valente foi separado da mãe aos 6 anos e criado por uma família em Alagoinhas, na Bahia. Trabalhou como protético no Rio de Janeiro, mas nunca deixou a profissão, pois via a música como complemento de renda.",
+   "A trajetória do compositor foi marcada pela depressão e pelas dívidas. Em 1938, ele anunciou publicamente que não iria mais compor. Segundo o músico Alberto Tsuyoshi Ikeda, da Universidade de São Paulo, ele teve uma existência dramática. Gonzaga afirma que o Natal era a época em que ele mais lembrava que não tinha nada."
+  ],
+  "tags": [
+   "Assis Valente",
+   "Boas Festas",
+   "música natalina",
+   "Carmen Miranda"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "'Boas Festas': a trágica história do autor de uma das mais famosas canções natalinas do Brasil",
+    "url": "https://www.agazeta.com.br/mundo/boas-festas-a-tragica-historia-do-autor-de-uma-das-mais-famosas-cancoes-natalinas-do-brasil-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-23T11:43:17+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "50cccd0119",
+  "slug": "ensino-de-inteligencia-artificial-da-escola-ao-doutorado-ganha-regras-50cccd",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Ensino de inteligência artificial da escola ao doutorado ganha regras",
+  "linha_fina": "Resolução do CNE e portaria da Capes definem limites e exigências para o uso e o aprendizado de IA em cada etapa de formação.",
+  "corpo": [
+   "Novas normas passam a definir como a inteligência artificial deve ser ensinada em todas as etapas da formação, da educação básica à pós-graduação. A Resolução CNE/CP nº 1, de 11 de novembro de 2026, do Conselho Nacional de Educação, determina que a adoção da tecnologia nas escolas seja acompanhada de conteúdos sobre IA nos currículos, com autonomia crescente do estudante em cada fase.",
+   "Na educação infantil, a resolução permite que profissionais usem a IA no planejamento didático, mas veda o uso pelas crianças, mesmo com mediação. Nos anos iniciais, admite atividades planejadas e conduzidas por professores, mas proíbe o acesso autônomo e a conversa com IA generativa, ainda que sob supervisão. Recursos de acessibilidade e tecnologias assistivas ficam excluídos dessas restrições, nas condições previstas pela norma.",
+   "Nos anos finais, a IA generativa só pode ser usada em atividades mediadas por profissionais, e o ensino médio pode avançar para agentes de IA e sistemas multiagente. A norma também prevê competências específicas para cursos técnicos e exige, nas licenciaturas, letramento digital docente, uso pedagógico de tecnologias e ética.",
+   "Para mestrados e doutorados, a Portaria nº 494, de 10 de dezembro de 2026, da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes), exige que os programas ofereçam um conjunto mínimo de atividades de literacia em IA, incluindo integridade científica e proteção de dados pessoais. Dissertações e teses devem declarar o uso da ferramenta e conferir cada citação, e defesas orais realizadas após os primeiros 180 dias de vigência não poderão usar IA para formular respostas, ressalvados recursos de acessibilidade.",
+   "As instituições têm 180 dias para se adaptar às regras da portaria, e o CNE dá 12 meses para ajuste de políticas e contratos, embora as proibições já estejam em vigor. A resolução também veda sanções baseadas exclusivamente em detectores automáticos de IA, que servem apenas como apoio à análise."
+  ],
+  "tags": [
+   "inteligência artificial",
+   "educação",
+   "CNE",
+   "Capes"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Ensinar IA da escola ao doutorado já tem regras",
+    "url": "https://www.folhavitoria.com.br/educacao/ensinar-ia-da-escola-ao-doutorado-ja-tem-regras/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/GOzL1LMbcOOfV-Tal7aWJI4QgpI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rvrsa_0410211431.jpg?itok=4nRvGXdI",
+   "credito": "© Rovena Rosa/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T11:43:21+00:00"
+ },
+ {
+  "id": "b9ccba74ae",
+  "slug": "policia-prende-mais-quatro-integrantes-da-tropa-do-urso-em-operacao-no-b9ccba",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Polícia prende mais quatro integrantes da Tropa do Urso em operação no Noroeste do ES",
+  "linha_fina": "Operação Monte Livre cumpre mandados em Alto Rio Novo e Colatina; armas, munições e drogas foram apreendidas.",
+  "corpo": [
+   "A Polícia Civil prendeu quatro integrantes da facção Tropa do Urso durante a Operação Monte Livre, deflagrada na manhã desta quarta-feira (23) em Alto Rio Novo e Colatina, no Noroeste do Espírito Santo. Segundo a corporação, a ação tem como alvo membros do grupo apontados como responsáveis por atos de intimidação e violência no distrito de Monte Carmelo, em Alto Rio Novo.",
+   "De acordo com a Polícia Civil, até o momento foram cumpridos quatro mandados de prisão temporária. A operação também prevê 12 mandados de busca e apreensão e um de prisão preventiva. Como resultado, foram apreendidas três armas de fogo, munições e drogas. Segundo a polícia, os suspeitos seriam responsáveis por crimes que criaram um clima de intimidação no distrito.",
+   "A ação é coordenada pela Delegacia de Alto Rio Novo e pela Superintendência de Polícia Regional Noroeste (SPRNO), com apoio da Polícia Militar e da Guarda Civil Municipal de Colatina. Os trabalhos seguem em andamento, conforme informou a corporação.",
+   "A Polícia Civil afirma que a Operação Monte Livre é um desdobramento da Operação Churchill, realizada em 23 de julho de 2026. Em 17 de dezembro, outros integrantes do grupo já haviam sido presos na região, quando foram apreendidas munições e um artefato explosivo.",
+   "A Tropa do Urso surgiu em Colatina e passou a atuar também em municípios vizinhos. Segundo a Polícia Civil, o grupo mantém ligação com o Comando Vermelho, do Rio de Janeiro, mas não está subordinado ao Primeiro Comando de Vitória (PCV). A colunista de A Gazeta Vilmara Fernandes relatou que as principais lideranças da facção capixaba estariam foragidas no Rio de Janeiro e comandariam de lá os pontos de venda de drogas por meio de chamadas de vídeo."
+  ],
+  "tags": [
+   "Tropa do Urso",
+   "Alto Rio Novo",
+   "Polícia Civil",
+   "Colatina"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Tropa do Urso é alvo de nova operação policial no Noroeste do ES",
+    "url": "https://www.agazeta.com.br/es/policia/tropa-do-urso-e-alvo-de-nova-operacao-policial-no-noroeste-do-es-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Noticias/WhatsApp%20Image%202019-05-07%20at%2015.51.09%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T11:43:25+00:00"
+ },
+ {
+  "id": "191474940e",
+  "slug": "cerveja-vinho-ou-espumante-o-que-realmente-influencia-a-ressaca-191474",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Cerveja, vinho ou espumante: o que realmente influencia a ressaca",
+  "linha_fina": "Especialistas afirmam que a quantidade de álcool ingerida pesa mais do que o tipo de bebida na intensidade do mal-estar do dia seguinte.",
+  "corpo": [
+   "Com a chegada das festas de fim de ano, reuniões com amigos, familiares e colegas costumam incluir diferentes bebidas alcoólicas, e a dúvida sobre qual delas provoca mais ressaca volta a ser comum. Especialistas ouvidos pelo Folha Vitória afirmam que não há uma bebida que, por natureza, cause necessariamente mais mal-estar do que as outras.",
+   "Segundo a biomédica Milena Zager Gobbo, professora da Unesc, o fator decisivo é o volume de etanol consumido. Como cada bebida tem uma graduação diferente, uma porção pequena de um destilado pode conter quantidade de álcool semelhante à de um volume maior de cerveja ou vinho. Ela cita, como exemplo, uma lata de cerveja, que pode ter teor alcoólico próximo ao de uma taça de vinho, a depender do volume e da graduação.",
+   "A gastroenterologista Mayara Fiorot Lodi, também professora da Unesc, explica que bebidas produzidas por fermentação, destilação e envelhecimento contêm substâncias chamadas congêneres, como metanol, aldeídos e álcoois superiores, que podem contribuir para a intensidade dos sintomas. Ela cita vinhos tintos, uísques e conhaques como exemplos de bebidas em que esses componentes tendem a aparecer em maior concentração.",
+   "Ambas as especialistas lembram que o próprio organismo produz acetaldeído, substância tóxica, durante a metabolização do etanol no fígado. Milena acrescenta que o álcool também interfere na qualidade do sono, favorece processos inflamatórios e altera o funcionamento do sistema gastrointestinal. Para ela, quanto maior a quantidade total consumida, maior tende a ser a intensidade da ressaca.",
+   "No caso do espumante, a carbonatação pode acelerar a chegada do álcool ao intestino delgado, o que faz com que os efeitos sejam sentidos mais rapidamente, sobretudo quando a bebida é consumida depressa ou com o estômago vazio. Ainda assim, a absorção mais veloz não significa, por si só, uma ressaca mais forte.",
+   "Os especialistas também apontam hábitos que podem agravar o quadro, como beber em jejum, ingerir grandes quantidades em pouco tempo, não alternar com água e dormir poucas horas. Sobre a mistura de bebidas, Mayara afirma que ela não provoca necessariamente uma ressaca mais intensa, mas pode dificultar o controle da quantidade total de álcool ingerida.",
+   "Não existe medicamento ou método que acelere de forma significativa a eliminação do álcool pelo organismo. As orientações incluem ingerir água ao longo do dia, recorrer a soluções de reidratação oral em caso de vômitos e manter alimentação leve. Mayara alerta para o risco de beber mais para aliviar os sintomas, o que prolonga a recuperação, e para a automedicação: o uso excessivo de paracetamol pode aumentar o risco de toxicidade hepática, e os anti-inflamatórios podem agravar a irritação gástrica e afetar os rins, sobretudo em casos de desidratação."
+  ],
+  "tags": [
+   "ressaca",
+   "bebidas alcoólicas",
+   "cerveja",
+   "vinho"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Cerveja, vinho ou espumante: qual bebida causa mais ressaca?",
+    "url": "https://www.folhavitoria.com.br/saude/cerveja-vinho-ou-espumante-qual-bebida-causa-mais-ressaca/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/GLX87SIiCRa4DIAaUk6eTo1utTY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/31/lei_amplia_olhar_e_sensibilidade_para_vontades_antes_da_morte06.jpg?itok=YubFZzYv",
+   "credito": "© Clisciene Magalhães/Arquivo pessoal / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T11:43:30+00:00"
+ },
+ {
+  "id": "6e8849a92a",
+  "slug": "telas-enterradas-por-ate-seis-meses-viram-obras-de-arte-mostra-segue-p-6e8849",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Telas enterradas por até seis meses viram obras de arte; mostra segue para a Espanha",
+  "linha_fina": "Exposição de Alma Pessotti, que encerrou temporada em Vila Velha, usa soterramento real como parte do processo criativo e vai à Espanha em 2027.",
+  "corpo": [
+   "A exposição “SOTERRADO, Memória da Matéria”, da artista Alma Pessotti, encerrou sua temporada em Vila Velha e segue para a Espanha, em 2027. Os trabalhos são produzidos a partir de telas submetidas a soterramento real sob pedras, tecidos e outros materiais, que deixam marcas, cavidades e relevos na superfície.",
+   "A pesquisa começou em 2024. Segundo a artista, as telas permanecem sob pressão por períodos que vão de 30 dias a seis meses. Depois de retiradas, recebem cores e novas intervenções, como cortes, costuras, perfurações e queimaduras. Para Alma Pessotti, as imagens não representam uma pressão simulada, mas registram o peso real de pedras reais.",
+   "Entre as obras está “ACERVO DO SILÊNCIO”, peça branca à luz do dia que apresenta efeito fotoluminescente no escuro. O trabalho faz referência ao acidente radiológico com césio-137 ocorrido em Goiânia, em 1987, quando a artista tinha sete anos. Concebida como protesto, a obra contrapõe o brilho que desperta curiosidade ao perigo invisível da contaminação radioativa. “Sempre me impressionou a contradição entre o fascínio provocado por aquela luminosidade e a dimensão da ameaça invisível que ela representava”, afirmou a artista.",
+   "O encerramento da mostra em Vila Velha também marcou o início de “INVENTÁRIO DO INVISÍVEL”, instalação participativa em que visitantes deixam pensamentos anônimos em etiquetas presas a uma estrutura de barbantes pretos entrelaçados. Os fios representam o luto coletivo, e as etiquetas remetem às usadas em autópsias. A obra receberá novas contribuições a cada exposição e deve dar origem a um livro em 2033, mediante autorização dos participantes. A publicação deverá incluir reflexões da artista e textos de críticos, pesquisadores e convidados.",
+   "A próxima exposição está prevista para o segundo semestre de 2027, na Espanha. O local e as datas ainda não foram divulgados."
+  ],
+  "tags": [
+   "Alma Pessotti",
+   "arte contemporânea",
+   "Vila Velha",
+   "césio-137"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Telas ficam soterradas por seis meses e viram obras de arte; mostra vai à Espanha",
+    "url": "https://www.folhavitoria.com.br/cultura/arte/telas-ficam-soterradas-por-seis-meses-e-viram-obras-de-arte-mostra-vai-a-espanha/"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-23T11:43:34+00:00",
+  "_aviso": 166,
+  "_aviso_em": "2026-12-23T11:47:35+00:00"
+ },
+ {
+  "id": "e08e10381f",
+  "slug": "policia-civil-de-ribeirao-preto-deflagra-operacao-contra-quadrilha-que-e08e10",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Polícia Civil de Ribeirão Preto deflagra operação contra quadrilha que roubava medicamentos oncológicos",
+  "linha_fina": "Três mandados de busca e apreensão e um de prisão temporária foram cumpridos; uma pessoa foi presa até o momento.",
+  "corpo": [
+   "A Polícia Civil de Ribeirão Preto, no interior de São Paulo, deflagrou nesta quarta-feira (23), pela manhã, uma operação contra uma quadrilha investigada por roubar medicamentos oncológicos de alto custo.",
+   "Segundo o delegado André Baldocchi, responsável pelo caso, dois roubos ocorridos em outubro e novembro deste ano foram praticados pela mesma organização criminosa. No primeiro, seis indivíduos fortemente armados agiram; no segundo, ao menos quatro.",
+   "De acordo com o delegado, foram cumpridos três mandados de busca e apreensão domiciliar e um mandado de prisão temporária. Até o momento, uma pessoa foi presa. Em um dos endereços, um investigado que não tinha mandado de prisão quebrou o aparelho celular ao perceber a presença policial e estava com um dos veículos usados nos roubos. Ele também foi conduzido e deve ser preso.",
+   "Ainda conforme o delegado, os suspeitos confessaram a participação nos crimes. Outras pessoas podem estar envolvidas, e as investigações seguem em andamento.",
+   "Segundo a apuração policial, após os roubos os medicamentos eram repassados a uma pessoa responsável pela comercialização. Para o delegado, os remédios são refrigerados e são levados a uma câmara fria específica logo após o furto, onde já haveria um comprador aguardando a mercadoria."
+  ],
+  "tags": [
+   "Polícia Civil",
+   "Ribeirão Preto",
+   "medicamentos oncológicos",
+   "roubo de cargas"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Polícia Civil de Ribeirão Preto, SP, faz operação contra quadrilha que rouba medicamentos oncológicos de alto custo",
+    "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/23/policia-civil-de-ribeirao-preto-sp-faz-operacao-contra-quadrilha-que-rouba-medicamentos-oncologicos-de-alto-custo.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2024/WhatsApp%20Image%202024-07-04%20at%2014.38.33%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T11:43:38+00:00"
+ },
+ {
+  "id": "b492c5da27",
+  "slug": "campinense-lanca-camisa-especial-de-reveillon-para-o-fim-de-2026-b492c5",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Campinense lança camisa especial de réveillon para o fim de 2026",
+  "linha_fina": "Peça tem a cor branca tradicional da ação, com detalhes em vermelho e preto na gola e nas mangas, e custa a partir de R$ 169,90.",
+  "corpo": [
+   "O Campinense lançou nesta terça-feira (22) uma camisa especial para o réveillon, produto que pode ser adquirido a partir de R$ 169,90. A iniciativa marca a passagem de 2026 para 2027 e ocorre em um período em que muitos torcedores costumam buscar peças para a virada do ano.",
+   "Segundo o clube, a ação já se tornou tradição nas últimas temporadas. Em edições anteriores, as camisas eram totalmente brancas, com detalhes dourados. Neste ano, a cor branca foi mantida, mas o rubro-negro aparece em destaque na gola e nas mangas do produto.",
+   "Os valores variam conforme o modelo: R$ 169,90 para o infantil, R$ 179,90 para o feminino e R$ 189,90 para o masculino. As peças podem ser compradas na loja do clube, localizada no Estádio Renatão, no espaço destinado à equipe no Natal Iluminado de Campina Grande, entre o Parque do Povo e o Parque Evaldo Cruz, e também pelo site oficial.",
+   "A camisa de réveillon chega poucos dias depois do lançamento do uniforme titular para 2027. O modelo, produzido pela Start, será usado no Campeonato Paraibano e na Série D do Campeonato Brasileiro, e tem como principal destaque a gola, desenvolvida em formato inspirado na cabeça de uma raposa."
+  ],
+  "tags": [
+   "Campinense",
+   "réveillon",
+   "camisa",
+   "Série D"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "“Feliz Ano Novo”: Campinense lança camisa especial de réveillon; confira detalhes e valores",
+    "url": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/23/feliz-ano-novo-campinense-lanca-camisa-especial-de-reveillon-confira-detalhes-e-valores.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-23T11:43:43+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "37a1104dbf",
+  "slug": "russia-intensifica-ataques-a-ucrania-e-deixa-ao-menos-14-mortos-antes-37a110",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Rússia intensifica ataques à Ucrânia e deixa ao menos 14 mortos antes de trégua de Natal",
+  "linha_fina": "Bombardeios atingiram Kiev, Zaporíjia e outras cidades horas antes de o primeiro cessar-fogo de 48 horas entrar em vigor.",
+  "corpo": [
+   "A Rússia lançou novos mísseis e drones contra Kiev e outras grandes cidades da Ucrânia nesta quarta-feira (23), horas antes da entrada em vigor de um cessar-fogo de Natal. Após uma noite de ataques intensos, ao menos 14 pessoas morreram e dezenas ficaram feridas, segundo autoridades locais.",
+   "Na cidade de Zaporíjia, no sudeste do país, nove pessoas morreram em investidas realizadas durante a noite e a manhã, informaram as autoridades locais. A localidade fica próxima à linha de frente, que se estende por cerca de 1.250 quilômetros, e vem sendo alvo de ofensivas cada vez mais violentas nas últimas semanas.",
+   "O presidente ucraniano, Volodimir Zelenski, afirmou que a Rússia lançou cerca de 30 mísseis balísticos durante a noite e, pela manhã, uma nova leva de mísseis de cruzeiro. Segundo ele, os alvos incluíram instalações de energia e logística. Em publicação na rede X, Zelenski classificou os ataques como uma demonstração de desejo de destruir vidas às vésperas da trégua e pediu que parceiros internacionais se manifestem.",
+   "Em Kiev, cidade de cerca de 3 milhões de habitantes, o prefeito Vitali Klitschko informou que um corpo foi encontrado no pátio de um prédio residencial danificado e que equipes de emergência tentavam resgatar pessoas presas em um apartamento. Uma escola também foi atingida, e o fornecimento de energia elétrica e de água foi interrompido. A polícia local contabilizou dois mortos e 20 feridos na capital durante a noite. Klitschko disse ainda que mísseis balísticos atingiram uma das pontes sobre o rio Dnipro.",
+   "O Ministério da Defesa russo afirmou, em nota, ter atingido alvos militares, energéticos e portuários em Kiev, Zaporíjia, Odessa e Kherson. Horas depois, o Kremlin prometeu uma resposta \"massiva e imediata\" caso a Ucrânia viole a trégua. Ucrânia e Rússia negam ter como alvo civis.",
+   "Na região de Dnipropetrovsk, no sudeste ucraniano, ataques de artilharia e drones deixaram três mortos, segundo o governador regional, Oleksandr Hanzha. Duas pessoas morreram dentro de um carro perto de Synelnykove, e outra perto de Nikopol. O cessar-fogo de 48 horas, o primeiro de uma série de três durante as festas, deveria começar às 18h desta quarta, no horário de Brasília, e ambos os lados se comprometeram a respeitá-lo."
+  ],
+  "tags": [
+   "Rússia",
+   "Ucrânia",
+   "Kiev",
+   "cessar-fogo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Rússia intensifica ataques à Ucrânia e mata ao menos 14 antes de trégua de Natal",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-intensifica-ataques-a-ucrania-e-mata-ao-menos-14-antes-de-tregua-de-natal.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/EXGAyLZBtSlrk_QT5tQUlO87ZIY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/09/whatsapp_image_2025-04-09_at_14.44.04.jpeg?itok=ii5r3zGI",
+   "credito": "© Yevgen Nosenko/CICV / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T11:43:49+00:00"
+ },
+ {
+  "id": "de977190bf",
+  "slug": "montadoras-alemas-ampliam-bonus-para-demissao-voluntaria-em-meio-a-cri-de9771",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Montadoras alemãs ampliam bônus para demissão voluntária em meio à crise",
+  "linha_fina": "Volkswagen, Mercedes-Benz e BMW oferecem indenizações para reduzir quadros enquanto o setor enfrenta queda de vendas na China e avanço de fabricantes chineses na Europa.",
+  "corpo": [
+   "As montadoras instaladas na Alemanha ampliaram programas de desligamento voluntário com indenização em meio a uma forte pressão sobre o setor automotivo, segundo reportagem da DW. A Volkswagen, em Wolfsburg, oferece um bônus de até 50 mil euros brutos a funcionários que assinarem acordos de rescisão até 28 de fevereiro de 2027, valor que cairá para até 25 mil euros a partir de 1º de março. O programa deve seguir até 30 de junho.",
+   "A pressão decorre da transição para veículos elétricos, da queda de vendas no mercado chinês e da crescente fatia de fabricantes chineses no mercado europeu. Em novembro, a Ford anunciou que pretende encerrar a produção de carros elétricos em Colônia, após vendas bem abaixo da meta de 250 mil veículos. Dados do Departamento Federal de Estatísticas da Alemanha relativos ao primeiro semestre de 2026 indicam que o setor é um dos que mais cortam empregos no país, afetando também fornecedoras como Bosch, ZF e Schaeffler.",
+   "A Mercedes-Benz planeja retomar seu programa de demissões voluntárias com indenização, encerrado no primeiro semestre. Segundo a empresa, o ambiente econômico se deteriorou em relação a 2025, sobretudo pelo desempenho fraco na China. A montadora informou que o programa deverá ser encerrado em 30 de setembro de 2027 e que tanto funcionário quanto empresa precisam concordar com o desligamento. Segundo a imprensa, cerca de 5.500 funcionários já deixaram a companhia, número que a empresa não confirmou.",
+   "Na BMW, o programa havia recebido um bônus adicional para desligamentos até 31 de março de 2027, mas a montadora cancelou a medida três semanas após o lançamento, pois a procura foi maior que o previsto, chegando a incluir a maioria dos funcionários de um departamento inteiro. Segundo o especialista em Direito trabalhista Gregor Thüsing, da Universidade de Bonn, as indenizações são juridicamente legítimas e previstas na Lei de Proteção contra Demissões."
+  ],
+  "tags": [
+   "Volkswagen",
+   "Mercedes-Benz",
+   "BMW",
+   "indústria automotiva alemã"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Em crise, montadoras alemãs ampliam incentivo para demissão voluntária",
+    "url": "https://g1.globo.com/carros/noticia/2026/12/23/em-crise-montadoras-alemas-ampliam-incentivo-para-demissao-voluntaria.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ZMru9q1TVNown4eX29EjfZ_fLkg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/carros-patio-montadora-sao_bernargo_sp1-marcelo_camargo.jpg?itok=y3bk3FbP",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T11:43:54+00:00"
+ },
+ {
+  "id": "edf60af8d2",
+  "slug": "congresso-promulga-suspensao-de-resolucao-sobre-atendimento-a-criancas-edf60a",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Congresso promulga suspensão de resolução sobre atendimento a crianças vítimas de violência sexual",
+  "linha_fina": "Decreto legislativo susta norma do Conanda que orientava o aborto legal em meninas e adolescentes; entidades pretendem recorrer ao STF.",
+  "corpo": [
+   "O Congresso Nacional promulgou nesta quarta-feira (23) o decreto legislativo que suspende uma resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda), órgão vinculado ao Ministério dos Direitos Humanos. A norma suspensa orientava o atendimento humanizado de crianças e adolescentes vítimas de violência sexual, incluindo procedimentos para identificar gestações nesse público e orientações sobre o aborto nos casos já previstos em lei. A resolução havia entrado em vigor em janeiro de 2025.",
+   "No Brasil, a legislação permite o aborto legal em três situações: gravidez de feto anencéfalo, risco de vida para a gestante e gravidez decorrente de violência sexual. Segundo o texto suspenso, a gestação na infância e na adolescência representa risco à saúde física, psicológica e mental, e a interrupção legal da gravidez era tratada como direito humano dessas vítimas.",
+   "A votação no Senado ocorreu em novembro de 2025, em cerca de um minuto e 42 segundos, por votação simbólica, sem discursos e sem registro de quem votou a favor ou contra. Antes, o projeto de decreto legislativo havia sido aprovado na Câmara dos Deputados, em junho, com relatoria do deputado Luiz Gastão (PSD-CE). Parlamentares favoráveis à suspensão, a maioria da oposição, argumentam que a resolução permitia o aborto sem o consentimento dos pais ou responsáveis, o que, segundo eles, poderia representar riscos à gestante. A deputada Chris Tonietto (PL-RJ) está entre os que defenderam essa posição.",
+   "O Ministério das Mulheres se manifestou contra a suspensão e afirmou que a resolução responde a um cenário de gestações infantis decorrentes de estupro de vulnerável. A pasta citou dados de que, entre 2013 e 2023, o país registrou mais de 232 mil nascimentos de mães com até 14 anos, e que, em 2023, apenas 154 meninas conseguiram acesso ao aborto legal. O Ministério da Justiça, por sua vez, elaborou nota técnica segundo a qual a resolução não criava novas hipóteses de aborto, mas buscava impedir barreiras sem amparo legal nos casos já previstos.",
+   "Entre as medidas da resolução suspensa estavam o direito de crianças e adolescentes à informação sobre o próprio corpo, o acompanhamento por integrante do Sistema de Garantia de Direitos e a descentralização dos serviços de aborto legal em regiões de difícil acesso. Previa também que, quando a presença dos responsáveis pudesse causar danos físicos, mentais ou sociais à vítima, e havendo capacidade de decisão da criança, o procedimento poderia ser realizado sem o consentimento dos pais.",
+   "Entidades e organizações da sociedade civil que integram o Conanda afirmaram que pretendem questionar o decreto de suspensão no Supremo Tribunal Federal (STF)."
+  ],
+  "tags": [
+   "aborto legal",
+   "Conanda",
+   "violência sexual",
+   "Congresso Nacional"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Congresso promulga norma que dificulta aborto legal em crianças vítimas de violência sexual",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/23/congresso-promulga-norma-que-dificulta-aborto-legal-em-criancas-vitima-de-violencia-sexual.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/PcYIsYOzitB_Nz56oWdnydyKk9g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/19/img_9847_0.jpg?itok=BGqOrSVl",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T11:44:00+00:00"
+ },
+ {
+  "id": "a1ab6c3bc4",
+  "slug": "adolescente-de-16-anos-com-mandado-por-trafico-e-apreendido-em-angra-d-a1ab6c",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Adolescente de 16 anos com mandado por tráfico é apreendido em Angra dos Reis",
+  "linha_fina": "Jovem foi localizado com a mãe em imóvel da cidade fluminense e encaminhado à Justiça, que determinou internação em unidade socioeducativa.",
+  "corpo": [
+   "Um adolescente de 16 anos, alvo de mandado de busca e apreensão expedido pela Justiça por suspeita de tráfico de drogas, foi localizado e apreendido na terça-feira (22), em Angra dos Reis, no Rio de Janeiro. Segundo a Polícia Militar, ele estava com a mãe quando as equipes chegaram ao imóvel para cumprir a ordem judicial.",
+   "De acordo com a corporação, ao perceberem a aproximação dos agentes, o jovem e a mulher entraram na residência e trancaram o portão. Para ter acesso ao local, os policiais precisaram pular um muro gradeado. O adolescente disse aos agentes que tinha conhecimento do mandado e apresentava escoriações no corpo, que atribuiu a um acidente de motocicleta ocorrido no dia anterior.",
+   "Foram realizadas buscas no imóvel, mas nenhum material ilícito foi encontrado. A ordem judicial determina que o adolescente seja encaminhado a uma unidade do Departamento Geral de Ações Socioeducativas (Degase) para cumprimento de medida de internação.",
+   "O caso foi registrado na delegacia de Angra dos Reis, onde o adolescente permaneceu à disposição da Justiça. A identidade dos envolvidos não foi divulgada."
+  ],
+  "tags": [
+   "Angra dos Reis",
+   "tráfico de drogas",
+   "adolescente",
+   "Polícia Militar"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Adolescente com mandado de apreensão por tráfico é localizado em Angra dos Reis",
+    "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/23/adolescente-com-mandado-de-apreensao-por-trafico-e-localizado-em-angra-dos-reis.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/8lVYhKMFvjbI5JZ-6ysrWJNW2_A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/11/pcrj.jpg?itok=8u1HYxx7",
+   "credito": "© PCRJ/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T11:44:06+00:00"
+ },
+ {
   "id": "4be357b665",
   "slug": "casa-de-tres-andares-desaba-em-franco-da-rocha-apos-chuvas-na-grande-s-4be357",
   "editoria": "brasil",
@@ -93,7 +501,12 @@
     "url": "https://ge.globo.com/futebol/noticia/2026/12/23/abu-dhabi-disney-e-safari-veja-os-destinos-de-ferias-dos-jogadores.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/i8dRCVV7PId21C0kSbXM03zRiYE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/maracana1.jpg?itok=7UqMfynl",
+   "credito": "© Divulgação/Secretaria de Cultura RJ / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-23T10:57:45+00:00",
   "sem_foto_ok": true
  },
@@ -20629,428 +21042,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-21T15:50:40+00:00"
- },
- {
-  "id": "ce812a42c6",
-  "slug": "suspeito-de-chefiar-braco-armado-da-milicia-de-juninho-varao-e-preso-c-ce812a",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Suspeito de chefiar braço armado da milícia de Juninho Varão é preso com granada sob o travesseiro",
-  "linha_fina": "Operação da Draco na Baixada Fluminense cumpriu 16 mandados de prisão e apreendeu armas, granadas e carros blindados.",
-  "corpo": [
-   "Ronaldo Pereira Rodrigues da Silva, apontado pela Polícia Civil como um dos chefes do braço armado da milícia comandada por Gilson Ingrácio de Souza Junior, o Juninho Varão, foi preso com uma granada embaixo do travesseiro na manhã desta segunda-feira (21), durante uma operação na Baixada Fluminense. Juninho Varão está foragido da Justiça.",
-   "A ação foi conduzida pela Delegacia de Repressão às Ações Criminosas Organizadas (Draco). Ao todo, oito pessoas foram presas: os agentes cumpriram seis mandados de prisão e detiveram outros dois suspeitos em flagrante. Um deles foi surpreendido com munições, e o outro monitorava a movimentação dos policiais. Além das prisões, foram apreendidos armas, granadas, celulares e carros blindados.",
-   "Segundo a Polícia Civil, o objetivo era cumprir 16 mandados de prisão e 27 de busca e apreensão contra integrantes do chamado \"Grupo de Ações Táticas\" da milícia, que atua em regiões de Nova Iguaçu e Seropédica. A corporação afirma que os alvos integram uma das estruturas mais violentas do grupo.",
-   "As investigações revelaram que a milícia mantinha uma central de monitoramento para acompanhar a movimentação de policiais em Nova Iguaçu. Imagens obtidas pela apuração mostram que, em 17 de março deste ano, criminosos acompanharam a chegada e a circulação de policiais civis em um condomínio do município. Uma semana depois, outra equipe foi monitorada durante o cumprimento de mandados judiciais no Jardim Guandu. Também havia olheiros nas ruas, que repassavam informações sobre a presença de agentes em grupos de mensagens.",
-   "Moradores de condomínios sob influência do grupo, segundo as investigações, eram vigiados, explorados e obrigados a seguir regras impostas pelos criminosos. Para intimidar a população, integrantes circulavam com roupas camufladas e uniformes semelhantes aos das polícias Civil e Militar. Um dos condomínios já havia sido alvo de outra operação policial em outubro deste ano. Em uma imagem obtida pela investigação, 23 fuzis aparecem expostos em uma praça pública."
-  ],
-  "tags": [
-   "milícia",
-   "Juninho Varão",
-   "Draco",
-   "Baixada Fluminense"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Suspeito de chefiar braço armado da milícia de Juninho Varão é preso com granada embaixo do travesseiro",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/21/suspeito-de-chefiar-braco-armado-da-milicia-de-juninho-varao-e-preso.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2026/whatsapp-image-2026-11-05-at-11-02-10.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T15:50:45+00:00"
- },
- {
-  "id": "4396e5dc7b",
-  "slug": "cadu-santoro-ex-diretor-do-bahia-e-ligado-ao-grupo-city-e-acertado-par-4396e5",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Cadu Santoro, ex-diretor do Bahia e ligado ao Grupo City, é acertado para o futebol do Atlético-MG",
-  "linha_fina": "Dirigente de 40 anos assume a vaga deixada por Paulo Bracks e acumula 13 anos no conglomerado City Football Group.",
-  "corpo": [
-   "O Atlético-MG acertou a contratação de Cadu Santoro para assumir a direção de futebol do clube, na vaga deixada por Paulo Bracks, demitido na primeira quinzena de dezembro. O profissional, natural de São Paulo, tem 40 anos e um contrato de quatro anos com o Galo, segundo informações divulgadas pelo ge.",
-   "Santoro construiu sua trajetória no Grupo City, conglomerado fundado em 2013 que possui participação total ou parcial em 12 clubes, entre eles Manchester City (Inglaterra), New York City (Estados Unidos), Girona (Espanha), Troyes (França), Palermo (Itália) e Bahia. Ao longo de 13 anos no grupo, atuou como chefe de scouting e recrutamento na América Latina e, de acordo com o currículo divulgado pelo Bahia, teve participação direta na decisão de mais de 30 contratações do Manchester City, entre elas as de Gabriel Jesus, Douglas Luiz, Kayky, Diego Rosa e Yan Couto. Ele também é citado como responsável pela montagem de elencos de equipes campeãs no Japão, nos Estados Unidos e na Bolívia.",
-   "À frente do futebol do Bahia desde o fim de 2022, substituindo Eduardo Freeland, Santoro conduziu o clube durante a transição para o modelo de Sociedade Anônima do Futebol (SAF). Segundo o ge, a gestão foi marcada por um alto volume de contratações no primeiro ano, com aposta em jovens jogadores, além de vendas relevantes, como as de Chaves e Lucho Rodríguez. Como resultados, o Bahia conquistou três campeonatos baianos e uma Copa do Nordeste, além de se classificar para a Libertadores por três temporadas seguidas.",
-   "A passagem, no entanto, também recebeu críticas. Na temporada atual, as eliminações precoces na Libertadores e na Copa do Brasil geraram forte cobrança, e parte da torcida questionou a filosofia de crescimento gradual adotada pelo Grupo City, que prioriza projetos de longo prazo. O nome de Santoro já havia sido avaliado pela SAF do Atlético no fim de 2024, quando a ideia era contar com ele como uma espécie de CEO do futebol."
-  ],
-  "tags": [
-   "Atlético-MG",
-   "Cadu Santoro",
-   "Grupo City",
-   "Bahia"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Do Grupo City ao Bahia: quem é Cadu Santoro, acertado para assumir o futebol do Atlético-MG",
-    "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/21/do-grupo-city-ao-bahia-quem-e-cadu-santoro-acertado-para-assumir-o-futebol-do-atletico-mg.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/_e7cRcGEnHqn0xMPwKZoiqfbq5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/49668856048_ce8315ac5b_k.jpg?itok=kR7lNTK_",
-   "credito": "© BRUNO CANTINI / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T15:50:50+00:00"
- },
- {
-  "id": "1045693156",
-  "slug": "pessoas-fazem-fila-no-emilio-ribas-em-sp-em-busca-de-vacina-contra-mpo-104569",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Pessoas fazem fila no Emílio Ribas, em SP, em busca de vacina contra mpox em falta",
-  "linha_fina": "Imunizante está em falta há três dias no instituto; capital recebeu 3.000 frascos na sexta-feira e distribuição já começou.",
-  "corpo": [
-   "Um grupo de mais de 20 pessoas formou fila na manhã desta segunda-feira (21), em frente ao Instituto de Infectologia Emílio Ribas, na zona oeste de São Paulo, na tentativa de se vacinar contra a mpox. Segundo o hospital, o imunizante está em falta há três dias, e o local aguarda uma nova remessa de doses.",
-   "Na sexta-feira (18), o estado recebeu um lote de 3.000 frascos da vacina. Em nota, a Secretaria de Estado da Saúde de São Paulo informou que a distribuição já foi iniciada. No SUS, o Ministério da Saúde adquire os imunizantes e os envia aos estados e ao Distrito Federal, que os repassam aos municípios. Segundo o Emílio Ribas, a Prefeitura de São Paulo reuniria os serviços especializados na manhã desta segunda para tratar da distribuição na capital.",
-   "Em outros centros de referência, a situação também é de escassez. Uma funcionária do Cries do Hospital das Clínicas afirmou, por telefone, que recebeu sete frascos nesta segunda-feira, que se esgotaram em menos de dez minutos. A Unifesp informou que seu serviço ficará fechado até 4 de janeiro. Já o Centro de Referência e Treinamento IST/Aids Vila Mariana não atendeu às ligações da reportagem.",
-   "A expectativa, segundo o hospital, é que os Serviços de Atenção Especializada da capital iniciem de imediato a vacinação do público elegível, que inclui pessoas que vivem com HIV/aids, independentemente da contagem de CD4, usuários da profilaxia PrEP e profissionais de laboratório que manipulam amostras do vírus. Pessoas que vivem com HIV com CD4 abaixo de 200 células/mm³ seguem como prioridade. O volume recebido pode imunizar até 12 mil pessoas com a primeira dose, já que cada frasco pode render até quatro doses quando indicada a aplicação intradérmica. A vacina também não está disponível em todas as unidades de saúde. A Secretaria Municipal da Saúde foi procurada, mas não havia respondido até o fechamento deste texto.",
-   "No cenário epidemiológico, o painel do Núcleo de Informações Estratégicas em Saúde (Nies), da Secretaria Estadual da Saúde, registra, até esta segunda-feira, 978 casos confirmados de mpox e duas mortes em 2026. Em todo o ano de 2025, foram 423 infecções, sem óbitos. Para ampliar a oferta, o Ministério da Saúde e a Anvisa iniciaram conversas com o laboratório japonês KM Biologics, produtor da vacina LC16m8. De acordo com Eder Gatti, diretor do Programa Nacional de Imunizações, há escassez global de doses, e existe apenas um produtor pré-qualificado pela OMS para fornecer o imunizante. Atualmente, o SUS utiliza a vacina MVA-BN, da farmacêutica dinamarquesa Bavarian Nordic."
-  ],
-  "tags": [
-   "mpox",
-   "vacina",
-   "Emílio Ribas",
-   "São Paulo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Público forma fila no Instituto Emílio Ribas, em SP, em busca da vacina contra a mpox",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/publico-forma-fila-no-instituto-emilio-ribas-em-sp-em-busca-da-vacina-contra-a-mpox.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/hOYee9FrLEduEi4vlf78JsfI-84=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/entrega_de_vacinas_mpox.jpeg?itok=MadIlqG-",
-   "credito": "© Gustavo Gloria/MS / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T15:50:56+00:00"
- },
- {
-  "id": "37443cfab5",
-  "slug": "investidores-ativistas-pressionam-conselho-da-nvidia-por-mudancas-na-g-37443c",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Investidores ativistas pressionam conselho da Nvidia por mudanças na governança",
-  "linha_fina": "Duas propostas de acionistas miram a facilidade para destituir conselheiros e a divulgação de gastos com lobby da fabricante de chips.",
-  "corpo": [
-   "Investidores ativistas apresentaram à Nvidia duas propostas que pedem mais prestação de contas do conselho de administração e maior transparência sobre as atividades de lobby da fabricante de chips. A iniciativa amplia a pressão sobre os conselheiros, que vêm sendo questionados sobre sua supervisão do presidente-executivo, Jensen Huang, e sobre preocupações de segurança nacional ligadas à China.",
-   "Uma das propostas, apresentada pelo investidor John Chevedden em 8 de dezembro, busca alterar o estatuto social e o regimento interno da empresa para facilitar a destituição de conselheiros sem justa causa, reduzindo o quórum exigido de dois terços do poder de voto para maioria simples. A segunda, apresentada pela gestora Zevin Asset Management, com sede em Boston, pede que a Nvidia detalhe quanto gasta com lobby nas esferas estadual e federal. A gestora citou reportagem da CBS News sobre um esforço de lobby de US$ 10,5 milhões ligado às vendas de chips para a China.",
-   "Segundo os ativistas, outras propostas devem ser apresentadas até 12 de janeiro, prazo final, para votação na assembleia anual, provavelmente em junho. Uma delas, prevista pela As You Sow, trataria do financiamento de data centers, em meio a preocupações de analistas com o chamado 'financiamento circular', em que fornecedores investem em clientes que compram seus produtos.",
-   "O contexto inclui a reintegração de Huang como presidente-executivo, decidida pelo conselho após avaliar preocupações de segurança nacional, candidatos alternativos e o impacto sobre fornecedores e parceiros, conforme uma carta a que a Reuters teve acesso. Parlamentares disseram que devem intimar o presidente do conselho da Nvidia a depor. O presidente dos EUA, Donald Trump, apoiou o retorno de Huang, enquanto o secretário de Comércio, Howard Lutnick, e o próprio Huang foram questionados sobre como chips da Nvidia continuaram chegando à China apesar dos controles de exportação.",
-   "As ações da empresa perderam um quarto do valor neste ano. Jon Golinger, do grupo Public Citizen, afirmou que as resoluções mostram que investidores começam a organizar suas preocupações. A Nvidia não respondeu aos pedidos de comentário. As propostas enfrentam incerteza diante da possível mudança de supervisão para o nível estadual defendida pelo presidente da SEC, Paul Atkins, e o controlador de Nova York, Thomas DiNapoli, propôs legislação para proteger investidores com pelo menos US$ 2.000 em ações por três anos."
-  ],
-  "tags": [
-   "Nvidia",
-   "governança corporativa",
-   "lobby",
-   "acionistas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Após escândalos, Nvidia enfrenta pressão de acionistas por mudanças na diretoria",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/apos-escandalos-nvidia-enfrenta-pressao-de-acionistas-por-mudancas-na-diretoria.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/7GtgPDI3zVSvR9fsFMnbOJEOGiY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade-4_1.jpg?itok=MBGlSBs3",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T15:51:02+00:00"
- },
- {
-  "id": "3e9daadf66",
-  "slug": "lula-confirma-que-anunciara-nesta-semana-lista-completa-de-ministros-d-3e9daa",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Lula confirma que anunciará nesta semana lista completa de ministros do próximo governo",
-  "linha_fina": "Presidente já tem oito nomes confirmados, enquanto negociações com partidos aliados e disputas internas ainda definem o restante da equipe a partir de janeiro.",
-  "corpo": [
-   "O presidente Luiz Inácio Lula da Silva (PT) afirmou no domingo (20) que pretende divulgar ainda nesta semana a lista de ministros que vão compor o próximo mandato, que começa em janeiro. Até esta segunda-feira (21), oito chefes de pastas já haviam sido confirmados: Luiz Carlos Trabuco, na Fazenda; Geraldo Alckmin (PSB), na Segurança Pública; Márcio Elias Rosa, na Defesa; Alexandre Padilha (PT), na Saúde; Audo Faleiro, nas Relações Exteriores; Esther Dweck, na Gestão e Inovação; Luiz Marinho, no Trabalho e Emprego; e Margareth Menezes, na Cultura.",
-   "Segundo informações do blog de Valdo Cruz, do g1, Lula já acertou nos bastidores outros nomes, de integrantes do PT e de partidos aliados como MDB, PSD, PP, União Brasil e Republicanos. Entre eles estão Camilo Santana (PT), cotado para a Casa Civil, Guilherme Boulos (PT), na Secretaria-Geral, e Gleisi Hoffmann (PT), no Desenvolvimento Social. Pelo MDB, Renan Filho deve assumir os Transportes e Jader Filho, as Comunicações. O PSD deve indicar Gilberto Kassab para as Cidades. As escolhas, porém, ainda não foram oficializadas pelo presidente.",
-   "A Educação segue sem ministro anunciado. A expectativa é que Lula indique o governador do Piauí, Rafael Fonteles (PT), conforme reportagem do g1 publicada em 12 de dezembro. Caso isso se confirme, Fonteles terá de deixar o novo mandato de governador, para o qual foi reeleito em outubro. Já a disputa pelo Ministério de Portos e Aeroportos ocorre dentro do Republicanos: o presidente do partido, Marcos Pereira, indicou Anderson Pomini, enquanto outra ala defende o retorno do deputado Silvio Costa Filho. A divergência é apontada como um dos motivos para o adiamento do anúncio.",
-   "Além das trocas de comando, o governo avalia mudanças na estrutura administrativa, como a criação de um Ministério da Longevidade, voltado a políticas para idosos, e de um Ministério da Governança Digital, cuja alternativa analisada seria incorporar as atribuições à pasta da Gestão. Não há definição oficial sobre essas alterações."
-  ],
-  "tags": [
-   "Lula",
-   "ministros",
-   "governo federal",
-   "Esplanada dos Ministérios"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Lula 4: veja os ministros anunciados e os nomes cotados para o próximo governo",
-    "url": "https://g1.globo.com/politica/noticia/2026/12/21/lula-4-veja-os-ministros-anunciados-e-os-nomes-cotados-para-o-proximo-governo.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/K-EuorsZAA4F3LTVn-ET03Qr_CQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113744_copy.jpg?itok=VYoQU3ox",
-   "credito": "© Printscreen/Lula/Youtube / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T15:51:07+00:00"
- },
- {
-  "id": "0090ebda2f",
-  "slug": "caso-do-padre-em-guarapari-quem-sao-os-suspeitos-e-o-que-falta-esclare-0090eb",
-  "editoria": "grande-vitoria",
-  "modo": "original",
-  "titulo": "Caso do padre em Guarapari: quem são os suspeitos e o que falta esclarecer",
-  "linha_fina": "Irmão de Rômulo Teixeira Pinto, preso e apontado como autor do crime, teve prisão temporária decretada. Perícias e quebras de sigilo seguem em andamento.",
-  "corpo": [
-   "A Justiça decretou a prisão temporária de um segundo suspeito de participar da morte do padre Paulo Régis Silvestre, de 65 anos, em Guarapari. Ele é irmão de Rômulo Teixeira Pinto, de 26 anos, que já está preso e levou os policiais ao local onde o corpo foi enterrado. O irmão foi identificado como Janderson Alves Teixeira, de 38 anos. Até a publicação das informações usadas nesta reportagem, ele não havia sido preso.",
-   "O mandado foi expedido pela 1ª Vara Criminal de Guarapari, que acompanhou o parecer do Ministério Público do Espírito Santo e atendeu a um pedido da Polícia Civil, no dia 16 de dezembro. A prisão vale por 30 dias. O documento aponta investigação por homicídio qualificado, com menção a motivo torpe ou pagamento/recompensa, tortura ou meio cruel, e emboscada ou traição, que dificultaria a defesa da vítima. Não há detalhes públicos sobre qual teria sido o papel de Janderson no crime.",
-   "O padre atuava na Paróquia Santa Mãe de Deus, no bairro Ibes, em Vila Velha. Segundo a investigação, ele celebrou missa no domingo (7 de dezembro não consta como data da missa; foi no dia 6) e mandou mensagens a outros párocos na manhã de segunda-feira (7). Ao longo da tarde, foi visto em seu carro na companhia de Rômulo e, à noite, os dois seguiram para Setiba Ville, em Guarapari. Moradores relataram uma explosão na madrugada de terça (8), entre 2h e 2h30, que a polícia avalia poder ter ligação com a queima do veículo. O carro foi achado incendiado por volta das 7h, e o desaparecimento foi registrado perto do meio-dia.",
-   "Rômulo foi localizado na quinta-feira (10), no bairro Paturá, e levou um tiro na perna durante a abordagem. Há versões diferentes sobre o contexto: uma delas diz apenas que ele foi baleado por um policial civil; outra, atribuída à polícia, afirma que ele tentou tomar a arma do agente. Depois de atendido no hospital, ele indicou onde estava o corpo, em cova rasa perto de onde o carro foi encontrado. De acordo com os relatos da investigação, também teria dito que matou o religioso a pauladas. Documentos, carteira e chaves do padre foram achados na região.",
-   "Em 11 de dezembro, policiais fizeram diligências na casa dos suspeitos, em Setiba Ville. O pai contou que guardava três enxadas e que uma delas havia sido levada por um dos filhos e não fora mais encontrada. Foram apreendidos roupas e um tênis preto de Rômulo, um chinelo branco atribuído ao irmão e uma enxada com vestígios de natureza ainda não identificada. Todo o material seguiu para perícia, que deve apontar se há relação com o homicídio.",
-   "Há ainda um pedido de prisão contra Rômulo por outro caso, o roubo de uma moto com ameaça de arma de fogo, que continua em análise pela Justiça. A motivação e a dinâmica do crime seguem em investigação. No dia 15, a polícia informou que havia solicitado quebras de sigilo bancário e telemático para esclarecê-las. O caso é conduzido pela Divisão Especializada de Homicídios e Proteção à Pessoa (DHPP) de Guarapari, e a Polícia Civil confirmou o pedido de prisão do segundo suspeito.",
-   "Entre os pontos em aberto estão a localização e a prisão de Janderson, o resultado dos exames periciais, o conteúdo das quebras de sigilo e a razão do crime. A defesa dos investigados não foi localizada e o espaço segue aberto para manifestação."
-  ],
-  "tags": [
-   "Guarapari",
-   "padre Paulo Régis",
-   "Polícia Civil",
-   "homicídio"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Segundo suspeito de matar padre em Guarapari tem prisão decretada; investigados são irmãos",
-    "url": "https://www.folhavitoria.com.br/policia/segundo-suspeito-de-matar-padre-em-guarapari-tem-prisao-decretada-investigados-sao-irmaos/"
-   },
-   {
-    "nome": "A Gazeta",
-    "titulo": "Segundo suspeito de matar padre no ES tem prisão decretada pela Justiça",
-    "url": "https://www.agazeta.com.br/colunas/vilmara-fernandes/segundo-suspeito-de-matar-padre-no-es-tem-prisao-decretada-pela-justica-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2024/WhatsApp%20Image%202024-07-04%20at%2014.38.33%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T15:51:30+00:00"
- },
- {
-  "id": "dd745e7c57",
-  "slug": "governadores-do-nordeste-se-reunem-com-a-uniao-para-discutir-investime-dd745e",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Governadores do Nordeste se reúnem com a União para discutir investimentos e clima",
-  "linha_fina": "Encontro do Consórcio Nordeste, nesta segunda-feira (21), reúne representantes dos nove estados com a ministra da Casa Civil, Miriam Belchior.",
-  "corpo": [
-   "Governadores, governadoras e representantes dos nove estados do Nordeste se reúnem nesta segunda-feira (21) em uma reunião do Consórcio Nordeste, com a participação prevista da ministra da Casa Civil, Miriam Belchior. Na pauta estão investimentos estratégicos para a região e ações de enfrentamento às emergências climáticas.",
-   "O Consórcio Nordeste foi criado em 2019 para estimular a cooperação entre os estados, atrair investimentos e viabilizar projetos conjuntos. O ministro do Planejamento e Orçamento, Bruno Moretti, também foi convidado, mas não poderá comparecer.",
-   "Entre as prioridades de investimento defendidas pelo consórcio estão a ampliação de linhas de transmissão e da infraestrutura logística, a atração de indústrias de matriz renovável, o adensamento tecnológico e o avanço dos projetos da Chamada Nordeste, vinculada à política Nova Indústria Brasil.",
-   "No campo climático, os participantes pretendem debater e pactuar medidas conjuntas entre os estados diante dos impactos do El Niño e das mudanças climáticas na região.",
-   "Segundo a assessoria, estarão presencialmente em Brasília os governadores da Bahia, Jerônimo Rodrigues, de Pernambuco, Raquel Lyra, e de Sergipe, Fabio Mitidieri, além do secretário estadual de Comunicação de Alagoas, Wendel Palhares. A governadora do Rio Grande do Norte, Fátima Bezerra, os governadores da Paraíba, Lucas Ribeiro, e do Piauí, Rafael Fonteles, e o vice-governador do Ceará, Jade Romero, participarão virtualmente, além de parlamentares nordestinos.",
-   "Durante o encontro, os integrantes do consórcio também devem eleger o novo presidente do colegiado para 2027, trocar experiências de políticas públicas, como o Fundo Caatinga, voltado ao combate ao desmatamento e à recuperação de áreas degradadas, e deliberar sobre resoluções internas.",
-   "Em publicação nas redes sociais, o governador da Bahia, Jerônimo Rodrigues, afirmou que a união dos estados amplia a força da região para garantir investimentos e projetos que melhorem a vida da população nordestina."
-  ],
-  "tags": [
-   "Consórcio Nordeste",
-   "governadores",
-   "investimentos",
-   "mudanças climáticas"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Governadores do Nordeste discutem investimentos e clima com União",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-investimentos-e-clima-com-uniao"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261202164523771-768x473.jpg",
-   "credito": "Thiago Cristino / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T14:43:24+00:00"
- },
- {
-  "id": "c9c0c644d0",
-  "slug": "comissao-aprova-estatuto-para-proteger-idosos-contra-golpes-financeiro-c9c0c6",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão aprova estatuto para proteger idosos contra golpes financeiros",
-  "linha_fina": "Projeto de lei cria carta de direitos e exige que bancos reforcem prevenção contra fraudes, com atenção a regiões de menor cobertura.",
-  "corpo": [
-   "A Comissão da Amazônia e dos Povos Originários e Tradicionais da Câmara dos Deputados aprovou o Projeto de Lei 2994/26, de autoria do deputado Duda Ramos (Pode-RR), que institui o Estatuto Nacional de Proteção Financeira da Pessoa Idosa. A proposta busca prevenir e combater fraudes, golpes patrimoniais e abusos econômicos contra essa parcela da população.",
-   "Pelo texto, aposentadorias, pensões e o Benefício de Prestação Continuada (BPC) passam a ter diretrizes específicas de proteção. Também fica prevista uma Carta de Direitos na Segurança Financeira para a pessoa idosa, que garante atendimento prioritário, acesso facilitado à contestação de transações e atendimento humano em casos de suspeita de fraude, bloqueio de contas ou contratação de crédito.",
-   "As instituições financeiras terão de manter canais de atendimento ininterruptos para comunicar golpes e disponibilizar mecanismos de bloqueio emergencial de operações. Elas também deverão adotar tecnologias atualizadas para prevenir golpes sofisticados, inclusive os que usam inteligência artificial, clonagem de voz e falsificação biométrica.",
-   "O projeto prevê ainda cuidados reforçados na concessão de empréstimos, consignados e cartões de crédito quando a operação comprometer parcela significativa da renda mensal do idoso. Segundo o texto, a implementação das medidas será prioritária em regiões com menor cobertura bancária ou de conectividade, como a Amazônia Legal, comunidades indígenas, quilombolas e áreas rurais isoladas.",
-   "A relatora, deputada Juliana Cardoso (PT-SP), defendeu a aprovação da proposta. Para ela, \"políticas de proteção contra fraudes digitais costumam ser pensadas a partir de um usuário padrão, muitas vezes distante da realidade de povos e comunidades tradicionais\". O texto também altera o Estatuto da Pessoa Idosa para incluir expressamente a proteção contra fraudes e a prioridade no atendimento de contestações financeiras como direitos.",
-   "O projeto tramita em caráter conclusivo e ainda será analisado pelas comissões de Defesa dos Direitos da Pessoa Idosa, de Finanças e Tributação, e de Constituição e Justiça e de Cidadania. Para virar lei, o texto precisa ser aprovado pela Câmara e pelo Senado."
-  ],
-  "tags": [
-   "pessoa idosa",
-   "fraudes financeiras",
-   "Câmara dos Deputados",
-   "golpes digitais"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão aprova projeto que cria estatuto de proteção financeira da pessoa idosa",
-    "url": "https://www.camara.leg.br/noticias/1331802-comissao-aprova-projeto-que-cria-estatuto-de-protecao-financeira-da-pessoa-idosa"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261215162313048-768x473.jpg",
-   "credito": "Thiago Cristino / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-21T14:43:29+00:00"
- },
- {
-  "id": "6824372bba",
-  "slug": "comissao-da-camara-aprova-prazo-maior-para-regularizar-nucleos-urbanos-682437",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Câmara aprova prazo maior para regularizar núcleos urbanos informais",
-  "linha_fina": "Proposta permite regularização de áreas consolidadas até 31 de dezembro de 2024 e segue para análise do Senado.",
-  "corpo": [
-   "A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou uma proposta que autoriza a regularização fundiária de núcleos urbanos informais que estejam comprovadamente existentes até 31 de dezembro de 2024. Como o projeto tramitou em caráter conclusivo e não houve recurso para votação no Plenário, o texto seguirá agora para análise do Senado Federal.",
-   "A medida altera a Lei 13.465/2017, que trata da regularização fundiária rural e urbana e da liquidação de créditos concedidos aos assentados da reforma agrária. Pelo texto aprovado, também entram na regularização os conjuntos habitacionais e condomínios de interesse social construídos pelo poder público, diretamente ou por meio da administração pública indireta, desde que implantados até a mesma data limite.",
-   "A proposta em análise é o Projeto de Lei 2586/21, de autoria do deputado Fausto Pinato (União-SP). O parecer favorável foi apresentado pelo relator na CCJ, deputado Diego Garcia (União-PR), que aceitou um substitutivo elaborado pela Comissão de Desenvolvimento Urbano e fez apenas correções técnicas no texto.",
-   "De acordo com o substitutivo, os beneficiados terão cinco anos para dar início ao processo de regularização. Encerrado esse prazo, União, estados, municípios e o Distrito Federal deverão adotar as medidas necessárias para responsabilizar administrativa, civil e criminalmente os responsáveis pela formação dos núcleos informais.",
-   "Ao defender a proposta, o relator afirmou que o texto concretiza o direito social à moradia, a função social da propriedade e a dignidade da pessoa humana, além do objetivo constitucional de erradicar a pobreza e a marginalização e reduzir as desigualdades sociais."
-  ],
-  "tags": [
-   "regularização fundiária",
-   "núcleos urbanos informais",
-   "moradia",
-   "Câmara dos Deputados"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão aprova proposta que amplia prazo para regularização de núcleos urbanos informais",
-    "url": "https://www.camara.leg.br/noticias/1331640-comissao-aprova-proposta-que-amplia-prazo-para-regularizacao-de-nucleos-urbanos-informais"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261216215156133-768x473.jpg",
-   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-21T14:43:33+00:00"
- },
- {
-  "id": "e67a5ac460",
-  "slug": "mercado-eleva-previsao-de-inflacao-para-2027-e-reduz-estimativa-da-sel-e67a5a",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Mercado eleva previsão de inflação para 2027 e reduz estimativa da Selic",
-  "linha_fina": "Pesquisa Focus do Banco Central mostra projeções de inflação mais altas, dólar em alta e juros em queda para o próximo ano.",
-  "corpo": [
-   "O mercado financeiro passou a projetar inflação mais alta para 2027, ao mesmo tempo em que reduziu as expectativas para a taxa básica de juros e para o crescimento da economia. Os dados constam do penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21) pelo Banco Central, que consulta semanalmente agentes do mercado, como bancos, gestoras de recursos e corretoras.",
-   "Segundo o levantamento, a mediana das previsões para o IPCA, índice oficial de inflação, em 2027 subiu de 5,32% para 5,38%. Para 2026, a estimativa foi mantida em 5,20%. Ambas ficam acima da meta do governo, de 3%, e também acima do teto de tolerância, de 4,5%. Pelas regras, a meta só é considerada descumprida se o índice ficar seis meses seguidos acima desse teto. Até novembro, o IPCA acumulava 4,82% em 12 meses, terceiro mês consecutivo acima do limite. O IBGE divulga na próxima quarta-feira (23) a prévia de dezembro. O Focus projeta que a inflação volte ao intervalo de tolerância em 2028 (4,07%) e 2029 (4%).",
-   "Na contramão da inflação, a expectativa para a Selic em 2027 caiu de 13% para 12,75% ao ano. A taxa está hoje em 13,75%, após o Comitê de Política Monetária manter o patamar pela segunda vez seguida na reunião de 9 de dezembro. A próxima decisão será nos dias 26 e 27 de janeiro. Para 2028 e 2029, as estimativas da Selic permaneceram em 11% e 10,5%. O setor produtivo critica os juros elevados, que encarecem o crédito e reduzem o consumo e o investimento. O BC, por sua vez, cita como fatores de cautela o cenário internacional, marcado pela guerra no Oriente Médio, a instabilidade cambial e o fenômeno climático El Niño, que afeta a produção agrícola.",
-   "No câmbio, o mercado prevê que o dólar feche 2026 em R$ 5,68, em linha com a cotação registrada no início da segunda-feira. Na semana anterior, a projeção era de R$ 5,60. Para 2027, a estimativa subiu de R$ 5,50 para R$ 5,55.",
-   "Quanto ao crescimento, a expectativa para o Produto Interno Bruto de 2026 caiu de 1,70% para 1,69%, a décima semana consecutiva de recuo. Para 2027, a projeção passou de 0,7% para 0,6%, indicando desaceleração. O IBGE divulga o resultado oficial do PIB de 2026 em 2 de março. Já a última medição, referente ao terceiro trimestre, apontou alta de 2% no acumulado de quatro trimestres."
-  ],
-  "tags": [
-   "Focus",
-   "inflação",
-   "Selic",
-   "PIB"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/3VXrOhYg0p-Bt2kaFhwd1s2UePI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_central_economia_0413202009.jpg?itok=FonBpLQc",
-   "credito": "© Marcello Casal jr/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-21T14:43:38+00:00"
- },
- {
-  "id": "8a424c5ff8",
-  "slug": "tiroteio-em-salvador-deixa-oito-mortos-e-tres-feridos-no-bairro-piraja-8a424c",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Tiroteio em Salvador deixa oito mortos e três feridos no bairro Pirajá",
-  "linha_fina": "Polícia Civil investiga o caso, que pode estar ligado a confronto entre facções criminosas rivais.",
-  "corpo": [
-   "Um tiroteio ocorrido no fim de semana deixou oito mortos e três feridos na cidade de Salvador, na Bahia. Segundo a Polícia Civil, os oito corpos foram encontrados entre a noite de domingo (20) e a manhã desta segunda-feira (21), no bairro Pirajá.",
-   "Os três feridos recebem atendimento médico. A 3ª Delegacia de Homicídios da Bahia conduz a investigação para identificar os responsáveis pelo crime e apurar o que motivou o episódio. Imagens de câmeras de segurança serão analisadas e testemunhas serão ouvidas.",
-   "A Secretaria Estadual de Segurança Pública da Bahia classificou o caso como um confronto entre \"faccionados\", termo usado para membros de grupos criminosos. A hipótese de disputa entre facções rivais é, por ora, a linha investigativa apontada pelas autoridades.",
-   "Após o tiroteio, o patrulhamento ostensivo no bairro foi reforçado com equipes da Polícia Militar."
-  ],
-  "tags": [
-   "Salvador",
-   "Pirajá",
-   "tiroteio",
-   "segurança pública"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Tiroteio deixa oito mortos e três feridos em Salvador",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tiroteio-deixa-oito-mortos-e-tres-feridos-em-salvador"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/KPkihTzK1UsCox0vCWTK6FCrsm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/05/pm.jpg?itok=wAKNzo-s",
-   "credito": "© PMBA/Divulgação / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-21T14:43:40+00:00"
- },
- {
-  "id": "d8f95b1f10",
-  "slug": "prefeitura-de-vitoria-define-funcionamento-dos-servicos-essenciais-no-d8f95b",
-  "editoria": "grande-vitoria",
-  "modo": "oficial",
-  "titulo": "Prefeitura de Vitória define funcionamento dos serviços essenciais no Natal e Réveillon",
-  "linha_fina": "Nos feriados de 24, 25 e 31 de dezembro e 1º de janeiro, apenas os serviços essenciais estarão em atividade; informações seguem disponíveis por canais digitais e telefone.",
-  "corpo": [
-   "Durante os feriados e pontos facultativos de Natal e Réveillon, a Prefeitura de Vitória vai manter em funcionamento apenas os serviços considerados essenciais nas quintas e sextas-feiras de 24, 25 e 31 de dezembro e 1º de janeiro.",
-   "Os moradores que precisarem de informações sobre os serviços municipais poderão procurar o Fala Vitória 156, por telefone, o aplicativo Vitória Online ou o portal da Prefeitura. O atendimento telefônico vai das 8h às 22h, enquanto o aplicativo e o site ficam disponíveis 24 horas por dia.",
-   "Na área de proteção, a Defesa Civil de Vitória seguirá atuando em regime de plantão de 24 horas, pelo telefone (27) 98125-0986. O Conselho Tutelar funcionará em esquema de prontidão, com atendimentos pelo número (27) 3382-6488.",
-   "Na saúde, as Unidades Básicas de Saúde dos bairros Praia do Suá, Nova Palestina/Conquista, Maruípe, Santo Antônio, Jardim Camburi e Maria Ortiz terão expediente das 7h às 19h, voltado a intercorrências de baixa gravidade. Já os Pronto Atendimentos de São Pedro, na rodovia Serafim Derenzi, e da Praia do Suá, na rua Almirante Tamandaré, funcionarão em plantão de 24 horas.",
-   "Os Centros de Atenção Psicossocial (Caps) Álcool e outras Drogas, na Ilha de Santa Maria, e Caps de São Pedro também atenderão em regime de plantão 24 horas.",
-   "O Restaurante Popular manterá o atendimento habitual, com almoço das 11h às 14h e jantar das 18h às 20h. Os parques urbanos abrirão das 6h às 22h durante os feriados, e os parques naturais funcionarão das 8h às 17h."
-  ],
-  "tags": [
-   "Prefeitura de Vitória",
-   "Natal",
-   "Réveillon",
-   "serviços essenciais"
-  ],
-  "fontes": [
-   {
-    "nome": "Prefeitura de Vitória",
-    "titulo": "Festas de fim de ano: confira o funcionamento dos serviços essenciais da PMV",
-    "url": "https://www.vitoria.es.gov.br/noticia/festas-de-fim-de-ano-confira-o-funcionamento-dos-servicos-essenciais-da-pmv-58032"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2023/12/14/123802/normal@2x.jpg",
-   "credito": "Jansen Lube / Prefeitura de Vitória",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-21T14:43:46+00:00"
  }
 ]
