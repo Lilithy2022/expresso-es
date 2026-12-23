@@ -1,5 +1,485 @@
 [
  {
+  "id": "b6de53f25f",
+  "slug": "planalto-diz-que-seguranca-para-posse-de-lula-esta-garantida-apos-oper-b6de53",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Planalto diz que segurança para posse de Lula está garantida após operação contra suspeitos",
+  "linha_fina": "Governo afirma que forças de segurança estão preparadas para a cerimônia de 5 de janeiro em Brasília, após a Polícia Civil do DF deflagrar operação contra 15 suspeitos de planejar ataques.",
+  "corpo": [
+   "O Palácio do Planalto afirmou, em nota, que as forças de segurança estão preparadas para proteger a população, as autoridades e as delegações nacionais e internacionais que chegarão a Brasília nos próximos dias para a posse do presidente Luiz Inácio Lula da Silva, marcada para 5 de janeiro.",
+   "O posicionamento foi divulgado depois da deflagração da Operação Anti Impetum, conduzida pela Polícia Civil do Distrito Federal, que tem como alvo 15 suspeitos de planejar ataques na capital federal. Segundo o governo, a ação mostra que a atuação conjunta das instituições permite identificar ameaças com antecedência e adotar medidas antes que atos violentos se concretizem.",
+   "De acordo com a nota, o planejamento de segurança para a posse envolve monitoramento permanente, avaliação de riscos e ações de prevenção coordenadas pelos órgãos de inteligência e pelas forças de segurança.",
+   "Nesta quarta-feira (23), mandados foram cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. Os policiais apuram uma rede interestadual que se articulava por grupos de mensagens e redes sociais para cometer atos violentos contra instituições públicas em Brasília, em período próximo à posse. Nas comunicações analisadas, aparecem como possíveis alvos o Congresso Nacional, o Senado Federal, o Palácio do Planalto, aeroportos e o metrô da capital.",
+   "Os investigados são suspeitos de integrar uma estrutura que atuaria em diferentes frentes, como mobilização e administração de grupos, recrutamento, financiamento, logística, treinamento, aquisição de armas e munições e planejamento das ações.",
+   "A operação contou com o apoio da inteligência da Polícia Federal e das Polícias Civis de Pernambuco, São Paulo, Rio de Janeiro e Goiás, a partir de informações encaminhadas pelo Laboratório de Operações Cibernéticas (CiberLab) do Ministério da Justiça e Segurança Pública e pela Agência Brasileira de Inteligência (Abin)."
+  ],
+  "tags": [
+   "posse Lula",
+   "segurança Brasília",
+   "Operação Anti Impetum",
+   "Polícia Civil DF"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/X-3sB8rDIgo3-FrLqdST09u8B3Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_do_palacio_do_planalto_antcrz_abr_2709221136.jpg?itok=NVaW4Guh",
+   "credito": "© Antonio Cruz/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T16:43:11+00:00"
+ },
+ {
+  "id": "c115d72918",
+  "slug": "sobe-para-dois-o-numero-de-mortos-em-desabamento-em-franco-da-rocha-c115d7",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Sobe para dois o número de mortos em desabamento em Franco da Rocha",
+  "linha_fina": "Mãe e avó de adolescente resgatada com vida estão entre as vítimas; bombeiros seguem buscas pelo pai da jovem.",
+  "corpo": [
+   "O número de mortos no desabamento de uma casa de três andares em Franco da Rocha, na Grande São Paulo, subiu para dois. Segundo o Corpo de Bombeiros, o corpo de uma segunda vítima foi encontrado, e ambas são mulheres.",
+   "De acordo com a corporação, as vítimas são a mãe e a avó de uma adolescente de 17 anos, que havia sido resgatada com vida mais cedo. O desabamento ocorreu na madrugada desta quarta-feira (23).",
+   "As buscas continuam. Com o apoio de cães farejadores, os bombeiros procuram o pai da jovem, que, segundo a corporação, ainda poderia estar sob os escombros.",
+   "A Defesa Civil interditou preventivamente quatro imóveis localizados na parte superior do talude que deslizou e provocou o desabamento. As famílias que moravam nesses imóveis foram encaminhadas para casas de parentes.",
+   "Ainda segundo a Defesa Civil, as chuvas podem ter sido a causa do desabamento."
+  ],
+  "tags": [
+   "Franco da Rocha",
+   "desabamento",
+   "Corpo de Bombeiros",
+   "Defesa Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Sobe para dois número de mortos em desabamento na Grande SP",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T16:43:13+00:00"
+ },
+ {
+  "id": "04cc226788",
+  "slug": "shakira-procon-vitoria-orienta-consumidores-sobre-devolucao-de-ingress-04cc22",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Shakira: Procon Vitória orienta consumidores sobre devolução de ingressos cancelados",
+  "linha_fina": "Após cancelamento do show no Estádio Kleber Andrade, compradores devem pedir reembolso à plataforma de venda; órgão recomenda guardar documentos.",
+  "corpo": [
+   "Consumidores que compraram ingressos para o show da cantora Shakira, previsto para 3 de janeiro de 2027 no Estádio Kleber Andrade, em Vitória, devem procurar a plataforma ou a empresa responsável pela venda para solicitar a devolução dos valores pagos. A orientação é do Procon Vitória, após a reserva do estádio para o evento ser cancelada, conforme publicação no Diário Oficial e comunicado oficial da organização do espetáculo.",
+   "Segundo o gerente do órgão, Breno Panetto, alguns compradores já relataram ter recebido e-mails com instruções para o ressarcimento, e há casos de restituição integral já concluída. Para quem ainda aguarda uma solução, a recomendação é formalizar o pedido diretamente na plataforma de venda e, havendo dificuldades, buscar o Procon Vitória.",
+   "O secretário municipal de Cidadania, Direitos Humanos e Trabalho, Luciano Forrechi, afirmou que o consumidor não deve arcar com o prejuízo quando um evento anunciado não acontece. Ele ressaltou que a prefeitura acompanha o caso e atua para garantir o respeito aos direitos dos compradores.",
+   "De acordo com o artigo 35 do Código de Defesa do Consumidor, quando a oferta não é cumprida, o comprador pode exigir o cumprimento do anunciado, aceitar um serviço equivalente ou cancelar a contratação, com direito à restituição integral dos valores pagos, incluindo taxas de serviço e conveniência, sem prejuízo de eventuais perdas e danos. O Procon também orienta guardar ingressos, comprovantes de pagamento, e-mails, protocolos de atendimento e notas de gastos com hospedagem e transporte ligados ao espetáculo.",
+   "Caso a empresa não devolva o valor integral ou não solucione a demanda, o consumidor pode registrar reclamação no Procon Vitória pelo telefone 156, pelo Fala Vitória 156 Online (opção Solicitação, categoria Cidadania e Direitos Humanos, assunto Procon Municipal), pelo aplicativo ou pelo portal do órgão. O atendimento presencial, com agendamento, funciona em dias úteis, das 8h às 17h, na Casa do Cidadão, na Avenida Maruípe, 2.544, em Itararé.",
+   "O acompanhamento do caso pelo órgão começou em 3 de dezembro, com fiscalização da venda de ingressos em ponto físico na capital, para garantir o cumprimento da Lei Estadual nº 10.986/2019, que proíbe a cobrança de taxa de conveniência nessa modalidade. Em seguida, sete empresas ligadas à organização e à comercialização foram notificadas e tiveram prazo de 48 horas para prestar esclarecimentos e apresentar documentos, inclusive sobre as medidas previstas para ressarcir os consumidores."
+  ],
+  "tags": [
+   "Shakira",
+   "Procon Vitória",
+   "ingressos",
+   "reembolso"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Cancelamento de show de Shakira: Procon Vitória orienta sobre devolução do valor dos ingressos",
+    "url": "https://www.vitoria.es.gov.br/noticia/cancelamento-de-show-de-shakira-procon-vitoria-orienta-sobre-devolucao-do-valor-dos-ingressos-58065"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/03/14/137604/normal@2x.jpg",
+   "credito": "Leonardo Silveira / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T16:43:19+00:00"
+ },
+ {
+  "id": "136860c2c1",
+  "slug": "vitoria-convoca-200-professores-e-renova-1-398-contratos-na-rede-munic-136860",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Vitória convoca 200 professores e renova 1.398 contratos na rede municipal",
+  "linha_fina": "Novos profissionais da Educação começam a atuar a partir de 2027, e a capital capixaba lidera o Ideb entre as capitais do Sudeste.",
+  "corpo": [
+   "A Prefeitura de Vitória convocou 200 profissionais da Educação para atuar na rede municipal de ensino a partir de 2027. Os nomeados foram habilitados no concurso público regido pelo Edital nº 001/2024, e a lista foi publicada no Diário Oficial do município do dia 17 de dezembro. Além das nomeações, 1.398 contratos foram renovados.",
+   "Segundo a administração municipal, desde 2021 já foram chamados 1.225 novos professores na capital. Entre os nomeados desta convocação estão 47 coordenadores de turno, 38 professores de Educação Especial com foco em deficiência intelectual, 26 de Língua Inglesa e 25 de Educação Infantil. Há ainda vagas para Educação Artística, Ensino Fundamental, Matemática, Língua Portuguesa, Música e funções pedagógicas.",
+   "Na avaliação da prefeita, os avanços nos resultados da área têm relação com reformas, construções, climatização de unidades e investimentos no eixo educacional. Ela afirmou que o ensino público é a porta de entrada para o mercado de trabalho e para o sucesso pessoal e familiar, e desejou êxito aos novos profissionais nas 106 unidades de ensino da capital.",
+   "Vitória aparece em primeiro lugar entre as capitais brasileiras no Índice de Educação Básica (Ideb) da região Sudeste e está entre as cinco melhores do país. Os resultados foram divulgados em 5 de agosto pelo Ministério da Educação. A rede municipal obteve 6,4 nos anos iniciais e 5,4 nos anos finais do Ensino Fundamental, o maior patamar da série histórica do município. Nos anos iniciais, a nota subiu de 5,6, em 2015, para 6,4, em 2025. Nos anos finais, passou de 4,1 para 5,4 no mesmo período.",
+   "A Secretaria Municipal de Educação também foi habilitada pelo segundo ano consecutivo a receber o Valor Aluno Ano por Resultados (Vaar), recurso adicional concedido a municípios que avançam em cinco condicionalidades aferidas pelo MEC. Segundo a prefeitura, o desafio mais difícil foi reduzir a desigualdade de aprendizagem entre estudantes pretos e brancos. O benefício representa R$ 32 milhões extras, e a capital também recebeu o Selo Petronilha."
+  ],
+  "tags": [
+   "Vitória",
+   "professores",
+   "concurso público",
+   "Ideb"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Vitória nomeia 200 professores e renova 1.398 contratos na rede municipal de ensino",
+    "url": "https://www.vitoria.es.gov.br/noticia/vitoria-nomeia-200-professores-e-renova-1398-contratos-na-rede-municipal-de-ensino-58057"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2021/06/15/92674/normal@2x.jpg",
+   "credito": "Jansen Lube/PMV / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T16:43:25+00:00"
+ },
+ {
+  "id": "c5717afda3",
+  "slug": "cea-mata-paludosa-recebe-visita-tecnica-de-agencia-de-turismo-pedagogi-c5717a",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "CEA Mata Paludosa recebe visita técnica de agência de turismo pedagógico",
+  "linha_fina": "Equipe da Personal Travel conheceu espaços educativos do REVIS da Mata Paludosa para avaliar parcerias com escolas em 2027.",
+  "corpo": [
+   "O Centro de Educação Ambiental (CEA) Mata Paludosa recebeu, na manhã desta quarta-feira (23), representantes da Personal Travel Viagens e Turismo, agência voltada a turismo pedagógico, aulas de campo e viagens educativas para instituições de ensino. O objetivo da visita foi identificar possibilidades de parceria para saídas pedagógicas e atividades de educação ambiental com escolas no próximo ano.",
+   "A apresentação foi conduzida pela educadora ambiental Osnéia Péccoli, que mostrou o material educativo do REVIS da Mata Paludosa e falou sobre os projetos, ações e práticas de educação ambiental desenvolvidos pelo centro. Também foram apresentados cardápios de atividades educativas, com diferentes vivências e experiências pedagógicas voltadas ao público escolar.",
+   "Em seguida, a equipe percorreu os espaços do parque para conhecer de perto os ambientes onde as atividades acontecem. O roteiro incluiu a nascente da Mata Paludosa, o Pomar de Frutas e Saberes, o Meliponário de abelhas nativas sem ferrão, o Jardim Sensorial e áreas naturais da mata, além de trilhas, jogos educativos e outros espaços usados nas práticas pedagógicas.",
+   "Ao longo do percurso, foram explicadas as propostas desenvolvidas em cada ambiente, com destaque para a aprendizagem por meio da observação, da sensibilização ambiental, das experiências sensoriais, da ludicidade e do contato direto com a natureza.",
+   "Segundo a organização do encontro, a iniciativa reforça o reconhecimento do REVIS da Mata Paludosa como território educativo, em que a conservação da biodiversidade se alia à construção de conhecimento e à formação de cidadãos comprometidos com a preservação ambiental."
+  ],
+  "tags": [
+   "Mata Paludosa",
+   "educação ambiental",
+   "turismo pedagógico",
+   "REVIS"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "CEA Mata Paludosa recebe visita técnica da agência Personal Travel",
+    "url": "https://www.vitoria.es.gov.br/noticia/cea-mata-paludosa-recebe-visita-tecnica-da-agencia-personal-travel-58061"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/23/151197/normal@2x.jpg",
+   "credito": "Semman / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T16:43:29+00:00"
+ },
+ {
+  "id": "766ff1dd19",
+  "slug": "prefeita-de-vitoria-anuncia-luiz-otavio-machado-de-carvalho-como-novo-766ff1",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Prefeita de Vitória anuncia Luiz Otavio Machado de Carvalho como novo secretário de Obras",
+  "linha_fina": "Engenheiro civil com mais de 30 anos de experiência na área assume a Secretaria Municipal de Obras (Semob) da capital capixaba.",
+  "corpo": [
+   "A prefeita de Vitória, Cris Samorini, anunciou a chegada de Luiz Otavio Machado de Carvalho para comandar a Secretaria Municipal de Obras (Semob), órgão responsável pelas obras da capital.",
+   "Engenheiro civil e gestor público, Luiz Otavio reúne mais de 30 anos de experiência na engenharia e cerca de 15 anos de atuação na administração pública. Ao longo da carreira, passou por diferentes áreas da prefeitura e também por uma empresa pública.",
+   "Formado em Engenharia Civil pela Universidade Federal do Espírito Santo (Ufes), ele também concluiu pós-graduações em Engenharia de Segurança do Trabalho e em Engenharia de Avaliações e Perícias.",
+   "Na trajetória profissional, atuou em funções de liderança nas áreas de Obras e Meio Ambiente, com experiência em coordenação de equipes, administração de processos e planejamento estratégico.",
+   "Segundo a gestão municipal, a experiência em gestão administrativa, de pessoas e de processos deve contribuir para o fortalecimento da administração de Vitória. A expectativa é de que o novo secretário atue na condução de projetos e no aprimoramento dos processos internos, com foco em serviços mais eficientes e acessíveis à população."
+  ],
+  "tags": [
+   "Vitória",
+   "Semob",
+   "Secretaria de Obras",
+   "Cris Samorini"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Prefeita Cris Samorini anuncia novo secretário de Obras de Vitória",
+    "url": "https://www.vitoria.es.gov.br/noticia/prefeita-cris-samorini-anuncia-novo-secretario-de-obras-de-vitoria-58060"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/23/151198/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T16:43:34+00:00"
+ },
+ {
+  "id": "169744affe",
+  "slug": "vitoria-tera-virada-de-ano-com-fogos-no-mar-e-shows-em-tres-pontos-da-169744",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Vitória terá virada de ano com fogos no mar e shows em três pontos da cidade",
+  "linha_fina": "Espetáculo pirotécnico com 20 toneladas de fogos e festas em Camburi, Santo Antônio e Ilha das Caieiras é esperado para reunir mais de 250 mil pessoas.",
+  "corpo": [
+   "A capital capixaba se prepara para receber 2027 com uma celebração que combina música, queima de fogos sobre o mar e programação espalhada por três regiões da cidade. A expectativa é reunir mais de 250 mil pessoas nos pontos de festa, entre moradores e visitantes.",
+   "Os locais escolhidos são a Praia de Camburi, Santo Antônio e a Ilha das Caieiras. Segundo a Companhia de Desenvolvimento, Turismo e Inovação de Vitória (CDTIV), a proposta é que o público escolha onde acompanhar a virada, aproveitando paisagens ligadas à baía e à orla. A iniciativa integra o projeto Vitória de Frente para o Mar, que pela primeira vez disponibiliza diferentes espaços contemplados pela iniciativa para as comemorações de Réveillon.",
+   "O espetáculo pirotécnico será simultâneo nos três pontos e começará à meia-noite de 1º de janeiro de 2027. Ao todo, serão usadas 17 balsas e cerca de 7.500 artefatos, somando mais de 20 toneladas de fogos. Em Camburi, a queima deve durar 14 minutos, com 12 balsas posicionadas no mar, a cerca de 400 metros da faixa de areia. Em Santo Antônio e na Ilha das Caieiras, os shows terão oito minutos cada, com duas e três balsas, respectivamente.",
+   "Foram adotados fogos de baixo ruído, medida que, de acordo com a organização, busca reduzir o impacto sonoro e tornar a celebração mais confortável para quem participa e para moradores do entorno.",
+   "A programação musical começa às 21 horas. Em Camburi, o palco montado na altura da Avenida Adalberto Simão Nader recebe o grupo Pele Morena e, na virada, o cantor e compositor baiano Netto Brito, a partir das 23 horas. Na Orla da Ilha das Caieiras, o Samba Crioulo abre a noite e o grupo Kamisa 10 assume a programação para a chegada do novo ano.",
+   "Para o diretor-presidente da CDTIV, Jairo Fernandes Siqueira, a festa tem papel de estímulo à economia local. Ele afirmou que a programação pretende movimentar comércio, serviços, rede hoteleira e a cadeia do turismo, além de valorizar os bairros e as belezas naturais da cidade."
+  ],
+  "tags": [
+   "Vitória",
+   "Réveillon",
+   "fogos de artifício",
+   "Camburi"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Vitória prepara virada de ano grandiosa, com fogos no mar, música e festa em três pontos da cidade",
+    "url": "https://www.vitoria.es.gov.br/noticia/vitoria-prepara-virada-de-ano-grandiosa-com-fogos-no-mar-musica-e-festa-em-tres-pontos-da-cidade-58034"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/01/02/135450/normal@2x.jpg",
+   "credito": "Leonardo Silveira / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T16:43:39+00:00"
+ },
+ {
+  "id": "50ec233f15",
+  "slug": "apos-sete-anos-em-situacao-de-rua-morador-de-vitoria-recebe-casa-propr-50ec23",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Após sete anos em situação de rua, morador de Vitória recebe casa própria no bairro Bela Vista",
+  "linha_fina": "Imóvel foi adquirido com subsídio municipal de R$ 100 mil pelo Bônus Moradia, do programa Casa Feliz e Segura, na 341ª entrega da iniciativa.",
+  "corpo": [
+   "Hermenegildo Rodrigues, conhecido como seu Gildo, recebeu da Prefeitura de Vitória as chaves de uma casa própria no bairro Bela Vista, na segunda-feira (21). Ele vivia em situação de rua havia sete anos. A entrega é a 341ª realizada pelo programa habitacional Casa Feliz e Segura.",
+   "O imóvel tem quarto, sala, cozinha e banheiro e foi adquirido com subsídio municipal de R$ 100 mil, por meio do Bônus Moradia, uma das modalidades do programa. A entrega foi feita a poucos dias do Natal, com presença da prefeita Cris Samorini e do secretário de Desenvolvimento da Cidade e Habitação, Tullio Ponzi, além de integrantes das equipes municipais que acompanharam o morador.",
+   "O percurso até a moradia começou com abordagem social, que o encaminhou ao Centro de Referência Especializado de Assistência Social para População de Rua (Centro Pop). Depois, ele teve acesso à hospedagem noturna e ao acolhimento em abrigos municipais. Durante o acompanhamento, participou de cursos de qualificação, entre eles o de gastronomia.",
+   "Em janeiro de 2025, ele ingressou no Aluguel Social pelo Projeto Moradias Alternativas (PMA), voltado à população em situação de rua. Em maio do mesmo ano, o Grupo de Trabalho Intersecretarial (GTI), que reúne representantes de diferentes secretarias municipais, aprovou o encaminhamento para a moradia definitiva.",
+   "Ao receber as chaves, seu Gildo agradeceu o apoio recebido. \"Se não fossem vocês, eu não tinha conseguido o que consegui hoje\", disse. Segundo a prefeita Cris Samorini, o caso mostra o trabalho integrado das equipes municipais. Já o secretário Tullio Ponzi afirmou que a articulação entre as áreas da administração permite oferecer a solução necessária a cada família.",
+   "Além da casa, seu Gildo recebeu geladeira, fogão e televisão, em ação feita em parceria com a Secretaria de Cidadania e Direitos Humanos. Ao final, ele deixou uma mensagem para quem vive situação semelhante: \"Quem acha que já perdeu tudo e que vai passar o resto da vida na rua, levante a cabeça. Acredite.\""
+  ],
+  "tags": [
+   "moradia",
+   "situação de rua",
+   "Vitória",
+   "Casa Feliz e Segura"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Depois de sete anos em situação de rua, senhor Gildo conquista a casa própria em Vitória",
+    "url": "https://www.vitoria.es.gov.br/noticia/depois-de-sete-anos-em-situacao-de-rua-senhor-gildo-conquista-a-casa-propria-em-vitoria-58037"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/21/151114/normal@2x.jpg",
+   "credito": "Marcos Salles / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-23T16:43:44+00:00"
+ },
+ {
+  "id": "ee8dcb451a",
+  "slug": "simone-mendes-e-familia-tem-entrada-negada-nos-eua-e-voltam-ao-brasil-ee8dcb",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Simone Mendes e família têm entrada negada nos EUA e voltam ao Brasil",
+  "linha_fina": "Cantora e marido dizem que tiveram que retornar após mudança nas regras de imigração americanas que afeta quem teve filhos no país.",
+  "corpo": [
+   "A cantora sertaneja Simone Mendes, de 42 anos, e o marido, o empresário Kaká Diniz, foram impedidos de entrar nos Estados Unidos, onde passariam as férias de fim de ano com os filhos, Henry e Zaya. Após entrevista com agentes da imigração no aeroporto, o casal precisou retornar ao Brasil com as crianças e uma babá que acompanhava a família.",
+   "Em vídeo publicado nos stories do Instagram nesta terça-feira (22), Kaká negou que a família tenha sido deportada e afirmou que sequer chegou a entrar no país. Segundo ele, o casal poderia ter tentado resolver a situação no aeroporto americano, por até 24 horas, mas optou por voltar ao Brasil para tratar do caso aqui.",
+   "De acordo com o empresário, o impedimento está ligado ao nascimento da filha Zaya, em Orlando, na Flórida, em fevereiro de 2021. Ele afirmou que estrangeiros que tiveram filhos nos Estados Unidos a partir de 2020 não podem mais ingressar no país com visto de turismo, e disse não ter conhecimento dessa regra. A família costuma viajar aos Estados Unidos três ou quatro vezes por ano.",
+   "Em nota, a assessoria de Simone atribuiu o impasse a mudanças nas regras de imigração americanas adotadas em 2025, quatro anos após o parto. Na época, o casal estava no país com vistos de turismo. Ainda segundo a nota, os vistos foram temporariamente suspensos, e a família deverá fazer novos pedidos seguindo as orientações das autoridades americanas.",
+   "Kaká informou que o casal só poderá iniciar os novos pedidos em janeiro, quando o consulado americano no Brasil retomar os atendimentos, e disse que a situação deve ser regularizada no próprio consulado. A assessoria afirma que a família está bem."
+  ],
+  "tags": [
+   "Simone Mendes",
+   "Kaká Diniz",
+   "Estados Unidos",
+   "imigração"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil",
+    "url": "https://www.agazeta.com.br/hz/tv-e-famosos/simone-mendes-e-familia-tem-entrada-negada-nos-estados-unidos-e-voltam-ao-brasil-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/RF8LspcRDjqooPrf5Y7mxYjrr1k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1085126-mcamgo_abr_280717_edt_28071705604.jpg?itok=MVsgpwoj",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T16:43:48+00:00"
+ },
+ {
+  "id": "3fe318d094",
+  "slug": "joao-fonseca-desiste-do-atp-de-brisbane-por-lesao-no-joelho-e-adia-est-3fe318",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "João Fonseca desiste do ATP de Brisbane por lesão no joelho e adia estreia em 2027",
+  "linha_fina": "Tenista brasileiro ainda não recuperou um estiramento no joelho esquerdo e tenta voltar a tempo do Australian Open, que começa em 18 de janeiro.",
+  "corpo": [
+   "O tenista João Fonseca, de 20 anos, anunciou que não disputará o ATP 250 de Brisbane, na Austrália, que começa em 4 de janeiro. A decisão foi tomada porque o brasileiro ainda não se recuperou totalmente de um estiramento no joelho esquerdo, e ele optou por adiar sua volta às competições na tentativa de estar em condições de jogar o Australian Open, primeiro Grand Slam do ano, previsto para começar em 18 de janeiro.",
+   "Em comunicado, o carioca afirmou que segue treinando na pré-temporada, mas ainda sente limitações nos movimentos em quadra. Segundo ele, o joelho não está 100%, o que compromete a mobilidade, e a desistência de Brisbane foi a forma encontrada para ampliar as chances de retorno em Melbourne.",
+   "A lesão já havia afastado Fonseca de um jogo de exibição contra o espanhol Carlos Alcaraz, realizado há duas semanas, em São Paulo. Na ocasião, ele foi substituído pelo jovem Guto Miguel, de 17 anos. Na época, o brasileiro chegou a dizer que o problema não comprometeria sua participação nos torneios da Austrália, o que não se confirmou com a evolução da recuperação.",
+   "Atual número 46 do ranking mundial, Fonseca tinha planejado começar 2027 em Brisbane e, depois, seguir para Melbourne, onde está inscrito diretamente na chave principal do Australian Open pelo terceiro ano consecutivo. Na edição de 2025, ele chegou à segunda rodada do torneio, após vencer o russo Andrey Rublev, então integrante do top 10 mundial.",
+   "O brasileiro não disputa uma partida oficial desde setembro, quando defendeu o Brasil na Copa Davis contra a Suíça. Para priorizar a preparação física e os treinamentos para 2027, ele também abriu mão da reta final da temporada de 2026, incluindo o ATP 500 da Basileia e o Masters 1000 de Paris. Com o adiamento, a recuperação do joelho passa a ser a principal preocupação antes do primeiro Grand Slam do ano."
+  ],
+  "tags": [
+   "João Fonseca",
+   "tênis",
+   "Australian Open",
+   "ATP Brisbane"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "João Fonseca desiste do ATP de Brisbane por lesão no joelho e adia estreia em 2027",
+    "url": "https://ge.globo.com/tenis/noticia/2026/12/23/joao-fonseca-desiste-do-atp-de-brisbane-por-lesao-no-joelho-e-adia-estreia-em-2027.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/6QGQzPz4pNF3-RZgEk8n0UijlmE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/13/_int1091.jpg?itok=UHp25uCr",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T16:44:04+00:00"
+ },
+ {
+  "id": "a62c280205",
+  "slug": "samuel-pessoa-e-escolhido-para-comandar-a-secretaria-de-politica-econo-a62c28",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Samuel Pessôa é escolhido para comandar a Secretaria de Política Econômica",
+  "linha_fina": "Economista do BTG Pactual e pesquisador da FGV Ibre foi anunciado por Luiz Carlos Trabuco, futuro ministro da Fazenda, para a equipe econômica.",
+  "corpo": [
+   "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) o economista Samuel Pessôa para comandar a Secretaria de Política Econômica (SPE), pasta responsável por formular e acompanhar propostas de política econômica e produzir estudos que orientam decisões do ministério. Bráulio Borges foi indicado para o cargo de subsecretário.",
+   "Pessôa integra a equipe de pesquisa macroeconômica do BTG Pactual, onde é chefe de pesquisa econômica, e é pesquisador associado do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV Ibre). Seus estudos tratam de produtividade, crescimento econômico e contas públicas. Na FGV, coordena o Comitê de Datação de Ciclos Econômicos (Codace), que identifica os períodos de expansão e recessão da economia brasileira, com série histórica iniciada em 1980. Ele é graduado e mestre em Física pela Universidade de São Paulo e doutor em Economia pela mesma instituição.",
+   "Em seus textos, Pessôa defende um ajuste mais rigoroso das contas públicas. Em artigo publicado em novembro no blog do FGV Ibre, ele sustentou que os gastos públicos deveriam crescer no mesmo ritmo da economia, argumentando que a contenção das despesas abriria espaço para a queda dos juros reais. Entre as medidas sugeridas estão reduzir de 2,5% para 1,5% o limite de crescimento das despesas acima da inflação previsto no arcabouço fiscal e limitar a 0,5% ao ano o aumento real do salário mínimo. Ele também propôs rever os critérios de acesso ao Benefício de Prestação Continuada (BPC).",
+   "Em outro artigo publicado na Folha de S.Paulo, também em novembro, Pessôa afirmou que a troca do comando da Fazenda não resolveria o problema dos juros altos sem mudanças nas regras de crescimento das despesas públicas. Segundo ele, se o gasto primário não crescer em ritmo igual ou inferior ao da economia, os juros não cairão, e uma eventual redução forçada pelo Banco Central poderia elevar a inflação."
+  ],
+  "tags": [
+   "Samuel Pessôa",
+   "Secretaria de Política Econômica",
+   "Fazenda",
+   "Trabuco"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Quem é Samuel Pessôa, economista do BTG escolhido para a equipe de Trabuco",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Gppki81ziaIkI5KEyWz9zc4Xj1c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/55658423199-64cb95626f-k.jpg?itok=xBvXKgRO",
+   "credito": "© Edílson Rodrigues/Agência Senado / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T16:44:10+00:00"
+ },
+ {
+  "id": "366a5455c6",
+  "slug": "economista-felipe-salto-e-anunciado-para-a-secretaria-do-tesouro-nacio-366a54",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Economista Felipe Salto é anunciado para a Secretaria do Tesouro Nacional",
+  "linha_fina": "Especialista em contas públicas, ex-diretor-executivo da IFI integrará a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco.",
+  "corpo": [
+   "O economista Felipe Salto, especialista em contas públicas, foi anunciado nesta quarta-feira (23) como o próximo secretário do Tesouro Nacional. A escolha integra a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco.",
+   "Ex-economista-chefe e sócio da Warren Investimentos, Salto ganhou projeção como primeiro diretor-executivo da Instituição Fiscal Independente (IFI), órgão vinculado ao Senado criado em 2016 para acompanhar as contas públicas e produzir análises independentes sobre a política fiscal. À frente da instituição por quase seis anos, ele acompanhou debates como a reforma da Previdência, o teto de gastos e os efeitos da pandemia sobre as finanças federais. Em 2022, assumiu a Secretaria da Fazenda e Planejamento de São Paulo, no governo Rodrigo Garcia, substituindo Henrique Meirelles, e deixou o cargo ao fim da gestão, no fim daquele ano.",
+   "Na política econômica, Salto defende um ajuste gradual das contas públicas, com medidas para conter o crescimento dos gastos e da dívida sem comprometer a atividade econômica. Em entrevista ao g1, em outubro, ele afirmou que a situação fiscal precisa ser enfrentada por meio de um plano de ajuste anunciado e aprovado com celeridade. Na ocasião, propôs um ajuste distribuído ao longo de quatro anos, partindo de um superávit primário de 0,3% do PIB até chegar a 2% ao fim do mandato, medida que, segundo ele, poderia melhorar as expectativas do mercado e reduzir os juros exigidos pelos investidores.",
+   "A nomeação ocorre em um momento em que o governo busca acalmar o mercado financeiro, em meio a juros elevados, alta do dólar e queda da bolsa. Formado em Economia pela FGV, onde também fez mestrado em Administração Pública e Governo, Salto é coautor, com Mansueto Almeida, do livro Finanças Públicas: da Contabilidade Criativa ao Resgate da Credibilidade, premiado com o Jabuti de 2017 na categoria Economia. Em 2023, foi eleito Economista do Ano pela Ordem dos Economistas do Brasil."
+  ],
+  "tags": [
+   "Felipe Salto",
+   "Tesouro Nacional",
+   "Luiz Carlos Trabuco",
+   "contas públicas"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Quem é Felipe Salto, especialista em contas públicas anunciado para a equipe de Trabuco",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-especialista-em-contas-publicas-anunciado-para-a-equipe-de-trabuco.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jo5sznKpCVt5L_YDRbnsCIQJc08=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/_int6087.jpg?itok=ocH7wnBe",
+   "credito": "© Paulo Pinto/Agência Brasil / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T16:44:15+00:00"
+ },
+ {
+  "id": "d0b13bf4e2",
+  "slug": "clint-eastwood-republicano-convicto-era-reverenciado-tambem-por-progre-d0b13b",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Clint Eastwood, republicano convicto, era reverenciado também por progressistas",
+  "linha_fina": "Ator e cineasta morto aos 96 anos transitou entre a direita e posições libertárias, e sua obra questionou o arquétipo do homem duro e conservador.",
+  "corpo": [
+   "O cineasta e ator Clint Eastwood, morto nesta terça-feira (22), aos 96 anos, deixou um legado político marcado por contradições. Republicano declarado, ele defendia menos interferência do Estado na economia, bandeira tradicionalmente associada à direita, mas também apoiou democratas como Michael Bloomberg e Gray Davis e se posicionou a favor do aborto e do casamento entre pessoas do mesmo sexo.",
+   "Nascido na Califórnia em 1930, durante a Grande Depressão, Eastwood se registrou como republicano em 1952 para votar em Dwight D. Eisenhower, prometendo, segundo o próprio ator, retirar os Estados Unidos da Guerra da Coreia. Ele apoiou ainda Richard Nixon e Ronald Reagan, e acenou a Donald Trump durante o primeiro mandato do presidente. Em 2016, declarou preferir Trump a Hillary Clinton, e depois criticou a postura belicosa do republicano.",
+   "Na carreira, Eastwood ficou conhecido pela trilogia de faroestes dirigida por Sergio Leone, em que o personagem sem nome o transformou em herói para uma geração. Como ator, encarnou o policial Harry Callahan em \"Perseguidor Implacável\", figura que expressava a desconfiança conservadora em relação às instituições. Já como diretor, passou a subverter o arquétipo do homem duro em filmes como \"Perversa Paixão\", \"O Estranho sem Nome\" e \"Os Imperdoáveis\".",
+   "Em 1986, foi eleito prefeito de Carmel-by-the-Sea, na Califórnia, onde se aproximou do ativismo ambiental e de lideranças democratas. Em 2012, aos 82 anos, provocou polêmica ao discursar na Convenção Nacional Republicana, em um diálogo imaginário com o presidente Barack Obama, que viralizou e foi alvo de chacota. Anos depois, o presidente Donald Trump compartilhou o vídeo e chamou Eastwood de \"verdadeiro ícone\".",
+   "Seu último filme, \"Jurado Nº2\", foi lançado diretamente no streaming, enquanto \"Cry Macho\" teve recepção morna. Para o texto, a obra de Eastwood reflete uma ambiguidade política que, segundo a reportagem, não encontra espaço na Hollywood atual, cada vez mais polarizada."
+  ],
+  "tags": [
+   "Clint Eastwood",
+   "Republicanos",
+   "Cinema",
+   "Hollywood"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Clint Eastwood era republicano, mas foi reverenciado também por progressistas",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/clint-eastwood-era-republicano-mas-foi-reverenciado-tambem-por-progressistas.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-23T16:44:21+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "635f508e0d",
+  "slug": "milei-imita-choro-para-oposicao-e-deputados-deixam-sessao-na-argentina-635f50",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Milei imita choro para oposição e deputados deixam sessão na Argentina",
+  "linha_fina": "Presidente argentino fez gesto de deboche durante sessão na Câmara após aprovação do Orçamento de 2027.",
+  "corpo": [
+   "O presidente da Argentina, Javier Milei, provocou uma confusão na Câmara dos Deputados nesta terça-feira (22) ao fazer gestos de deboche, imitando choro, em direção a parlamentares da oposição durante uma sessão do plenário.",
+   "Milei apareceu de surpresa em uma das galerias do plenário, após a aprovação do Orçamento de 2027, acompanhado da irmã, Karina Milei, secretária-geral da Presidência. Os dois foram recebidos com aplausos dos deputados governistas e vaias da oposição. Em resposta aos críticos, o presidente levou as mãos aos olhos e simulou choro, em um gesto para chamar os opositores de \"chorões\".",
+   "Segundo o jornal La Nación, parlamentares governistas entoaram cantos de apoio ao presidente, e pediram a sua reeleição, enquanto ele agitava os braços. Os gritos interromperam a sessão. De acordo com o Clarín, Milei permaneceu no Congresso por cerca de 13 minutos.",
+   "O deputado oposicionista Juan Grabois criticou a atitude do presidente. \"Ele vem receber aplausos, mas não aguenta críticas, não aguenta aqueles que se opõem a ele. É realmente vergonhoso\", afirmou, conforme o La Nación. Segundo a imprensa argentina, deputados da oposição deixaram o plenário em protesto, que consideraram uma falta de respeito institucional.",
+   "Mais cedo no mesmo dia, Milei também protagonizou uma cena inusitada no bairro de Palermo, em Buenos Aires. Ao avistar o ex-jogador Martín Palermo, ídolo do Boca Juniors, mandou sua comitiva parar no meio da rua. Segundo o registro feito por pessoas que acompanhavam o ex-atacante, o presidente abraçou Palermo e cantou uma música em homenagem a ele, pulando, antes de voltar a abraçá-lo. Palermo retribuiu e sugeriu uma foto conjunta."
+  ],
+  "tags": [
+   "Javier Milei",
+   "Argentina",
+   "Câmara dos Deputados",
+   "Juan Grabois"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/23/milei-choro-provocar-oposicao-parlamentares-sessao-camara-argentina.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/1Z2m9s8AzpNqyyYjNPVeBBrTNdg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/08/05/0d9a7644.jpg?itok=AkbyIvSP",
+   "credito": "© José Cruz/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T16:44:25+00:00"
+ },
+ {
   "id": "127b5b67c3",
   "slug": "inmetro-identifica-irregularidades-em-quase-18-dos-produtos-natalinos-127b5b",
   "editoria": "brasil",
@@ -995,10 +1475,16 @@
     "url": "https://www.agazeta.com.br/es/cotidiano/incendio-atinge-casa-usada-como-deposito-em-vitoria-1226"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-23T14:44:02+00:00",
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/02/13/136792/normal@2x.jpg",
+   "credito": "Marcos Salles / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-23T16:46:37+00:00",
   "_aviso": 167,
-  "_aviso_em": "2026-12-23T14:47:00+00:00"
+  "_aviso_em": "2026-12-23T14:47:00+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "6650dae47b",
@@ -20560,494 +21046,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-21T20:50:16+00:00"
- },
- {
-  "id": "cbd0458d45",
-  "slug": "familia-escocesa-mantem-ha-116-anos-a-mesma-arvore-de-natal-com-musica-cbd045",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Família escocesa mantém há 116 anos a mesma árvore de Natal com música e movimento",
-  "linha_fina": "Enfeite comprado em 1910 em uma loja de Edimburgo segue em uso na casa de Iain Morrison, em Aberdeen, e ele pretende mantê-lo até 2060.",
-  "corpo": [
-   "Uma árvore de Natal comprada há 116 anos continua sendo usada por uma família na Escócia. O enfeite foi adquirido em 1910 pela tia-avó de Roderick Morrison, pai do atual proprietário, Iain Morrison, na Jenners, tradicional loja de departamentos de Edimburgo. Na época, a compra foi um presente para o primeiro aniversário de Roderick, que morava em Lenzie, cidade próxima a Glasgow.",
-   "Hoje com 1,5 metro de altura, a árvore fica em lugar de destaque na casa de Iain, em Aberdeen, cidade a cerca de 150 quilômetros de Edimburgo. Fabricada na Alemanha, ela gira e toca a canção Noite Feliz, composta pelo padre austríaco Joseph Mohr no início do século 19. Seus galhos de metal se dobram, o que permite guardá-la com segurança após o Natal. Segundo a família, os danos ao longo das décadas foram consertados, e a peça segue em boas condições.",
-   "Iain, de 75 anos, afirmou que sempre gostou de contar a história do objeto. Ele lembrou da infância, quando se sentava diante da árvore acesa, ouvindo a música enquanto ela girava. Ele disse que a peça tinha velas embutidas, que chegaram a provocar incêndio; desde então, a família usa lâmpadas elétricas.",
-   "Além do valor afetivo, Iain explicou que mantém a árvore por motivos ambientais, preferindo consertá-la a cada ano a comprar uma nova. Ele espera que a peça chegue aos 150 anos, em 2060."
-  ],
-  "tags": [
-   "árvore de Natal",
-   "Escócia",
-   "Edimburgo",
-   "tradição familiar"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "A família escocesa que usa a mesma árvore de Natal há 116 anos",
-    "url": "https://www.agazeta.com.br/mundo/a-familia-escocesa-que-usa-a-mesma-arvore-de-natal-ha-116-anos-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/qzcWFwRgm5xLkcohuKWnryPssh0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_0183.jpg?itok=vDVVF8aM",
-   "credito": "© Rovena Rosa/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T20:50:20+00:00"
- },
- {
-  "id": "b99d3e12ed",
-  "slug": "transalvador-leiloa-carros-e-motos-com-lances-a-partir-de-r-200-em-jan-b99d3e",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Transalvador leiloa carros e motos com lances a partir de R$ 200 em janeiro de 2027",
-  "linha_fina": "Pregão será feito somente pela internet, com 63 lotes de veículos conservados e sucatas, além de 24 lotes de sucata inservível.",
-  "corpo": [
-   "A Superintendência de Trânsito de Salvador (Transalvador) vai realizar um leilão de carros, motos e sucatas com lances iniciais a partir de R$ 200 para os veículos conservados. O pregão está marcado para 18 de janeiro de 2027, às 11h, exclusivamente pela internet. O edital foi publicado no Diário Oficial do Município na última segunda-feira (21).",
-   "Segundo o órgão, os veículos foram removidos ou apreendidos e não foram retirados pelos proprietários dentro dos prazos previstos na legislação. Entre os modelos oferecidos estão Fiat Argo, Toyota Etios, Nissan Versa, Mercedes-Benz ML350 e motocicletas Honda e Yamaha. Ao todo, são 63 lotes de veículos conservados e sucatas aproveitáveis, e outros 24 lotes de sucatas inservíveis, destinados exclusivamente à reciclagem.",
-   "O evento será realizado pela plataforma Pátio Rocha Leilões, e os interessados devem se cadastrar no site com pelo menos 24 horas de antecedência ao encerramento. Pessoas físicas maiores de 18 anos podem disputar os lotes de veículos conservados, enquanto os lotes de sucata são destinados a empresas autorizadas a realizar desmontagem. Vence quem apresentar a maior oferta por lote, e, após a confirmação da arrematação, não é permitida desistência.",
-   "Os veículos poderão ser vistos presencialmente no Pátio Prisma, na Avenida Orlando Gomes, em Piatã, entre 11 e 15 de janeiro de 2027, pela manhã (9h às 12h) e à tarde (14h às 17h). Na visitação, só é permitida a avaliação visual, sem ligar, testar, manusear ou retirar peças. A Transalvador informa que os bens são vendidos no estado em que se encontram, sem garantia.",
-   "Além do valor do lance vencedor, o comprador pagará 10% sobre a arrematação, sendo 5% de comissão da leiloeira e 5% de taxa administrativa. Como exemplo, um veículo arrematado por R$ 6 mil terá acréscimo de R$ 600, totalizando R$ 6.600, sem contar outras despesas. O arrematante também responde pelos custos de transferência, vistoria e tributos referentes a 2027. Veículos conservados poderão voltar a circular após regularização documental; já os classificados como sucata não poderão circular.",
-   "A retirada dos bens arrematados deverá ser agendada pela internet no período de 18 de fevereiro a 19 de março de 2027. Quem não retirar o veículo no prazo poderá perder o direito ao bem, sem ressarcimento do valor pago."
-  ],
-  "tags": [
-   "Transalvador",
-   "leilão de veículos",
-   "Salvador",
-   "Pátio Rocha Leilões"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Transalvador promove leilão de carros e motos com lances a partir de R$ 200; veja como participar",
-    "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/transalvador-promove-leilao-de-carros-e-motos.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pm.es.gov.br/media/Noticias/WhatsApp%20Image%202025-06-27%20at%2013.54.03.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=0j%2FV3Zf%2BxZAC4MMhTUPjpWGhdkBNha1S2m8epxCdGkU%3D",
-   "credito": "PMES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T20:50:25+00:00"
- },
- {
-  "id": "27596b7369",
-  "slug": "amazonas-anuncia-atacante-mindinho-para-a-temporada-2027-27596b",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Amazonas anuncia atacante Mindinho para a temporada 2027",
-  "linha_fina": "Jogador de 22 anos, que atuou pelo Capital em 2026, chega em meio a restrições de registro impostas pela Fifa ao clube.",
-  "corpo": [
-   "O Amazonas anunciou nesta segunda-feira a contratação do atacante Mindinho, de 22 anos, para a temporada 2027. Natural de Alegrete, no Rio Grande do Sul, o jogador foi apresentado para reforçar o setor ofensivo da equipe comandada por Aderbal Lana.",
-   "Em 2026, Mindinho defendeu o Capital, do Tocantins, e marcou dois gols no Campeonato Tocantinense. Antes, havia atuado pelo Vilavelhense, do Espírito Santo. Ao comentar a chegada, o atacante afirmou estar motivado para a nova temporada e disse que pretende buscar conquistas com a camisa do Amazonas.",
-   "O anúncio acontece em um momento delicado para o clube. O Amazonas acumula 16 transfer bans da Fifa, punições que impedem o registro de novos jogadores enquanto as pendências que motivaram as sanções não forem resolvidas. Segundo a reportagem apurou no material disponível, as restrições estão ligadas a pendências financeiras, processos com jogadores e obrigações relacionadas ao mecanismo de solidariedade.",
-   "O clube não esclareceu se Mindinho já tinha vínculo com o Amazonas e estava emprestado ao Capital, nem detalhou as condições do acordo anunciado para 2027. Em entrevista no dia 11 de dezembro, o presidente Wesley Couto afirmou que as pendências não representavam, na avaliação dele, um impedimento para as primeiras competições da próxima temporada.",
-   "Apesar das dificuldades, o Amazonas mantém o planejamento para 2027, com compromissos no Campeonato Amazonense, na Copa Verde, na Copa do Brasil e na Série C. O elenco segue em pré-temporada, de olho na estreia no Campeonato Amazonense, marcada para 9 de janeiro, contra o Itacoatiara."
-  ],
-  "tags": [
-   "Amazonas",
-   "Mindinho",
-   "Fifa",
-   "Série C"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Amazonas anuncia atacante Mindinho, ex-Capital-TO, para a temporada 2027",
-    "url": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/21/amazonas-anuncia-atacante-mindinho-ex-capital-to-para-a-temporada-2027.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-21T20:50:30+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "42d671d1f3",
-  "slug": "eletricos-e-hibridos-chegam-a-30-dos-carros-novos-financiados-em-novem-42d671",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Elétricos e híbridos chegam a 30% dos carros novos financiados em novembro",
-  "linha_fina": "Levantamento da B3 aponta que a fatia de eletrificados no financiamento de veículos leves novos quase dobrou em relação a novembro de 2025.",
-  "corpo": [
-   "Os financiamentos de carros elétricos e híbridos no Brasil somaram 46.283 unidades em novembro, um aumento de 107,9% em relação ao mesmo mês de 2025, segundo levantamento divulgado pela B3 nesta segunda-feira (21). No mesmo período, o mercado total de financiamentos de veículos cresceu 1,6%, com 632.807 operações.",
-   "Com esse avanço, os carros eletrificados responderam por 30,3% dos veículos leves novos financiados no país em novembro. No mesmo mês do ano anterior, a participação era de 17,8%. Considerando apenas os automóveis leves novos, foram financiadas 33.884 unidades de elétricos e híbridos, alta de 100,6%. Quando se incluem os usados, o total do segmento chegou a 44.582 veículos, com crescimento de 102,1%.",
-   "No acumulado de janeiro a novembro, os eletrificados passaram a representar 13% de todos os veículos novos financiados, ante 5,8% no mesmo intervalo do ano anterior. Foram 438.394 carros híbridos ou elétricos financiados no período, 138,3% a mais que em 2025, sendo 351.348 novos, com crescimento de 152,4%.",
-   "No conjunto do mercado, o Brasil financiou 7,11 milhões de veículos entre janeiro e novembro de 2026, alta de 7,1%. Os novos cresceram 12%, para 2,70 milhões, e os usados avançaram 4,3%, para 4,41 milhões. Em novembro, porém, o total de financiamentos caiu 5,7% em relação a outubro, embora os novos tenham subido 8,8%, para 241.136 unidades.",
-   "Por tipo de veículo, os automóveis leves lideraram com 449.516 operações no mês, seguidos por motocicletas, com 162.426, e veículos pesados, com 20.048. Entre as regiões, o Nordeste teve o maior crescimento no acumulado do ano, de 10,3%, com cerca de 1,43 milhão de financiamentos. O Sudeste manteve a liderança em volume, com 2,98 milhões de operações, equivalentes a 41,8% do total nacional."
-  ],
-  "tags": [
-   "carros elétricos",
-   "híbridos",
-   "financiamento de veículos",
-   "B3"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Elétricos e híbridos são 30% dos carros novos financiados no Brasil, aponta levantamento",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/eletricos-e-hibridos-sao-30-dos-carros-novos-financiados-no-brasil-aponta-levantamento.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/c_CnrsMQULdLYrYVruDPQjjA5lw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/raf05130_1.jpg?itok=MZd85ZWy",
-   "credito": "© Rafa Neddermeyer/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T20:50:37+00:00"
- },
- {
-  "id": "7cdc4fa11a",
-  "slug": "congresso-aprova-48-cargos-de-juiz-federal-em-cinco-dos-seis-trfs-7cdc4f",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Congresso aprova 48 cargos de juiz federal em cinco dos seis TRFs",
-  "linha_fina": "Projeto também cria mais de mil postos técnicos e segue para sanção do presidente Lula, que pode vetá-lo total ou parcialmente.",
-  "corpo": [
-   "O Congresso Nacional aprovou nesta segunda-feira (21) um projeto que amplia a estrutura da Justiça Federal, com a criação de 48 cargos de juiz federal em cinco dos seis Tribunais Regionais Federais do país, além de mais de mil postos técnicos nessas cortes. Senado e Câmara dos Deputados votaram o texto de forma simbólica, sem contagem nominal, na última sessão de cada Casa em 2026. A proposta agora vai à sanção do presidente Lula (PT), que pode vetá-la integralmente ou em trechos.",
-   "Pelo texto aprovado, o TRF da 1ª Região receberá 21 novos cargos de juiz; o da 2ª Região, quatro; o da 3ª Região, oito; o da 4ª Região, nove; e o da 5ª Região, seis. Com a mudança, as cortes passam a ter, respectivamente, 64, 39, 63, 48 e 33 juízes. O projeto também cria cargos efetivos de analistas e técnicos judiciários de nível intermediário e superior, além de funções comissionadas e de confiança.",
-   "A proposta foi enviada ao Congresso pelo Superior Tribunal de Justiça há 12 anos. Na versão original, previa 82 cargos de juiz nos tribunais federais, com impacto estimado pelo Poder Judiciário em R$ 325,46 milhões. O relator na Câmara, João Bacelar (PL-BA), acatou uma emenda que atualizou o texto de 2014 e reduziu seu alcance. Não houve atualização do impacto financeiro após as mudanças. Segundo o texto, a implantação dos cargos ocorrerá de forma gradual, conforme as necessidades de cada tribunal.",
-   "Houve votos contrários. No Senado, Eduardo Girão (Novo-CE), Jorge Seif (PL-SC) e Magno Malta (PL-ES) se manifestaram contra. Na Câmara, o partido Novo também se posicionou dessa forma. Girão afirmou que não poderia votar a favor por conta de mais de 1.500 cargos técnicos em um momento de aperto fiscal no país.",
-   "A aprovação ocorre na mesma semana em que o Congresso também aprovou reajustes para servidores da Câmara, do Tribunal de Contas da União e da Defensoria Pública da União, projetos que devem custar ao menos R$ 502 milhões nos próximos anos. Os parlamentares ainda derrubaram vetos de Lula a aumentos salariais de servidores do Senado, do Judiciário e do Ministério Público da União, cerca de uma semana depois de aprovarem um novo ajuste fiscal.",
-   "Os tribunais atendem regiões distintas do país. O TRF-1, o maior deles, abrange processos de 13 unidades da federação, entre elas Bahia, Pará e Distrito Federal. O TRF-2 cobre Espírito Santo e Rio de Janeiro; o TRF-3, Mato Grosso do Sul e São Paulo; o TRF-4, Paraná, Rio Grande do Sul e Santa Catarina; e o TRF-5, Alagoas, Ceará, Paraíba, Pernambuco, Rio Grande do Norte e Sergipe."
-  ],
-  "tags": [
-   "Justiça Federal",
-   "Congresso Nacional",
-   "TRF",
-   "juízes federais"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Congresso aprova criação de 48 cargos de juiz federal em cinco dos seis Tribunais Regionais Federais",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-aprova-criacao-de-48-cargos-de-juiz-federal-em-cinco-dos-seis-tribunais-regionais-federais.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/p6ExrU89MxilFq4igqTz7inZ0gU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/06/0d9a6891.jpg?itok=9oXWS-K7",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T20:50:44+00:00"
- },
- {
-  "id": "2a0f7a1ca3",
-  "slug": "anvisa-autoriza-novo-estudo-com-elevidys-para-distrofia-de-duchenne-2a0f7a",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Anvisa autoriza novo estudo com Elevidys para distrofia de Duchenne",
-  "linha_fina": "Pesquisa de fase 3 com 104 meninos, dez deles no Brasil, avaliará o medicamento, cujo registro foi cancelado em agosto deste ano.",
-  "corpo": [
-   "A Anvisa (Agência Nacional de Vigilância Sanitária) autorizou, na sexta-feira (18), a realização de um novo estudo clínico de fase 3 para avaliar a eficácia e a segurança do Elevidys (delandistrogeno moxeparvoveque) no tratamento da distrofia muscular de Duchenne, doença genética rara, progressiva e até hoje sem cura. A pesquisa, chamada Encore DMD, será conduzida em diferentes países e prevê a participação de até 104 meninos de 4 a menos de 7 anos que ainda conseguem caminhar. Desse total, até dez poderão ser recrutados no Brasil.",
-   "A autorização não significa a volta do medicamento ao mercado brasileiro. O registro sanitário do Elevidys foi cancelado em agosto deste ano, a pedido da fabricante Roche, sob o argumento de insuficiência de evidências para mantê-lo comercializado. O produto havia recebido registro em caráter excepcional em dezembro de 2024, condicionado à apresentação de dados adicionais de eficácia e segurança a longo prazo. Em julho de 2025, a agência já havia suspendido temporariamente o uso e a venda do remédio após relatos de mortes por insuficiência hepática aguda nos Estados Unidos, entre pacientes que já não conseguiam caminhar.",
-   "Segundo a publicação científica Orphanet Journal of Rare Diseases, de 2020, a distrofia de Duchenne é a forma mais comum de distrofia muscular na infância e atinge cerca de 1 em cada 5.000 nascidos vivos do sexo masculino no mundo. O Elevidys é considerado um dos medicamentos mais caros do planeta, com custo estimado em até R$ 20 milhões por dose única.",
-   "O novo estudo será randomizado, duplo-cego e controlado por placebo. Metade dos participantes receberá o Elevidys e a outra metade, uma substância sem ação farmacológica. Nem as famílias nem as equipes saberão qual grupo cada criança integra. As crianças do grupo placebo poderão ter acesso à terapia gênica em uma etapa posterior. O principal critério de eficácia será a velocidade com que as crianças conseguem se levantar do chão após 72 semanas. Os pesquisadores também avaliarão função motora, desempenho em testes de caminhada e subida de degraus, exames de imagem dos músculos, a percepção dos cuidadores e a segurança do medicamento.",
-   "O estudo antecede uma pesquisa anterior, a Embark, de fase 3, que envolveu 125 meninos de 4 a 7 anos em 42 centros nos Estados Unidos, na Europa e na Ásia. Os resultados, publicados em 2024 na revista Nature Medicine, não mostraram diferença estatisticamente significativa entre os grupos na avaliação da função motora após 52 semanas. No Brasil, participarão a Unicamp, em Campinas, o Hospital de Clínicas de Porto Alegre e o Instituto da Criança e do Adolescente do Hospital das Clínicas da Faculdade de Medicina da USP, em São Paulo. O recrutamento, que ainda não tem data para começar, será feito pelos centros de pesquisa conforme os critérios de elegibilidade do protocolo. Em nota, a Roche afirmou que os detalhes serão divulgados às equipes médicas e em seus canais oficiais assim que definidos."
-  ],
-  "tags": [
-   "Elevidys",
-   "distrofia de Duchenne",
-   "Anvisa",
-   "terapia gênica"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Anvisa libera novo estudo com Elevidys, medicamento de R$ 20 mi para distrofia muscular de Duchenne",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-autoriza-estudo-de-remedio-para-distrofia-muscular-de-duchenne-apos-cancelamento-de-registro.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/0J1GnBBUE4nA-nTF81hen-gxxNE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/24/captura_de_tela_2026-08-24_133043_copy.jpg?itok=1jeXlazK",
-   "credito": "© Matheus Brasil/Ministério da Saúde / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T20:50:52+00:00"
- },
- {
-  "id": "4ccd25bc6b",
-  "slug": "camara-aprova-projeto-que-classifica-como-abusiva-a-limitacao-da-vida-4ccd25",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova projeto que classifica como abusiva a limitação da vida útil de produtos",
-  "linha_fina": "Texto segue para sanção presidencial e cria direito ao reparo, proíbe a obsolescência programada e amplia o acesso a peças e manuais.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou projeto de lei que considera prática abusiva a obsolescência programada, bem como a recusa de fabricantes em fazer a manutenção ou o reparo de produtos que já tenham sido consertados fora de suas redes autorizadas. A proposta, de autoria do Senado, é o Projeto de Lei 805/24 e seguirá para sanção presidencial após ser aprovada no Plenário, com parecer favorável do relator, deputado Julio Arcoverde (PP-PI).",
-   "Pelo texto, a obsolescência programada passa a ser incluída no Código de Defesa do Consumidor como prática abusiva. Ela é caracterizada quando o fabricante ou fornecedor reduz artificialmente a durabilidade ou o ciclo de vida dos componentes de um produto. Também entram na lista a diminuição de funcionalidades e a aplicação de alertas de erro ou incompatibilidade que prejudiquem o uso normal do aparelho, impedindo o conserto com peças do mercado secundário ou usadas e obrigando o consumidor a recorrer apenas a assistências autorizadas ou a trocar o equipamento.",
-   "O projeto também estabelece o direito ao reparo. Fabricantes, produtores, construtores e importadores, nacionais ou estrangeiros, deverão garantir ao consumidor, direta ou indiretamente, acesso a ferramentas, peças sobressalentes, informações e manuais necessários ao conserto. Essas peças e ferramentas deverão ter oferta assegurada por no mínimo cinco anos a partir da colocação do produto no mercado. Além disso, o consumidor poderá escolher onde consertar o produto, sem que isso dependa da manutenção da garantia de fábrica, e a obsolescência decorrente de norma estatal ficou fora da proibição, como nos casos de desligamento de sinais analógicos de TV ou de tecnologias de celular antigas.",
-   "Durante a votação, o Plenário aprovou emendas de redação. Uma delas retirou a possibilidade de regulamento estender os prazos de oferta de peças até 20 anos, de modo que esse trecho não consta do texto que segue para sanção. Outra alteração reduziu de R$ 50 milhões para R$ 50 mil o valor máximo da multa para empresas que desrespeitarem o direito ao reparo, mantido o piso de R$ 10 mil. Também foi excluída a proibição de programas que façam a serialização de peças, a partir de argumento do relator de que a restrição inviabilizaria o funcionamento do programa Celular Seguro, que impede o reaproveitamento de aparelhos roubados com base no número de série.",
-   "A proposta obriga ainda os agentes econômicos a manterem ao menos uma plataforma digital no país com informações sobre reparos, ferramentas e peças. Por meio dela, será possível pesquisar produtos e a localização de serviços, prazos e custos de conserto, disponibilidade de aparelhos provisórios e serviços complementares, além de registrar oficinas independentes, vendedores de produtos recondicionados e compradores de produtos defeituosos. O acesso a peças e manuais deverá ser facilitado a todos os serviços de reparo legalmente constituídos, independentemente de acordos comerciais, exclusividade ou credenciamento.",
-   "O texto preserva, porém, a possibilidade de recusa de conserto em um caso específico: quando um produto já tiver sido reparado fora da rede autorizada e isso tiver comprometido, de forma comprovada e irreversível, sua qualidade ou segurança. Mesmo nessa hipótese, o fabricante deverá permitir o reparo com peças do mercado secundário ou usadas, aplicável a produtos inseridos no mercado nacional. Segundo o relator, \"não parece razoável que um bem ainda passível de utilização tenha de ser descartado simplesmente porque o acesso a uma peça, a uma ferramenta ou a uma informação técnica foi restringido\"."
-  ],
-  "tags": [
-   "direito ao reparo",
-   "obsolescência programada",
-   "Código de Defesa do Consumidor",
-   "Câmara dos Deputados"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Câmara aprova projeto que considera abusiva a conduta do fabricante de limitar a vida útil de produtos",
-    "url": "https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261221134733013-768x473.jpg",
-   "credito": "Bruno Spada/Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-21T19:59:21+00:00"
- },
- {
-  "id": "baa15e0400",
-  "slug": "capixaba-denis-jr-vence-tailandes-por-decisao-unanime-no-one-champions-baa15e",
-  "editoria": "esporte-es",
-  "modo": "resumo",
-  "titulo": "Capixaba Denis Jr vence tailandês por decisão unânime no One Championship",
-  "linha_fina": "Lutador do Espírito Santo emplacou a segunda vitória seguida na organização asiática, após derrubar o adversário no segundo round.",
-  "corpo": [
-   "O lutador capixaba Denis Jr venceu o tailandês Ferrari Fairtex na última sexta-feira, em combate de kickboxing realizado pelo One Championship. A vitória veio por decisão unânime dos juízes, que pontuaram a luta em 30-26, 30-26 e 29-27 para o atleta do Espírito Santo.",
-   "O momento decisivo ocorreu no segundo round, quando Denis Jr derrubou o adversário com um golpe de mão direita. A contagem de oito segundos foi aplicada ao tailandês. Após três rounds, a mesa de juízes confirmou o resultado favorável ao capixaba.",
-   "Com a conquista, Denis Jr emendou a segunda vitória consecutiva na organização asiática. Ele havia estreado com derrota no One Championship, em maio, e voltou a vencer em agosto. Denis Jr é o primeiro capixaba a competir pelo One, que reúne eventos de MMA, Muay Thai, Grappling e Kickboxing.",
-   "Para se dedicar à promoção asiática, o lutador abriu mão do título dos super-leves do WGP Kickboxing (World Grand Prix Kickboxing), conquistado no fim de 2025. Treinado pelo pai, Denis de Souza, ele soma 18 vitórias na carreira e foi derrotado apenas duas vezes.",
-   "Segundo Denis de Souza, a equipe estudou o adversário, um atleta experiente de uma escola tradicional de Muay Thai. A estratégia foi baseada em movimentação, combinações de mãos e pernas e variação de ataques. \"Quando o árbitro levantou o braço de Denisinho e confirmou a vitória, foi uma emoção muito grande\", afirmou o treinador, que também comemorou o resultado como pai."
-  ],
-  "tags": [
-   "Denis Jr",
-   "One Championship",
-   "kickboxing",
-   "Espírito Santo"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Capixaba Denis Jr domina tailandês no kickboxing e vence no One Championship",
-    "url": "https://www.agazeta.com.br/esportes/capixaba-denis-jr-domina-tailandes-no-kickboxing-e-vence-no-one-championship-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/WhatsApp%20Image%202023-11-28%20at%2016.38.24%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T21:54:49+00:00",
-  "_aviso": 158,
-  "_aviso_em": "2026-12-21T20:02:38+00:00",
-  "_aviso_fechado": true
- },
- {
-  "id": "404aaceb42",
-  "slug": "stf-reduz-em-quatro-anos-pena-de-pedreiro-da-serra-condenado-por-atos-404aac",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "STF reduz em quatro anos pena de pedreiro da Serra condenado por atos de 8 de janeiro",
-  "linha_fina": "Decisão do ministro Alexandre de Moraes aplica a Lei da Dosimetria ao capixaba Charles Rodrigues dos Santos, que passa a cumprir nove anos e seis meses de prisão.",
-  "corpo": [
-   "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu em quatro anos a pena do pedreiro capixaba Charles Rodrigues dos Santos, condenado pela participação nos atos golpistas de 8 de janeiro de 2023, em Brasília. A decisão foi assinada no sábado (19), e a punição passou de 13 anos e seis meses para nove anos e seis meses de prisão.",
-   "Morador da Serra, Charles foi preso dentro do Palácio do Planalto durante os atos. Ele é mais um capixaba beneficiado pela chamada Lei da Dosimetria (Lei nº 15.402/2026). Na sexta-feira (18), reportagem do jornal A Gazeta informou que três integrantes de uma mesma família, que saiu do Espírito Santo em um motorhome, também tiveram penas reduzidas por Moraes.",
-   "Com o novo cálculo, a pena foi fixada em oito anos de reclusão e um ano e seis meses de detenção, além de multa. Moraes determinou que a Vara de Execuções Penais de Vila Velha atualize os cálculos e envie ao Supremo, em cinco dias, informação sobre o tempo de pena que ainda resta a cumprir. A determinação vale mesmo durante o recesso judiciário, por se tratar de pessoa presa. A reportagem tentou contato com a defesa de Charles, que não se manifestou até o fechamento deste texto.",
-   "Condenado pelo STF em outubro de 2023 a 13 anos e seis meses de prisão, Charles teve a participação nos atos considerada comprovada pela maioria dos ministros. Durante o julgamento, a defesa negou que ele tivesse praticado vandalismo ou violência.",
-   "A decisão se insere na revisão das penas dos condenados por crimes contra o Estado Democrático de Direito, iniciada pelo STF na quinta-feira (17), após a Corte validar a constitucionalidade da Lei da Dosimetria. Na segunda-feira (21), Moraes assinou outras 27 decisões, somando 134 desde o início do trabalho. A prioridade são os condenados presos e os que receberam penas menores. A nova lei alterou as regras de cálculo das penas, criou critérios mais favoráveis à progressão de regime e prevê redução para quem cometeu determinados crimes em meio a uma multidão, desde que não tenha financiado os atos nem exercido liderança."
-  ],
-  "tags": [
-   "STF",
-   "8 de janeiro",
-   "Charles Rodrigues dos Santos",
-   "Lei da Dosimetria"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "STF reduz em 4 anos pena de pedreiro do ES condenado por ato golpista de 8/1",
-    "url": "https://www.agazeta.com.br/es/politica/stf-reduz-em-4-anos-pena-de-pedreiro-do-es-condenado-por-ato-golpista-de-8-1-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/KyCSR0QlzgraSlhVWHxSTzy6Hvs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/disturbios_antidemocraticos_supremo_tribunal_federal_vac_abr_1001233738.jpg?itok=Zg_06sjM",
-   "credito": "© Valter Campanato/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T19:59:29+00:00"
- },
- {
-  "id": "6b28c524cf",
-  "slug": "compras-de-natal-pela-internet-como-identificar-e-evitar-golpes-6b28c5",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Compras de Natal pela internet: como identificar e evitar golpes",
-  "linha_fina": "Procon-ES e especialistas orientam consumidores a desconfiar de preços baixos, conferir endereços de sites e registrar boletim em caso de fraude.",
-  "corpo": [
-   "Com o Natal se aproximando, muitos consumidores têm recorrido às compras pela internet em busca de presentes, seja pela falta de tempo, seja pela expectativa do pagamento da segunda parcela do 13º salário. A praticidade do comércio eletrônico, no entanto, vem acompanhada de riscos, e especialistas alertam que é preciso redobrar a atenção para não cair em fraudes.",
-   "Entre as práticas mais recorrentes dos criminosos estão a criação de sites falsos que imitam lojas conhecidas e a divulgação de anúncios fraudulentos de produtos. Segundo o material consultado, ferramentas de inteligência artificial também têm sido usadas para reproduzir a identidade visual e o conteúdo de marcas famosas, o que dificulta a identificação das fraudes.",
-   "A diretora-geral do Procon estadual, Letícia Coelho Nogueira, em entrevista ao Bom Dia ES, da TV Gazeta, nesta segunda-feira (21), orientou que o primeiro cuidado é desconfiar de preços muito abaixo dos praticados no mercado e conferir as ofertas diretamente no site oficial da loja, sobretudo quando as promoções são divulgadas nas redes sociais. O advogado Carlos Augusto Pena da Motta recomenda priorizar aplicativos oficiais das lojas e evitar links recebidos em aplicativos de mensagens ou redes sociais. Ele também aponta que letras trocadas e palavras extras no endereço eletrônico podem indicar fraude, e que o cadeado de segurança e o \"https\" apenas indicam conexão criptografada, sem garantir que o site seja autêntico.",
-   "Os golpistas costumam criar senso de urgência com expressões como \"últimas unidades\" ou contagens regressivas. Para o advogado, a recomendação é evitar compras por impulso.",
-   "Em caso de fraude, a vítima deve reunir provas da negociação, como capturas de tela, e procurar a instituição financeira o quanto antes. Segundo Letícia Nogueira, pagamentos com cartão de crédito podem ser contestados. Nas transações via Pix, é possível pedir o acionamento do Mecanismo Especial de Devolução (MED), que, de acordo com o Banco Central, deve ser solicitado em até 80 dias após a transação, sem garantia de recuperação integral ou parcial dos valores. A vítima também deve registrar boletim de ocorrência pela Delegacia Online ou presencialmente em unidade policial. Caso tenha fornecido dados bancários ou senhas, a Delegacia Especializada de Repressão aos Crimes Cibernéticos (DRCC) recomenda bloquear cartões e alterar senhas imediatamente."
-  ],
-  "tags": [
-   "compras de natal",
-   "golpes online",
-   "Procon-ES",
-   "Pix"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Compras de Natal pela internet: veja como evitar golpes",
-    "url": "https://www.agazeta.com.br/ta-no-lucro/compras-de-natal-pela-internet-veja-como-evitar-golpes-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Gor3qR1fF6JLar_wF8PyAHwQ0ww=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/compra_online2411203173.jpg?itok=r3FUuIhM",
-   "credito": "© Marcello Casal Jr/Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T19:59:34+00:00"
- },
- {
-  "id": "005eb91619",
-  "slug": "ceia-de-natal-precos-de-ingredientes-variam-ate-196-entre-supermercado-005eb9",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Ceia de Natal: preços de ingredientes variam até 196% entre supermercados no ES",
-  "linha_fina": "Levantamentos dos Procons estadual e de Vitória indicam que comparar valores pode gerar economia significativa nas compras natalinas.",
-  "corpo": [
-   "Uma pesquisa do Procon estadual, realizada nos dias 14 e 15 de dezembro, identificou diferenças de preços de até quase 200% em ingredientes para a ceia de Natal. O levantamento foi feito em cinco redes de supermercados da Grande Vitória e incluiu carnes, frutas, verduras, temperos, laticínios, enlatados e itens usados em acompanhamentos e sobremesas.",
-   "Entre os produtos analisados estão arroz, óleo, leite condensado, milho verde, batata, castanhas, frutas secas, ovos e queijos, além de carnes como tender e chester. No caso da cebolinha, o preço variou de R$ 1,89 a R$ 5,60, uma diferença de 196% entre o menor e o maior valor. Já o quilo do abacaxi foi encontrado entre R$ 5,99 e R$ 11,98, com o valor dobrando de um estabelecimento para outro.",
-   "Em outro levantamento, divulgado no dia 16 deste mês, o Procon de Vitória analisou 43 produtos da ceia de Natal de 2026. Segundo o órgão, mais da metade apresentou diferença superior a 50% entre os estabelecimentos, e três itens da categoria de frutas secas chegaram a quase triplicar de preço, dependendo do local da compra. Considerando a aquisição de uma unidade de cada produto, o consumidor pode economizar até R$ 1.304,45 ao comparar os valores, diferença de 80,26% entre o menor e o maior preço da cesta completa.",
-   "O gerente do Procon de Vitória, Breno Panetto, afirmou que a variação mostra que nem sempre comprar tudo em um único estabelecimento é a opção mais vantajosa. Ele recomendou pesquisar preços, comparar o peso das embalagens e observar condições de conservação e validade, ressaltando que pequenas economias em vários produtos podem resultar em diferença considerável no total.",
-   "Entre as orientações dos órgãos de defesa do consumidor estão planejar as compras com lista e orçamento, comparar preços entre estabelecimentos, verificar o peso e o preço proporcional por quilo ou litro das embalagens, conferir procedência, selo de inspeção das carnes e refrigeração dos congelados, observar prazos de validade e avaliar se cestas e kits natalinos compensam em relação à soma dos itens avulsos. O consumidor também deve guardar a nota fiscal para eventual troca ou reclamação."
-  ],
-  "tags": [
-   "ceia de Natal",
-   "Procon",
-   "preços",
-   "supermercados"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Ceia de Natal: preços de produtos variam quase 200% no ES, aponta Procon",
-    "url": "https://www.agazeta.com.br/ta-no-lucro/ceia-de-natal-precos-de-produtos-variam-quase-200-no-es-aponta-procon-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/16/151006/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T19:59:38+00:00"
- },
- {
-  "id": "c532ff44b0",
-  "slug": "ursos-penelope-e-pepito-deixam-zoo-de-sorocaba-e-seguem-para-santuario-c532ff",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Ursos Penélope e Pepito deixam zoo de Sorocaba e seguem para santuário em Joanópolis",
-  "linha_fina": "Casal de ursos-de-óculos foi transferido por determinação da Justiça após denúncia ao Ministério Público e laudo técnico sobre o zoológico.",
-  "corpo": [
-   "Os ursos-de-óculos Penélope e Pepito deixaram o Zoológico Municipal Quinzinho de Barros, em Sorocaba (SP), na segunda-feira (21), às 16h20, em direção ao Santuário Rancho dos Gnomos, em Joanópolis (SP), distante cerca de 200 quilômetros. Os animais saíram acordados e sob escolta policial, em operação determinada pela Justiça.",
-   "A transferência mobilizou equipes do zoológico, do santuário e seis médicos-veterinários. Antes da viagem, os ursos passaram por exames de imagem e avaliação cardíaca no hospital veterinário do zoo, e foram levados em duas carretinhas acopladas a guinchos rodoviários.",
-   "A mudança foi determinada pela Vara da Fazenda Pública de Sorocaba após uma denúncia ao Ministério Público de São Paulo (MPSP) e um laudo técnico da Secretaria Estadual de Meio Ambiente, que apontaram problemas nas instalações do zoológico e alterações físicas e comportamentais nos animais. Trata-se da terceira transferência de animais do parque ordenada pela Justiça; antes, o chimpanzé Black e o elefante Sandro também deixaram o local.",
-   "Segundo a decisão judicial, todos os custos da operação ficam sob responsabilidade exclusiva do Rancho dos Gnomos. Por questões de segurança, os ursos só serão colocados no novo recinto na terça-feira (22), quando passarão por um período de adaptação.",
-   "O santuário já abriga outros três ursos, entre eles Juco, de 11 anos, filho do casal. A proposta das equipes é aproximar os pais da área onde o filho vive, para que reconheçam o cheiro um do outro como primeiro passo de uma possível reaproximação antes da entrada definitiva no novo espaço."
-  ],
-  "tags": [
-   "Zoológico de Sorocaba",
-   "ursos-de-óculos",
-   "Rancho dos Gnomos",
-   "Joanópolis"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Ursos-de-óculos deixam Zoológico de Sorocaba e são transferidos para santuário",
-    "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/ursos-de-oculos-deixam-zoologico-de-sorocaba-e-sao-transferidos-para-santuario.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/jZATcWmxLXpbMf7hQMZW-IhRDXg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/tmazs_abr_05041913943.jpg?itok=0XA_icew",
-   "credito": "© Tomaz Silva/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T19:59:43+00:00"
- },
- {
-  "id": "786ed1fe63",
-  "slug": "mexico-e-china-pedem-que-eua-nao-intervenham-militarmente-em-cuba-786ed1",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "México e China pedem que EUA não intervenham militarmente em Cuba",
-  "linha_fina": "Claudia Sheinbaum e o Ministério chinês das Relações Exteriores rejeitam ameaças de Washington contra a ilha caribenha.",
-  "corpo": [
-   "A presidente do México, Claudia Sheinbaum, e o porta-voz do Ministério das Relações Exteriores da China, Guo Jiakun, se manifestaram nesta segunda-feira (21) contra uma possível intervenção militar dos Estados Unidos em Cuba. Sheinbaum afirmou, durante sua entrevista coletiva diária, que quem define o futuro da ilha são os próprios cubanos, e disse que intervenções externas não costumam trazer resultados positivos.",
-   "Guo Jiakun pediu que Washington interrompa imediatamente as ameaças de uso da força, as sanções unilaterais e o bloqueio contra Cuba, além de medidas de jurisdição extraterritorial que, segundo ele, prejudicam a cooperação entre China e Cuba. O porta-voz declarou que Pequim seguirá apoiando a soberania cubana e tomará as medidas necessárias para proteger os interesses de empresas chinesas.",
-   "As declarações ocorrem em meio a especulações sobre uma possível ação militar americana contra o governo comunista da ilha. Na sexta-feira (18), o presidente dos Estados Unidos, Donald Trump, afirmou que \"algo muito dramático e positivo\" deve acontecer em Cuba nos próximos dois anos, ou talvez antes, ao ser questionado sobre a possibilidade de derrubar a liderança de Havana. No sábado (19), o presidente cubano, Miguel Díaz-Canel, respondeu prometendo \"o inferno na terra\" a qualquer agressor.",
-   "Sheinbaum também defendeu o diálogo e o recurso a instâncias como a Organização das Nações Unidas para resolver divergências entre países, e criticou o recente bloqueio energético imposto por Washington à ilha. Segundo ela, Cuba atravessa uma situação muito difícil, e o México mantém uma tradição de solidariedade com o povo cubano, tendo enviado recentemente navios com alimentos, medicamentos e outros insumos."
-  ],
-  "tags": [
-   "Cuba",
-   "Estados Unidos",
-   "México",
-   "China"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "México e China condenam ameaças dos EUA a Cuba",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/mexico-e-china-condenam-ameacas-dos-eua-a-cuba.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/8bLOeMgOHgJ4684BXL9mhqhfzbg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/06/_d6a8734.jpg?itok=bS64nU8k",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T19:59:48+00:00"
- },
- {
-  "id": "5609d11f19",
-  "slug": "aston-martin-contrata-david-george-ex-cadillac-como-diretor-de-integra-5609d1",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Aston Martin contrata David George, ex-Cadillac, como diretor de integração de motores para 2027",
-  "linha_fina": "Engenheiro americano com passagens por Red Bull e Ferrari assume função ligada à unidade de potência da Honda após reestruturação técnica da equipe.",
-  "corpo": [
-   "A Aston Martin anunciou mudanças em seu corpo técnico em meio a uma reestruturação prevista para a temporada 2027 da Fórmula 1. A partir do próximo ano, David George assumirá o cargo de diretor técnico de integração entre a unidade de potência e o carro. A equipe também confirmou a saída de Andy Cowell, que havia sido responsável pelo desenvolvimento dos motores híbridos da Mercedes.",
-   "George é engenheiro americano e acumula passagens pela Red Bull, onde trabalhou ao lado de Adrian Newey, e pela Ferrari, onde atuou como consultor sênior de unidades de potência. Em 2025, ele se juntou à Cadillac, estreante no grid em 2026, para cuidar do desenvolvimento dos motores da equipe. Na Red Bull, entre 2018 e 2022, seu trabalho esteve diretamente ligado às unidades da Honda, atual fornecedora da Aston Martin.",
-   "Ele se reportará a Enrico Cardile, diretor gerente técnico e de performance da equipe, contratado em 2024 junto com Cowell. O desempenho recente, porém, ficou abaixo das expectativas: em 2026 a Aston Martin terminou a temporada na vice-lanterna do campeonato de construtores, com sete pontos, à frente apenas da Cadillac. Segundo a própria equipe, a integração entre o novo motor Honda e o chassi não funcionou como esperado, problema que não foi resolvido nem com a chegada de Adrian Newey.",
-   "Em comunicado, o proprietário da equipe, Lawrence Stroll, afirmou que a nomeação reforça a liderança técnica sênior para 2027 e fortalece a parceria com a Honda. Stroll também agradeceu a Cowell pela contribuição nos últimos anos.",
-   "A reestruturação inclui ainda mudanças na direção da equipe. Newey deixou a chefia da equipe e passa a atuar em funções técnicas, com o título de Parceiro Técnico Administrativo. Jonathan Wheatley, ex-diretor esportivo da Red Bull, assume o comando, após um período de três meses à frente da Audi em 2026."
-  ],
-  "tags": [
-   "Aston Martin",
-   "Fórmula 1",
-   "David George",
-   "Honda"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Aston Martin anuncia ex-Cadillac como novo diretor na F1 com foco em motores",
-    "url": "https://ge.globo.com/motor/formula-1/noticia/2026/12/21/aston-martin-anuncia-ex-cadillac-como-novo-diretor-na-f1-com-foco-em-motores.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/mlZ8D0i_KPbiLbBZAIkWwSGj1og=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/707e82a0-b79a-4da9-900c-697322540b84.jpg?itok=90AAnwbs",
-   "credito": "© Scuderia Ferrari/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-21T19:59:53+00:00"
  }
 ]
