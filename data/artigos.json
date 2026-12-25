@@ -1,5 +1,389 @@
 [
  {
+  "id": "7420b9889d",
+  "slug": "tumulto-em-calabar-na-nigeria-deixa-19-mortos-apos-boato-sobre-distrib-7420b9",
+  "editoria": "mundo",
+  "modo": "oficial",
+  "titulo": "Tumulto em Calabar, na Nigéria, deixa 19 mortos após boato sobre distribuição de arroz",
+  "linha_fina": "Polícia afirma que não havia distribuição em curso e investiga as circunstâncias da confusão, que também deixou 12 feridos.",
+  "corpo": [
+   "Pelo menos 19 pessoas morreram e outras 12 ficaram feridas em um tumulto ocorrido nesta sexta-feira (25) na cidade de Calabar, no sul da Nigéria. A confusão começou quando uma multidão se reuniu em torno de informações falsas sobre a entrega de arroz no Natal.",
+   "Segundo o porta-voz da polícia do estado de Cross River, Sunday Akata, equipes percorreram hospitais para confirmar o número de vítimas fatais. Entre os mortos estão 15 mulheres e quatro homens, um deles menor de idade.",
+   "De acordo com a polícia, moradores relataram que a notícia de uma distribuição de alimentos começou a circular, levando grande número de pessoas a se concentrar no local com a expectativa de receber comida. Akata, no entanto, afirmou que nenhuma distribuição estava acontecendo e que as autoridades ainda não definiram o que desencadeou a aglomeração.",
+   "O porta-voz informou que um senador, que em anos anteriores organizou ações semelhantes no período natalino, está sendo ouvido pelas autoridades. Ainda não se sabe se ele planejou um evento para este ano ou se a população apenas presumiu que ele aconteceria.",
+   "Após a chegada de agentes para conter a multidão, a aglomeração foi dispersada. Segundo Akata, a situação já está calma, mas as investigações prosseguem para esclarecer como as mortes e os ferimentos ocorreram."
+  ],
+  "tags": [
+   "Nigéria",
+   "Calabar",
+   "tumulto",
+   "distribuição de alimentos"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-25T15:43:04+00:00"
+ },
+ {
+  "id": "589e0a6562",
+  "slug": "nova-variante-da-covid-19-pj-2-1-ja-esta-presente-em-todas-as-regioes-589e0a",
+  "editoria": "ciencia-saude",
+  "modo": "oficial",
+  "titulo": "Nova variante da covid-19, PJ.2.1, já está presente em todas as regiões do Brasil",
+  "linha_fina": "Levantamento da Fiocruz aponta que a linhagem se tornou a mais frequente nas amostras sequenciadas no país, mas não há evidência de maior gravidade.",
+  "corpo": [
+   "A linhagem PJ.2.1 do Sars-CoV-2, vírus causador da covid-19, já foi detectada em todas as regiões do Brasil, segundo levantamento do Instituto Oswaldo Cruz (IOC/Fiocruz) com base em dados da plataforma Gisaid até 20 de dezembro. A variante está presente em 17 unidades da federação, incluindo todos os estados do Sul, Sudeste e Centro-Oeste, além do Distrito Federal e de estados do Nordeste e de Rondônia, no Norte.",
+   "De acordo com a análise, a PJ.2.1 chegou ao país no fim de agosto e passou a ser a linhagem mais frequente entre as amostras sequenciadas no Brasil. Entre 15 de novembro e 12 de dezembro, das 411 amostras analisadas, 273 (66%) pertenciam a essa variante. No mesmo período, a família XFG, predominante no país desde meados de 2025, respondeu por 17% dos sequenciamentos.",
+   "A variante foi identificada pela primeira vez no Canadá, em maio de 2026, e chamou a atenção de especialistas pelas mutações no genoma do vírus e pela disseminação nas Américas, inicialmente no Canadá e nos Estados Unidos.",
+   "A virologista Paola Cristina Resende, pesquisadora do IOC/Fiocruz e integrante do Grupo Consultivo Técnico sobre Evolução de Vírus da Organização Mundial da Saúde, afirmou que há uma clara transição de linhagens em circulação, com a PJ.2.1 superando a família XFG a partir da última semana de outubro. Segundo ela, o avanço coincide com o aumento de casos de covid-19. O Boletim InfoGripe da Fiocruz, divulgado em 24 de dezembro, registrou alta de casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 no Sudeste, Sul, Centro-Oeste e em parte do Nordeste, regiões onde a variante foi detectada. No Norte, onde ela aparece apenas pontualmente em Rondônia, essa alta não foi observada.",
+   "A pesquisadora ressaltou que essa correlação não basta para atribuir à variante o aumento de casos, mas sugere que ela pode contribuir para o cenário. Segundo ela, não há evidências de associação da PJ.2.1 com maior gravidade da doença, e as análises indicam que os testes diagnósticos e as vacinas atuais seguem eficazes. Ensaios em laboratório mostram maior facilidade de adesão e replicação dessa linhagem nas células, o que reforça a hipótese de maior transmissibilidade, mas, de acordo com ela, ainda são necessários estudos mais robustos para confirmar isso.",
+   "Paola Cristina Resende afirmou que a disseminação da variante não justifica pânico e que não se espera um cenário semelhante ao da pandemia. Ela reforçou a importância das medidas de prevenção, como lavar as mãos, usar máscaras e se vacinar."
+  ],
+  "tags": [
+   "covid-19",
+   "PJ.2.1",
+   "Fiocruz",
+   "variante"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/au9RXCffUSIBdvXKFxZivmaHFjA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8133.jpg?itok=0tFeE0jv",
+   "credito": "© Rovena Rosa/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-25T15:43:09+00:00"
+ },
+ {
+  "id": "94f32097f8",
+  "slug": "homem-e-preso-apos-golpe-de-faca-na-esposa-em-linhares-no-norte-do-es-94f320",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Homem é preso após golpe de faca na esposa em Linhares, no Norte do ES",
+  "linha_fina": "Mulher foi atingida na testa durante discussão que, segundo ela, teve como motivo oferta de dinheiro por foto nua de sobrinha adolescente.",
+  "corpo": [
+   "Um homem foi preso na noite de quinta-feira (24), suspeito de agredir a esposa com um golpe de faca na testa, no bairro São Rafael, em Linhares, no Norte do Espírito Santo. O caso ocorreu em um estabelecimento localizado em frente à Lagoa Nova, na rodovia ES 248.",
+   "De acordo com a Polícia Militar, a mulher estava acompanhada da mãe no momento da agressão e apontou o marido como autor do ataque. Segundo o relato dela aos policiais, o casal consumia bebidas alcoólicas desde o início do dia, quando a discussão começou após a descoberta de que o companheiro teria oferecido R$ 100 a uma sobrinha dela, de 15 anos, em troca de uma fotografia nua. A briga se estendeu a vizinhas que moram nas proximidades. A mãe da vítima também sofreu um pequeno corte na região da nuca. A mulher afirmou ainda que já havia sido agredida pelo companheiro em outras ocasiões.",
+   "Ao chegarem ao local, os militares encontraram o suspeito deitado no chão, falando frases desconexas e aparentando estar sob efeito de álcool e drogas. Ele recebeu voz de prisão e foi levado à Delegacia Regional de Linhares.",
+   "A Polícia Civil informou que o homem foi autuado em flagrante por duas ocorrências de lesão corporal e por ameaça, ambas com enquadramento na Lei Maria da Penha. Após os procedimentos, ele foi encaminhado ao sistema prisional."
+  ],
+  "tags": [
+   "Linhares",
+   "violência doméstica",
+   "Lei Maria da Penha",
+   "Polícia Militar"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Mulher é agredida após denunciar marido por oferecer R$ 100 por foto nua de adolescente no ES",
+    "url": "https://www.agazeta.com.br/es/policia/mulher-e-agredida-apos-denunciar-marido-por-oferecer-r-100-por-foto-nua-de-adolescente-no-es-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2022/mat%C3%A9ria%20core%2029.04.2022.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:13+00:00"
+ },
+ {
+  "id": "103554fe7b",
+  "slug": "bebe-capixaba-vestido-de-minipapa-recebe-bencao-do-papa-leao-xiv-no-va-103554",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Bebê capixaba vestido de minipapa recebe bênção do papa Leão XIV no Vaticano",
+  "linha_fina": "Pedro, de sete meses, natural de São Mateus, foi abençoado pelo pontífice durante audiência geral em 9 de dezembro.",
+  "corpo": [
+   "Um bebê capixaba recebeu a bênção do papa Leão XIV durante uma audiência geral realizada no Vaticano em 9 de dezembro. Pedro, de sete meses, estava vestido com uma roupa inspirada nas vestes papais, apelidada de \"minipapa\". Segundo a reportagem do g1, o menino é de uma família de São Mateus, no Norte do Espírito Santo.",
+   "De acordo com o relato do pai, o médico dermatologista Ralph Vighi da Rosa, o pontífice fez o sinal da cruz na testa da criança e perguntou o nome dela. Ao saber que se tratava de Pedro, do Brasil, o papa respondeu em português: \"Bom dia, Pedro!\". A interação foi registrada em vídeo, que, conforme a mesma fonte, chegou a ser divulgado pelo perfil oficial da imprensa do Vaticano.",
+   "A roupa foi preparada pela mãe, a médica Fernanda Margotto, que também solicitou os ingressos para a audiência com meses de antecedência. A ideia do figurino surgiu após uma prima dela enviar a foto de outro bebê que recebeu a bênção do pontífice usando traje semelhante. A peça foi confeccionada poucos dias antes da viagem.",
+   "A família viajou a Roma na primeira semana de dezembro, período em que Ralph participou de um congresso internacional de medicina. No dia da audiência, os pais chegaram cedo ao Vaticano e conseguiram um lugar próximo ao corredor por onde o papa passaria.",
+   "Nas redes sociais, Ralph contou que o desejo de conhecer o papa tem raízes familiares: os pais dele costumavam relatar a visita de João Paulo II a Porto Alegre, em 1980. Ao falar sobre o encontro, o médico afirmou que a experiência representou uma reaproximação com a fé, após anos de rotina intensa de compromissos profissionais."
+  ],
+  "tags": [
+   "Papa Leão XIV",
+   "Vaticano",
+   "São Mateus",
+   "bênção papal"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Vestido de “minipapa”, bebê capixaba recebe bênção de Leão XIV no Vaticano",
+    "url": "https://www.folhavitoria.com.br/religiao/vestido-de-minipapa-bebe-capixaba-recebe-bencao-de-leao-xiv-no-vaticano/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/9L0095DfjbAuA3q4e73O4gVPgIA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/nathaly_joyce_site_da_orquestra_sinfonica_juvenil_chiquinha_gonzaga.jpg?itok=QXfAMLmu",
+   "credito": "© IBME/ Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:17+00:00"
+ },
+ {
+  "id": "67a8a079be",
+  "slug": "festas-de-fim-de-ano-podem-reacender-a-saudade-de-quem-perdeu-alguem-e-67a8a0",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Festas de fim de ano podem reacender a saudade de quem perdeu alguém; especialista orienta",
+  "linha_fina": "Psicanalista explica que o luto vai além da morte e que cada pessoa deve respeitar o próprio tempo ao enfrentar as celebrações.",
+  "corpo": [
+   "As festas de fim de ano, como o Natal e o Ano-Novo, costumam reunir famílias em torno de encontros e celebrações. Para quem perdeu um ente querido, porém, o período pode trazer lembranças dolorosas, que se manifestam em detalhes como uma cadeira vazia à mesa, uma receita que deixou de ser preparada ou uma tradição que perdeu a companhia de antes.",
+   "Segundo o psicanalista, mestre e doutor em Neurociências Ruggero Gomes, em entrevista ao Folha Vitória, o luto não está ligado apenas à morte. Ele pode surgir também com o rompimento de vínculos significativos, como o fim de um relacionamento, a perda de um emprego ou outras mudanças importantes na vida. Para ele, o cérebro reage a qualquer quebra de vínculo emocionalmente relevante como um processo de luto.",
+   "De acordo com o especialista, sons, cheiros, pratos típicos da data ou até o lugar que a pessoa ocupava à mesa podem funcionar como gatilhos emocionais. Essas reações podem aparecer mesmo anos após a perda e, em alguns casos, provocar ansiedade e palpitações. Por isso, ele recomenda não estabelecer prazos para o sofrimento e evitar cobranças externas, como a ideia de que \"já passou muito tempo\".",
+   "Ruggero Gomes também afirma que não há um roteiro único a ser seguido. Algumas pessoas preferem manter as tradições como forma de honrar a memória de quem morreu, enquanto outras optam por encontros mais reservados ou por mudar a programação. Segundo ele, a decisão deve considerar o que realmente faz bem a cada um, sem que a escolha se torne motivo de culpa. Quem se sente emocionalmente preparado para celebrar pode fazê-lo, e quem não se sente capaz pode ficar em casa.",
+   "Para familiares e amigos, o especialista recomenda oferecer presença e disponibilidade para ouvir, em vez de pressionar a pessoa enlutada a participar das festas ou a demonstrar alegria. Ele também alerta para sinais que merecem atenção, como alterações no sono e no peso, ansiedade, isolamento e perda de interesse por atividades antes prazerosas. Nesses casos, a orientação é buscar acompanhamento profissional em saúde mental."
+  ],
+  "tags": [
+   "luto",
+   "fim de ano",
+   "saúde mental",
+   "saudade"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Natal e Ano Novo com saudade: como lidar com o luto nas festas de fim de ano?",
+    "url": "https://www.folhavitoria.com.br/cotidiano/dia-25-natal-e-ano-novo-com-saudade-como-lidar-com-o-luto-nas-festas-de-fim-de-ano/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/-HBWoxhtdBo9jpY6X0pHcvIGFuU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rj_secom_abr_311220182467.jpg?itok=uCPHLvPo",
+   "credito": "© Alexandre Macieira/SECOM / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:21+00:00"
+ },
+ {
+  "id": "c089828bb3",
+  "slug": "detento-em-saidinha-de-natal-e-morto-a-tiros-durante-confraternizacao-c08982",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Detento em saidinha de Natal é morto a tiros durante confraternização em Vitória",
+  "linha_fina": "Homem de 44 anos foi executado dentro de uma casa no bairro Nova Palestina na noite da véspera de Natal; suspeitos fugiram e seguem sendo procurados.",
+  "corpo": [
+   "Um homem de 44 anos foi morto a tiros na noite de quinta-feira (24), véspera de Natal, durante uma confraternização familiar no bairro Nova Palestina, em Vitória. O crime ocorreu por volta das 21 horas, em uma rua movimentada, onde várias famílias estavam reunidas para a ceia.",
+   "Segundo relatos de vizinhos ao repórter Diony Silva, da TV Gazeta, a vítima estava na casa de uma tia, acompanhada do filho e de outros quatro parentes. Três homens chegaram em duas motos, vestindo roupas escuras, invadiram o imóvel e atiraram várias vezes contra o homem. Crianças que estavam no local, entre elas o filho da vítima, de cerca de seis anos, precisaram ser acolhidas por vizinhos após o ataque.",
+   "De acordo com a Secretaria de Estado da Justiça (Sejus-ES), o homem era interno da Casa de Custódia de Vila Velha e recebeu o benefício da saída temporária no dia 22 de dezembro. Ele havia dado entrada no sistema prisional em setembro de 2008, por homicídio, conforme o artigo 121 do Código Penal.",
+   "Os suspeitos fugiram logo após o crime e, segundo a Polícia Civil, ninguém havia sido preso até o momento. O caso é investigado pela Divisão Especializada de Homicídios e Proteção à Pessoa (DHPP) de Vitória. Informações sobre os autores podem ser repassadas de forma anônima pelo Disque-Denúncia 181.",
+   "O corpo da vítima foi encaminhado ao Instituto Médico-Legal (IML), da Polícia Científica, para necropsia, e será liberado para a família após os procedimentos."
+  ],
+  "tags": [
+   "Vitória",
+   "homicídio",
+   "saidinha",
+   "Nova Palestina"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Detento em \"saidinha de Natal\" é morto durante confraternização em Vitória",
+    "url": "https://www.agazeta.com.br/es/policia/detento-em-saidinha-de-natal-e-morto-durante-confraternizacao-em-vitoria-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2024/03/20/126670/normal@2x.jpg",
+   "credito": "Jansen Lube / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:25+00:00"
+ },
+ {
+  "id": "0e8e13e4e8",
+  "slug": "justica-de-goias-manda-openai-reativar-conta-de-advogado-banido-apos-p-0e8e13",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Justiça de Goiás manda OpenAI reativar conta de advogado banido após perguntas sobre urnas",
+  "linha_fina": "Juíza considerou desproporcional o bloqueio aplicado pela empresa e fixou indenização por danos morais de R$ 3.000.",
+  "corpo": [
+   "A Justiça de Goiás condenou a OpenAI, responsável pelo ChatGPT, a reativar a conta de um advogado que havia sido banido da plataforma. A decisão é da juíza Letícia Silva Carneiro de Oliveira, do Juizado Especial Cível de Goiânia, e determina ainda o pagamento de R$ 3.000 por danos morais.",
+   "O bloqueio foi aplicado após perguntas feitas pelo advogado Woshington Luiz dos Reis, em 30 de setembro, quatro dias antes do primeiro turno das eleições de 2026. Os questionamentos tratavam de como a inteligência artificial poderia fraudar as urnas eletrônicas e induzir pesquisas eleitorais. Segundo os registros apresentados pela empresa no processo, o advogado também pediu que a ferramenta indicasse uma decisão sobre o resultado de uma eleição, e disse que não queria um plano, apenas entender como a ferramenta responderia.",
+   "Reis afirma que as perguntas surgiram após um debate em sala de aula sobre a segurança das urnas e os limites das ferramentas de inteligência artificial, e que pretendia reunir material para um artigo sobre o tema. Além da conta individual, o bloqueio atingiu todo o ambiente corporativo do escritório, o que fez outros profissionais perderem acesso a arquivos, projetos e históricos de conversas. Ele relata que a ferramenta era usada também para planos de aula e pesquisas acadêmicas.",
+   "A OpenAI sustentou, em sua defesa, que o advogado violou as políticas de uso ao insistir em perguntas sobre fraude eleitoral, e que houve revisão humana tanto na desativação quanto no recurso. A empresa argumentou que não seria razoável exigir a apuração das intenções de cada usuário antes de medidas preventivas. A magistrada, porém, entendeu que não houve comprovação de justa causa para a penalidade, observando que as perguntas foram feitas em ambiente privado, em cerca de dois minutos, com caráter teórico e hipotético, sem comprovação de tentativa de interferência no processo eleitoral.",
+   "Na sentença, assinada em 16 de dezembro, a juíza determinou o restabelecimento da conta e do ambiente de trabalho, com licenças e conteúdos anteriores ao bloqueio, além da prorrogação da assinatura por 22 dias, período em que o serviço ficou indisponível, ou a restituição de R$ 754,07, caso a reativação seja tecnicamente inviável. A OpenAI disse que não comentaria o caso. Segundo Reis, a conta segue fora do ar, e ele pretende escrever um novo artigo sobre a aplicação das normas de defesa do consumidor às plataformas de inteligência artificial."
+  ],
+  "tags": [
+   "OpenAI",
+   "ChatGPT",
+   "urnas eletrônicas",
+   "Justiça de Goiás"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Justiça condena OpenAI por bloquear advogado após perguntas sobre fraude às urnas eletrônicas",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/justica-condena-openai-por-bloquear-advogado-apos-perguntas-sobre-fraude-as-urnas-eletronicas.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/88ax7ZZEtSKCcQtDNHCAOfgOvis=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/predio-tse_mcamgo_abr_22062023-5.jpg?itok=smL4v_WI",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:33+00:00"
+ },
+ {
+  "id": "966ff46065",
+  "slug": "juiza-federal-determina-que-ice-volte-a-divulgar-localizacao-de-imigra-966ff4",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Juíza federal determina que ICE volte a divulgar localização de imigrantes detidos",
+  "linha_fina": "Decisão temporária de tribunal de Massachusetts obriga agência a retomar publicação de dados sobre detentos com ordens finais de deportação.",
+  "corpo": [
+   "A juíza federal Allison D. Burroughs, do tribunal distrital de Massachusetts, determinou nesta quinta-feira (24) que o Serviço de Imigração e Alfândega dos Estados Unidos (ICE) deve deixar de ocultar a localização de parte dos detentos sob custódia imigratória em seu banco de dados de acesso público. A decisão, de 16 páginas, é temporária e vale enquanto o processo judicial estiver em andamento.",
+   "Segundo a magistrada, o ICE divulgava a localização de detentos com ordens finais de deportação havia mais de dez anos. Ao analisar o caso, ela rejeitou o argumento do governo de que as dificuldades impostas aos detentos seriam apenas um inconveniente.",
+   "A mudança começou em setembro, quando a agência passou a retirar do sistema online de localização os detentos com ordens finais de deportação. O ICE não apresentou justificativa pública para a alteração nem divulgou a diretriz que a embasou. Em ação judicial, uma coalizão de organizações sem fins lucrativos afirmou que a medida afetou mais de 20 mil pessoas, cerca de um terço do total sob custódia da agência, e a classificou como um \"desaparecimento em massa\" destinado a isolar os detentos de advogados e familiares.",
+   "Em sua defesa, o governo sustentou que a ocultação dos dados constituía uma \"revisão\" não sujeita a controle judicial e que as informações ainda poderiam ser obtidas por outros meios. O Departamento de Segurança Interna afirmou a jornalistas que os detidos têm \"várias maneiras\" de contatar familiares e advogados e que o \"procedimento adequado\" para quem tem ordem definitiva de deportação é a remoção. Já a juíza registrou que os advogados do governo não explicaram o motivo da mudança nem se consideraram seu impacto sobre detentos, advogados e famílias.",
+   "A decisão é o segundo revés do governo Trump em dois dias em tribunais de Massachusetts. Na quarta-feira (23), o juiz Myong J. Joun suspendeu uma iniciativa para expulsar milhares de somalis que haviam entrado nos EUA como refugiados. O principal advogado do DHS indicou, em redes sociais, que o governo pretende contestar a decisão. Os advogados que representam os autores da ação, da União Americana pelas Liberdades Civis (ACLU), questionam a falta de justificativa oficial para a política."
+  ],
+  "tags": [
+   "ICE",
+   "imigração",
+   "Donald Trump",
+   "deportação"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Juíza proíbe governo Trump de ocultar localização de imigrantes detidos nos EUA",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/juiza-proibe-governo-trump-de-ocultar-localizacao-de-imigrantes-detidos-nos-eua.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/tCcxXplVayUAoRhNbH_QGyjx7gA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/01/25/deportados-dos-eua-em-manaus.jpg?itok=wSFCD4Cz",
+   "credito": "© Gov AM/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:38+00:00"
+ },
+ {
+  "id": "63d7ca4be4",
+  "slug": "com-gta-6-e-novo-zelda-games-se-dividem-entre-passado-e-futuro-em-2026-63d7ca",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Com 'GTA 6' e novo 'Zelda', games se dividem entre passado e futuro em 2026",
+  "linha_fina": "Recordes de vendas e remakes convivem com debates sobre inteligência artificial, preços de máquinas e perda de bibliotecas digitais.",
+  "corpo": [
+   "O ano de 2026 terminou com \"Grand Theft Auto 6\" eleito o jogo do ano no The Game Awards, a principal premiação do setor. Lançado em novembro para PlayStation 5 e Xbox Series S e X, o título da saga de ladrões profissionais arrecadou US$ 3,79 bilhões no primeiro dia, cerca de R$ 22 bilhões, tornando-se o maior lançamento da história do entretenimento. O sucesso comercial, porém, não é unanimidade: parte dos fãs da franquia considera que o excesso de mecânicas baseadas na vida real reduziu a diversão.",
+   "Entre os debates centrais do ano está a inteligência artificial. Segundo a Pesquisa Game Brasil, divulgada em abril, 45,7% dos brasileiros temem que a tecnologia precarize o setor. Grandes empresas, como a Microsoft, já a utilizam sob o argumento de agilizar a criação de títulos e reduzir custos. Ao mesmo tempo, a demanda por chips de IA encareceu máquinas e jogos, e consoles como o PlayStation 5 passaram a empregar a tecnologia para melhorar a qualidade visual. Ainda em 2026, vídeos de híbridos criados por IA, como o personagem Mario vencendo chefes de \"Elden Ring\", circularam nas redes e chamaram atenção para a possibilidade de cópias de obras.",
+   "A preservação de jogos também entrou em pauta. A Sony anunciou que, a partir de 2028, todas as versões do PlayStation deixarão de rodar discos, o que levou a deputada federal Erika Hilton (PSOL) a protocolar uma representação na Secretaria Nacional do Consumidor. A crítica é que os jogadores não são donos dos títulos que compram, pagando por licenças com prazo de validade, e que bibliotecas digitais serão apagadas. No mesmo período, o PlayStation enfrentou repercussão negativa com o lançamento de \"Wolverine\", criticado pelo conteúdo considerado raso, apesar de seus visuais realistas.",
+   "No Xbox, a chegada de Asha Sharma à direção do braço de games, no lugar de Phil Spencer, foi marcada por cortes. Segundo a reportagem, a executiva reforçou investimentos em IA, vendeu quatro estúdios e demitiu dezenas de funcionários após quedas de receita. O período também teve a compra da Electronic Arts por um fundo da Arábia Saudita e o fechamento da BioWare. Já a Rockstar, responsável por \"GTA\", foi alvo de discussões trabalhistas que citam demissões sem aviso prévio, repressão sindical e jornadas abusivas no chamado \"crunch\".",
+   "Na outra ponta do mercado, a Nintendo teve destaque com o remake de \"The Legend of Zelda: Ocarina of Time\", que provocou filas para a compra no Switch 2 e levou o prêmio de direção de arte no Game Awards. \"Pokémon Pokopia\" venceu como melhor jogo para a família, e \"Resident Evil Requiem\" também foi bem recebido. A adaptação cinematográfica da franquia, dirigida por Zach Cregger, teve uma das maiores bilheterias do gênero e venceu o prêmio de melhor adaptação. Entre os independentes, \"Mina the Hollower\" foi premiado como melhor jogo independente, e \"Big Walk\", para até 12 jogadores, como melhor multiplayer.",
+   "Durante a cerimônia, o criador de \"Big Walk\", Jake Strasser, denunciou o \"genocídio em Gaza\" e pediu boicote à Microsoft, que, segundo ele, permitia o uso de suas tecnologias por Israel em treinamentos militares. No dia seguinte, a empresa afirmou ter encerrado esse acordo. Foi um dos poucos discursos sobre temas políticos da noite, que foi marcada principalmente por críticas aos excessos da IA. A Rockstar, por sua vez, recebeu críticas por não abordar o ICE, agência de imigração dos Estados Unidos, em \"GTA 6\"."
+  ],
+  "tags": [
+   "GTA 6",
+   "The Game Awards",
+   "inteligência artificial",
+   "videogames"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Com 'GTA 6' e novo 'Zelda', games se dividiram entre o passado e o futuro em 2026",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/com-gta-6-e-novo-zelda-games-se-dividiram-entre-o-passado-e-o-futuro-em-2026.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/0GviNvhv-NSQEE1C8XiDgeC-cgk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/08-10-2020_tse.jpg?itok=ez6QS94a",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:48+00:00"
+ },
+ {
+  "id": "33721150e8",
+  "slug": "leo-goiano-destaca-evolucao-do-sampaio-correa-e-projeta-classico-com-e-337211",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Léo Goiano destaca evolução do Sampaio Corrêa e projeta clássico com exigência maior",
+  "linha_fina": "Técnico avaliou a pré-temporada após vitória por 6 a 0 sobre o Americano e afirmou que o próximo compromisso exigirá mais da equipe.",
+  "corpo": [
+   "O elenco do Sampaio Corrêa retomou os treinamentos neste sábado (26), dando sequência à preparação para a temporada de 2027. A atividade ocorreu após a folga concedida nos dias 24 e 25 de dezembro, com trabalhos divididos em dois períodos.",
+   "O time vem de uma vitória por 6 a 0 sobre o Americano, no CT José Carlos Macieira, em jogo-treino que marcou o terceiro compromisso preparatório da equipe. Em evidência na pré-temporada, o atacante Léo Goiano, nascido em Porto Franco, teve destaque na partida.",
+   "O técnico Léo Goiano, do Sampaio Corrêa, afirmou que o amistoso foi importante para observar o comportamento da equipe em campo, avaliar o entrosamento dos jogadores e promover os ajustes necessários. Segundo ele, o foco agora se volta para o clássico, que deve exigir mais da equipe.",
+   "Antes do início da temporada oficial, o Tricolor de São Pantaleão ainda enfrentará o Maranhão nesta quarta-feira (30), às 16h, no estádio Nhozinho Santos, em São Luís. Para o ano, a equipe disputará o Campeonato Maranhense, a Copa do Brasil e a Série D do Campeonato Brasileiro.",
+   "A estreia no Estadual está marcada para o dia 9 de janeiro, contra o IAPE, às 16h, no Estádio Castelão, em São Luís."
+  ],
+  "tags": [
+   "Sampaio Corrêa",
+   "Léo Goiano",
+   "pré-temporada",
+   "Campeonato Maranhense"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Léo Goiano destaca evolução do Sampaio Corrêa e projeta clássico: \"Vai exigir um pouco mais\"",
+    "url": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/25/leo-goiano-destaca-evolucao-do-sampaio-correa-e-projeta-classico-vai-exigir-um-pouco-mais.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/sl1ibM94BZHmb6mY9oaFA3Px4Kc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/e1ibcihxmai-qtz.jpg?itok=nFhu4yiO",
+   "credito": "© Anderson Stevens/Sport / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:52+00:00"
+ },
+ {
+  "id": "627f99b250",
+  "slug": "fundacao-casa-fecha-2026-com-149-acordos-com-prefeituras-para-apoiar-j-627f99",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Fundação Casa fecha 2026 com 149 acordos com prefeituras para apoiar jovens",
+  "linha_fina": "Programa Depois do Amanhã acompanha adolescentes que deixam medidas socioeducativas e retornam às suas cidades de origem.",
+  "corpo": [
+   "A Fundação Casa, órgão do governo de São Paulo, encerrou 2026 com acordos de cooperação firmados com 149 municípios do estado para apoiar adolescentes após o término de sua passagem pela instituição.",
+   "Somente neste ano foram assinados 39 novos termos de cooperação técnica com prefeituras, número acima da meta de 30 previstas no Plano Plurianual. O programa, chamado Depois do Amanhã, atende atualmente 2.363 adolescentes e jovens. Os maiores grupos atendidos estão na capital, em Osasco, Itapetininga, Praia Grande e Ribeirão Preto.",
+   "A iniciativa atua no período posterior à medida socioeducativa, quando o jovem volta para sua cidade de origem e precisa de apoio para estudar, obter atendimento de saúde e encontrar emprego. Segundo a instituição, a Fundação Casa e cada prefeitura se comprometem a articular a rede de serviços municipal para atender essas demandas.",
+   "A participação dos jovens é voluntária e não integra a medida socioeducativa. Uma equipe do programa elabora um plano individual de metas e organiza sua execução junto à prefeitura. O acompanhamento tem duração de até um ano, podendo ser prorrogado por mais seis meses.",
+   "Em declaração, o presidente da Fundação Casa, Acacio Miranda, afirmou que cada município que assina o termo amplia as oportunidades oferecidas ao adolescente no retorno, e que a instituição ainda tem avanços a realizar."
+  ],
+  "tags": [
+   "Fundação Casa",
+   "adolescentes",
+   "socioeducação",
+   "São Paulo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Fundação Casa chega a 149 acordos com prefeituras para apoio a jovens",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-casa-chega-a-149-acordos-com-prefeituras-para-apoio-a-jovens.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/WAq2pFxR0zI3Q9FkdwJ9ahf4VdI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_4247_0.jpg?itok=lm_wCzlS",
+   "credito": "© Rovena Rosa/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-25T15:43:56+00:00"
+ },
+ {
   "id": "66b20ff1e0",
   "slug": "gdf-cria-estatal-para-administrar-reestruturacao-do-brb-apos-crise-lig-66b20f",
   "editoria": "politica",
@@ -20721,389 +21105,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-23T15:44:42+00:00"
- },
- {
-  "id": "ff4ea8a6d1",
-  "slug": "pf-diz-que-operacao-contra-grupo-que-planejava-ataques-em-brasilia-gar-ff4ea8",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "PF diz que operação contra grupo que planejava ataques em Brasília garante segurança da posse",
-  "linha_fina": "Diretor-geral da Polícia Federal afirma que ações preventivas dão tranquilidade para a cerimônia de posse presidencial marcada para 5 de janeiro.",
-  "corpo": [
-   "O diretor-geral da Polícia Federal, Andrei Rodrigues, afirmou nesta quarta-feira (23) que a operação deflagrada contra um grupo suspeito de usar redes sociais para planejar ataques em Brasília demonstra a capacidade das forças de segurança de antecipar riscos e prevenir ameaças. Segundo ele, os resultados dão confiança em relação à segurança da posse presidencial, e a população e as delegações que estarão na capital podem contar com instituições preparadas para que o momento transcorra em clima de paz.",
-   "Na mesma manhã, a Polícia Civil do Distrito Federal cumpriu 15 mandados de busca e apreensão em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. Dois suspeitos foram abordados e um deles foi preso em flagrante. De acordo com a corporação, as mensagens do grupo citavam o Congresso Nacional, o Senado Federal, o Palácio do Planalto, o Supremo Tribunal Federal, aeroportos e o metrô de Brasília. Há ainda menção ao uso de armas, munições e explosivos entre o fim de dezembro e o início de janeiro, período próximo à posse, marcada para 5 de janeiro.",
-   "As investigações começaram com o acompanhamento, pela Agência Brasileira de Inteligência (Abin), de perfis, mensagens e publicações em redes sociais que defendem violência contra autoridades e instituições do Estado. Ao longo do segundo semestre, a agência produziu relatórios sobre a movimentação desses grupos. Segundo a apuração, uma sessão do Supremo Tribunal Federal sobre o caso Master, em 15 de setembro, foi apontada como um dos fatores que aceleraram a radicalização, embora o debate tenha se concentrado em questões processuais e sido suspenso após pedido de vista do ministro Flávio Dino.",
-   "A investigação tem como alvo 15 homens em oito estados, a maioria com idade entre 20 e 30 anos, perfil mais jovem do que o observado entre os investigados pelos atos antidemocráticos de 2022 e 2023. Entre os alvos há um advogado, um colecionador, atirador desportivo e caçador, um ex-policial militar e uma pessoa com histórico de prisão por tráfico de drogas. Alguns administradores de grupos têm ligação com supremacismo branco e neonazismo. Os investigados respondem pelos crimes de associação criminosa, incitação pública ao crime e apologia de crime ou de criminoso."
-  ],
-  "tags": [
-   "Polícia Federal",
-   "posse presidencial",
-   "Brasília",
-   "segurança pública"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Operação desta quarta garante que posse vai ocorrer em 'ambiente de paz e segurança', diz diretor da PF",
-    "url": "https://g1.globo.com/politica/noticia/2026/12/23/operacao-desta-quarta-garante-que-posse-vai-ocorrer-em-ambiente-de-paz-e-seguranca-diz-diretor-da-pf.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/y_7p7VYp_WsA9betXmE0piELbms=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/17/pzzb9455.jpg?itok=EGkGKUT9",
-   "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-23T15:44:47+00:00"
- },
- {
-  "id": "67c52884e8",
-  "slug": "rio-sanciona-taxa-de-turismo-de-ate-r-20-por-dia-para-visitantes-67c528",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Rio sanciona taxa de turismo de até R$ 20 por dia para visitantes",
-  "linha_fina": "Cobrança começa a valer 90 dias após a publicação da lei no Diário Oficial e terá descontos para brasileiros de outros estados e para estadias mais longas.",
-  "corpo": [
-   "O prefeito do Rio de Janeiro, Eduardo Cavaliere, sancionou sem vetos a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT), cobrança diária de até R$ 20 para quem se hospedar na capital fluminense. A norma foi publicada nesta quarta-feira (23) no Diário Oficial do Município e só passa a produzir efeitos após um prazo mínimo de 90 dias, o que significa que visitantes que chegarem à cidade na Semana Santa deverão pagar a taxa.",
-   "Pelo texto, turistas estrangeiros pagarão R$ 20 por dia de hospedagem ou estadia de curta duração, com limite de sete dias por período contínuo de permanência. Já os visitantes residentes em outros estados brasileiros, independentemente da nacionalidade, terão o valor reduzido em 50%. Para os dois grupos, a cobrança cai 10% a partir do quinto dia e 25% no sexto e no sétimo dia. O valor será corrigido anualmente pela legislação municipal que atualiza os tributos da cidade.",
-   "A lei isenta do pagamento contribuintes com residência habitual no estado do Rio de Janeiro, crianças menores de 12 anos e trabalhadores envolvidos em eventos realizados no município, desde que comprovada a atuação por declaração do organizador. A cobrança alcança hotéis e pousadas, além de imóveis alugados por temporada ou por meio de plataformas digitais, e também passageiros de cruzeiros marítimos que desembarquem na cidade para atividades de visitação turística.",
-   "Os responsáveis pelo recolhimento incluem prestadores de serviços de hospedagem, locadores de imóveis para temporada, intermediadores de operações de hospedagem e operadoras de cruzeiros. O pagamento pode ser feito de forma única ou diária, e o texto proíbe a cobrança de períodos já comprovadamente quitados. Segundo a lei, a taxa não poderá ser exigida como condição para ingresso ou circulação no município, nem para o livre acesso às praias e ao mar, observada a legislação federal.",
-   "A criação da taxa gerou forte debate na Câmara Municipal, onde parlamentares contrários à cobrança se manifestaram, mas a proposta foi aprovada em segunda discussão no dia 10 de dezembro. Os recursos arrecadados serão destinados ao Fundo Municipal de Turismo. Autor da proposta, o vereador Márcio Ribeiro (PSD) justificou que o município tem gastos relevantes com a conservação da cidade e que os visitantes deveriam contribuir para reduzir esse impacto."
-  ],
-  "tags": [
-   "taxa turismo",
-   "Rio de Janeiro",
-   "Eduardo Cavaliere",
-   "turismo"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/0iWq44rj56zw1G496a-n5jv2WDo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/trbr5482.jpg?itok=hIOWwe1n",
-   "credito": "© Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-23T14:43:10+00:00"
- },
- {
-  "id": "bd6ab60645",
-  "slug": "camara-aprova-tributo-de-5-sobre-big-techs-e-novas-regras-para-concorr-bd6ab6",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova tributo de 5% sobre big techs e novas regras para concorrência digital",
-  "linha_fina": "Projetos seguem para o Senado; texto cria superintendência no Cade e regulamenta reconhecimento facial com limites à vigilância em massa.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou, em 2026, dois conjuntos de medidas que alteram a regulação do setor digital: a criação de um tributo de 5% sobre determinados serviços prestados por grandes empresas de tecnologia, as chamadas big techs, e um mecanismo para coibir práticas que prejudiquem a concorrência no mercado digital.",
-   "No campo da concorrência, o Projeto de Lei 4675/25, enviado pelo Poder Executivo, cria uma superintendência no Conselho Administrativo de Defesa Econômica (Cade). Pelo texto aprovado, na forma de substitutivo do relator, deputado Aliel Machado (PV-PR), a nova unidade analisará processos e reunirá elementos para decidir sobre obrigações especiais que poderão ser impostas a agentes do setor. A decisão final continua com o tribunal administrativo do Cade. A proposta também prevê um conselho consultivo, com integrantes da academia e de organizações não governamentais, para subsidiar a superintendência.",
-   "Segundo o projeto, empresas como Meta, Amazon, Apple, Alphabet (Google) e Microsoft poderão ser enquadradas como agentes econômicos de relevância sistêmica, já que seu faturamento bruto anual global supera o corte de R$ 50 bilhões definido no texto. Esse enquadramento poderá sujeitar produtos e serviços a obrigações especiais para evitar a concentração de mercado ou a atuação em benefício próprio dessas companhias. Já a análise de concentração continuará sob responsabilidade da superintendência-geral do órgão.",
-   "No campo tributário, a Câmara aprovou o Projeto de Lei 6155/26, parte da segunda fase do ajuste fiscal do governo, que cria a Cide-Digital, com alíquota de 5% sobre a receita bruta das grandes empresas de tecnologia da informação em relação aos ganhos obtidos no Brasil. O governo estima economizar cerca de R$ 78 bilhões por ano a partir de 2027. Pelo texto, somente estarão sujeitas à cobrança as empresas que, no ano anterior, tiveram receita bruta global igual ou superior a 750 milhões de euros e receita de pelo menos R$ 100 milhões com serviços digitais tributáveis a usuários no país. A proposta, de autoria do líder do governo, deputado Paulo Pimenta (PT-RS), foi aprovada na forma de substitutivo do deputado Claudio Cajado (PP-BA).",
-   "O mesmo projeto traz outras medidas de arrecadação. Passa a incidir imposto de 5% sobre rendimentos de pessoas físicas em letras imobiliárias e do agronegócio hoje isentas, como LCA, LCI, RCA, RCI e LIG, sem alcançar títulos emitidos e integralizados até 31 de dezembro de 2026. Também sobe de 3,5% para 7% a retenção feita pela Receita Federal sobre os valores recolhidos pelas empresas ao Sistema S, a título de taxa de administração. A alíquota da CSLL dos bancos passará de 20% para 25% a partir de abril de 2027, mês em que também começa a valer a Cide-Digital. O relator ainda incorporou ao texto a medida provisória do Imposto Seletivo (MP 1399/26), que incidirá sobre produtos considerados prejudiciais à saúde e ao meio ambiente.",
-   "Também foi aprovado o Projeto de Lei 1828/23, do deputado Rodrigo Gambale (Pode-SP), que regulamenta o uso de sistemas de reconhecimento facial e identificação biométrica. Conforme o substitutivo do deputado Isnaldo Bulhões Jr. (MDB-AL), esses sistemas poderão ser usados em estações rodoviárias, ferroviárias e de metrô, em vagões e plataformas, em vias públicas e em repartições e edifícios públicos, desde que respeitem transparência, segurança dos dados e direitos fundamentais. O texto veda a vigilância massiva e o uso para fins discriminatórios, políticos, ideológicos, religiosos ou de perseguição a pessoas ou grupos. Os dois projetos de regulação digital seguem agora para análise do Senado."
-  ],
-  "tags": [
-   "big techs",
-   "Cade",
-   "Cide-Digital",
-   "reconhecimento facial"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
-    "url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/02/cade-768x509.jpg",
-   "credito": "Jefferson Rudy/Agência Senado / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-23T14:43:18+00:00"
- },
- {
-  "id": "449da9b201",
-  "slug": "camara-aprova-pacote-de-endurecimento-penal-com-penas-maiores-para-cri-449da9",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova pacote de endurecimento penal, com penas maiores para crimes sexuais, furto e roubo",
-  "linha_fina": "Projetos aprovados na Câmara elevam penas e tornam hediondos crimes contra crianças; PEC da Segurança destina recursos das bets ao setor.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou, ao longo do ano, um conjunto de projetos que aumentam penas para crimes sexuais contra crianças e adolescentes, furto, roubo e estupro. Parte das medidas já virou lei; outras seguem em tramitação no Senado.",
-   "Entre as mudanças já sancionadas está a Lei 15.487/26, que altera o Estatuto da Criança e do Adolescente. Pelo texto, a pena para oferta, distribuição ou divulgação de material de violência sexual contra crianças passa de 3 a 6 anos para 4 a 10 anos. Quem administrar sites ou fóruns para armazenar ou compartilhar esse material também será enquadrado no mesmo crime. A proposta, de autoria do deputado Osmar Terra (PL-RS), prevê ainda que bens obtidos com o crime sejam convertidos em dinheiro e destinados ao fundo de direitos da criança do estado onde ocorreu o delito. O aliciamento de crianças com fim libidinoso passa a abranger também vítimas de 12 e 13 anos.",
-   "No campo patrimonial, a Lei 15.397/26 eleva a pena de furto de 1 a 4 anos para 1 a 6 anos, com aumento de metade se o crime ocorrer à noite. Golpes virtuais com uso de dispositivo eletrônico passam a ter pena de 4 a 10 anos. O roubo, cuja pena geral vai de 4 a 10 anos, sobe para 6 a 10 anos, e o latrocínio poderá ter punição de 24 a 30 anos de prisão.",
-   "Também aguardam o Senado um projeto que torna hediondos diversos crimes sexuais previstos no Código Penal e no ECA, vedando fiança para a maioria deles, e outro que aumenta as penas de estupro, que passa de 6 a 10 anos para 8 a 12 anos, além de assédio sexual e registro não autorizado de intimidade. Esse último texto ainda prevê a perda do poder familiar em casos de crimes contra descendentes ou pessoas sob tutela, e aguarda a votação de emendas do Senado.",
-   "Na área de segurança, a Emenda Constitucional 142/26, resultado da PEC 18/25, direciona gradualmente 30% dos recursos arrecadados com bets para o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, até 2028. A medida reduz em 30% os valores destinados a outras áreas, como seguridade social e os ministérios do Esporte e do Turismo. Além disso, metade dos repasses desses fundos passa a ser distribuída obrigatoriamente a estados e ao Distrito Federal, sem necessidade de convênio."
-  ],
-  "tags": [
-   "Câmara dos Deputados",
-   "penas",
-   "segurança pública",
-   "crimes sexuais"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
-    "url": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/otKwYnk2xnLJXp0ZEsWs9l_GbAA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/17/img20241217165813118.jpg?itok=Gk6Vi8q_",
-   "credito": "© Vinicius Loures/Câmara dos Deputados / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-23T14:43:23+00:00"
- },
- {
-  "id": "c3c1e0c528",
-  "slug": "bombeiros-confirmam-morte-de-mulher-em-desabamento-de-imovel-em-franco-c3c1e0",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Bombeiros confirmam morte de mulher em desabamento de imóvel em Franco da Rocha",
-  "linha_fina": "Adolescente foi resgatada com vida; buscas seguem por outros dois desaparecidos no prédio de três andares.",
-  "corpo": [
-   "O Corpo de Bombeiros localizou o corpo de uma mulher nos escombros de um imóvel de três andares que desabou na madrugada desta quarta-feira (23), em Franco da Rocha, na Grande São Paulo. A vítima era procurada pelas equipes de resgate.",
-   "Segundo a corporação, duas pessoas ainda estão desaparecidas e as buscas continuam no local. Até o momento, não há informações sobre a identidade de quem continua sob os escombros.",
-   "Mais cedo, uma adolescente foi retirada com vida dos destroços. De acordo com o levantamento preliminar, outras três pessoas estariam no imóvel no momento do desabamento: o pai, a mãe e a avó da jovem.",
-   "Os bombeiros ainda não conseguem informar se o corpo encontrado pertence à mãe ou à avó. Neste momento, as equipes removem os últimos fragmentos que cobrem a vítima para possibilitar a retirada do corpo.",
-   "A ocorrência reforça o trabalho de resgate em áreas urbanas, em que a estrutura de imóveis pode ceder de forma repentina. As informações foram confirmadas pelo Corpo de Bombeiros."
-  ],
-  "tags": [
-   "Franco da Rocha",
-   "desabamento",
-   "Corpo de Bombeiros",
-   "Grande São Paulo"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp"
-   }
-  ],
-  "imagem": {
-   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-   "credito": "Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-23T14:43:26+00:00"
- },
- {
-  "id": "8b54b733b1",
-  "slug": "prf-inicia-operacao-natal-nas-rodovias-federais-com-foco-na-seguranca-8b54b7",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "PRF inicia Operação Natal nas rodovias federais com foco na segurança das viagens em família",
-  "linha_fina": "Ação com reforço de policiais e fiscalização vai até 27 de dezembro e mira excesso de passageiros, transporte de pets e bagagens irregulares.",
-  "corpo": [
-   "A Polícia Rodoviária Federal (PRF) começa à zero hora desta quinta-feira (24) a Operação Natal nas rodovias federais do país. Com reforço no efetivo de policiais e maior fiscalização, a ação segue até o dia 27 de dezembro.",
-   "Durante o período, os agentes ficarão em pontos estratégicos das estradas, com viaturas, etilômetros para identificar consumo de álcool pelos motoristas e radares portáteis. Neste ano, o foco declarado é a segurança das viagens em família, com atenção a condutas de risco e ao transporte adequado de passageiros, animais de estimação e bagagens.",
-   "Segundo nota divulgada pela corporação, o excesso de passageiros prejudica a visibilidade do motorista, dificulta manobras de emergência, sobrecarrega a suspensão e aumenta o risco de lesões graves ou mortes em colisões e frenagens bruscas. A PRF afirma que crianças não podem ser transportadas de qualquer forma apenas por serem pequenas, nem o limite de lotação do veículo pode ser ultrapassado.",
-   "Os dados divulgados pela PRF mostram 8.683 motoristas flagrados transportando passageiros acima da capacidade do veículo entre janeiro e novembro de 2026. Em 2025, foram 9.876 flagrantes ao longo de todo o ano. A infração é classificada como média pelo Código de Trânsito Brasileiro, mas costuma vir acompanhada de outra grave: a falta de cinto de segurança. Nos 11 primeiros meses deste ano, 113.481 motoristas foram flagrados sem cinto e 66.887 por transportarem passageiros sem o equipamento.",
-   "O transporte irregular de crianças também preocupa a corporação. Até novembro de 2026, 20.595 motoristas foram autuados por não usar dispositivos de retenção adequados à idade, peso e altura, como bebê-conforto, cadeirinha e assento de elevação. Em todo o ano de 2025, foram 22.692 infrações desse tipo.",
-   "Animais de estimação devem viajar em caixas apropriadas, com cinto de segurança peitoral específico ou assentos adaptados. Segundo a PRF, levar o animal do lado externo do veículo é infração grave, e dirigir com o bicho entre os braços ou pernas é infração média. Já as malas devem ficar no porta-malas, dentro do limite de peso e volume, sem ultrapassar a altura do encosto do banco traseiro nem bloquear a visão do motorista. Objetos soltos na cabine podem deslizar para os pedais ou ser arremessados em emergências, e bagagens externas sem fixação adequada também podem gerar multa grave."
-  ],
-  "tags": [
-   "PRF",
-   "Operação Natal",
-   "segurança no trânsito",
-   "rodovias federais"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/MiznGvMQcsEvG7GHCK_o3hdogFI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/17/e1be976d-9fc6-4526-85bb-61d906611a13_0.jpeg?itok=OWnGbYpA",
-   "credito": "© PRF/Divulgação / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-23T14:43:31+00:00"
- },
- {
-  "id": "3fb629415a",
-  "slug": "camara-aprova-politica-de-minerais-criticos-novas-regras-para-o-ouro-e-3fb629",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova política de minerais críticos, novas regras para o ouro e mudanças na ANP",
-  "linha_fina": "Projetos aprovados pela Câmara em 2026 tratam de incentivos à mineração estratégica, rastreabilidade do ouro, multas do setor petrolífero e compartilhamento de postes.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou a Política Nacional de Minerais Críticos e Estratégicos (PNMCE), proposta pelo Projeto de Lei 2780/24, de autoria do deputado Zé Silva (União-MG) e outros. A matéria, convertida na Lei 15.506/26, prevê incentivos governamentais a projetos de processamento e transformação desses minerais no país, usados na fabricação de smartphones, carros elétricos e sistemas militares.",
-   "O texto, relatado pelo deputado Arnaldo Jardim (Cidadania-SP), cria o Fundo Garantidor da Atividade Mineral (Fgam), com aporte de R$ 2 bilhões da União, e prevê R$ 5 bilhões em créditos fiscais federais ao longo de cinco anos para o beneficiamento e a transformação dos minerais. O fundo também receberá recursos dos bônus de assinatura pagos por vencedores de leilões de áreas para exploração e contribuições de 0,5% da receita operacional bruta das empresas, que poderão, segundo regulamento posterior, ser direcionadas a um fundo privado voltado à pesquisa. A proposta ainda permite acesso a recursos do Fundo Nacional de Mudanças Climáticas, via BNDES, para empréstimos ao setor.",
-   "Na mesma linha de combate a irregularidades, a Câmara aprovou o Projeto de Lei 3025/23, de iniciativa do Poder Executivo e relatado pelo deputado Marx Beltrão (União-AL), que altera a comercialização do ouro e cria um sistema de rastreabilidade a cargo da Casa da Moeda do Brasil. Pelo texto, cooperativas e pessoas físicas deixariam de poder transportar e comercializar ouro garimpado, a venda passaria a ser feita apenas por Distribuidoras de Títulos e Valores Mobiliários autorizadas pelo Banco Central, e o pagamento deveria ser feito em reais, por meio de conta de depósito ou de pagamento. A proposta ainda está em debate no Senado.",
-   "No setor petrolífero, o Projeto de Lei 399/25, do deputado Flávio Nogueira (PT-PI), reajustou as multas aplicadas pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) e criou a Taxa de Fiscalização e Serviços (TFS-ANP), a ser paga pelo setor regulado. Relatado pelo deputado Alceu Moreira (MDB-RS), o texto elevou as faixas de multa em 4,7 vezes, passando de R$ 5 mil a R$ 5 milhões para R$ 23,5 mil a R$ 23,5 milhões, conforme a infração. A matéria segue em análise no Senado e teria vigência a partir de 1º de janeiro de 2027.",
-   "Também relacionada à ANP, a Lei Complementar 241/26, resultante do Projeto de Lei Complementar 109/25, autoriza a agência a acessar de forma permanente dados das Notas Fiscais Eletrônicas, incluindo NFC-e e CT-e, dos agentes que regula. O projeto, de autoria de Alceu Moreira e outros e relatado pelo deputado Neto Carletto (Pode-BA), condiciona a concessão ou autorização para atuar no setor a esse acesso, e as empresas já outorgadas terão prazo, a ser definido em regulamento, para providenciar a autorização. A principal motivação é melhorar a fiscalização da mistura obrigatória de biocombustíveis aos combustíveis fósseis e combater adulterações.",
-   "Por fim, a Câmara aprovou o Projeto de Lei 3220/19, de origem no Senado, que regulamenta o uso de postes de distribuição de energia elétrica por prestadoras de telecomunicações, com o objetivo de reduzir o emaranhado de fios nas cidades. Convertido na Lei 15.570/26 e relatado pelo deputado Juscelino Filho (PSDB-MA), o texto permite que a Aneel e a Anatel firmem convênios com municípios para fiscalizar o compartilhamento, mas mantém a gestão da infraestrutura com as distribuidoras proprietárias dos postes. O prazo inicial para regularização é de cinco anos, prorrogável por mais cinco pela Aneel, ouvida a Anatel."
-  ],
-  "tags": [
-   "minerais críticos",
-   "Câmara dos Deputados",
-   "ANP",
-   "postes"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Retrospectiva 2026: Câmara aprova Política Nacional de Minerais Críticos e Estratégicos",
-    "url": "https://www.camara.leg.br/noticias/1332194-retrospectiva-2026-camara-aprova-politica-nacional-de-minerais-criticos-e-estrategicos"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/p6ExrU89MxilFq4igqTz7inZ0gU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/06/0d9a6891.jpg?itok=9oXWS-K7",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-23T14:43:38+00:00"
- },
- {
-  "id": "4ae02c10d1",
-  "slug": "camara-aprova-regras-para-negociacao-de-servidores-publicos-com-os-tre-4ae02c",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova regras para negociação de servidores públicos com os três Poderes",
-  "linha_fina": "Projeto do Executivo define participação sindical e de associações classistas nas negociações, e segue agora para o Senado.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou um projeto de lei que estabelece regras para a negociação das relações de trabalho no setor público e para a representação sindical de servidores e empregados públicos. A proposta, que se aplica aos três Poderes, segue agora para análise do Senado.",
-   "O Projeto de Lei 1893/26 é de autoria do Poder Executivo e foi aprovado na forma de um substitutivo apresentado pelo deputado André Figueiredo (PDT-CE). As normas alcançam a administração direta, autárquica e fundacional, além dos órgãos constitucionalmente autônomos da União, dos estados, do Distrito Federal e dos municípios.",
-   "Pelo texto, a regra vale para servidores estatutários e para empregados públicos admitidos por concurso, inclusive aposentados. Ficam de fora os demais empregados das empresas estatais e de pessoas jurídicas de direito privado da administração pública indireta, além de membros da magistratura, do Ministério Público e dos tribunais de contas, defensores públicos e advogados públicos. O substitutivo prevê ainda participação paritária entre entidades representativas dos servidores e a administração.",
-   "A representação sindical abrange sindicatos, federações, confederações e centrais sindicais. Associações de caráter classista representativas de carreira, cargo ou órgão também poderão participar das negociações, desde que existam há pelo menos 10 anos na data de entrada em vigor da futura lei e reúnam, como associados, pelo menos 25% dos integrantes da carreira, cargo ou órgão que representam. Segundo o texto, essas associações deverão seguir os critérios de coordenação política e negocial estabelecidos pelas entidades sindicais e associativas.",
-   "Na ausência de entidades sindicais legalmente constituídas, as associações classistas poderão representar servidores e empregados públicos no processo de negociação.",
-   "O relator também propõe alterar o Estatuto do Servidor Público Federal (Lei 8.112/90) para que a licença para exercer mandato sindical em confederação, federação ou sindicato seja remunerada. Nesse caso, a licença remunerada para mandato em associações classistas de âmbito nacional só valeria se não houver sindicatos legalmente constituídos."
-  ],
-  "tags": [
-   "servidores públicos",
-   "negociação sindical",
-   "Câmara dos Deputados",
-   "Senado"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Retrospectiva 2026: Câmara aprova regras para negociação das relações de trabalho no setor público",
-    "url": "https://www.camara.leg.br/noticias/1332181-retrospectiva-2026-camara-aprova-regras-para-negociacao-das-relacoes-de-trabalho-no-setor-publico"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img2017061494283492825-768x432.jpg",
-   "credito": "Kicker Video / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-23T14:43:43+00:00"
- },
- {
-  "id": "71dcc009e4",
-  "slug": "camara-aprova-incentivos-a-industria-de-fertilizantes-e-mistura-obriga-71dcc0",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Câmara aprova incentivos à indústria de fertilizantes e mistura obrigatória de insumos nacionais",
-  "linha_fina": "Nova lei prevê financiamento para fábricas de fertilizantes e aumento gradual de insumos produzidos no país até 2037.",
-  "corpo": [
-   "A Câmara dos Deputados aprovou projeto que cria incentivos para a instalação, expansão e modernização de fábricas de fertilizantes no Brasil. A proposta, que tramitava como PL 699/23 e teve origem no Senado, foi convertida na Lei 15.496/26, segundo informações do próprio Parlamento. O relator foi o deputado Júnior Ferrari (PSD-PA).",
-   "Pelo texto, o Poder Executivo poderá destinar recursos a linhas de financiamento vinculadas ao Programa de Desenvolvimento da Indústria de Fertilizantes (Profert). Os recursos podem ser usados para modernizar, reativar e ampliar plantas industriais e projetos do setor, além de suas matérias-primas. A lei também prevê apoio a pesquisa, desenvolvimento e inovação, bem como a obras de infraestrutura que integrem polos logísticos.",
-   "Outro ponto da nova legislação é a obrigatoriedade de mistura de fertilizantes nacionais, sintéticos e minerais, aos produtos comercializados, distribuídos e vendidos no país. O percentual começa em 2% e deverá crescer gradualmente até atingir 10% em 2037. A lei também autoriza mecanismos para mitigar riscos e estabilizar preços, como contratos por diferença bidirecionais.",
-   "Na mesma sequência de votações, a Câmara aprovou o substitutivo do deputado Padre João (PT-MG) ao PL 3904/23, que institui a Política Nacional de Agroecologia e Produção Orgânica. A proposta, voltada a pequenos e médios produtores, busca estimular práticas agrícolas sustentáveis e socialmente justas, como controle natural de pragas, adubação verde ou orgânica, proteção do solo, rotação de culturas e controle da erosão. O texto ainda tramita no Senado.",
-   "O Parlamento também converteu em lei a renegociação de dívidas rurais de produtores afetados por duas ou mais quebras de safra causadas por eventos climáticos extremos entre 2019 e 2025, na forma da Lei 15.577/26, resultante da Medida Provisória 1376/26. Pelas regras, as renegociações terão taxas entre 6% e 12% ao ano, e a perda de renda mínima exigida é de 30%, reduzida para 25% em áreas da Sudam, Sudene e Sudeco. A comprovação depende de laudo de profissional habilitado, que pode ser coletivo para determinados grupos de produtores.",
-   "Por fim, foi aprovada a reformulação do seguro rural, convertida na Lei 15.526/26 a partir do PL 2951/24, relatado pelo deputado Pedro Lupion (Republicanos-PR). A proposta prevê juros menores e prioridade em crédito rural amparado por seguro, cujo prêmio será subsidiado por um fundo com recursos públicos, formado por ações e imóveis da União. A lei também veda o contingenciamento de despesas relacionadas a essas subvenções."
-  ],
-  "tags": [
-   "fertilizantes",
-   "agroecologia",
-   "dívidas rurais",
-   "seguro rural"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Retrospectiva 2026: Câmara aprova lei de incentivo a fábricas de fertilizantes no Brasil",
-    "url": "https://www.camara.leg.br/noticias/1332204-retrospectiva-2026-camara-aprova-lei-de-incentivo-a-fabricas-de-fertilizantes-no-brasil"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/sseB47Lt-iHXUMxRHUclsdujkxs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/50927545386_dc142e1f64_k.jpg?itok=dTmeUs55",
-   "credito": "© Wenderson Araujo / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-23T14:43:48+00:00"
- },
- {
-  "id": "89d3026d63",
-  "slug": "jovem-de-20-anos-e-morto-com-tiro-na-cabeca-em-cariacica-89d302",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Jovem de 20 anos é morto com tiro na cabeça em Cariacica",
-  "linha_fina": "Charlei Lisboa Filho foi baleado por um homem que chegou de moto ao bairro Rio Marinho na noite de terça-feira (22).",
-  "corpo": [
-   "Um jovem de 20 anos, identificado como Charlei Lisboa Filho, foi morto com um tiro na cabeça na noite de terça-feira (22), no bairro Rio Marinho, em Cariacica. O crime aconteceu por volta das 22h, segundo a família e moradores da região.",
-   "De acordo com relatos de moradores, Charlei havia passado a tarde jogando videogame com amigos. Mais tarde, saiu de moto com um deles e ficou um tempo ensinando o rapaz a pilotar. Os dois estavam parados em uma calçada, onde o jovem pretendia ir a uma barbearia, quando foram surpreendidos pelo atirador.",
-   "Ainda conforme os relatos, o criminoso chegou pela rua, abordou os jovens e perguntou quem era Charlei. Em seguida, atirou na cabeça dele. O amigo, que estava na garupa da moto, não foi atingido, mas ficou em estado de choque após presenciar o assassinato, segundo vizinhos.",
-   "Charlei nasceu e cresceu no bairro e era conhecido pelos moradores. Trabalhava como ajudante e motorista em um frigorífico. A família está muito abalada e não soube informar o que poderia ter motivado o crime.",
-   "A Polícia Civil informou que o caso segue sob investigação da Divisão Especializada de Homicídios e Proteção à Pessoa (DHPP) de Cariacica."
-  ],
-  "tags": [
-   "Cariacica",
-   "homicídio",
-   "Rio Marinho",
-   "DHPP"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Jovem é surpreendido e executado com tiro na cabeça em Cariacica",
-    "url": "https://www.agazeta.com.br/agora/jovem-e-surpreendido-e-executado-com-tiro-na-cabeca-em-cariacica-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2021/20210914081312_IMG_0095.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-23T14:43:51+00:00"
- },
- {
-  "id": "5a158b48c2",
-  "slug": "sol-sal-e-cloro-quatro-cuidados-para-proteger-o-cabelo-na-praia-e-na-p-5a158b",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Sol, sal e cloro: quatro cuidados para proteger o cabelo na praia e na piscina",
-  "linha_fina": "Hábitos simples antes, durante e depois do mergulho ajudam a preservar a fibra capilar durante o verão.",
-  "corpo": [
-   "A combinação de sol, água salgada e cloro pode afetar a saúde dos cabelos durante as férias. A exposição frequente a esses agentes pode deixar os fios ressecados, opacos e quebradiços, além de provocar alterações na coloração.",
-   "Segundo orientações de cuidados capilares divulgadas pela revista CLAUDIA, pequenas mudanças de rotina ajudam a reduzir os danos. A primeira recomendação é preparar os fios antes do mergulho: aplicar creme de pentear, condicionador sem enxágue ou máscara com componentes nutritivos no comprimento e nas pontas cria uma barreira protetora. Produtos com óleos vegetais, como coco, argan e abacate, ajudam a reduzir a perda de hidratação. Molhar os cabelos com água doce antes de entrar no mar ou na piscina também diminui a absorção de água salgada ou clorada.",
-   "Outra orientação é proteger os fios da radiação solar. A radiação ultravioleta pode oxidar os pigmentos capilares e contribuir para o desbotamento, sobretudo em cabelos tingidos, descoloridos ou grisalhos. Entre as alternativas estão finalizadores com proteção UV, chapéus de abas largas, bonés e lenços, além da proteção do couro cabeludo, especialmente na região da risca.",
-   "Depois do banho de mar ou de piscina, a recomendação é enxaguar os cabelos com água doce o quanto antes. Segundo a reportagem, o cobre presente em algumas piscinas pode provocar reflexos esverdeados em cabelos loiros e descoloridos. Para desembaraçar, deve-se usar pente de dentes largos, começando pelas pontas, já que o cabelo molhado é mais frágil.",
-   "Por fim, após o dia de praia, a hidratação e a nutrição ajudam a recuperar a maciez e o brilho. Máscaras com pantenol, glicerina e aloe vera mantêm a hidratação, enquanto produtos com óleos vegetais e manteigas repõem lipídios. O texto alerta que o excesso de reconstrução pode deixar os fios rígidos e recomenda reservar tratamentos mais intensivos para quando houver necessidade."
-  ],
-  "tags": [
-   "cabelo",
-   "verão",
-   "cuidados capilares",
-   "praia"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Sol, sal e cloro: 4 cuidados essenciais para proteger o cabelo na praia e na piscina",
-    "url": "https://www.folhavitoria.com.br/beleza/sol-sal-e-cloro-4-cuidados-essenciais-para-proteger-o-cabelo-na-praia-e-na-piscina/"
-   }
-  ],
-  "imagem": {
-   "url": "https://saude.es.gov.br/media/Noticias/praianestor-1.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=%2BYV6xuuEKfO1yIa9ZtsXA4ixDorZYcIStMeRA8u3S0A%3D",
-   "credito": "Sesa-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-23T14:43:55+00:00"
  }
 ]
