@@ -1,5 +1,344 @@
 [
  {
+  "id": "d214d76269",
+  "slug": "casa-de-repouso-em-porto-belo-tinha-alvaras-em-dia-afirma-prefeitura-a-d214d7",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Casa de repouso em Porto Belo tinha alvarás em dia, afirma prefeitura após incêndio que matou 14",
+  "linha_fina": "Prefeitura e Corpo de Bombeiros dizem que o local estava regular; investigação e identificação das vítimas seguem em andamento.",
+  "corpo": [
+   "A Prefeitura de Porto Belo, no litoral de Santa Catarina, e o Corpo de Bombeiros afirmaram em coletiva de imprensa, neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alvarás regulares. O incêndio que atingiu o local na sexta-feira (25) deixou 14 idosos mortos.",
+   "Segundo o prefeito Joel Lucinda, a instituição funcionava há 13 anos e tinha capacidade autorizada para até 30 pessoas. Ainda de acordo com ele, não havia registro de denúncias contra o local. A casa passou por vistoria conjunta com o Ministério Público em fevereiro e por inspeção da Vigilância Sanitária em setembro deste ano.",
+   "A causa do fogo e o ponto exato onde ele começou ainda não foram definidos. A apuração será conduzida em conjunto pelos bombeiros e pela Polícia Científica. Segundo o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, a Polícia Científica já recolheu o chip do sistema de câmeras de segurança e iniciou a coleta de materiais na madrugada.",
+   "O prazo legal para a conclusão do laudo é de 30 dias, mas, de acordo com o tenente-coronel, as equipes trabalham para antecipar o resultado. Ele disse que o trabalho exige tempo para coleta de informações e materiais e para análise antes que as conclusões sejam apresentadas.",
+   "Por causa da gravidade da situação, os corpos foram distribuídos entre unidades da Polícia Científica da região para acelerar a identificação, que inclui análises de arcada dentária. O prefeito informou que a perícia pediu de dois a três dias para liberar os corpos e que, até o momento, nenhum deles havia sido liberado."
+  ],
+  "tags": [
+   "Porto Belo",
+   "incêndio",
+   "casa de repouso",
+   "Santa Catarina"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-26T14:43:18+00:00"
+ },
+ {
+  "id": "cb66b373ee",
+  "slug": "vizinho-ajuda-a-resgatar-cinco-idosos-em-incendio-em-casa-de-repouso-e-cb66b3",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Vizinho ajuda a resgatar cinco idosos em incêndio em casa de repouso em Porto Belo",
+  "linha_fina": "Incêndio na Casa de Repouso Lírio do Campo deixou 14 mortos; bombeiros dizem que um morador participou dos resgates e foi hospitalizado.",
+  "corpo": [
+   "Um morador vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), participou do resgate de pelo menos cinco pessoas durante o incêndio que atingiu a instituição na sexta-feira (25). A informação foi dada pelo comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada na manhã deste sábado (26). No incêndio, 14 pessoas morreram.",
+   "Segundo o tenente-coronel, o homem entrou no imóvel algumas vezes para retirar moradores, ao lado de outros populares que estavam no local. Conforme a imprensa local, ele se chama Paulo Tadeu Feldhaus. O próprio vizinho ficou ferido e precisou de atendimento hospitalar. Ele foi levado ao Hospital Ruth Cardoso, segundo o Corpo de Bombeiros, e está estável.",
+   "De acordo com o tenente-coronel Martins, o chamado de emergência foi registrado às 19h22 de sexta-feira, e as primeiras viaturas chegaram cerca de dez minutos depois. Quando elas chegaram, porém, o fogo já havia tomado toda a estrutura de 240 metros quadrados. Apesar de a construção ser de alvenaria, o forro de PVC, a estrutura de madeira do telhado e a presença de cilindros de oxigenoterapia aceleraram a propagação das chamas, segundo o comandante.",
+   "Ao todo, 24 pessoas estavam na casa de repouso no momento do incêndio, todas com algum grau de limitação de mobilidade. Além das 14 mortes, dez vítimas foram resgatadas com vida, sem contar o vizinho. Três delas foram entregues diretamente a familiares no local, e sete precisaram de atendimento na Unidade de Pronto Atendimento do município. Até a manhã deste sábado, uma paciente ainda aguardava na unidade transporte da Assistência Social para um município vizinho.",
+   "Na coletiva, o prefeito Joel Lucinda lamentou as mortes e afirmou que a prefeitura acionou imediatamente sua equipe assim que soube do ocorrido. Ele classificou o episódio como uma fatalidade triste para o município."
+  ],
+  "tags": [
+   "Porto Belo",
+   "incêndio",
+   "casa de repouso",
+   "Corpo de Bombeiros"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-26T14:43:22+00:00"
+ },
+ {
+  "id": "603daf1943",
+  "slug": "homem-e-morto-a-facadas-na-praia-do-morro-em-guarapari-suspeito-e-pres-603daf",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Homem é morto a facadas na Praia do Morro, em Guarapari; suspeito é preso",
+  "linha_fina": "Suspeito de 25 anos, que usava tornozeleira eletrônica, foi preso em flagrante após ser abordado pela Polícia Militar com uma faca.",
+  "corpo": [
+   "Um homem foi morto a facadas na noite de sexta-feira (25), no bairro Praia do Morro, em Guarapari, na Grande Vitória. Um suspeito de 25 anos foi preso em flagrante pelo crime.",
+   "Segundo a Polícia Militar, as equipes foram acionadas para atender à ocorrência e encontraram o suspeito correndo com uma faca de grande porte nas mãos. Ele foi abordado e confessou ter cometido o homicídio, de acordo com a corporação. O homem usava tornozeleira eletrônica no momento da prisão.",
+   "O corpo da vítima foi localizado em um beco. A identidade do homem morto e a motivação do crime não foram informadas pelas autoridades.",
+   "De acordo com a Polícia Civil, o suspeito foi autuado em flagrante por homicídio na Delegacia Regional de Guarapari e encaminhado ao sistema prisional. O nome dele não foi divulgado."
+  ],
+  "tags": [
+   "Guarapari",
+   "homicídio",
+   "Praia do Morro",
+   "Polícia Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Homem é morto a facadas na Praia do Morro, em Guarapari",
+    "url": "https://www.agazeta.com.br/es/policia/homem-e-morto-a-facadas-na-praia-do-morro-em-guarapari-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2023/ff6aa096-000c-4f3b-ada3-ea34c85a8e9f.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T14:43:24+00:00"
+ },
+ {
+  "id": "b3d78b667e",
+  "slug": "pedro-conceicao-o-diamante-negro-vence-e-segue-invicto-no-boxe-profiss-b3d78b",
+  "editoria": "esporte-es",
+  "modo": "resumo",
+  "titulo": "Pedro Conceição, o Diamante Negro, vence e segue invicto no boxe profissional",
+  "linha_fina": "Capixaba venceu o francês Noah Villaverde por decisão unânime em evento do youtuber Jake Paul, em Dubai, e soma sete vitórias em sete lutas.",
+  "corpo": [
+   "O boxeador capixaba Pedro Conceição, de 26 anos, manteve a invencibilidade no boxe profissional ao vencer sua sétima luta da carreira na noite de quinta-feira (24), em Dubai, nos Emirados Árabes Unidos. O combate integrou um evento promovido pelo youtuber Jake Paul.",
+   "No duelo da categoria meio-médio, até 66,7 kg, Conceição superou o francês Noah Villaverde por decisão unânime, com placar de 60-54 entre os três juízes. Com o resultado, o atleta chega a sete vitórias em sete lutas profissionais, sendo quatro delas por nocaute.",
+   "Nas redes sociais, Conceição comemorou o desempenho e afirmou ser o melhor pugilista do Brasil, destacando que manteve o público engajado mesmo sem vencer por nocaute. Em agosto de 2025, ele já havia ganhado repercussão ao nocautear o cubano Renny Viamonte no segundo round, episódio que o levou a concorrer ao prêmio de Nocaute do Ano.",
+   "Conceição integra a equipe The Oliveira Brothers, comandada pelos irmãos Gabriel e Ivan “Pitu” Oliveira, filhos do medalhista olímpico Servílio de Oliveira, bronze nos Jogos da Cidade do México, em 1968."
+  ],
+  "tags": [
+   "Pedro Conceição",
+   "boxe",
+   "Jake Paul",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Capixaba mantém invencibilidade no boxe em evento do youtuber Jake Paul",
+    "url": "https://www.folhavitoria.com.br/esportes/capixaba-mantem-invencibilidade-no-boxe-em-evento-do-youtuber-jake-paul/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/dzYJBYdKSJeNeme34wmB2B8jd0g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/hebert_conceicao_boxe.jpg?itok=MI1eYqAX",
+   "credito": "© Wander Roberto/COB / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T14:43:32+00:00"
+ },
+ {
+  "id": "9ef55814f7",
+  "slug": "crianca-de-7-anos-morre-afogada-em-corrego-em-jaguare-9ef558",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Criança de 7 anos morre afogada em córrego em Jaguaré",
+  "linha_fina": "Menino foi encontrado submerso após desaparecer de uma confraternização familiar; causa da morte será apurada em exames.",
+  "corpo": [
+   "Uma criança de 7 anos morreu após ser encontrada submersa em um córrego de Jaguaré, no Norte do Espírito Santo, na sexta-feira (25). O menino, identificado como Richarlison Xavier Schroeder, estava com a família em uma confraternização quando o caso aconteceu.",
+   "Segundo o relato do pai aos policiais militares, a criança havia pedido permissão para ir até a casa de um vizinho. Após algum tempo, os familiares notaram a ausência do menino e passaram a procurá-lo nas redondezas. Ele foi localizado no córrego e retirado da água por parentes e outras pessoas presentes. Levado a uma unidade de saúde, não resistiu às tentativas de reanimação.",
+   "A Polícia Científica foi acionada para recolher o corpo em um hospital no Centro de Jaguaré e encaminhá-lo à Seção Regional de Medicina Legal (SML), em Linhares. Exames deverão apontar a causa da morte.",
+   "Nas redes sociais, a Prefeitura de Jaguaré lamentou a morte. Richarlison era estudante do 1º ano da Escola Municipal de Educação Infantil e Ensino Fundamental (EMEIEF) São Sebastião, na Comunidade do Giral."
+  ],
+  "tags": [
+   "Jaguaré",
+   "córrego",
+   "morte de criança",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Criança de 7 anos morre em córrego de Jaguaré, no ES",
+    "url": "https://www.agazeta.com.br/es/cotidiano/crianca-de-7-anos-morre-em-corrego-de-jaguare-no-es-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/7KcSQhWUIGO_1_1Qdej4dtYfovw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/913581-direitos%20das%20crian%C3%A7as%20no%20pa%C3%ADs%20da%20copa_salvador_5.jpg?itok=ZECkTF6y",
+   "credito": "© Antonio Cruz/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T14:43:34+00:00"
+ },
+ {
+  "id": "5abafc7769",
+  "slug": "milicia-iraquiana-pede-que-moradores-se-afastem-da-embaixada-dos-eua-e-5abafc",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Milícia iraquiana pede que moradores se afastem da embaixada dos EUA em Bagdá",
+  "linha_fina": "Kataib Hezbollah ameaça aliados do primeiro-ministro Ali al-Zaidi enquanto governo ordena envio de forças de segurança a toda a capital.",
+  "corpo": [
+   "A milícia iraquiana Kataib Hezbollah, apoiada pelo Irã, emitiu neste sábado (26) um alerta aos moradores que vivem nas proximidades da embaixada dos Estados Unidos em Bagdá, orientando-os a se afastarem da área. No mesmo comunicado, o grupo ameaçou parceiros comerciais do primeiro-ministro Ali al-Zaidi, político considerado próximo de Washington.",
+   "Em resposta, o ministro do Interior, Yasser al-Maliki, determinou o envio de forças de segurança para toda a capital. Em comunicado, a pasta afirmou que suas unidades agirão com profissionalismo e firmeza e não tolerarão tentativas de comprometer a segurança, a estabilidade ou a autoridade do Estado. O Ministério da Defesa informou que coordenará ações com os órgãos de segurança para proteger instalações e interesses vitais.",
+   "Pelo lado iraniano, o ministro das Relações Exteriores, Abbas Araghchi, telefonou ao homólogo iraquiano e pediu a manutenção da calma e da coesão nacional, além de moderação das forças políticas do país.",
+   "O embate se insere na tentativa de Zaidi, um político de pouca experiência, de conter o Kataib Hezbollah e outras facções armadas e de pressioná-las a entregar suas armas ao Estado. No início deste mês, ele fixou prazo para que combatentes deixassem o reduto do grupo em Jurf al-Sakhar, cidade a cerca de 60 quilômetros de Bagdá, e se dissolvessem. Segundo a reportagem, não estava claro se a ordem havia sido cumprida após o vencimento do prazo, quando o grupo adotou tom desafiador.",
+   "A milícia também acusou Zaidi de prender integrantes do grupo e exigiu que correntistas de um banco que, segundo ela, pertence ao premiê retirassem seus recursos em três dias, além de pedir a demissão de funcionários de empresas ligadas a ele no mesmo prazo. Na quinta-feira (24), o grupo afirmou ter atacado uma base dos EUA no Kuwait, em resposta ao que chamou de agressão norte-americana contra o Iraque.",
+   "Desde o fim de fevereiro, quando Estados Unidos e Israel iniciaram a guerra contra o Irã, milícias iraquianas apoiadas por Teerã reivindicam ataques a bases norte-americanas na região. Países do Golfo pediram que Bagdá impeça ações lançadas a partir de seu território. Na semana passada, um ataque com drone matou cidadãos iranianos no Iraque, identificados por autoridades regionais como integrantes da Guarda Revolucionária. Um assessor do líder supremo iraniano, aiatolá Mojtaba Khamenei, classificou o episódio como terrorismo e afirmou que não ficará sem resposta. O Irã atribuiu a responsabilidade aos Estados Unidos; o site Axios, citando uma autoridade norte-americana, informou que Washington realizou o ataque, informação que a Reuters não conseguiu confirmar e sobre a qual o Pentágono não se pronunciou."
+  ],
+  "tags": [
+   "Iraque",
+   "Kataib Hezbollah",
+   "Bagdá",
+   "embaixada dos EUA"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Milícia iraquiana alerta moradores para que se afastem da embaixada dos EUA em Bagdá",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/milicia-iraquiana-alerta-moradores-para-que-se-afastem-da-embaixada-dos-eua-em-bagda.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/cmFMccfgTkBpNdNs25sdrPP9kQA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/01/52312677798_c9a4227552_o.jpg?itok=wS-B5zK9",
+   "credito": "© U.S. Navy/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T14:43:42+00:00"
+ },
+ {
+  "id": "a11da5f1d4",
+  "slug": "bombeiros-fazem-buscas-por-homem-desaparecido-em-lagoa-de-tejupa-a11da5",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Bombeiros fazem buscas por homem desaparecido em lagoa de Tejupá",
+  "linha_fina": "Homem de cerca de 40 anos não é visto desde quinta-feira após dizer que iria nadar em lagoa do bairro Santoro.",
+  "corpo": [
+   "Os bombeiros realizam buscas por um homem de aproximadamente 40 anos que está desaparecido desde a tarde de quinta-feira (24), em Tejupá, no interior de São Paulo. Segundo o Corpo de Bombeiros de Piraju, ele avisou um amigo que iria nadar em uma lagoa do bairro Santoro.",
+   "A corporação foi acionada na própria quinta-feira pelo amigo, que estava com o homem na residência quando ele decidiu ir ao local. Ao chegar à lagoa, o amigo disse não ter mais notícias da vítima e encontrou apenas um par de tênis e o cachorro dela.",
+   "As equipes de resgate começaram as buscas na quinta-feira, mas os mergulhadores encontraram dificuldades para avançar por causa da falta de visibilidade na água e da presença de pontos de obstrução. Os trabalhos foram retomados neste sábado (26), com buscas subaquáticas."
+  ],
+  "tags": [
+   "Tejupá",
+   "desaparecimento",
+   "Corpo de Bombeiros",
+   "lagoa"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Bombeiros fazem buscas por homem que desapareceu após ir a lagoa em Tejupá",
+    "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/26/bombeiros-fazem-buscas-por-homem-que-desapareceu-apos-ir-a-lagoa-em-tejupa.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-26T14:43:46+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "699821b620",
+  "slug": "ademir-nao-deve-ficar-no-bahia-e-tem-o-botafogo-como-destino-mais-prov-699821",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Ademir não deve ficar no Bahia e tem o Botafogo como destino mais provável",
+  "linha_fina": "Atacante de 31 anos está fora dos planos do departamento de futebol para a próxima temporada e deve ser liberado sem custos.",
+  "corpo": [
+   "O atacante Ademir não deve seguir no Bahia na próxima temporada. Segundo a reportagem do ge, o Botafogo é o destino mais provável do jogador de 31 anos, que está fora dos planos do departamento de futebol do clube baiano e deve ser liberado sem custos para a nova equipe.",
+   "Mesmo tendo atingido metas contratuais que ativariam a renovação automática por mais uma temporada, Ademir foi informado pela diretoria de que teria poucos minutos em campo em 2027. Diante disso, segundo o levantamento, o jogador optou por abrir mão do vínculo e passou a buscar um novo clube. O Botafogo, que reformula o elenco para disputar a Série B, entrou na mira do atacante.",
+   "Ademir defende o Bahia desde 2023, quando fez parte da primeira leva de contratações do clube sob a gestão do Grupo City. Na ocasião, o clube pagou US$ 2,5 milhões, cerca de R$ 14 milhões na cotação citada, para contratá-lo do Atlético-MG. Em quatro temporadas, ele disputou 188 partidas, marcou 20 gols e deu 27 assistências.",
+   "No período, o atacante conquistou o Campeonato Baiano em 2025 e 2026 e a Copa do Nordeste de 2025. Também participou das três campanhas no Campeonato Brasileiro que levaram o Bahia à Libertadores, as melhores do clube na era dos pontos corridos. Em 2026, porém, teve sua pior produção pelo time, com 39 jogos, duas assistências e três gols, o último deles marcado em julho, contra o Atlético-MG."
+  ],
+  "tags": [
+   "Ademir",
+   "Bahia",
+   "Botafogo",
+   "Série B"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Fora dos planos, Ademir não fica no Bahia em 2027 e tem Botafogo como provável destino",
+    "url": "https://ge.globo.com/ba/futebol/noticia/2026/12/26/fora-dos-planos-ademir-nao-fica-no-bahia-em-2027-e-tem-botafogo-como-provavel-destino.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/p23_l0FiHNFW0y6dINMvLoBpy_k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/48086306093_388a05227b_k.jpg?itok=TN1xuoe1",
+   "credito": "© Breno Barros/Rededoesporte.gov.br / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T14:43:50+00:00"
+ },
+ {
+  "id": "b50eaf7574",
+  "slug": "mesmo-apos-proibicao-apostadores-seguem-jogando-em-sites-clandestinos-b50eaf",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Mesmo após proibição, apostadores seguem jogando em sites clandestinos",
+  "linha_fina": "Dois meses após a retirada das bets do mercado legal, pesquisa aponta que a maioria dos que bloquearam o CPF continuou apostando em plataformas ilegais.",
+  "corpo": [
+   "Passados mais de dois meses desde que o governo federal proibiu as casas de apostas e os jogos online no país, muitas pessoas com dependência em bets não deixaram o hábito. Com a saída das plataformas autorizadas, sites clandestinos, aplicativos e perfis em redes sociais continuam oferecendo acesso às apostas, e links são compartilhados em grupos abertos com facilidade.",
+   "Em relatos colhidos pela Deutsche Welle, apostadores afirmam que seguem jogando. O publicitário Mário Sérgio Lima Júnior, de 25 anos, diz manter as apostas com valores pequenos e retirar o dinheiro assim que obtém algum ganho. Já o entregador Roney Rodrigues Gomes, de 27 anos, relata ter reduzido os valores por receio de não receber os pagamentos, já que as plataformas são ilegais.",
+   "Segundo o Ministério da Justiça e Segurança Pública, a fiscalização no ambiente digital foi intensificada, e 86,1 mil sites, páginas, perfis, grupos e servidores foram retirados do ar ou encaminhados para remoção, alcançando cerca de 74,7 mil usuários. O órgão também informou ter identificado milhares de perfis e grupos no Facebook, Telegram, Instagram, TikTok, WhatsApp e Discord, parte deles removida.",
+   "Um levantamento da clínica digital Emerson Health, divulgado em novembro, analisou registros de 2.219 apostadores que procuraram ajuda médica entre maio e outubro. Segundo o estudo, 93% das pessoas que haviam bloqueado o próprio CPF na plataforma nacional de autoexclusão continuaram apostando em plataformas ilegais. Entre os que recorreram ao bloqueio, a dívida média chegava a R$ 21,8 mil.",
+   "Para a psicóloga Tatiana Vainboim, mestre em Neurologia pela FM-USP, as apostas costumam ocupar um papel na regulação emocional, servindo para aliviar ansiedade, tristeza, solidão ou estresse. Ela ressalta que a restrição a uma plataforma pode ser apenas uma barreira temporária quando fatores psicológicos não são tratados. O psiquiatra Victor Bigelli avalia que a proibição é uma medida útil de saúde pública, mas deve ser acompanhada de cuidado contínuo, já que recaídas podem ocorrer.",
+   "O Ministério da Saúde orienta que quem enfrenta problemas com apostas procure uma Unidade Básica de Saúde, um Centro de Atenção Psicossocial ou o atendimento remoto pelo aplicativo Meu SUS Digital. Em outubro, o órgão reforçou a oferta de teleatendimento gratuito em saúde mental para apostadores e familiares. Também há grupos de Jogadores Anônimos, com reuniões presenciais e virtuais gratuitas."
+  ],
+  "tags": [
+   "bets",
+   "apostas online",
+   "ludopatia",
+   "saúde mental"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Como o fim das bets no Brasil impactou a vida de apostadores",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-fim-das-bets-no-brasil-impactou-a-vida-de-apostadores.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jOy0oNtsGpF-lRPq0Hu6wC4fs2Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/55422348727_09229b93f6_o.jpg?itok=KHd4Yyct",
+   "credito": "© Rosinei Coutinho/STF / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T14:43:56+00:00"
+ },
+ {
+  "id": "0b8efd675f",
+  "slug": "fachin-da-prazo-a-mendonca-para-se-manifestar-sobre-pedido-da-pgr-no-c-0b8efd",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Fachin dá prazo a Mendonça para se manifestar sobre pedido da PGR no caso Master",
+  "linha_fina": "Presidente do STF vai ouvir o relator antes de decidir se a Presidência da Corte reassume as investigações sobre o Banco Master.",
+  "corpo": [
+   "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do caso Master, antes de analisar o pedido apresentado pela Procuradoria-Geral da República (PGR) para que a Presidência da Corte volte a conduzir as investigações relacionadas ao Banco Master.",
+   "O pedido foi feito pelo procurador-geral da República, Paulo Gonet, em 24 de dezembro. Ele solicita que Fachin reassuma, de forma definitiva, a relatoria e a supervisão de todos os processos ligados ao banco na Corte, funções que haviam sido devolvidas a Mendonça no início de dezembro. Caso a solicitação não seja atendida, Gonet pede a realização de um novo sorteio de relator, excluindo os ministros Nunes Marques, André Mendonça, Alexandre de Moraes e Dias Toffoli, que foram citados em relatórios da Polícia Federal que apontam ligações deles com o banqueiro Daniel Vorcaro.",
+   "Em 12 de setembro, Fachin havia assumido duas investigações que estavam sob a relatoria de Mendonça: o caso Master e a apuração de um esquema de fraudes em descontos do INSS. Segundo o histórico apresentado, a transferência ocorreu depois que a PF identificou menções a integrantes da própria Corte no celular de Vorcaro, e Moraes alegou supostas irregularidades na conduta de Mendonça como relator. Desde 10 de dezembro, o caso retornou à relatoria de Mendonça.",
+   "Ao justificar a decisão, Fachin afirmou que, diante da relevância do pedido da PGR, é prudente ouvir o atual relator antes de se manifestar. Segundo ele, a medida busca assegurar o respeito ao devido processo legal e não antecipa entendimento sobre o mérito da solicitação. O ministro também ressaltou que a preocupação da própria PGR com possíveis futuras nulidades deve orientar a análise, e que, embora o tema seja urgente, é necessário garantir a segurança jurídica das decisões."
+  ],
+  "tags": [
+   "STF",
+   "Banco Master",
+   "Edson Fachin",
+   "André Mendonça"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
+    "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/YD3CqMBDU-ybo1dlEp73eVe5gLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52733072438_a841b60b4d_o.jpg?itok=Tykkm2PN",
+   "credito": "© Carlos Moura/SCO/STF / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T14:44:05+00:00"
+ },
+ {
   "id": "ccb167cb1a",
   "slug": "justica-determina-que-light-restabeleca-energia-em-ate-24-horas-no-rio-ccb167",
   "editoria": "brasil",
@@ -264,7 +603,12 @@
     "url": "https://ge.globo.com/ac/futebol/times/independencia/noticia/2026/12/26/curtinha-independencia-unifica-elenco-neste-sabado-e-faz-primeiro-treino-coletivo-em-rio-branco.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://rtv.es.gov.br/Media/radio/TVE/Slider/imagem%20jogo%20capixabao%202025%20credito%20henrique%20montovanelli_FES.jpg",
+   "credito": "Henrique Montovanelli/FES / RTV-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-26T13:43:36+00:00",
   "sem_foto_ok": true
  },
@@ -20748,356 +21092,6 @@
   ],
   "imagem": null,
   "publicado_em": "2026-12-24T08:43:19+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "4ee4c79f3b",
-  "slug": "gremio-prudente-empata-sem-gols-no-segundo-tempo-de-jogo-treino-contra-4ee4c7",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Grêmio Prudente empata sem gols no segundo tempo de jogo-treino contra o Maringá",
-  "linha_fina": "Partida no CT do Maringá encerrou a quarta semana de pré-temporada do Carcará, que estreia na Série A3 em 24 de janeiro.",
-  "corpo": [
-   "O Grêmio Prudente realizou na manhã desta quarta-feira um jogo-treino contra o Maringá, no CT da equipe paranaense. A atividade encerrou a quarta semana de pré-temporada do Carcará, que se prepara para a Série A3 do Campeonato Paulista de 2027.",
-   "O confronto foi dividido em dois tempos de 40 minutos. No primeiro, o Maringá venceu por 2 a 0. No segundo, as equipes não marcaram gols.",
-   "O técnico Fahel Júnior avaliou positivamente a atividade e destacou o nível de competitividade do adversário, que conquistou recentemente o acesso à Série B do Campeonato Brasileiro e manteve grande parte do elenco. Segundo o treinador, o jogo foi disputado de fato, e não em formato de duelos.",
-   "Fahel afirmou que a partida colocou as duas equipes em situações que devem aparecer ao longo da temporada na Série A3. Para ele, o grupo retorna após o Natal motivado para os desafios da competição, tanto em resultado quanto em competitividade.",
-   "O Carcará estreia na competição no dia 24 de janeiro, contra a Inter de Bebedouro, fora de casa."
-  ],
-  "tags": [
-   "Grêmio Prudente",
-   "Maringá",
-   "pré-temporada",
-   "Série A3"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Grêmio Prudente encerra quarta semana de pré-temporada com jogo-treino contra o Maringá",
-    "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/24/gremio-prudente-encerra-quarta-semana-de-pre-temporada-com-jogo-treino-contra-o-maringa.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1613125479732-14543c793349?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8c29jY2VyJTIwdHJhaW5pbmclMjBtYXRjaHxlbnwxfDB8fHwxNzk4MTAyMDMyfDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1613125479732-14543c793349?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8c29jY2VyJTIwdHJhaW5pbmclMjBtYXRjaHxlbnwxfDB8fHwxNzk4MTAyMDMyfDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Omar Ramadan / Unsplash",
-   "autor": "Omar Ramadan",
-   "autor_url": "https://unsplash.com/@omarvellous14?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "2 men playing soccer on green grass field during daytime",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-24T08:43:23+00:00"
- },
- {
-  "id": "53b117893c",
-  "slug": "musk-e-huang-relacao-de-bilhoes-une-spacex-e-nvidia-com-tensoes-por-pr-53b117",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Musk e Huang: relação de bilhões une SpaceX e Nvidia, com tensões por preços",
-  "linha_fina": "Maior cliente da Nvidia, a SpaceX depende dos chips da fabricante, e Musk tenta reduzir essa dependência enquanto defende o CEO Jensen Huang.",
-  "corpo": [
-   "Elon Musk se tornou um dos defensores mais enfáticos de Jensen Huang quando o cargo de CEO da Nvidia esteve ameaçado no mês passado. Musk disse, no DealBook Summit do The New York Times, que Huang era insubstituível e comparou sua saída a tirar Michael Jordan do time. Ele também pediu nas redes sociais que Huang fosse reconduzido, assinou uma petição de apoio e se ofereceu para contratá-lo. Após o retorno de Huang ao comando da fabricante de chips, Musk comemorou publicamente.",
-   "Por trás dessa defesa há uma relação de mais de uma década, na qual os negócios das duas empresas se entrelaçam. Segundo pessoas com conhecimento das finanças da Nvidia, a SpaceX se tornou a maior cliente da companhia. A empresa caminha para comprar cerca de US$ 250 bilhões em chips no próximo ano, o que representa aproximadamente um terço das vendas projetadas da Nvidia, estimadas em US$ 700 bilhões.",
-   "Segundo quatro pessoas que conhecem a relação, a Nvidia concedeu descontos à SpaceX e, em alguns casos, permitiu que ela furasse a fila de compra de componentes. Quando surgem problemas, Musk recorre diretamente a Huang. Em contrapartida, Musk tem defendido publicamente o executivo. A relação, porém, também registra atritos sobre preços, e Musk busca alternativas para tornar suas empresas menos dependentes da fabricante, como o plano anunciado em março para a Terafab, uma joint venture entre Tesla e SpaceX voltada à produção de chips, cuja primeira fase no Texas deve custar US$ 16,8 bilhões.",
-   "Procurados, Musk, a SpaceX e a Tesla não responderam aos pedidos de comentário. A Nvidia afirmou que não manifestou preocupação com as iniciativas de Musk e que essa não seria uma representação fiel de seu pensamento, sem fazer outros comentários. Segundo a Nvidia, a prioridade de entrega é dada a empresas que já concluíram seus centros de dados, e Huang afirmou publicamente que a companhia não oferece tratamento preferencial."
-  ],
-  "tags": [
-   "Elon Musk",
-   "Jensen Huang",
-   "Nvidia",
-   "SpaceX"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Por dentro da relação de Elon Musk com Jensen Huang",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/por-dentro-da-relacao-de-elon-musk-com-jensen-huang.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/ZR2W3xD4YY6atlnvTEONPYXGVVo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/06/amcham_-_mesa_redonda_com_fernando_haddad.jpg?itok=ppw-9FMe",
-   "credito": "© Diogo Zacarias/Min.Fazenda / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T08:43:32+00:00"
- },
- {
-  "id": "cb055cf4aa",
-  "slug": "trabalhadores-tentam-salvar-colega-soterrado-em-obra-em-registro-sp-cb055c",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Trabalhadores tentam salvar colega soterrado em obra em Registro (SP)",
-  "linha_fina": "Jonatas Ribeiro Silva, de 27 anos, ficou cerca de 30 minutos sob terra após desmoronamento de barranco e segue internado em estado estável.",
-  "corpo": [
-   "Trabalhadores usaram as próprias mãos para tentar libertar um colega que ficou soterrado após o desabamento de um barranco na tarde de terça-feira (22), na Rua Yoshico Samitsu, no bairro Serrote, em Registro, no interior de São Paulo. Jonatas Ribeiro Silva, de 27 anos, permaneceu sob a terra por cerca de 30 minutos, até a chegada do Corpo de Bombeiros.",
-   "Segundo a corporação, Jonatas trabalhava na construção de um muro de arrimo quando o barranco começou a ceder. Os colegas conseguiram deixar a área, mas ele ficou com um dos pés preso entre os arames, caiu e foi atingido pelo material. Antes da chegada do socorro, os trabalhadores chegaram a usar uma minicarregadeira, conhecida como Bobcat, para tentar retirá-lo, sem sucesso. Enquanto aguardavam os bombeiros, permaneceram ao lado dele, conversando para mantê-lo consciente.",
-   "Ao chegar ao local, a equipe administrou oxigênio ao homem e monitorou seus sinais vitais enquanto retirava terra e pedras. Para liberá-lo, foi preciso cortar a tela de arame e remover o material que prendia suas pernas. Os bombeiros informaram que Jonatas apresentava um ferimento corto-contuso na perna esquerda e contusões na região das costelas. Após o resgate, recebeu os primeiros atendimentos e foi encaminhado à Unidade de Pronto Atendimento (UPA) de Registro.",
-   "Em nota, a Prefeitura de Registro informou que ele foi transferido para o Hospital Regional de Registro e que, segundo as últimas informações, apresenta fraturas, está consciente e em condição clínica estável. Em contato com a reportagem, a esposa de Jonatas, Beatriz Dias Araújo, afirmou que ele segue em observação. Jonatas está internado na Unidade de Terapia Intensiva (UTI) do hospital."
-  ],
-  "tags": [
-   "Registro",
-   "soterramento",
-   "acidente de trabalho",
-   "Corpo de Bombeiros"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Trabalhadores cavaram com as mãos para tentar salvar colega soterrado no litoral de SP",
-    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/24/trabalhadores-cavaram-com-as-maos-para-tentar-salvar-colega-soterrado-no-litoral-de-sp.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/7RV8aLPM8VPGNZc2lzW7Sj4mWNU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/07/porto_da_terra_preta_em_manacapuru_desaba.jpg?itok=4GRzKHFj",
-   "credito": "© Vereador Sassá / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T08:43:39+00:00"
- },
- {
-  "id": "b268279e0f",
-  "slug": "jair-ventura-diz-que-inter-tem-pressa-e-define-a-volta-a-serie-a-como-b26827",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Jair Ventura diz que Inter tem pressa e define a volta à Série A como principal objetivo",
-  "linha_fina": "Novo técnico do clube gaúcho fala sobre a reconstrução do elenco, os transfer bans e a aposta em jogadores da base.",
-  "corpo": [
-   "O técnico Jair Ventura, anunciado há menos de uma semana como treinador do Internacional, concedeu entrevista exclusiva ao ge em que expôs os desafios da reconstrução do clube gaúcho após o rebaixamento. Ao longo da conversa, ele repetiu 26 vezes a palavra \"gigante\" para se referir ao Inter, expressão que, segundo ele, passou a ser o mantra da comissão técnica.",
-   "Segundo o treinador, o clube encontrou um ambiente marcado por incertezas, jogadores abatidos e a necessidade de reformular boa parte do elenco. Ele afirmou que a diretoria já deixou claro o cenário financeiro e que haverá mudanças no grupo. Jair destacou a urgência da montagem da equipe, já que a estreia está prevista para os dias 9 ou 10, e disse que o principal objetivo da temporada é o retorno à Série A, sem desprezar a Copa do Brasil e o Campeonato Gaúcho.",
-   "Sobre o mercado, o técnico explicou que o clube trabalha com investidores para quitar pendências que impedem a inscrição de atletas, incluindo cinco transfer bans. Ele afirmou que as contratações devem seguir critérios de qualidade e viabilidade financeira, com um teto preestabelecido, e que atletas da base terão espaço, sendo escalados conforme o desempenho, independentemente da idade.",
-   "Jair também comentou a importância de contar com um goleiro e jogadores experientes como pilares da equipe, citando experiências anteriores em Vitória e Santos. Ao projetar a temporada, disse que o grupo precisa encarar a oportunidade de reerguer o clube e voltar a ser protagonista."
-  ],
-  "tags": [
-   "Inter",
-   "Jair Ventura",
-   "Série A",
-   "reconstrução"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Jair Ventura revela bastidores de início no Inter, estabelece mantra e cita urgência: \"Temos pressa\"",
-    "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/24/jair-ventura-revela-bastidores-de-inicio-no-inter-estabelece-mantra-e-cita-urgencia-temos-pressa.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/l2Kxxhe6uYON4vz7-agrE_i6wVU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/radio_nacional_am_mcajr_abr_1910221626.jpg?itok=OBX0JR5u",
-   "credito": "© Marcello Casal JrAgência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T08:43:44+00:00"
- },
- {
-  "id": "5c72b3fc84",
-  "slug": "nicolas-flamel-personagem-que-liga-harry-potter-e-jorge-ben-jor-viveu-5c72b3",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Nicolas Flamel, personagem que liga Harry Potter e Jorge Ben Jor, viveu em Paris no século 14",
-  "linha_fina": "Figura histórica inspirou a saga de J.K. Rowling e o álbum 'A Tábua de Esmeralda', de 1974, mas a alquimia atribuída a ele não se sustenta.",
-  "corpo": [
-   "O francês Nicolas Flamel é a figura que conecta a saga Harry Potter ao cantor Jorge Ben Jor. Ele viveu em Paris entre o século 14 e o início do século 15 e ficou conhecido como escritor, livreiro e suposto alquimista.",
-   "Em 1364, Flamel casou-se com Perenelle, uma viúva rica. O casal ganhou notoriedade na cidade por sua fortuna e por obras de caridade, como a construção de hospitais, igrejas e abrigos. Ele morreu em 22 de março de 1418.",
-   "A fama de alquimista cresceu depois de sua morte, impulsionada por uma lenda que atribuía a ele a descoberta da Pedra Filosofal. Segundo o mito, ele não teria morrido de fato, e suas tumbas, quando abertas, guardariam apenas suas roupas. A autora J.K. Rowling usou essa lenda como base do primeiro livro da saga, em que Flamel aparece como personagem centenário.",
-   "No Brasil, a figura inspirou Jorge Ben Jor, que o citou como seu 'muso' em entrevista à revista Trip, em 2009. Em 1974, o cantor lançou o álbum 'A Tábua de Esmeralda', com a faixa 'O Namorado da Viúva', em homenagem ao alquimista. Ben Jor relatou ter visitado, com Gilberto Gil, o restaurante instalado na antiga casa de Flamel em Paris, experiência que descreveu como sobrenatural.",
-   "Pesquisas recentes desfazem a lenda. Documentos inéditos, incluindo o testamento do francês, foram analisados em 2024 e apresentados em exposição do Museu de Cluny, em Paris, onde também está exposta a lápide original de Flamel. Esses materiais indicam que ele nunca praticou alquimia. A casa de pedra onde viveu, na rue de Montmorency, 51, ainda existe e abriga o restaurante Auberge Nicolas Flamel."
-  ],
-  "tags": [
-   "Nicolas Flamel",
-   "Harry Potter",
-   "Jorge Ben Jor",
-   "alquimia"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Quem é o personagem do século 14 que liga Jorge Ben Jor à saga 'Harry Potter'",
-    "url": "https://g1.globo.com/pop-arte/noticia/2026/12/24/quem-e-o-personagem-do-seculo-14-que-liga-jorge-ben-jor-a-saga-harry-potter.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/yvyUupCaPi-QO6hHsPYUzWE9ysY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/14/library-488690.jpg?itok=BP9y0M7X",
-   "credito": "© jarmoluk/PixaBay / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T08:43:49+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "a4eb5e538e",
-  "slug": "caneta-de-insulina-fornecida-ao-sus-acumula-queixas-e-e-alvo-de-alerta-a4eb5e",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Caneta de insulina fornecida ao SUS acumula queixas e é alvo de alerta técnico da Anvisa",
-  "linha_fina": "Modelo reutilizável da GlobalX, principal fornecedora de insulina do SUS, concentra notificações; empresa atribui maioria dos casos a uso inadequado.",
-  "corpo": [
-   "Um modelo de caneta reutilizável para aplicação de insulina, fornecido pela empresa GlobalX ao Ministério da Saúde, é o produto com mais notificações no Notivisa, sistema da Anvisa (Agência Nacional de Vigilância Sanitária) voltado a profissionais de saúde e fabricantes. Até 15 de dezembro de 2026, o dispositivo somava cerca de 3.800 notificações, o equivalente a 11,5% do total registrado no painel, à frente de cateteres e implantes dentários. Cerca de 3.600 são queixas técnicas por suspeita de defeito, e 172 são eventos adversos. A quebra do material é o problema mais frequente, com 57% dos casos.",
-   "A Anvisa elaborou duas notas técnicas sobre o caso. Em novembro de 2025, técnicos descreveram notificações de pacientes com suspeitas de complicações como cetoacidose, falência renal e necessidade de diálise, ressaltando que os relatos, por si, não comprovam relação com a caneta. Em março de 2026, o documento afirmou que o produto não alcançava o desempenho previsto, \"sugerindo falha intrínseca ao seu projeto de desenvolvimento\", e que a empresa não apresentava justificativa plausível para os desvios de qualidade. A nota levantou a hipótese de erros estruturais no controle de qualidade.",
-   "A GlobalX, principal fornecedora de insulina do SUS, tem contratos de ao menos R$ 890 milhões com o ministério desde 2024. A empresa afirma não ter recebido notificações de eventos adversos graves com suspeita de relação com internações e diz que mais de 90% das ocorrências decorrem de uso inadequado do modelo antigo, enquanto cerca de 8% foram associados a falhas mecânicas ou estruturais. Segundo a companhia, foram entregues 5,86 milhões de canetas ao SUS, e mais de 99,6% das unidades do primeiro modelo não tiveram registro de notificação.",
-   "Segundo o Ministério da Saúde, o primeiro modelo não é mais distribuído, mas ainda está em uso, pois tem validade de até três anos. Após as queixas, a GlobalX passou a fornecer uma versão reformulada, com materiais mais resistentes. A pasta afirma ter recolhido 26 mil canetas avariadas e que a empresa enviou 41 mil unidades de reposição. Em respostas à Folha, secretarias estaduais apontaram números maiores: São Paulo citou cerca de 69 mil canetas avariadas, dado que a GlobalX contesta, e o Paraná relatou a devolução de 32 mil unidades.",
-   "A Anvisa manteve o registro do modelo antigo após reavaliação concluída em fevereiro de 2026, e as melhorias foram incorporadas apenas ao novo modelo. Em maio de 2026, a agência autorizou novas importações de insulina da empresa, que não tem registro na Anvisa e foi adquirida de forma emergencial, sem menção aos alertas técnicos. Questionada, a agência disse que não há conflito entre os posicionamentos, pois o alerta se referia ao modelo anterior à reavaliação, e afirmou que orientou profissionais e pacientes a notificar problemas, o que ajudaria a explicar o aumento nos registros."
-  ],
-  "tags": [
-   "Anvisa",
-   "insulina",
-   "SUS",
-   "GlobalX"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Caneta de insulina do SUS acumula queixas e é alvo de alerta técnico da Anvisa",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/caneta-de-insulina-do-sus-acumula-queixas-e-e-alvo-de-alerta-tecnico-da-anvisa.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/DQKkpKtGmxj5bpDavv08WuqML_g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/insulina_teste_05082110262.jpg?itok=V9CCs4Yv",
-   "credito": "© Marcello Casal jr/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T08:43:56+00:00"
- },
- {
-  "id": "6682f5491a",
-  "slug": "piscina-desaba-em-predio-em-construcao-em-mongagua-e-causa-estragos-no-6682f5",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Piscina desaba em prédio em construção em Mongaguá e causa estragos no litoral paulista",
-  "linha_fina": "Estrutura estava em fase de testes e não houve feridos; construtora aguarda perícia para apontar a causa do incidente.",
-  "corpo": [
-   "Uma piscina que desabou em um prédio em construção em Mongaguá, no litoral de São Paulo, estava em fase de testes no momento em que cedeu. O incidente ocorreu na terça-feira (22), no edifício localizado na Avenida São Paulo, no bairro Jardim Luciana. O local estava desocupado e ninguém ficou ferido. Imagens divulgadas mostram o volume de água que atingiu os dois pavimentos inferiores da construção.",
-   "Segundo o engenheiro civil Marcelo Carvalho, responsável técnico da construtora, a piscina já havia sido preenchida com água durante os procedimentos de teste, que incluem enchimento, esvaziamento e impermeabilização antes de um novo enchimento. Ele afirmou, em entrevista à TV Tribuna, que a estrutura tinha sido aprovada nos testes iniciais. Ainda de acordo com o engenheiro, a piscina estava pronta havia bastante tempo, e a construtora aguarda o resultado da perícia para identificar a causa do desabamento.",
-   "Na quarta-feira (23), representantes da Defesa Civil de Mongaguá, da Construmoura, responsável pelo edifício, do Conselho Regional de Engenharia e Agronomia (Crea) e da Unidade Gestora de Obras Públicas se reuniram na sede da construtora. Depois do encontro, técnicos vistoriaram o prédio para elaborar um laudo parcial, que permitirá a retirada dos resíduos que escoaram para a garagem do edifício vizinho, nos fundos do terreno.",
-   "A Defesa Civil informou que a construtora deverá apresentar, em um prazo de 20 a 30 dias, um laudo técnico que ateste a estabilidade de toda a estrutura. Já a emissão do laudo parcial, necessária para autorizar a recomposição da área da piscina e a limpeza dos escombros, está prevista para o início de 2027. Em nota, a Prefeitura de Mongaguá afirmou que a Defesa Civil seguirá acompanhando o processo até a liberação total do empreendimento e a regularização para a retomada das obras."
-  ],
-  "tags": [
-   "Mongaguá",
-   "desabamento",
-   "piscina",
-   "Defesa Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Piscina que desabou em prédio no litoral de SP estava em fase de testes, diz engenheiro",
-    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/24/piscina-que-desabou-em-predio-no-litoral-de-sp-estava-em-fase-de-testes-diz-engenheiro.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/tqoTD85MiJH0K6vBoZ2zT2RTcFM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fq6yvvlwqaakdir.jpeg?itok=RBuODKqI",
-   "credito": "© Corpo de Bombeiros Militar do Espírito Santo / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T08:44:01+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "792c762808",
-  "slug": "joao-borne-joia-da-base-do-gremio-ganha-atencao-de-renato-e-e-aposta-p-792c76",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "João Borne, joia da base do Grêmio, ganha atenção de Renato e é aposta para o Gauchão",
-  "linha_fina": "Meia-atacante de 18 anos, artilheiro das categorias de base, se apresentou com o time sub-20 para o início do Campeonato Gaúcho de 2027.",
-  "corpo": [
-   "O Grêmio começará o Campeonato Gaúcho de 2027 com um grupo formado majoritariamente por jovens, e o meia-atacante João Borne, de 18 anos, é um dos nomes em destaque. Ele faz parte dos 28 atletas que se apresentaram na última terça-feira para a temporada estadual, sob o comando do treinador Kauê Belmonte, do sub-20. O grupo principal do clube só se reapresenta em 5 de janeiro, com o técnico Renato Portaluppi.",
-   "Nas categorias de base, Borne vem se destacando há algum tempo. Em 2025, foi o vice-artilheiro do Campeonato Brasileiro sub-17, com 15 gols em 22 jogos, e ajudou o Grêmio a chegar à final, derrota para o Atlético-MG. Em 2026, disputou a Copa São Paulo e as demais competições sub-20 da temporada, somando 13 gols em 21 partidas.",
-   "Natural de Maceió, o jovem está no clube desde 2022, quando chegou ao Centro de Formação e Treinamento Hélio Dourado, em Eldorado do Sul, para atuar na categoria sub-14. Ele passou a treinar com o elenco principal a partir de setembro, quando Renato assumiu a equipe, mas uma lesão muscular na coxa direita, sofrida em outubro, interrompeu essa sequência. Segundo o treinador, o momento da equipe, então na luta contra o rebaixamento, não era favorável à estreia do garoto, que foi relacionado para três partidas do Campeonato Brasileiro.",
-   "Ao comentar a situação em outubro, Renato afirmou que estava lapidando o atleta, descrito por ele como um garoto da base com futuro, mas ainda com 18 anos. Conforme apurado, Borne pode atuar em todas as posições do ataque, inclusive como falso centroavante, embora se sinta mais confortável como camisa 10 ou segundo atacante, atrás do centroavante, com chegada à área e finalização.",
-   "O empresário Gabriel Franceschi, que agencia a carreira do jovem, destacou a resiliência do atleta, que enfrentou fases no banco e fora de relação antes de se firmar nas categorias sub-17 e sub-20. Franceschi também avaliou que Renato tem histórico de lapidar jovens e que caberá ao atleta estar preparado quando for lançado. O contrato de Borne vai até junho de 2028 e tem multa rescisória de 60 milhões de euros, equivalentes a R$ 362 milhões."
-  ],
-  "tags": [
-   "João Borne",
-   "Grêmio",
-   "Gauchão",
-   "categorias de base"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Joia 2027: João Borne recebe atenção especial de Renato no Grêmio e é aposta para o Gauchão",
-    "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/joia-2027-joao-borne-recebe-atencao-especial-de-renato-no-gremio-e-e-aposta-para-o-gauchao.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/l2Kxxhe6uYON4vz7-agrE_i6wVU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/radio_nacional_am_mcajr_abr_1910221626.jpg?itok=OBX0JR5u",
-   "credito": "© Marcello Casal JrAgência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T08:44:07+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "b25987ed12",
-  "slug": "karla-coser-e-jack-rocha-do-pt-se-projetam-para-disputar-a-prefeitura-b25987",
-  "editoria": "politica-es",
-  "modo": "resumo",
-  "titulo": "Karla Coser e Jack Rocha, do PT, se projetam para disputar a Prefeitura de Vitória em 2028",
-  "linha_fina": "Duas parlamentares petistas são citadas como possíveis candidatas, e a escolha passará também pela disputa de forças internas do partido no Espírito Santo.",
-  "corpo": [
-   "O Partido dos Trabalhadores quer voltar a governar Vitória, capital do Espírito Santo, que não é administrada pela legenda desde 2012. Atualmente, o PT não governa nenhum dos 78 municípios capixabas. Na disputa de 2028, duas deputadas da sigla são apontadas como possíveis candidatas ao cargo.",
-   "São elas a deputada estadual Karla Coser, eleita em outubro deste ano após ter sido vereadora de Vitória, e a deputada federal Jack Rocha, reeleita para mais um mandato na Câmara e anunciada como ministra da Igualdade Racial no próximo governo Lula. Ambas têm menos de 45 anos e trajetórias recentes em ascensão. Apenas uma poderá ser a candidata do partido.",
-   "Karla afirmou que a candidatura a prefeita está em seu horizonte, mas ressaltou que é cedo para definições e que o projeto deve preceder o nome. Jack disse que Vitória está em seu radar, desde que a candidatura seja construída em uma frente ampla, e afirmou que pretende dedicar-se ao Espírito Santo enquanto ocupar o ministério, sem tratar de 2028 agora.",
-   "As duas pertencem a correntes internas diferentes do PT capixaba. Karla integra a Alternativa Socialista, que hoje comanda o diretório estadual, enquanto Jack é da Construindo um Novo Brasil, corrente do presidente Lula. Jack deixou a presidência estadual do partido no ano passado, e a correlação de forças internas deve influenciar a escolha da candidata.",
-   "Caso as duas avancem na pré-candidatura, há a possibilidade de uma disputa interna pela indicação do partido. Jack Rocha, que tomará posse como deputada federal em fevereiro, terá de se licenciar para assumir o ministério, e sua vaga será ocupada pela suplente Iriny Lopes. Karla e Jack tomam posse nos novos mandatos em 1º de fevereiro."
-  ],
-  "tags": [
-   "PT",
-   "Prefeitura de Vitória",
-   "Karla Coser",
-   "Jack Rocha"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Duas mulheres em ascensão no PT de olho na Prefeitura de Vitória",
-    "url": "https://www.agazeta.com.br/colunas/vitor-vogas/duas-mulheres-em-ascensao-no-pt-de-olho-na-prefeitura-de-vitoria-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/01/01/135425/normal@2x.jpg",
-   "credito": "Marcos Salles / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T07:43:11+00:00"
- },
- {
-  "id": "6a2e781ea1",
-  "slug": "chef-gaucho-prepara-risoto-natalino-de-quase-3-toneladas-e-distribui-c-6a2e78",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Chef gaúcho prepara risoto natalino de quase 3 toneladas e distribui ceia em Novo Hamburgo",
-  "linha_fina": "Ação reuniu mais de cem voluntários na Praça do Imigrante e foi auditada pela Ranking Brasil para o título de maior ceia de Natal do mundo.",
-  "corpo": [
-   "Uma ceia de Natal de proporções inéditas foi preparada na quinta-feira (23), na Praça do Imigrante, em Novo Hamburgo, na Região Metropolitana de Porto Alegre. O prato principal foi um risoto natalino de quase três toneladas, feito com uma tonelada de frango, uma tonelada e meia de arroz e cerca de 200 quilos de frutas cristalizadas. Para acompanhar, foram servidos 2 mil panetones e mais 2,5 toneladas de mesa de frutas.",
-   "A iniciativa foi do chef Edi Dagrê, conhecido por buscar recordes gastronômicos. Morador de Novo Hamburgo, ele afirma já ter conquistado 32 títulos e, para chegar ao 33º, inspirou-se em uma receita de família, o risoto preparado por sua avó. Segundo ele, não havia registro de ceia de Natal no livro de rankings, de modo que o recorde foi estabelecido pela própria ação.",
-   "A organização esperava receber entre 15 mil e 20 mil pessoas. Para viabilizar o preparo, foram inscritos mais de cem voluntários, entre eles o entregador André de Vargas, de 40 anos, que ajudou a mexer a panela. O preparo levou cerca de 11 horas: a água começou a ferver às 8h, os ingredientes foram adicionados a partir das 15h, e a ceia foi servida às 19h. Dagrê explicou que a pressão do gás e a medição dos temperos exigiram cuidado durante todo o processo.",
-   "Entre o público estava a trabalhadora de serviços gerais Jaqueline da Silva, de 59 anos, que chegou à praça três horas antes acompanhada dos netos e de uma amiga para acompanhar o preparo. A aposentada Regina Oliveira destacou o caráter solidário da ação. O recorde foi homologado pela Ranking Brasil ainda durante a noite, após auditoria que considerou quantidade de ingredientes e volume de alimento produzido."
-  ],
-  "tags": [
-   "Novo Hamburgo",
-   "ceia de Natal",
-   "recorde gastronômico",
-   "Edi Dagrê"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Maior ceia de Natal do mundo: risoto natalino de mais de 3 toneladas é preparado e distribuído no RS",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/24/maior-ceia-de-natal-do-mundo-risoto-natalino-toneladas-rs.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-24T07:43:17+00:00",
   "sem_foto_ok": true
  }
 ]
