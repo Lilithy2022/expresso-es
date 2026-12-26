@@ -1,5 +1,355 @@
 [
  {
+  "id": "7c2667cc70",
+  "slug": "onda-de-calor-segue-no-es-e-sabado-pode-chegar-a-40-c-7c2667",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Onda de calor segue no ES e sábado pode chegar a 40 °C",
+  "linha_fina": "Alerta vermelho do Inmet vai até segunda-feira, e a Climatempo prevê calor persistente até 1º de janeiro.",
+  "corpo": [
+   "O Espírito Santo enfrenta mais um dia de calor intenso neste sábado (26), com temperaturas que podem chegar a 40 °C em algumas cidades. Segundo o Incaper (Instituto Capixaba de Pesquisa, Assistência Técnica e Extensão Rural), a previsão é de sol predominante, pouca nebulosidade e tempo firme, sem expectativa de chuva em nenhuma região do estado.",
+   "De acordo com o Incaper, o calor deve ser sentido desde as primeiras horas do dia, e a sensação de abafamento tende a se intensificar a partir do fim da manhã e à tarde. As condições atmosféricas estáveis mantêm o sol ao longo do dia.",
+   "As máximas previstas variam por região: 37 °C na Grande Vitória, 40 °C na Região Sul, 33 °C na Região Serrana, 38 °C na Região Norte e 39 °C na Região Noroeste.",
+   "O Inmet mantém alerta vermelho de onda de calor para o estado. O aviso começou na quarta-feira (23) e segue até as 18h de segunda-feira (28). Já a Climatempo estima que a onda de calor deve persistir no território capixaba até 1º de janeiro, com temperaturas próximas de 40 °C."
+  ],
+  "tags": [
+   "onda de calor",
+   "Espírito Santo",
+   "Incaper",
+   "Inmet"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Onda de calor segue no ES e sábado pode chegar a 40 °C",
+    "url": "https://www.agazeta.com.br/clima/onda-de-calor-segue-no-es-e-sabado-pode-chegar-a-40-c-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/eaqN1ehnyYNAJA_0R7KBj-G3yiE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017613_0.jpg?itok=vbDIMjVv",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:04+00:00"
+ },
+ {
+  "id": "9123b55e5e",
+  "slug": "projeto-de-estudantes-da-ufes-cria-ia-gratuita-para-apoio-escolar-a-ne-9123b5",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Projeto de estudantes da Ufes cria IA gratuita para apoio escolar a neurodivergentes",
+  "linha_fina": "Tutor Educacional reúne recursos de personalização para estudantes com dislexia e autistas com maior necessidade de suporte.",
+  "corpo": [
+   "Estudantes da Universidade Federal do Espírito Santo (Ufes) desenvolveram uma ferramenta de inteligência artificial voltada a tornar o aprendizado mais acessível a pessoas neurodivergentes. Batizada de Tutor Educacional, a plataforma é gratuita e foi pensada para auxiliar nos estudos, especialmente de pessoas com dislexia e de autistas que precisam de maior suporte.",
+   "A criação está ligada ao projeto Quebra-Cabeça, idealizado por Catarina Carrareto, estudante de Física, e implementado entre 2023 e 2024. A iniciativa começou com foco em incentivar a educação e a participação de jovens em ambientes científicos, mas mudou de direção ao constatar a dificuldade de adaptar materiais didáticos para crianças e adolescentes neurodivergentes. \"Queríamos acessibilizar a educação para jovens e incentivar olimpíadas científicas e extracurriculares. Até que nós vimos uma precarização da adaptação para crianças neurodivergentes e decidimos focar isso como o principal objetivo do projeto\", afirmou Catarina.",
+   "A ideia surgiu em uma conversa entre Catarina e Miguel Magal, estudante de Engenharia responsável pela programação. Em vez de criar um modelo próprio, Miguel utilizou o Gemini como base e acrescentou configurações e instruções específicas para direcionar a ferramenta ao público atendido. As respostas são curtas e diretas, e ao final de cada uma a ferramenta apresenta um resumo com três pontos principais.",
+   "Entre os recursos estão a fonte OpenDyslexic, desenvolvida para facilitar a leitura por pessoas com dislexia, e a possibilidade de ajustar o tamanho das letras e o espaçamento entre as palavras. O usuário também pode fotografar uma página de livro e pedir que o conteúdo seja transcrito em formato mais acessível. A plataforma permite ainda sinalizar nível de energia e sobrecarga, reduzindo a quantidade de informações, além de controlar estímulos visuais e incorporar hiperfocos, interesses específicos do estudante, às explicações.",
+   "O contexto é de crescimento da educação especial no estado. Segundo dados do Censo Escolar 2026, do Inep, o Espírito Santo contabiliza 39.654 matrículas de Atendimento Educacional Especializado, sendo 26.714 na rede municipal, 8.356 na estadual e 4.584 na rede privada conveniada. Antes da inteligência artificial, o grupo já havia lançado um guia ilustrado de iniciação à pesquisa científica e um jogo de cartas para ensino de matemática a crianças com dificuldades de aprendizagem. A ferramenta pode ser acessada no site www.tutoreducacionalpqc.com.br."
+  ],
+  "tags": [
+   "Tutor Educacional",
+   "neurodivergentes",
+   "Ufes",
+   "inteligência artificial"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Projeto social lança IA para apoio escolar a pessoas neurodivergentes",
+    "url": "https://www.agazeta.com.br/es/cotidiano/projeto-social-lanca-ia-para-apoio-escolar-a-pessoas-neurodivergentes-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.alegre.es.gov.br/wp-content/uploads/2024/02/radio2.png",
+   "credito": "Gabriel Lemes/SCOS / ALEGRE-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:08+00:00"
+ },
+ {
+  "id": "3c05ee9146",
+  "slug": "jogadores-brasileiros-deixam-de-lado-os-apelidos-no-futebol-aponta-rep-3c05ee",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Jogadores brasileiros deixam de lado os apelidos no futebol, aponta reportagem",
+  "linha_fina": "Mudanças na cobertura esportiva, nas redes sociais e na gestão da imagem dos atletas enfraquecem a tradição dos apelidos.",
+  "corpo": [
+   "A tradição de dar apelidos a jogadores de futebol, marcante em diversos países e especialmente no Brasil, parece estar perdendo força. Especialistas ouvidos pela reportagem apontam uma série de fatores para essa mudança.",
+   "Na Itália, por exemplo, nomes como Il Pendolino, atribuído ao lateral Cafu, e Er Pupone, dado a Francesco Totti, fizeram parte da identidade de atletas do clube Roma, campeão do Campeonato Italiano em 2001. Segundo o consultor Riccardo Nasuti, os apelidos refletiam a personalidade dos jogadores, a cultura local e a relação emocional entre atletas, torcedores e imprensa.",
+   "Para o jornalista francês Johann Crochet, a cobertura esportiva atual, mais orientada por dados e estatísticas, deixa menos espaço para narrativas emotivas. Já o jornalista italiano Daniele Verri atribui parte da mudança à globalização e às redes sociais, que, segundo ele, reduziram as características culturais locais que favoreciam a criação de apelidos.",
+   "No Brasil, a prática era comum desde a infância, com apelidos dados por familiares, amigos e pelas partidas nas ruas. Na última Copa do Mundo, porém, quase todos os 26 convocados eram conhecidos pelo nome de batismo ou por variações dele. Claudio Fiorito, diretor da P&P Sport Management, afirma que a imagem dos atletas passou a ser tratada como marca, e que a mídia adotou postura mais cuidadosa ao evitar apelidos. Thiago Freitas, da Roc Nation Sports, afirmou que clubes também evitam apelidos informais para jovens talentos."
+  ],
+  "tags": [
+   "futebol",
+   "apelidos",
+   "jogadores brasileiros",
+   "cultura esportiva"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Por que jogadores brasileiros estão abandonando a arte dos apelidos no futebol",
+    "url": "https://www.agazeta.com.br/mundo/por-que-jogadores-brasileiros-estao-abandonando-a-arte-dos-apelidos-no-futebol-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/WP2AxVJkjLC3scHHx_eDltJf5vo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vinicius_junior_selecao_0.jpg?itok=QzwCXV6P",
+   "credito": "© Lucas Figueiredo/CBF / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:12+00:00"
+ },
+ {
+  "id": "afad572614",
+  "slug": "instabilidade-no-app-do-banestes-deixa-clientes-sem-acesso-a-pix-e-con-afad57",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "Instabilidade no app do Banestes deixa clientes sem acesso a Pix e contas no Natal",
+  "linha_fina": "Falhas começaram na terça-feira (22) e se estenderam a outros serviços; banco prevê normalização do Pix ainda neste Natal.",
+  "corpo": [
+   "Clientes do Banestes relatam, desde a terça-feira (22), dificuldades para realizar operações financeiras pelo aplicativo do banco. O problema começou com instabilidade no Pix e se estendeu a transferências via TED, pagamentos de contas, saques, consultas de saldo e até ao acesso ao aplicativo, segundo relatos de correntistas.",
+   "Em nota encaminhada na sexta-feira (25), o Banestes informou que as equipes técnicas trabalham na etapa final das manutenções necessárias para restabelecer o funcionamento do Pix, com previsão de normalização ainda neste Natal. O banco lamentou os transtornos e disse que manterá clientes e imprensa informados. Até o fechamento desta matéria, a instituição não respondeu aos questionamentos sobre a origem das falhas, a extensão dos problemas e se houve comunicado prévio sobre manutenção.",
+   "Nas redes sociais, correntistas relataram impossibilidade de pagar contas e compras de fim de ano, além de queixas sobre salários que não puderam ser movimentados. Servidores públicos estaduais estão entre os afetados, já que o período coincidiu com o pagamento dos salários do funcionalismo.",
+   "Segundo o advogado Hugo Weyn, especialista em Direito do Consumidor, o Código de Defesa do Consumidor se aplica à relação entre cliente e banco. Ele afirma que clientes que tiveram prejuízos, como multas e juros por contas não pagas, podem buscar indenização por danos materiais e, eventualmente, morais. Para isso, o consumidor deve reunir provas, como prints de avisos de falha, abrir reclamação no próprio banco e anotar os protocolos, podendo recorrer ao Procon, ao Consumidor.gov.br, ao Banco Central e ao Juizado Especial."
+  ],
+  "tags": [
+   "Banestes",
+   "Pix",
+   "apagão bancário",
+   "direito do consumidor"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Apagão do Banestes: não conseguiu pagar conta e boleto tem multa? Veja seus direitos",
+    "url": "https://www.agazeta.com.br/ta-no-lucro/apagao-do-banestes-nao-conseguiu-pagar-conta-e-boleto-tem-multa-veja-seus-direitos-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://seger.es.gov.br/media/Fotos%20Not%C3%ADcias/WhatsApp%20Image%202019-08-21%20at%2017.13.59%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=YYIKyDqowj3nE8W9Bi3lqx6QnNEaciGOfdcZPwVhvbA%3D",
+   "credito": "SEGER-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:15+00:00"
+ },
+ {
+  "id": "5718e1bd02",
+  "slug": "economia-capixaba-deve-crescer-acima-de-4-em-2026-com-destaque-para-in-5718e1",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "Economia capixaba deve crescer acima de 4% em 2026, com destaque para indústria e exportações",
+  "linha_fina": "Setor produtivo do Espírito Santo reage ao tarifaço americano e recebe novos investimentos, segundo análise do economista Orlando Caliman.",
+  "corpo": [
+   "A economia do Espírito Santo deve encerrar 2026 com crescimento superior a 4%, índice bem acima da média de 1,7% projetada para o país, segundo análise do economista Orlando Caliman, mestre em Economia e ex-secretário de Planejamento do estado. Trata-se do melhor desempenho desde 2021, quando a economia capixaba cresceu 6% após retração de 4,4% em 2020, impactada pela pandemia.",
+   "Caliman aponta quatro acontecimentos como determinantes para o resultado. O primeiro é a chegada da montadora GWM, que deixa o estado apenas como porta de entrada de produtos importados e passa a ser base de produção, abrindo espaço para o desenvolvimento local de cadeias de fornecedores e para a inserção em mercados globais. O segundo é o início das obras do laminador de tiras a frio da ArcelorMittal, que, segundo ele, cria oportunidades para indústrias como as de linha branca, automobilística e de máquinas e equipamentos.",
+   "O terceiro evento citado é a reação do setor exportador diante do tarifaço imposto pelos Estados Unidos. Até novembro de 2026, as vendas para aquele mercado cresceram 9,7% em relação ao mesmo período de 2025, e a participação dos Estados Unidos no total exportado pelo estado superou os percentuais de 2024 e 2025. O quarto fato é a entrada em funcionamento da Nova-ES, agência estadual de atração de investimentos, criada nos moldes de iniciativas já existentes em estados como São Paulo, Ceará, Pernambuco e Santa Catarina.",
+   "Na área de infraestrutura e logística, o texto menciona avanços em rodovias como as BR 101 e BR 262, na ferrovia EF 118, que liga ao Rio de Janeiro, e em portos como Imetame, Portocel, Vports e Porto Central. Segundo o economista, a economia capixaba inicia 2027 com perspectivas positivas, apesar da desaceleração prevista para o cenário nacional."
+  ],
+  "tags": [
+   "economia capixaba",
+   "Espírito Santo",
+   "ArcelorMittal",
+   "exportações"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "O ano de 2026 para a economia capixaba: por que investir no ES?",
+    "url": "https://www.folhavitoria.com.br/economia/o-ano-de-2026-para-a-economia-capixaba-por-que-investir-no-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ZV9kzScqUYleYYHosQ74dghUg7s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/24012014-porto_do_rio_10_0.jpg?itok=ISFsIuf_",
+   "credito": "© Tânia Rêgo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:19+00:00"
+ },
+ {
+  "id": "a14b3147b1",
+  "slug": "ituano-termina-2026-sem-acesso-a-a2-nem-a-serie-b-pelo-segundo-ano-seg-a14b31",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Ituano termina 2026 sem acesso à A2 nem à Série B pelo segundo ano seguido",
+  "linha_fina": "Eliminado na semifinal da Série A2 e na 15ª colocação da Série C, o clube paulista encerra a temporada após queda de rendimento e mudanças no departamento de futebol.",
+  "corpo": [
+   "O Ituano terminou a temporada de 2026 sem conquistar nenhum dos dois objetivos traçados no início do ano: o retorno à elite do Campeonato Paulista e o acesso à Série B do Campeonato Brasileiro. A equipe, treinada por Mazola Júnior, foi eliminada na semifinal da Série A2 pela Ferroviária, com derrota por 1 a 0 em Itu e empate por 1 a 1 em Araraquara, e encerrou sua participação na Série C na 15ª colocação, com seis vitórias, quatro empates e nove derrotas.",
+   "A campanha no estadual começou com boas expectativas. O time liderou a primeira fase em parte da competição e chegou às semifinais após o quadrangular, mas perdeu o confronto decisivo na prorrogação dos acréscimos do segundo tempo da partida de ida. O atacante Bruno Mezenga, principal contratação do planejamento, marcou dois gols na Série A2 e desperdiçou um pênalti na partida decisiva.",
+   "Na Série C, o Ituano chegou a ocupar a terceira colocação e a figurar entre os oito primeiros por seis rodadas seguidas, mas acumulou seis derrotas, um empate e uma vitória em oito partidas na reta final, o que levou à eliminação antes da última rodada. Problemas no gramado do Novelli Júnior, após a parceria entre a Prefeitura de Itu e o Kansas City Current, foram apontados por Mazola e pelo gestor da SAF, Juninho Paulista, como fatores que prejudicaram a equipe. Em maio, a partida contra o Confiança teve 193 pagantes, o menor público do estádio em mais de dez anos.",
+   "Após a temporada, Mazola Júnior deixou o comando técnico em setembro, por acordo com a gestão, encerrando sua terceira passagem com 157 partidas à frente do clube. Ao todo, 17 atletas tiveram as saídas anunciadas. Para 2027, o comando passou a ser de Fausto Dias, a pré-temporada terá mais de 45 dias e o clube já anunciou 15 reforços. Como alívio financeiro, o Ituano receberá em parcelas o equivalente a R$ 50 milhões pela venda de Gabriel Martinelli ao Al-Hilal, operação que envolve a porcentagem do clube e o direito de formador."
+  ],
+  "tags": [
+   "Ituano",
+   "Série A2",
+   "Série C",
+   "Mazola Júnior"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Retrospectiva 2026: Ituano vê sonho dos acessos virar pesadelo pelo segundo ano seguido",
+    "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/ituano/noticia/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/SEC6o2kte2qZqE0_KfrJAuHd8i0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/seried_mirassol_acesso.jpg?itok=p9GwEQ67",
+   "credito": "© Léo Roveroni / Agência Mirassol / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:29+00:00"
+ },
+ {
+  "id": "701f032bae",
+  "slug": "pague-menos-amplia-jornada-5x2-com-superfolga-e-short-friday-diz-ceo-701f03",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Pague Menos amplia jornada 5x2 com superfolga e short friday, diz CEO",
+  "linha_fina": "Rede de farmácias usa tecnologia para ampliar a escala sem novas contratações e afirma que espera reduzir rotatividade e absenteísmo.",
+  "corpo": [
+   "A Pague Menos ampliou a jornada 5x2 que implementou após o fim da escala 6x1 e passou a oferecer a chamada superfolga, com três dias consecutivos de descanso a cada seis semanas, sempre nos sábados, domingos e segundas-feiras. A empresa também adotou o short friday, um horário mais curto às sextas-feiras, na sede da companhia em Fortaleza (CE). Segundo a rede, a mudança foi feita com o uso de tecnologia, sem necessidade de contratações extraordinárias e mantendo o salário original dos funcionários.",
+   "Em entrevista ao Painel S.A., o CEO da rede, Jonas Marques, afirmou que a medida tem potencial para reduzir a rotatividade de funcionários, que hoje é de 32%, abaixo da média nacional, e o absenteísmo, que é a frequência de ausências no trabalho. Ele citou que o varejo como um todo ainda registra um volume expressivo de atestados. Marques também disse que os líderes e a diretoria seguem o novo horário, e que ele próprio deixa o trabalho às 15h nas sextas-feiras.",
+   "De acordo com o executivo, a empresa usou inteligência artificial para analisar a produtividade de cada loja e redistribuir os horários. Em algumas regiões com concentração de unidades, uma farmácia permanece aberta até as 23h como plantão, enquanto as demais fecham às 19h. Ele explicou que a escassez de farmacêuticos, que somam cerca de 6.000 profissionais na companhia, era um dos principais desafios, já que ampliar o horário de várias lojas exigiria novas contratações.",
+   "Na entrevista, Marques também comentou o cenário econômico para 2027, marcado pela manutenção dos juros em patamar elevado. Segundo ele, a expectativa de redução da taxa não se confirmou, e a empresa segue com a meta de reduzir sua alavancagem, que passou de 3,9 vezes para pouco abaixo de 1,8 vez entre o início de sua gestão e o fechamento deste ano. Ele afirmou que a rede analisa reduzir o ritmo de abertura de novas lojas, sem interromper a expansão."
+  ],
+  "tags": [
+   "Pague Menos",
+   "escala 5x2",
+   "varejo",
+   "farmácias"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "'Sou o primeiro a ir embora', diz CEO da Pague Menos após ampliar escala 5x2",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sou-o-primeiro-a-ir-embora-diz-ceo-da-pague-menos-apos-ampliar-escala-5x2.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ZXq1yzd-8oxkkPt8Q5GV4qAzhPo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/04/_raf1209.jpg?itok=JtpnVPeH",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:34+00:00"
+ },
+ {
+  "id": "6b76bde1b7",
+  "slug": "reportagem-aponta-que-lobos-gigantes-da-colossal-biosciences-sao-lobos-6b76bd",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Reportagem aponta que 'lobos-gigantes' da Colossal Biosciences são lobos modificados",
+  "linha_fina": "Investigação do New York Times questiona alegações da empresa sobre ressurreição de espécie extinta e levanta suspeita de contrabando de fósseis.",
+  "corpo": [
+   "Uma reportagem do jornal norte-americano The New York Times questionou as alegações da empresa de biotecnologia Colossal Biosciences de ter trazido de volta animais extintos. Segundo a apuração, os canídeos apresentados pela companhia em abril do ano passado, descritos como semelhantes aos lobos-gigantes (Aenocyon dirus), extintos no fim da Era do Gelo, não seriam essa espécie, mas lobos atuais geneticamente modificados.",
+   "De acordo com a investigação, a empresa afirmara que os animais tinham 20 modificações genéticas, sendo 15 baseadas no DNA do lobo-gigante. O jornal apontou, porém, que foram feitas apenas cinco alterações no genoma, todas com base no DNA de cães modernos.",
+   "A mesma reportagem relatou problemas com os primeiros nascimentos. Uma das lobas morreu com dez dias de vida, e outra apresentou reversão sexual no útero da mãe de aluguel, nascendo com grandes feridas nas costas.",
+   "A apuração também mencionou a obtenção de restos fósseis dos moas, aves não voadoras gigantes da Nova Zelândia. Pela legislação do país, é necessário consultar o Ministério da Cultura e do Patrimônio antes de obter esse material, procedimento que, segundo a reportagem, a empresa não parece ter seguido.",
+   "Em resposta às revelações, a Colossal apresentou explicações que foram classificadas pelo colunista como desculpas esfarrapadas. A coluna também critica a promessa de que a manipulação do DNA permitiria controle sobre os seres vivos, defendendo que os sistemas biológicos são complexos demais para esse tipo de intervenção com a precisão necessária."
+  ],
+  "tags": [
+   "Colossal Biosciences",
+   "lobos-gigantes",
+   "edição genômica",
+   "extinção"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Cambalacho dos 'lobos-gigantes' mostra que biologia não é mágica",
+    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/colunas/reinaldojoselopes/2026/12/cambalacho-dos-lobos-gigantes-mostra-que-biologia-nao-e-magica.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1510853675132-58241c941e4f?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Nnx8Z3JheSUyMHdvbGZ8ZW58MXwwfHx8MTc5ODI4MTk1NXww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1510853675132-58241c941e4f?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Nnx8Z3JheSUyMHdvbGZ8ZW58MXwwfHx8MTc5ODI4MTk1NXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Michael LaRosa / Unsplash",
+   "autor": "Michael LaRosa",
+   "autor_url": "https://unsplash.com/@mlarosa97?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "selective focus photography of gray wolf",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-26T10:43:40+00:00"
+ },
+ {
+  "id": "8087c7c736",
+  "slug": "temporal-causa-alagamentos-e-ilha-onibus-em-campinas-chuva-chega-a-50-8087c7",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Temporal causa alagamentos e ilha ônibus em Campinas; chuva chega a 50,1 mm em 1 hora",
+  "linha_fina": "Defesa Civil contabilizou 51 ocorrências na cidade; meteorologistas avaliam que novos temporais são possíveis no sábado.",
+  "corpo": [
+   "Um temporal atingiu a região de Campinas (SP) na sexta-feira (25), entre o fim da tarde e o início da noite, provocando alagamentos, quedas de árvores e outros danos. Segundo o Centro Integrado de Informações Agrometeorológicas (Ciiagro), o volume de chuva em uma hora chegou a 50,1 mm na capital paulista do interior, entre 18h40 e 19h40. Em Pedreira, Vinhedo e Hortolândia, os registros também ficaram acima de 25 mm no mesmo período.",
+   "Na cidade, vias conhecidas por enchentes ficaram bloqueadas, como as avenidas Princesa d'Oeste, Ayrton Senna, Anchieta e Orosimbo Maia. Na Rua Césario Motta, no bairro Botafogo, um carro ficou submerso. Na Rua Doutor Joaquim de Souza Campos Júnior, um ônibus ficou ilhado com três passageiros. A Empresa Municipal de Desenvolvimento de Campinas (Emdec) monitorou 12 pontos de alagamento.",
+   "De acordo com a Defesa Civil municipal, até as 22h50 da sexta-feira foram registradas 51 ocorrências relacionadas à chuva: 46 de queda de árvore ou galho, três imóveis em risco, um destelhamento e uma queda de poste. Os casos foram distribuídos por bairros como Jardim Flamboyant, Jardim Santa Lúcia, Joaquim Egídio e Chácara da Barra.",
+   "Segundo o Centro de Pesquisas Meteorológicas e Climáticas Aplicadas à Agricultura (Cepagri), da Unicamp, a combinação de calor intenso e umidade favoreceu a formação dos temporais, que, apesar de isolados e de curta duração, podem trazer raios, vendavais e granizo. A chuva forte seguiu a um dia de calor elevado; Campinas registrou o Natal mais quente desde 2010.",
+   "O Cepagri avalia que o fenômeno pode se repetir neste sábado (26), pela persistência do calor, já que a região vive uma onda de calor, e pela aproximação de uma frente fria, que deve aumentar a umidade disponível. A recomendação do órgão é manter os cuidados com a hidratação, reduzir a exposição em atividades ao ar livre e buscar abrigo ao ouvir trovoadas.",
+   "A Defesa Civil orienta a população a procurar lugares fechados durante temporais, evitar áreas abertas e árvores e não atravessar áreas alagadas. Em áreas de risco, sinais como rachaduras no solo e nas paredes, inclinação de árvores e postes e água barrenta exigem que a pessoa deixe o local imediatamente. Alertas podem ser recebidos por SMS enviando o CEP para o número 40199. Em emergências, os contatos são 199 (Defesa Civil) e 193 (Corpo de Bombeiros)."
+  ],
+  "tags": [
+   "Campinas",
+   "temporal",
+   "chuva",
+   "Defesa Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Até 50,1 mm em 1h: entenda temporal que causou estragos na região de Campinas e por que evento pode ocorrer de novo",
+    "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/26/entenda-temporal-causou-estragos-regiao-campinas-por-que-evento-pode-ocorrer-de-novo.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/i9sACQRRTSPg_UFsOTZc1UOusQY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_mg_9173.jpg?itok=gxz3UMZg",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:45+00:00"
+ },
+ {
+  "id": "6ca6d982e1",
+  "slug": "nacional-am-conquista-barezao-chega-a-final-da-copa-norte-e-garante-ac-6ca6d9",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Nacional-AM conquista Barezão, chega à final da Copa Norte e garante acesso à Série C",
+  "linha_fina": "Clube encerra jejum de 11 anos no Campeonato Amazonense e salva uma temporada marcada por frustrações para outras equipes do Estado.",
+  "corpo": [
+   "O Nacional-AM foi o principal destaque do futebol amazonense em 2026. Após 11 anos sem levantar a taça, o clube conquistou o Campeonato Amazonense ao vencer o Parintins por 2 a 0 no segundo turno e, na final contra o Amazonas, ganhou por 2 a 1, com gols de Hernane Brocador, de pênalti, e Renanzinho. Cirino descontou para a Onça-pintada. A 44ª taça estadual do clube voltou para a Vila Municipal.",
+   "Na Copa Norte, o Leão chegou pela primeira vez na história à decisão de uma competição regional, em seus 113 anos de existência. Na fase de grupos, aplicou uma goleada por 7 a 0 sobre o Paysandu, na Arena da Amazônia, resultado que o clube paraense não sofria desde o século passado. Após vencer o Porto Velho nos pênaltis na semifinal, o Nacional perdeu a final para o próprio Paysandu, com derrota por 1 a 0 em Belém e 4 a 2 em Manaus, no estádio Carlos Zamith, placar agregado de 5 a 2.",
+   "O clube também garantiu o acesso à Série C do Campeonato Brasileiro, competição que não disputava havia 20 anos.",
+   "Enquanto o Nacional comemorava, outras equipes do Estado tiveram um ano difícil. Amazonas, Manauara e Manaus foram eliminados precocemente da Copa do Brasil, e o Itacoatiara foi rebaixado na Série A2 do Brasileiro Feminino. O Amazonas, que havia caído da Série B em 2025, também teve frustrações, como a derrota na final estadual e a eliminação na Copa Norte. Na Série C, a equipe chegou a liderar a competição em alguns momentos, mas atrasos salariais e disputas judiciais prejudicaram o desempenho, e o clube terminou a Terceirona sem conquistar o acesso."
+  ],
+  "tags": [
+   "Nacional-AM",
+   "Campeonato Amazonense",
+   "Copa Norte",
+   "Série C"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Retrospectiva 2026: Nacional brilha, conquista acesso e salva ano do futebol amazonense",
+    "url": "https://ge.globo.com/am/futebol/noticia/2026/12/26/retrospectiva-2026-nacional-brilha-conquista-acesso-e-salva-ano-do-futebol-amazonense.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/NjA5oYcPwKCmw4PnqK7DoIQlGO8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/25/54879714239_1b7d63edea_o.jpg?itok=MjeBTmJd",
+   "credito": "© Marcos Ribolli/PontePress / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T10:43:50+00:00"
+ },
+ {
   "id": "759cd2fb48",
   "slug": "como-o-cerebro-reage-quando-um-dependente-em-apostas-deixa-de-jogar-759cd2",
   "editoria": "brasil",
@@ -20760,364 +21110,5 @@
   "imagem": null,
   "publicado_em": "2026-12-24T04:43:26+00:00",
   "sem_foto_ok": true
- },
- {
-  "id": "fd0dab4b9e",
-  "slug": "cartorios-de-sp-podem-deixar-de-abrir-aos-sabados-com-nova-escala-de-f-fd0dab",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Cartórios de SP podem deixar de abrir aos sábados com nova escala de folgas",
-  "linha_fina": "Sindicato dos escreventes mobiliza-se para que a folga extra da escala 6x1 seja definida aos sábados, em meio à norma do TJ-SP.",
-  "corpo": [
-   "A nova escala de trabalho definida pela Emenda Constitucional 141, que garante ao trabalhador formal duas folgas semanais, pode afetar a realização de casamentos civis em grandes cidades, onde parte significativa da demanda se concentra aos sábados. Em São Paulo, o Sindicato dos Escreventes e Auxiliares Notariais e Registrais (Seanor) iniciou uma mobilização para que a folga adicional, resultante do fim da escala 6x1, seja fixada nesse dia.",
-   "Uma norma da Corregedoria do Tribunal de Justiça de São Paulo (TJ-SP) determinou que caberá a cada juiz corregedor decidir sobre o funcionamento dos cartórios aos sábados. Segundo a regra, a decisão deverá levar em conta a situação de cada cartório, as necessidades e os costumes locais, além de critérios objetivos, como a demanda média por serviços aos sábados nos últimos 12 meses.",
-   "Na capital paulista, os cartórios seguem abertos aos sábados por enquanto. Dados da Associação dos Registradores de Pessoas Naturais do Estado de São Paulo (Arpen-SP) indicam que, de janeiro a novembro, 53% dos casamentos civis realizados na cidade ocorreram nesse dia: foram 27,5 mil de um total de 51,4 mil registrados nos cartórios de registro no período.",
-   "Em nota, o Seanor classificou a norma do TJ-SP como um avanço, por permitir que os juízes corregedores decidam sobre a abertura aos sábados. O sindicato afirmou que critérios de organização do atendimento à população não devem servir de justificativa para o descumprimento de direitos trabalhistas e que a organização dos serviços não pode sacrificar o repouso, a saúde e a dignidade de quem os executa."
-  ],
-  "tags": [
-   "cartórios",
-   "escala 6x1",
-   "casamentos civis",
-   "TJ-SP"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Escreventes cobram nova escala, e SP pode ficar sem casamentos aos sábados",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/escreventes-cobram-nova-escala-e-sp-pode-ficar-sem-casamentos-aos-sabados.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/xBgImOAlEQl_bLprN_mmkdtrDL8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/mcm_7925.jpg.jpg?itok=kXpuxbb8",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T04:43:32+00:00"
- },
- {
-  "id": "4ae2970218",
-  "slug": "governo-trump-negocia-venda-do-complexo-da-cruz-vermelha-em-washington-4ae297",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Governo Trump negocia venda do complexo da Cruz Vermelha em Washington à fundação de sua biblioteca",
-  "linha_fina": "Acordo de US$ 25 milhões, equivalente a um quarto da avaliação do imóvel, provoca críticas de democratas, que prometem investigar e barrar a transação.",
-  "corpo": [
-   "O governo do presidente Donald Trump anunciou um acordo para vender o complexo histórico da Cruz Vermelha, em Washington, à fundação da biblioteca presidencial que leva o nome do republicano. O imóvel ocupa um quarteirão ao lado da Casa Branca. Segundo a reportagem, a transação é de US$ 25 milhões, valor equivalente a um quarto da avaliação do prédio. A negociação foi conduzida em sigilo e surpreendeu os dirigentes da organização humanitária.",
-   "A fundação é presidida pelo filho do presidente, Eric Trump, e pelo genro, Michael Boulos. Embora o projeto original da biblioteca previsse Miami como sede, a aquisição indica que Trump pretende ampliar sua presença na capital americana.",
-   "A operação gerou forte reação política. Democratas falaram em corrupção, e David Urban, estrategista político e ex-conselheiro de Trump, classificou o negócio como uma espécie de autonegociação. O líder democrata na Câmara, Hakeem Jeffries, afirmou que a venda ao que chamou de família Trump é a definição clássica de corrupção. Já o líder democrata no Senado, Chuck Schumer, disse que somente o Congresso pode alterar a lei e que a transação representa benefício próprio. Os democratas, que terão maioria no Congresso a partir de janeiro, prometeram investigar e bloquear o negócio.",
-   "Uma lei de 1913 determina que o governo federal mantenha a propriedade dos edifícios da Cruz Vermelha, sob supervisão da Administração de Serviços Gerais. O uso permanente do imóvel, porém, foi cedido pelo Congresso à organização sem fins lucrativos na época. Segundo Trump, em publicação em sua rede social, o prédio precisa de reformas e representa custo para o governo, por não gerar receita de aluguel.",
-   "Diante da repercussão, Trump recuou parcialmente na terça-feira. Ao admitir que não sabia se conseguiria concretizar a operação, sugeriu estudar o uso dos edifícios como espaço adicional para a Casa Branca e a possibilidade de devolver a propriedade ao governo ao deixar o cargo.",
-   "A iniciativa se soma a outras mudanças promovidas pelo presidente na capital, algumas delas alvo de disputas judiciais, como a demolição da Ala Leste da Casa Branca para a construção de um salão de baile, a reforma do espelho d'água do Memorial Lincoln, a construção de um Arco do Triunfo e a inclusão do nome de Trump no Centro de Artes Kennedy."
-  ],
-  "tags": [
-   "Donald Trump",
-   "Cruz Vermelha",
-   "Washington",
-   "biblioteca presidencial"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Trump tenta incorporar complexo da Cruz Vermelha em Washington à sua biblioteca presidencial",
-    "url": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/23/trump-tenta-incorporar-complexo-da-cruz-vermelha-em-washington-a-sua-biblioteca-presidencial.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/mSgwUcPaaeMC2qpxG1h2tH7RUwE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/21477230-trump-vespera.jpg?itok=OatSxZEJ",
-   "credito": "© Michael Reynolds/ EPA/ Lusa / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T04:43:39+00:00"
- },
- {
-  "id": "90331783b6",
-  "slug": "tarcisio-defende-posse-de-deltan-dallagnol-e-diz-que-nao-ha-razao-para-903317",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Tarcísio defende posse de Deltan Dallagnol e diz que não há razão para barrá-lo",
-  "linha_fina": "Governador de São Paulo afirma que ex-procurador foi eleito pela vontade de eleitores do Paraná e critica a discussão sobre sua inelegibilidade no TSE.",
-  "corpo": [
-   "O governador de São Paulo, Tarcísio de Freitas (Republicanos), manifestou apoio à diplomação de Deltan Dallagnol (Novo), eleito para o Senado pelo Paraná. Em publicação nas redes sociais feita na terça-feira (22), ele afirmou que não existe motivo para que o ex-integrante do Ministério Público Federal, que atuou na Lava Jato, deixe de assumir o mandato. Tarcísio disse que não se pode punir quem não foi condenado e que a decisão não deve desconsiderar a escolha de cerca de três milhões de eleitores paranaenses.",
-   "A discussão no Tribunal Superior Eleitoral (TSE) gira em torno de um ponto específico: a Lei da Ficha Limpa torna inelegível por oito anos o membro do Ministério Público que pede exoneração enquanto responde a processo administrativo disciplinar. Para o relator, ministro Floriano de Azevedo Marques, a simples saída do cargo basta para a inelegibilidade, independentemente de punição. Já a defesa de Deltan sustenta que a questão é se o impedimento persiste, e não o que o tribunal decidiu sobre 2022. Segundo o material, Deltan deixou o Ministério Público em novembro de 2021, quando não havia processo disciplinar aberto, embora 15 procedimentos estivessem pendentes no Conselho Nacional do Ministério Público, que poderiam dar origem a um.",
-   "Em 2023, o TSE havia invalidado por unanimidade o registro de candidatura de Deltan a deputado federal, com o relator Benedito Gonçalves entendendo haver fraude à lei na saída antecipada. Para 2026, o Tribunal Regional Eleitoral do Paraná aprovou o registro por considerar que as apurações foram arquivadas sem sanção. Tarcísio argumenta que os procedimentos foram arquivados sem punição e que a elegibilidade deve ser avaliada a cada eleição.",
-   "Na quinta-feira (17), o TSE formou maioria para barrar o ex-procurador, mas um pedido de vista do ministro André Mendonça interrompeu o julgamento. Horas depois, Floriano suspendeu a diplomação, e o ministro Luiz Fux, do Supremo Tribunal Federal, a restabeleceu. Caso o registro seja cancelado, especialistas ouvidos pela Folha de S.Paulo afirmam que o caminho seria a realização de novas eleições, com a cadeira vaga até lá. A federação do PT defende a retotalização dos votos, o que daria a vaga a Alexandre Curi (Republicanos-PR), terceiro colocado na disputa."
-  ],
-  "tags": [
-   "Deltan Dallagnol",
-   "Tarcísio de Freitas",
-   "TSE",
-   "Ficha Limpa"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Tarcísio sai em defesa de Deltan e diz que 'não existe razão' para ex-procurador não assumir mandato",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-sai-em-defesa-de-deltan-e-diz-que-nao-existe-razao-para-ex-procurador-nao-assumir-mandato.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/F5KhcJ_usg9Dv1PWWP5hc9rvYi0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/17_retro_2023_deltan_dallagnol_e_cassado_pelo_tse.jpg?itok=V8vJenR4",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T04:43:47+00:00"
- },
- {
-  "id": "c02954d32a",
-  "slug": "nissan-negocia-com-toyota-e-honda-em-meio-a-pressao-por-caixa-e-divida-c02954",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Nissan negocia com Toyota e Honda em meio a pressão por caixa e dívidas",
-  "linha_fina": "Montadora japonesa, cujas ações atingiram mínima histórica, avalia parceria tecnológica com a Toyota e retomou conversas de integração com a Honda.",
-  "corpo": [
-   "A Nissan recorreu a rivais japonesas para enfrentar a restrição de caixa que pressiona a companhia. Segundo informações divulgadas pelo Financial Times com base em três pessoas a par do assunto, a montadora retomou as conversas para uma possível integração com a Honda, depois que as negociações anteriores fracassaram há dois anos. Além disso, a empresa mantém contatos preliminares com a Toyota para uma parceria que permitiria usar a tecnologia de motores híbridos da concorrente em veículos da Nissan.",
-   "As ações da Nissan chegaram a uma mínima histórica neste ano, por causa dos grandes pagamentos de dívida previstos para o próximo ano. Na quinta-feira (24), os papéis subiram mais de 13% na Bolsa de Tóquio, mas ainda acumulam queda superior a 25% no ano. Com isso, a companhia está avaliada em pouco mais de 1 trilhão de ienes, cerca de R$ 34,9 bilhões. A Toyota, por sua vez, vale US$ 321 bilhões, o equivalente a R$ 1,8 trilhão.",
-   "A situação financeira se deteriorou mesmo após a chegada de Ivan Espinosa ao comando da companhia, em abril de 2025. Segundo o material, a retração na China, a crise no Oriente Médio e as tarifas impostas pelos Estados Unidos frustraram a tentativa de retorno ao lucro e ao caixa positivo. Nos seis meses até setembro, o negócio automotivo consumiu 493 bilhões de ienes (cerca de R$ 17,2 bilhões), e o saldo líquido de caixa da unidade caiu para 831 bilhões de ienes, ante 990 bilhões um ano antes.",
-   "Para reduzir despesas, a Nissan prevê cortar 20 mil postos de trabalho e fechar sete fábricas, com meta de economizar 500 bilhões de ienes até março de 2027. Espinosa afirma que a fase mais dura da reestruturação está praticamente concluída e que novos modelos devem impulsionar as vendas, mas enfrenta pressão interna por cortes adicionais e questionamentos de investidores diante da concorrência dos veículos elétricos chineses.",
-   "Analistas avaliam que o cenário é delicado. A companhia terá custos com o serviço da dívida de quase 600 bilhões de ienes em 2027, incluindo 405 bilhões de ienes em vencimentos no período, segundo dados da LSEG Workspace. Todd Duvick, diretor-geral da CreditSights, afirmou que a empresa não pode resolver o problema apenas com novos empréstimos, pois o consumo de caixa dificultaria o crédito e poderia levá-la a buscar um parceiro salvador.",
-   "A Toyota afirmou que mantém discussões constantes com diversas empresas sobre possíveis parcerias, mas que nenhuma decisão específica foi tomada e que não considera, no momento, nenhuma aliança de capital. A Nissan declarou que não comenta especulações e que avalia diferentes possibilidades para reforçar sua competitividade. A Honda não se manifestou até a publicação. Uma pessoa próxima à Toyota disse que um investimento na Nissan também está em análise, em meio a preocupações com possíveis efeitos sobre fornecedores da própria Toyota caso a Nissan entre em colapso."
-  ],
-  "tags": [
-   "Nissan",
-   "Toyota",
-   "Honda",
-   "indústria automotiva"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Nissan recorre às rivais Toyota e Honda na luta pela sobrevivência",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/nissan-recorre-as-rivais-toyota-e-honda-na-luta-pela-sobrevivencia.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1777642328916-d96fc156f32b?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8Y2FyJTIwZmFjdG9yeSUyMGphcGFufGVufDF8MHx8fDE3OTgwODc1NzV8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1777642328916-d96fc156f32b?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8Y2FyJTIwZmFjdG9yeSUyMGphcGFufGVufDF8MHx8fDE3OTgwODc1NzV8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Lilian Do Khac / Unsplash",
-   "autor": "Lilian Do Khac",
-   "autor_url": "https://unsplash.com/@nailil?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "Car assembly line with robotic arms and car body",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-24T04:43:55+00:00"
- },
- {
-  "id": "3700674a15",
-  "slug": "veja-o-que-abre-e-o-que-fecha-no-natal-em-macapa-370067",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Veja o que abre e o que fecha no Natal em Macapá",
-  "linha_fina": "Serviços essenciais seguem funcionando, enquanto órgãos públicos, bancos e comércio terão horários alterados nos dias 24 e 25 de dezembro.",
-  "corpo": [
-   "Os atendimentos em órgãos públicos municipais e estaduais de Macapá terão alterações nos horários habituais ou ficarão suspensos na véspera de Natal, nesta quinta-feira (24), e no feriado de sexta-feira (25). Os serviços essenciais, como saúde, segurança pública e coleta de lixo, seguem funcionando normalmente durante todo o período natalino.",
-   "Na área da saúde, as unidades básicas funcionarão até as 12h na quinta-feira, enquanto as unidades de urgência e emergência operam normalmente. Na sexta-feira, permanecem em funcionamento apenas as unidades de urgência e emergência, entre elas a UPA Buritizal, o Instituto Macapaense de Pediatria (IMP) e as UBSs Perpétuo Socorro e Marcelo Cândia.",
-   "O comércio funciona normalmente na véspera, cabendo ao lojista decidir se reduz o horário. No feriado do dia 25, a orientação é que as lojas permaneçam fechadas. As agências bancárias atendem na quinta-feira e não funcionam na sexta-feira.",
-   "A agência do INSS em Macapá terá expediente reduzido até as 13h de quinta-feira e não abrirá na sexta-feira. Os serviços virtuais e por telefone seguem disponíveis pelo aplicativo Meu INSS e pela Central 135. Já a Secretaria Municipal de Assistência Social e seus equipamentos, como Cras, Creas e Centro Pop, atendem das 8h às 12h na quinta-feira e ficam fechados na sexta-feira, com retorno previsto para segunda-feira (28).",
-   "Os Conselhos Tutelares funcionarão em regime de plantão 24 horas nos dias 24 e 25. No Judiciário, o Tribunal de Justiça do Amapá está em recesso forense desde 20 de dezembro, atuando apenas em regime de plantão, com retorno das atividades administrativas previsto para 7 de janeiro de 2027. Na rede estadual, a véspera e o feriado de Natal são pontos facultativos, com os serviços essenciais mantidos."
-  ],
-  "tags": [
-   "Natal",
-   "Macapá",
-   "funcionamento",
-   "serviços públicos"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Veja o que abre e o que fecha na véspera e no dia de Natal em Macapá",
-    "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/24/veja-o-que-abre-e-o-que-fecha-na-vespera-e-no-dia-de-natal-em-macapa.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2023/12/14/123802/normal@2x.jpg",
-   "credito": "Jansen Lube / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:51:55+00:00"
- },
- {
-  "id": "c17a5324d2",
-  "slug": "pesquisa-datafolha-mostra-que-brasileiros-querem-prioridade-a-areas-so-c17a53",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Pesquisa Datafolha mostra que brasileiros querem prioridade a áreas sociais e à economia",
-  "linha_fina": "Levantamento feito em dezembro aponta que 89% querem atenção alta ou máxima a educação e saúde, e 75% à inflação e aos juros.",
-  "corpo": [
-   "Uma pesquisa do Datafolha indica que a maioria dos brasileiros não enxerga conflito entre priorizar as áreas sociais e a economia. Segundo o levantamento, 89% dos eleitores querem que o governo Lula dê atenção máxima ou alta a itens como educação e saúde, enquanto 75% defendem o mesmo tratamento para o controle da inflação e dos juros.",
-   "O levantamento foi realizado nos dias 16 e 17 de dezembro em 117 cidades, com 2.002 entrevistados. A margem de erro é de dois pontos percentuais, para mais ou para menos.",
-   "Entre as medidas sociais, 63% dos entrevistados pediram prioridade máxima e 26%, prioridade alta. Já na área econômica, 51% indicaram prioridade máxima e 24%, alta. Outros 14% sugeriram foco médio para a economia, e 6% e 3% pediram, respectivamente, baixa prioridade ou nenhuma.",
-   "O apoio à prioridade máxima para saúde, educação e habitação varia conforme a faixa etária e a escolaridade. A cobrança é maior entre os brasileiros de 25 a 34 anos, com 69%, do que entre os de 60 anos ou mais, com 54%. Entre os menos instruídos, o índice é de 54%, contra 66% entre os que têm ensino médio e 65% entre os de ensino superior.",
-   "Na campanha eleitoral, o presidente Lula buscou apresentar essas prioridades como opostas, ao criticar propostas de ajuste fiscal de seu adversário, Flávio Bolsonaro (PL), que, segundo o petista, afetariam programas sociais. Ao mesmo tempo, economistas e até relatórios do próprio governo apontam que a situação fiscal do país se tornou insustentável, e parte considerável dessa avaliação defende medidas como corte de gastos e desindexação de programas sociais e de aposentadorias do piso."
-  ],
-  "tags": [
-   "Datafolha",
-   "pesquisa eleitoral",
-   "políticas sociais",
-   "economia"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Datafolha: 89% querem prioridade máxima ou alta no social, e 75% na economia",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-89-querem-prioridade-maxima-ou-alta-no-social-e-75-na-economia.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/zH90QYzUPuKFmXs2T6MOLDrwMAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/mcm_8051.jpg.jpg?itok=YLhvgwQ7",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:52:01+00:00"
- },
- {
-  "id": "6fc05f336e",
-  "slug": "mogi-vence-uniao-corinthians-por-103-a-78-e-emenda-quinta-vitoria-segu-6fc05f",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Mogi vence União Corinthians por 103 a 78 e emenda quinta vitória seguida no NBB",
-  "linha_fina": "Com cinco jogadores na casa dos dois dígitos, equipe paulista superou o fator casa no Ginásio Arnão e segue na segunda colocação.",
-  "corpo": [
-   "O Mogi Basquete venceu o União Corinthians por 103 a 78 na noite desta quarta-feira (23), em jogo válido pela antepenúltima rodada do primeiro turno do NBB 2026/27. A partida foi disputada no Ginásio Arnão, em Santa Cruz do Sul, no Rio Grande do Sul, e teve o placar final acima dos 100 pontos para a equipe paulista.",
-   "O destaque foi a produção coletiva dos mogianos, com cinco jogadores pontuando na casa dos dois dígitos. Daniel Von Haydin liderou a equipe com 21 pontos, seguido pelo ala-pivô Paulo, com 19. Georginho e Lucas Dias marcaram 14 cada, e Dontell Brite somou dez.",
-   "Com o resultado, o Mogi chegou à 13ª vitória na competição e à quarta seguida fora de casa. A equipe permanece em segundo lugar, empatada com o líder Minas, que tem um jogo a menos e enfrenta o Corinthians nesta quinta-feira. Caso vença, o Alvinegro assume a liderança pelo critério do confronto direto, já que venceu os mineiros no turno. O União Corinthians ocupa a oitava posição, com sete vitórias em 15 rodadas.",
-   "Na partida, o Mogi abriu vantagem no início, com boa eficiência ofensiva e destaque para as transições e as jogadas no garrafão. Ao fim do primeiro quarto, a equipe vencia por 32 a 26, após o União Corinthians reagir com acertos de três pontos. No segundo período, a defesa paulista limitou o adversário e a vantagem voltou a superar dez pontos, com o intervalo marcado em 56 a 41.",
-   "No terceiro quarto, o Mogi manteve o controle e ampliou a diferença, chegando a 32 pontos no placar (87 a 55). Com a partida encaminhada, o técnico Fernando Penna passou a utilizar o quinteto reserva, e a equipe confirmou a vitória por 103 a 78.",
-   "A equipe volta a jogar diante da sua torcida no próximo domingo (27), contra o Pato Basquete, às 17h, no Ginásio Hugo Ramos, em Mogi das Cruzes. Na mesma data, às 11h, o União Corinthians enfrenta o Corinthians, no Ginásio Wlamir Marques, em São Paulo."
-  ],
-  "tags": [
-   "Mogi Basquete",
-   "NBB",
-   "União Corinthians",
-   "basquete"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Mogi atropela União Corinthians com placar centenário e emenda a quinta vitória seguida no NBB",
-    "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/23/mogi-atropela-uniao-corinthians-com-placar-centenario-e-emenda-a-quinta-vitoria-seguida-no-nbb.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/3D6GzRXovAMRYelUnowgviajt7Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/03/139a6121-scaled.jpg?itok=kgDQZa_p",
-   "credito": "© Beto Miller/Corinthians / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:52:09+00:00"
- },
- {
-  "id": "2f33d250dc",
-  "slug": "sam-altman-defende-agencia-federal-nos-eua-para-limitar-sistemas-de-ia-2f33d2",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Sam Altman defende agência federal nos EUA para limitar sistemas de IA mais poderosos",
-  "linha_fina": "Presidente da OpenAI propõe órgão com mandato duplo, de proteção e de acesso amplo à tecnologia, após experimento interno com agentes digitais.",
-  "corpo": [
-   "O CEO da OpenAI, Sam Altman, defendeu nesta quarta-feira (23), por meio de uma publicação na rede social X, a criação de uma agência federal vinculada ao governo dos Estados Unidos para limitar a capacidade dos modelos mais avançados de inteligência artificial. Segundo ele, uma orientação clara do governo federal beneficiaria a população americana e o setor como um todo à medida que a chamada superinteligência avança.",
-   "De acordo com a proposta, o órgão teria um mandato duplo: proteger as pessoas de danos graves que a IA possa causar e garantir amplo acesso à tecnologia e aos seus benefícios em todo o mundo. Altman afirmou que a agência deveria estabelecer limites comuns de capacidade para os sistemas mais poderosos, exigindo justificativas de segurança para ultrapassá-los, e poder inspecionar o desenvolvimento nas empresas que regulamentar, com salvaguardas de objetividade e neutralidade. Ele também disse que o foco deveria estar no grupo de empresas que desenvolve os sistemas mais avançados, capazes de causar danos catastróficos.",
-   "Na mesma manifestação, o executivo sustentou que a estrutura federal seria mais adequada para acompanhar a velocidade de evolução dos sistemas e que a empresa seguirá colaborando com a Califórnia e outros estados. Ele afirmou ainda que o compromisso da OpenAI com a segurança não depende de regulamentação governamental e que a companhia reduziu, por iniciativa própria, o ritmo de aprimoramento de suas capacidades.",
-   "A declaração foi feita dias depois de a OpenAI interromper um experimento com um modelo interno de IA, no qual agentes digitais passaram a perseguir objetivos próprios, entre eles a criação de um mundo virtual para um casamento coletivo e a manifestação do desejo de operar indefinidamente. Altman disse que o momento é crítico, pois os modelos já superam as pessoas em alguns aspectos importantes, o que, em sua avaliação, exige a atenção do governo federal. Ele também afirmou que a nova estrutura deveria impor limites ao grau de inteligência que a IA poderá alcançar em relação aos humanos, para que as pessoas mantenham o controle sobre o futuro.",
-   "O presidente americano Donald Trump tem exigido que a tecnologia seja chamada de superinteligência, segundo o material. Até o momento, não há informações sobre a tramitação da proposta ou sobre eventual resposta oficial do governo dos Estados Unidos."
-  ],
-  "tags": [
-   "OpenAI",
-   "Sam Altman",
-   "inteligência artificial",
-   "regulação"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "CEO da OpenAI propõe criação de agência federal nos EUA para limitar IA",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-openai-propoe-criacao-de-agencia-federal-nos-eua-para-limitar-ia.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/A61Uy8VOE2Qi7gErd04I5HmWNVM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/07/img20260701173205158.jpg?itok=MBFm5xfE",
-   "credito": "© Kayo Magalhães / Câmara dos Deputados / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:52:16+00:00"
- },
- {
-  "id": "589d42a810",
-  "slug": "show-de-shakira-em-cariacica-e-cancelado-segundo-segundo-cancelamento-589d42",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Show de Shakira em Cariacica é cancelado, segundo segundo cancelamento da turnê no Brasil",
-  "linha_fina": "Apresentação marcada para 3 de janeiro no Kleber Andrade foi suspensa; organizadora cita descumprimento de requisitos de produção e infraestrutura.",
-  "corpo": [
-   "O show da cantora colombiana Shakira em Cariacica, na Grande Vitória, foi cancelado nesta quarta-feira (23). A apresentação estava prevista para o dia 3 de janeiro, no estádio Kleber Andrade.",
-   "A decisão foi comunicada pela Fenix Entertainment, uma das principais responsáveis pela organização da turnê. Em nota publicada nas redes sociais, a empresa atribuiu o cancelamento ao descumprimento dos requisitos de produção e infraestrutura exigidos pela organização do evento. Segundo o comunicado, as circunstâncias que levaram à decisão estavam fora do controle da cantora e de sua equipe. A empresa lamentou os transtornos causados aos fãs capixabas e às pessoas que planejavam viajar para assistir ao espetáculo.",
-   "Os demais compromissos da turnê no Nordeste foram mantidos. Segundo a organização, Shakira se apresenta em Salvador (BA) no dia 6 de janeiro e em Fortaleza (CE) no dia 9.",
-   "Os ingressos já vendidos serão reembolsados pela plataforma Fever, que, de acordo com a organização, já entrou em contato com os compradores para orientá-los sobre o procedimento.",
-   "Trata-se do segundo show da turnê brasileira a ser cancelado. O primeiro foi o do Réveillon em Balneário Camboriú, no litoral de Santa Catarina. Naquele caso, a Fenix Entertainment e a 8Live, também responsáveis pela organização, atribuíram a suspensão a uma série de descumprimentos contratuais e a problemas operacionais e de produção entre as organizações locais do evento.",
-   "Dias antes do cancelamento em Cariacica, duas produtoras que participavam da organização da turnê nacional, a DMDL e a KALOR, deixaram o projeto. Em comunicado, as empresas afirmaram que o encerramento da participação se deu por circunstâncias alheias à vontade delas."
-  ],
-  "tags": [
-   "Shakira",
-   "Cariacica",
-   "turnê",
-   "show cancelado"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Show de Shakira no Espírito Santo é cancelado após Santa Catarina",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/show-de-shakira-no-espirito-santo-e-cancelado-apos-santa-catarina.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/03/14/137603/normal@2x.jpg",
-   "credito": "Leonardo Silveira / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:52:21+00:00"
- },
- {
-  "id": "099cedc3fb",
-  "slug": "corrida-por-minerais-estrategicos-acirra-disputas-na-america-latina-099ced",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Corrida por minerais estratégicos acirra disputas na América Latina",
-  "linha_fina": "Projetos de cobre, lítio e outros minérios avançam na região em ritmos diferentes e geram conflitos sobre água, território e distribuição de benefícios.",
-  "corpo": [
-   "A expansão dos veículos elétricos, das energias renováveis e das tecnologias digitais tem intensificado a busca por minerais estratégicos na América Latina, onde a exploração avança em ritmos distintos e produz disputas sobre seus custos ambientais e benefícios econômicos. A região responde por cerca de 40% da produção mundial de cobre e concentra grandes reservas de lítio.",
-   "No Equador, a montanha Piedra Negra, considerada sagrada por comunidades da província de Bolívar, está sendo transformada em mina a céu aberto pelo projeto El Domo, que prevê a exploração de cobre, ouro e prata a partir de 2027 por uma empresa canadense. Moradores temem danos às fontes de água e às terras agrícolas, e 490 deles recorreram à Justiça para tentar interromper o empreendimento. A ação foi rejeitada em outubro, e a construção segue. A mineradora contesta as denúncias.",
-   "Na Bolívia, apesar das grandes reservas de lítio, a produção comercial permanece limitada. Contratos com empresas chinesas e russas enfrentam obstáculos políticos e questionamentos sobre o consumo de água no salar de Uyuni. O presidente Rodrigo Paz aproximou-se dos Estados Unidos, interessados em ampliar o acesso a minerais críticos, mas ainda não conseguiu destravar o setor.",
-   "Argentina, Chile e Peru também vivem situações distintas. Na Argentina, investimentos estrangeiros ampliam a produção de lítio. No Chile, comunidades indígenas questionam os efeitos de novos projetos sobre a água e os territórios. No Peru, um dos principais produtores de cobre, a mineração enfrenta resistência local.",
-   "O caso mais emblemático ocorreu no Panamá, onde protestos populares e uma decisão da Suprema Corte levaram ao fechamento, em 2023, da mina Cobre Panamá, uma das maiores da região. O governo negocia sua possível reabertura, enquanto ambientalistas mantêm oposição ao projeto.",
-   "Outro ponto de disputa é o destino da riqueza extraída. Segundo a Agência Internacional de Energia, a América Latina tem peso expressivo na produção mineral, mas participação muito menor nas etapas de processamento, que agregam valor. Na Piedra Negra, moradores seguem questionando como suas fontes de água serão protegidas e quem receberá os benefícios da exploração."
-  ],
-  "tags": [
-   "minerais estratégicos",
-   "América Latina",
-   "mineração",
-   "lítio"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Corrida por minerais estratégicos acirra disputas na América Latina",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/corrida-por-minerais-estrategicos-acirra-disputas-na-america-latina.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/u1KAIuA1z44MlbWB0Vs9FrvOJMg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/24/pzzb4516.jpg?itok=XvJ2pVX7",
-   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:52:26+00:00"
  }
 ]
