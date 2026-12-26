@@ -1,5 +1,423 @@
 [
  {
+  "id": "34e3eac1c8",
+  "slug": "focos-de-calor-em-roraima-caem-mais-de-40-em-dezembro-mas-seguem-acima-34e3ea",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Focos de calor em Roraima caem mais de 40% em dezembro, mas seguem acima da média",
+  "linha_fina": "Dados do Inpe mostram 306 focos entre 1º e 24 de dezembro, queda ante novembro, mas volume supera a média histórica do mês.",
+  "corpo": [
+   "Roraima registrou 306 focos de calor entre 1º e 24 de dezembro de 2026, segundo dados do Programa Queimadas do Instituto Nacional de Pesquisas Espaciais (Inpe). O número é 41,7% menor que os 525 registros contabilizados em novembro.",
+   "A comparação ainda é parcial, já que o mês não havia terminado quando os dados foram levantados. Mesmo com a queda, o volume de dezembro está acima do padrão. Os 306 focos já superam os totais fechados de dezembro dos anos de 2022 (207), 2023 (237), 2024 (279) e 2025 (171). Em relação à média histórica para o mês, de 183 focos, o índice atual é 67,2% maior.",
+   "Os registros não foram distribuídos de forma uniforme ao longo do mês: houve dias sem nenhuma detecção e outros com alta concentração. O maior número diário até agora ocorreu na quinta-feira (24), véspera de Natal, com 51 focos.",
+   "No acumulado do ano, de 1º de janeiro a 24 de dezembro, o estado soma 3.259 focos de calor, mais que o dobro dos 1.539 registrados em todo o ano de 2025. Março segue como o mês com mais ocorrências em 2026, com 602 registros, seguido por novembro, fevereiro e outubro. Junho teve o menor índice, com seis focos, período marcado por fortes chuvas.",
+   "Focos de calor indicam pontos de ressecamento e alta temperatura detectados por satélite, o que sinaliza risco de fogo. Cada foco não representa necessariamente um incêndio confirmado nem mede a área queimada. Roraima está em período de estiagem, que costuma ir de outubro a março, e em situação de emergência por seca desde 2 de setembro, com impactos agravados pelo fenômeno El Niño."
+  ],
+  "tags": [
+   "Roraima",
+   "focos de calor",
+   "Inpe",
+   "queimadas"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Focos de calor em Roraima caíram mais de 40% em dezembro, segundo Inpe",
+    "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/26/focos-de-calor-em-roraima-cairam-mais-de-40percent-em-dezembro-segundo-inpe.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/_i15j7PANiECyWqg8VoFUDFqw_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/_d6a4895_01.jpg?itok=Mq8WKdwF",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:07+00:00"
+ },
+ {
+  "id": "12ca6b6240",
+  "slug": "pesquisadores-usam-sons-de-respiracao-para-mapear-pirarucus-na-amazoni-12ca6b",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Pesquisadores usam sons de respiração para mapear pirarucus na Amazônia",
+  "linha_fina": "Hidrofones instalados em lagos e florestas alagadas permitem acompanhar migrações e rotina do maior peixe de água doce da região, ameaçado por pesca e seca.",
+  "corpo": [
+   "Pesquisadores do Brasil e dos Estados Unidos desenvolveram um método que usa microfones subaquáticos para acompanhar o pirarucu (Arapaima gigas), um dos maiores peixes da Amazônia. A técnica se baseia no barulho que os animais produzem ao subir à superfície para respirar ar, já que a espécie, apesar de viver na água, depende dessa respiração para sobreviver. Os resultados foram publicados na revista especializada Scientific Reports.",
+   "Segundo a coordenadora do estudo, a pesquisadora Marisol Valverde, ligada à Universidade Cornell, nos Estados Unidos, e ao Instituto de Desenvolvimento Sustentável Mamirauá, no Amazonas, o foco foi o som forte produzido quando os peixes emergem, especialmente em situações normais ou de agressividade. Ela afirmou que outro som, emitido na expulsão do ar, foi citado por outras pessoas, mas não foi avaliado no trabalho.",
+   "Até então, o acompanhamento da espécie dependia de observadores experientes que contavam as subidas à superfície em trechos fixos de lagoas, método eficaz, mas que exige muita mão de obra e não se aplica a todos os ambientes. A dificuldade aumenta no período das cheias, quando os animais se espalham por florestas alagadas, usadas para construir ninhos e proteger os filhotes. Os hidrofones gravadores submersos permitem o monitoramento também nessas áreas.",
+   "O experimento foi feito na Reserva de Desenvolvimento Sustentável Mamirauá, a cerca de 600 km a oeste de Manaus, no rio Solimões. Os aparelhos foram instalados em três lagos a partir de 4 de outubro de 2022, durante a seca, e, no fim de abril de 2023, em três áreas de várzea com mata inundada. Os equipamentos registraram dados de forma contínua até agosto de 2023, com uma interrupção entre o fim de outubro de 2022 e o início de fevereiro de 2023. Ao todo, a equipe obteve pelo menos duas semanas de registros em todas as fases do ciclo das águas.",
+   "Os dados mostram que os sons de respiração são muito mais frequentes nos lagos do que nas florestas, por causa da concentração de indivíduos na seca. Mesmo na cheia, alguns pirarucus continuam usando os lagos ao longo do ano. O estudo também permitiu estimar que a migração de volta aos lagos começa entre a última semana de junho e a primeira semana de julho, após o pico da fase inundada. Na seca, mais de 300 peixes podiam estar em um único lago da reserva.",
+   "Em relação à rotina diária, as subidas para respirar se concentram duas horas antes do nascer do sol, por volta das 4h, e duas horas após o pôr do sol, por volta das 20h, e atingem o menor número ao meio-dia. Segundo os pesquisadores, isso pode ocorrer porque nesses períodos os animais concentram a caça, que depende bastante de peixes noturnos, como certos bagres. O pirarucus, que pode chegar a 200 kg, é tradicionalmente importante para a pesca amazônica e está pressionado pela exploração excessiva e pelas secas associadas à crise climática."
+  ],
+  "tags": [
+   "pirarucu",
+   "Amazônia",
+   "monitoramento",
+   "hidrofones"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Estudo usa sons da respiração fora d'água para mapear pirarucus",
+    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/estudo-usa-sons-da-respiracao-fora-dagua-para-mapear-pirarucus.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/QCDtix3TENqZI70dRz2V_CrNq-Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/pirarucu.jpg?itok=uoleCo-L",
+   "credito": "© Divulgação/Opan/Adriano Gambarini / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:14+00:00"
+ },
+ {
+  "id": "e4d0d259c0",
+  "slug": "sport-nao-define-numero-de-reforcos-para-2027-e-detalha-perfil-buscado-e4d0d2",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Sport não define número de reforços para 2027 e detalha perfil buscado",
+  "linha_fina": "Executivo Guilherme Sousa afirma que posições e nomes seguem em discussão com o técnico Fábio Matias, com foco em custo-benefício.",
+  "corpo": [
+   "O Sport ainda não definiu quantos jogadores pretende contratar para a temporada de 2027. Durante a apresentação oficial do executivo de futebol Guilherme Sousa, realizada na quarta-feira, o dirigente evitou cravar um número e disse que as posições prioritárias seguem em discussão com o técnico Fábio Matias. Segundo ele, o clube já monitora alguns nomes, mas não pretende revelá-los para não prejudicar eventuais negociações.",
+   "De acordo com Guilherme Sousa, a estratégia combina contratações pontuais com o aproveitamento de atletas formados na base. Fábio Matias, que conhece bem jogadores na faixa dos 20 a 24 anos, participará da identificação de possíveis reforços. Para o executivo, as análises levarão em conta aspectos técnicos, físicos e financeiros, além do que o elenco já possui, com o objetivo de montar um time que atue ao longo de toda a temporada, e não apenas no Campeonato Pernambucano. Ele também não descartou a contratação de nomes de maior projeção, condicionando qualquer investimento às oportunidades que surgirem no mercado.",
+   "Na parte financeira, o dirigente informou que o clube pretende reduzir a folha salarial em relação ao patamar anterior, com previsão de gastos mensais entre R$ 2,5 milhões e R$ 3 milhões. O Sport já tem três reforços encaminhados: o zagueiro Rafael Thyere e o volante Rosivan, já contratados, além do volante colombiano Daniel Giraldo, cuja negociação está em fase final.",
+   "O clube também enfrenta dois bloqueios de registro de novos jogadores, conhecidos como transfer bans. Um foi aplicado pela Fifa, por dívida de aproximadamente R$ 500 mil com o meia argentino Titi Ortiz, e pode ser retirado com o pagamento do débito. O outro foi determinado pela Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf), por pendência de cerca de R$ 3,2 milhões com o Cuiabá, referente à contratação do lateral-direito Matheus Alexandre. Guilherme Sousa afirmou que o presidente Paulo Bivar trabalha para levantar os recursos necessários, mas não informou prazo para a regularização. A expectativa do dirigente é que as pendências sejam resolvidas a tempo de o clube registrar atletas já em janeiro.",
+   "Também apresentado oficialmente, o coordenador técnico Alexandre Faganello atuará como elo entre jogadores, comissão técnica e diretoria. Ele trabalhou no Sport como auxiliar técnico em 2019, temporada em que o clube conquistou o Campeonato Pernambucano e o acesso à Série A. Faganello defendeu paciência com os atletas da base e a busca por jogadores rápidos, potentes e inteligentes, além de maior solidez defensiva, apontada por ele como um problema recorrente nos últimos anos. Sobre o objetivo da temporada, afirmou que a prioridade é o acesso à Série B."
+  ],
+  "tags": [
+   "Sport",
+   "reforços 2027",
+   "Guilherme Sousa",
+   "Fábio Matias"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Sport evita definir número de reforços para 2027 e detalha perfil buscado no mercado",
+    "url": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/26/sport-evita-definir-numero-de-reforcos-para-2027-e-detalha-perfil-buscado-no-mercado.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-26T09:07:21+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "a38ef1543c",
+  "slug": "reveillon-2027-em-copacabana-tera-o-maior-palco-ja-montado-para-a-fest-a38ef1",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Réveillon 2027 em Copacabana terá o maior palco já montado para a festa",
+  "linha_fina": "Estrutura terá 50 metros de largura, 18 de altura e 1.700 m² de painéis de LED, além de um espetáculo com 2.027 drones.",
+  "corpo": [
+   "O Réveillon de Copacabana, no Rio de Janeiro, terá na chegada de 2027 o maior palco já montado na história da festa. Segundo a SRCOM, empresa responsável pela criação e produção do evento, a estrutura terá 50 metros de largura e 18 metros de altura, com 1.700 metros quadrados de painéis de LED.",
+   "O Palco Rio será instalado em frente ao Copacabana Palace. Em comparação com a edição anterior, ficará cerca de sete metros mais alto, e a área de painéis de LED mais que dobrou, passando de 700 para 1.700 metros quadrados. Para a empresa, a estrutura amplia as possibilidades de cenografia e de efeitos visuais durante as apresentações. O vice-presidente de Criação da SRCOM, Abel Gomes, afirmou que o palco foi pensado para acompanhar a dimensão do espetáculo e da programação musical.",
+   "A programação do palco principal terá Djavan, Simone Mendes, Xande de Pilares com o grupo Revelação, com participação de Ferrugem, Pedro Sampaio e da escola de samba Unidos do Viradouro.",
+   "Na madrugada de 1º de janeiro, 2.027 drones formarão imagens de até 120 metros de altura e 350 metros de largura, em uma apresentação de cerca de dez minutos. Segundo a organização, será o maior espetáculo de drones já realizado na América Latina, com um aumento de aproximadamente 62% em relação à edição anterior, que usou 1.250 equipamentos. A apresentação terá trilha sonora produzida para o evento, com homenagem ao Rio de Janeiro e mensagens de boas-vindas ao ano novo.",
+   "A festa também contará com 24 mil disparos de fogos de artifício a partir de 19 balsas, e a queima dos fogos terá duração de 12 minutos. Copacabana receberá ainda um segundo show de drones, inspirado no universo de Harry Potter, atração ligada à divulgação da nova série da HBO, Harry Potter e a Pedra Filosofal."
+  ],
+  "tags": [
+   "Réveillon",
+   "Copacabana",
+   "Rio de Janeiro",
+   "drones"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Réveillon 2027 terá maior palco da história de Copacabana",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/reveillon-2027-tera-maior-palco-da-historia-de-copacabana.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/QUBXjp88avVDRQ8PGncKoSEBKdc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/992603-24096290245_1b09c4ceaf_k.jpg?itok=BBbFxn1b",
+   "credito": "© Alexandre Macieira/Riotur / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:25+00:00"
+ },
+ {
+  "id": "40cba9f773",
+  "slug": "nautico-retoma-a-pre-temporada-com-elenco-completo-apos-recesso-de-nat-40cba9",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Náutico retoma a pré-temporada com elenco completo após recesso de Natal",
+  "linha_fina": "Clube volta aos trabalhos neste sábado e já conta com os dois reforços ainda não anunciados oficialmente para 2027.",
+  "corpo": [
+   "O elenco do Náutico se reapresenta neste sábado no CT Wilson Campos, após dois dias de pausa para as festas de Natal, para dar continuidade à pré-temporada visando a temporada de 2027. O grupo chega completo ao retorno dos trabalhos.",
+   "Entre os atletas já integrados à rotina de treinos estão o zagueiro Anderson Jesus e o atacante Kleiton Pego, que ainda não tiveram suas contratações anunciadas oficialmente pelo clube. Ambos já treinam normalmente com o restante do grupo.",
+   "Anderson Jesus, de 31 anos, defendeu o Vila Nova na temporada, com 21 jogos disputados, e foi utilizado 13 vezes na campanha do acesso à Série A, nove delas como titular. Por ter atuado nos playoffs da Série B, o clube permitiu que ele concluísse seus 30 dias de férias antes de se apresentar, e ele chegou com a pré-temporada já em andamento.",
+   "Já Kleiton Pego foi um dos últimos a fechar com o Náutico. Pelo Paysandu, somou 11 gols e seis assistências em 42 partidas na atual temporada.",
+   "A pré-temporada começou em 10 de dezembro. Desde então, os jogadores realizaram 14 sessões de treinamento em 10 dias de trabalho, período em que elenco e comissão técnica, comandada por Bruno Pivetti, permaneceram concentrados no hotel do centro de treinamento. Segundo o executivo de futebol Daniel Kaminski, a concentração permitiu aproveitar melhor os dias, fortalecer a convivência do grupo e avançar na preparação física.",
+   "O Náutico estreia na temporada em 3 de janeiro, contra o Central, nos Aflitos, pela primeira rodada do Campeonato Pernambucano."
+  ],
+  "tags": [
+   "Náutico",
+   "pré-temporada",
+   "Campeonato Pernambucano",
+   "Bruno Pivetti"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Com elenco completo, Náutico retoma a pré-temporada após recesso do Natal",
+    "url": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/26/com-elenco-completo-nautico-retoma-a-pre-temporada-apos-recesso-do-natal.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/WpxWHZ9r1r_Ed6pR-ju47DbcxHQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/20/matheus_cunha_.jpg?itok=OrG5IXDS",
+   "credito": "© Rafael Ribeiro/CBF / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:29+00:00"
+ },
+ {
+  "id": "d5435ffa1b",
+  "slug": "pm-suspeito-de-agredir-esposa-e-filhas-gemeas-de-11-meses-segue-preso-d5435f",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "PM suspeito de agredir esposa e filhas gêmeas de 11 meses segue preso em Rio Branco",
+  "linha_fina": "Caio César Farias de Lima se apresentou à polícia após fugir da casa da família; Justiça negou liberdade provisória e a PM abriu Conselho de Disciplina.",
+  "corpo": [
+   "O policial militar Caio César Farias de Lima, de 32 anos, permanece preso suspeito de agredir a esposa, também policial militar, e as duas filhas gêmeas do casal, de 11 meses, em Rio Branco. As agressões ocorreram na noite de domingo (20), dentro da residência da família, e foram registradas por câmeras de segurança.",
+   "Após deixar a casa, o militar foi procurado pela corporação e se apresentou na manhã de segunda-feira (21), acompanhado do advogado, na Delegacia Especializada de Atendimento à Mulher (Deam). Segundo o delegado Danilo Almeida, responsável pela investigação, ele ficou em silêncio durante o interrogatório, por orientação da defesa, e recebeu voz de prisão em flagrante. Ele deve responder por tentativa de feminicídio contra a mulher e lesão corporal contra as crianças.",
+   "De acordo com a polícia, a agressão começou após uma discussão do casal, depois que a mulher percebeu uma pistola deixada ao alcance das filhas enquanto o marido aparentava estar embriagado. Vídeos que fazem parte da investigação mostram tapas e joelhadas contra a vítima, além de chutes e socos contra as crianças, em uma sequência que durou quase dez minutos. A mulher precisou ser levada ao Pronto-Socorro da capital, assim como as filhas.",
+   "A PM informou que as duas crianças já receberam alta, e a mãe foi transferida para um hospital particular, onde teve alta na quinta-feira (24). A comandante-geral da corporação, coronel Marta Renata Freitas, disse ter visitado a policial e oferecido acompanhamento médico, psicológico e assistencial.",
+   "Na terça-feira (22), a Justiça negou o pedido de liberdade provisória apresentado pela defesa, que previa medidas cautelares como uso de tornozeleira eletrônica e suspensão do porte de arma. Com a decisão, o militar seguiu preso no Batalhão de Policiamento Ambiental. Paralelamente, a PM-AC instaurou um Conselho de Disciplina, por determinação da governadora Mailza Assis, para avaliar a permanência dele na corporação, procedimento que pode resultar em expulsão."
+  ],
+  "tags": [
+   "Polícia Militar do Acre",
+   "violência doméstica",
+   "Rio Branco",
+   "feminicídio"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "O que se sabe do caso do PM preso por agredir esposa e filhas de 11 meses no Acre",
+    "url": "https://g1.globo.com/ac/acre/noticia/2026/12/26/o-que-se-sabe-do-caso-do-pm-preso-por-agredir-esposa-e-filhas-de-11-meses-no-acre.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/iKFJf1VK0vyoYu-UD-cULhm2brk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pm_sp02.jpg?itok=kGkzqU1m",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:34+00:00"
+ },
+ {
+  "id": "833e778441",
+  "slug": "como-funciona-a-transicao-entre-a-base-e-o-profissional-do-sao-paulo-833e77",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Como funciona a transição entre a base e o profissional do São Paulo",
+  "linha_fina": "Procedimento de convocação de jovens para treinos do time principal gerou incômodo nos dois lados ao longo de 2026.",
+  "corpo": [
+   "A transição de jogadores das categorias de base para o time profissional do São Paulo provocou incômodo tanto na comissão técnica do elenco principal quanto na comissão da base ao longo de 2026, segundo apuração do ge. A reportagem detalhou o funcionamento do procedimento, que costuma ser usado para completar treinos na Barra Funda quando titulares fazem apenas trabalhos regenerativos por causa do calendário apertado.",
+   "Na prática, a comissão técnica do profissional informa à base quantos jogadores precisa para um treino e em quais posições, sem indicar atletas pelo nome. O pedido é repassado ao treinador da categoria mais experiente disponível, com prioridade para o sub-20 e, se a equipe estiver em viagem, para o sub-17. Cabe a esse treinador escolher quem será liberado, geralmente atletas fora dos planos da categoria, enquanto os destaques permanecem em Cotia.",
+   "Esse modelo abre espaço para jogadores de menor nível, em fase ruim ou que já ultrapassaram o limite de idade da base. O atacante Gustavo Santana, citado pela reportagem, é um exemplo: após a Copinha, não podia mais atuar no sub-20 e era frequentemente escolhido para os treinos do profissional, até chamar a atenção do treinador Dorival Júnior e ganhar espaço no time principal por necessidade do setor.",
+   "O caminho inverso, dos jovens sub-20 que já treinam com o profissional, também gera desconforto. A decisão de relacioná-los ou não cabe ao treinador do time principal, e os que ficam de fora voltam à base com a orientação, ainda que velada, de jogar como titulares. Segundo o ge, isso costuma acontecer de última hora, geralmente no último treino antes da partida do sub-20.",
+   "A reportagem relata que o técnico do sub-20, Júlio Baptista, reclamou nas fases mata-mata do Paulistão e da Copa do Brasil da categoria, pois queria mais treinos com os jovens antes de escalá-los. Nas quartas de final do Paulistão, ele usou os jogadores vindos do profissional no jogo de ida contra o Palmeiras e os deixou no banco na partida de volta, quando o São Paulo foi eliminado. A decisão incomodou a comissão do profissional, que passou a não liberar mais atletas sub-20 para a base desde então."
+  ],
+  "tags": [
+   "São Paulo",
+   "categorias de base",
+   "futebol",
+   "Júlio Baptista"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Como funciona a transição da base ao profissional que causou polêmica no São Paulo",
+    "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/como-funciona-a-transicao-da-base-ao-profissional-que-causou-polemica-no-sao-paulo.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/FAbh--zpKjg-1Orvs3_3_idLBN4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/22/55666282622_dfd9398595_o.jpg?itok=tECuq8EG",
+   "credito": "© Rafael Zocco /Ferroviária / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:39+00:00"
+ },
+ {
+  "id": "83bdad0dfc",
+  "slug": "sul-do-amazonas-entra-no-radar-de-avanco-do-garimpo-ilegal-aponta-estu-83bdad",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Sul do Amazonas entra no radar de avanço do garimpo ilegal, aponta estudo",
+  "linha_fina": "Relatório do Instituto Igarapé cita deslocamento da atividade e vulnerabilidade de municípios com terras indígenas no estado.",
+  "corpo": [
+   "O sul do Amazonas passou a aparecer entre as regiões para onde o garimpo ilegal tem se deslocado, diante do aumento da pressão estatal em outras áreas. A informação consta do estudo \"Redução do Desmatamento e Enfrentamento do Ecossistema do Crime Ambiental na Amazônia\", do Instituto Igarapé, divulgado em novembro de 2026. O documento avalia a atuação do Governo Federal na Amazônia Legal entre 2023 e 2026 a partir de três eixos: combate à ilegalidade, integridade das cadeias produtivas e alternativas econômicas ligadas à floresta em pé.",
+   "Segundo o relatório, operações de desintrusão e o cerco a rotas em territórios mais visados não eliminam, por si só, as redes de financiamento e logística que sustentam a atividade. Essa condição favorece a migração do garimpo para áreas com menor presença do Estado, caso citado na região sul do estado. Os autores também apontam que ao menos três municípios amazonenses com terras indígenas estão sob alta vulnerabilidade ao crime organizado, conforme levantamento citado pelo estudo.",
+   "Para o pesquisador Antônio Norte, doutor em Ciências do Ambiente e doutorando em Direito Ambiental pela Universidade do Estado do Amazonas (UEA), o avanço na região não pode ser explicado apenas como deslocamento pontual de criminosos. Ele afirmou que o chamado efeito balão ajuda a levar atividades ilegais de uma área a outra, mas não basta para explicar a expansão no sul do estado, que também se relaciona a fragilidades na governança territorial, como a baixa validação do Cadastro Ambiental Rural (CAR), a indefinição fundiária de terras públicas e a falta de fiscalização permanente após as operações. Na avaliação do especialista, a medida mais urgente é a manutenção de presença estatal contínua nos territórios vulneráveis, com monitoramento, proteção das comunidades indígenas e responsabilização dos envolvidos.",
+   "No campo fundiário, o Instituto Nacional de Colonização e Reforma Agrária (Incra) informou ao g1, em novembro, que uma base cartográfica de 2024 identificou cerca de 3,1 milhões de hectares de terras públicas federais sem destinação em oito municípios do sul do Amazonas: Apuí, Boca do Acre, Canutama, Humaitá, Lábrea, Manicoré, Novo Aripuanã e Pauini. Segundo o órgão, a área foi analisada pela Câmara Técnica de Destinação e Regularização Fundiária de Terras Públicas Federais Rurais, coordenada pelo Ministério do Desenvolvimento Agrário e Agricultura Familiar, e órgãos federais manifestaram interesse em utilizá-la, entre eles o Ministério do Meio Ambiente, o próprio Incra e a Fundação Nacional dos Povos Indígenas (Funai).",
+   "O estudo também associa o avanço do desmatamento e de incêndios na região da BR-319 à expectativa de pavimentação da rodovia e à redução do monitoramento, citando 7,1 milhões de hectares de glebas estaduais no Amazonas. Além disso, o levantamento aponta que o estado teve o maior percentual de crédito rural recusado por indícios de desmatamento ilegal na parceria entre BNDES e MapBiomas, de 5,4% de cerca de R$ 29,4 milhões solicitados entre fevereiro de 2023 e abril de 2026, e que recebeu quatro novas bases fluviais até maio de 2026."
+  ],
+  "tags": [
+   "garimpo ilegal",
+   "sul do Amazonas",
+   "Instituto Igarapé",
+   "terras indígenas"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Sul do AM entra no radar de avanço do garimpo; relatório cita vulnerabilidade em municípios com Terras indígenas",
+    "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/sul-do-am-entra-no-radar-de-avanco-do-garimpo-relatorio-cita-vulnerabilidade-em-municipios-com-terras-indigenas.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/_nd5cJXOUPiVYYVEgo1RlA5D6Aw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/09/c2a91bd4-a250-487b-a35e-f8553cc04556.jpeg?itok=9QlkeCz3",
+   "credito": "© PoliciaFederal/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:46+00:00"
+ },
+ {
+  "id": "5bb5f08824",
+  "slug": "com-investimento-de-r-200-milhoes-ataque-do-atletico-mg-tem-piores-med-5bb5f0",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Com investimento de R$ 200 milhões, ataque do Atlético-MG tem piores médias de gols do século",
+  "linha_fina": "Em 2025 e 2026, o clube teve as menores médias ofensivas desde o início dos anos 2000, mesmo com contratações caras para o setor.",
+  "corpo": [
+   "O ataque do Atlético-MG teve as piores médias de gols do clube no século 21, segundo levantamento com os números das últimas temporadas. Em 2026, o time marcou 89 gols em 70 jogos, uma média de 1,27 por partida. No ano anterior, foram 95 gols em 73 partidas, ou 1,3 por jogo. Os dois índices são os mais baixos desde o início dos anos 2000, inclusive abaixo da temporada de 2005, quando o clube foi rebaixado para a Série B, com média de 1,53 gol por jogo.",
+   "A baixa produtividade não se explica pela falta de investimento. Nos dois anos, o clube contratou atacantes por valores elevados, mas não encontrou uma referência para a posição. Em 2025, sete reforços foram trazidos para o setor, sendo quatro com custo financeiro. Júnior Santos, que custou R$ 43,2 milhões, marcou dois gols em 28 jogos e foi emprestado ao Botafogo nesta temporada. Rony, comprado por R$ 36 milhões, foi vendido ao Santos em 2026. Em 2026, Mateo Cassierra e Alan Minda foram contratados por cerca de R$ 40 milhões e R$ 43,7 milhões, respectivamente, e não se firmaram como titulares, o que gerou críticas da torcida.",
+   "Os números completos das temporadas mostram que o melhor desempenho recente foi em 2021, com 154 gols em 86 jogos, média de 1,79. Já em 2001, o time teve a melhor média do período analisado, com 114 gols em 59 jogos (1,93 por partida).",
+   "Para a próxima temporada, o clube deve passar por mudanças no setor. Cassierra não deseja permanecer e deve ser negociado, e Dudu, com contrato até o fim de 2027, pode deixar o clube na atual janela. Thiago Borbas, emprestado pelo Bragantino, tem a renovação desejada pelo Atlético, mas o clube não pretende comprar o jogador, o que trava a negociação."
+  ],
+  "tags": [
+   "Atlético-MG",
+   "ataque",
+   "gols",
+   "contratações"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Com investimento de R$ 200 milhões, ataque tem piores médias de gols do Atlético-MG no século",
+    "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/com-investimento-de-r-200-milhoes-ataque-tem-piores-medias-de-gols-do-atletico-mg-no-seculo.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/_LW4Rwa7tgoBzPqM34dvMSF7pKo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/atletico_e_timao.jpg?itok=njPpEtS_",
+   "credito": "© Pedro Souza / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:51+00:00"
+ },
+ {
+  "id": "750837c083",
+  "slug": "arroto-do-boi-poe-rondonia-entre-os-maiores-emissores-de-metano-do-bra-750837",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Arroto do boi põe Rondônia entre os maiores emissores de metano do Brasil",
+  "linha_fina": "Dados do Observatório do Clima apontam que a pecuária bovina é uma das principais fontes do gás no estado, em meio a previsão de novo El Niño.",
+  "corpo": [
+   "Rondônia aparece entre os estados brasileiros que mais emitem metano, um dos gases responsáveis pelo aquecimento global, segundo levantamento do Observatório do Clima. Uma das principais fontes dessas emissões é a pecuária bovina, por meio da fermentação entérica, processo digestivo dos animais popularmente chamado de \"arroto do boi\".",
+   "Porto Velho, capital do estado, tem o terceiro maior rebanho bovino entre os municípios do país, de acordo com a Pesquisa da Pecuária Municipal (PPM), divulgada em 2025. No Sistema de Estimativas de Emissões e Remoções de Gases de Efeito Estufa (SEEG), do Observatório do Clima, a capital ocupa a quinta posição nacional em emissões de metano. Nova Mamoré, importante produtora de leite, aparece na 15ª posição do ranking.",
+   "No cenário nacional, o Brasil é o quarto maior emissor de metano do mundo, atrás de China, Estados Unidos e Índia. Cerca de 75% do gás liberado no país vem da agropecuária, e aproximadamente 90% desse total está ligado à fermentação dos bovinos. Entre 1990 e 2024, as emissões do setor cresceram mais de 40%.",
+   "Segundo Henrique Bezerra, líder para a América Latina do Global Methane Hub, o metano tem poder de aquecimento entre 80 e 86 vezes superior ao do gás carbônico nos primeiros 20 anos na atmosfera, mas permanece no ambiente por cerca de 12 anos, enquanto o CO₂ pode durar séculos. Por isso, especialistas consideram sua redução uma prioridade no combate às mudanças climáticas. A Organização Meteorológica Mundial estima 86% de probabilidade de que os recordes globais de temperatura de 2024 sejam superados entre 2026 e 2030.",
+   "Estudos indicam que a agropecuária brasileira pode reduzir ao menos 28% das emissões de metano até 2035 com tecnologias já disponíveis. Para Gabriel Quintana, coordenador da Iniciativa de Ciência do Clima do Imaflora, a recuperação de pastagens degradadas é a medida de maior impacto imediato para Rondônia, já que quase 67% das áreas de pastagem do estado apresentam algum sinal de perda de vigor, segundo dados do MapBiomas e do Lapig.",
+   "A preocupação com o tema se soma à previsão de um novo episódio de El Niño no Pacífico. Segundo o Censipam, o fenômeno pode atrasar o retorno das chuvas para o fim do ano e elevar temperaturas e causar ondas de calor no estado, após as secas severas de 2023 e 2024. O Serviço Geológico do Brasil também mantém o rio Madeira em faixa de atenção."
+  ],
+  "tags": [
+   "metano",
+   "Rondônia",
+   "pecuária",
+   "El Niño"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "'Arroto do boi' coloca Rondônia entre os maiores emissores de metano do Brasil; entenda",
+    "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/26/arroto-do-boi-coloca-rondonia-entre-os-maiores-emissores-de-metano-do-brasil-entenda.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/BVtEdevkHBaiehhBwygEXUt6MF0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/chuvas_no_parana02.jpg?itok=gerUpCEV",
+   "credito": "© Corpo de Bombeiros Militar do Paraná/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:07:56+00:00"
+ },
+ {
+  "id": "70adfd24c6",
+  "slug": "lucca-caramico-promessa-do-corinthians-sai-do-palmeiras-e-ganha-espaco-70adfd",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Lucca Caramico, promessa do Corinthians, sai do Palmeiras e ganha espaço na base do Timão",
+  "linha_fina": "Meia de 17 anos, que chegou a jogar tênis com Rafael Nadal na infância, é convocado para a pré-temporada do profissional em 2027.",
+  "corpo": [
+   "O meia Lucca Caramico, de 17 anos, foi chamado por Clarence Seedorf para integrar o elenco do Corinthians e deve se apresentar no CT Joaquim Grava no dia 2 de janeiro, para a pré-temporada de 2027. Destaque da equipe sub-17 em 2026, ele está fora da disputa da Copa São Paulo de Futebol Júnior e pode ter oportunidades no Campeonato Paulista.",
+   "Segundo o pai, Marcelo Caramico, o filho começou no esporte em uma escolinha de bairro na Zona Sul de São Paulo e, por volta dos cinco anos, passou a jogar futsal no Ipê Clube, além de se destacar no tênis. Aos quatro anos, Lucca aparecera em uma reportagem do sportv batendo bola com Rafael Nadal, durante visita do tenista espanhol a São Paulo. A decisão de deixar a raquete pelo futebol partiu do próprio garoto.",
+   "Antes de chegar ao Timão, Lucca jogou pelo Juventus, da Mooca, e chamou a atenção do Palmeiras após marcar um gol em uma derrota por 4 a 1 para o clube alviverde. Pelo Palmeiras, foi campeão da Taça Brasil de futsal em 2018. Ele deixou o clube após o interesse em migrar para o campo esbarrar na avaliação de que, por seu porte físico, precisaria aguardar. Segundo o pai, o Corinthians propôs atuar no futsal e no campo ao mesmo tempo, o que a família considerou decisivo.",
+   "Na base alvinegra, a consolidação no futebol de campo foi lenta. No sub-13, o meia alternava entre titularidade e banco. A virada veio no sub-15, quando marcou 19 gols e foi artilheiro do Campeonato Paulista de 2024. Em 2026, no sub-17, fez 22 gols em 34 partidas, incluindo dois na vitória sobre o Cruzeiro na final do Campeonato Brasileiro da categoria, conquistado pelo Corinthians. Pela seleção, foi titular na Copa do Mundo Sub-17 e marcou contra o Marrocos.",
+   "Com contrato renovado até outubro de 2029, Lucca aparece como uma das principais promessas da base em um momento de reformulação do elenco profissional e de dificuldades financeiras do clube. Segundo a reportagem, a convocação para a pré-temporada não significa promoção definitiva, mas é vista como sinal positivo. Desde 2023, o jovem também faz acompanhamento psicológico com Ary Brum Neto, com foco em lidar com erros e com a ansiedade diante de oportunidades."
+  ],
+  "tags": [
+   "Lucca Caramico",
+   "Corinthians",
+   "base",
+   "pré-temporada"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Joia 2027: Caramico jogou tênis com Nadal e passou por rival antes de virar promessa do Corinthians",
+    "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/26/joia-2027-caramico-jogou-tenis-com-nadal-e-passou-por-rival-antes-de-virar-promessa-do-corinthians.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jRG2I2gL97RjqAIc3IfxCTMdO-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/25/55264608671_0770450c12_o.jpg?itok=97Vu0DWv",
+   "credito": "© Rubens Chiri/São Paulo FC / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:08:01+00:00"
+ },
+ {
+  "id": "787b2c1a86",
+  "slug": "duas-mulheres-denunciam-pai-de-santo-por-violencia-sexual-em-rituais-e-787b2c",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Duas mulheres denunciam pai de santo por violência sexual em rituais em Campo Grande",
+  "linha_fina": "Vítimas relatam à Polícia Civil que os atos eram apresentados pelo suspeito como trabalhos espirituais e se repetiram por meses.",
+  "corpo": [
+   "Duas mulheres registraram denúncia na Delegacia Especializada de Atendimento à Mulher (Deam) de Campo Grande contra um pai de santo, acusado de violência sexual cometida durante rituais religiosos. De acordo com os relatos feitos à Polícia Civil, o suspeito apresentava os procedimentos como trabalhos espirituais. As vítimas pediram para não ser identificadas.",
+   "Segundo o boletim de ocorrência, uma das mulheres afirma que os abusos começaram quando ainda morava com o suspeito, entre outubro de 2025 e o início de 2026. Na época, ela vivia um momento de fragilidade emocional e estava afastada da família. Conforme o registro, o homem a convidou para um ritual que, segundo ele, consagraria uma entidade espiritual e ajudaria a aproximar a família. Ainda de acordo com a denúncia, ele pediu que ela se despisse para a realização do procedimento e, mesmo perguntando se ela queria prosseguir, a teria induzido a continuar, quando ocorreram atos de natureza sexual. Depois, o suspeito teria pedido sigilo, alegando que a divulgação poderia prejudicar os trabalhos espirituais.",
+   "O segundo relato envolve uma mulher que frequentava o espaço religioso acompanhada da companheira. Segundo o boletim, em 1º de março de 2026, durante uma atividade que começou à noite e terminou na manhã seguinte, o suspeito a levou a um cômodo reservado a objetos e imagens religiosas e disse que a companheira precisava de um trabalho de limpeza espiritual. Em seguida, propôs um procedimento que chamou de \"axé de vela\", descrito no registro como semelhante ao relatado pela primeira vítima. Após pedir que a companheira deixasse o local, ele teria praticado atos envolvendo as partes íntimas da mulher.",
+   "As vítimas afirmam ainda que episódios semelhantes ocorreram pelo menos outras três vezes nos meses seguintes, nem sempre com o mesmo tipo de procedimento. Um dos atendimentos teria acontecido na casa das mulheres. Ao conversarem sobre o que vivenciaram e perceberem semelhanças entre os relatos, decidiram procurar a polícia, denunciar os fatos e pedir medidas protetivas contra o acusado.",
+   "Com base nos depoimentos, a Polícia Civil investiga o caso como violação sexual mediante fraude. O nome do suspeito não foi divulgado pela corporação."
+  ],
+  "tags": [
+   "violação sexual",
+   "Campo Grande",
+   "Polícia Civil",
+   "pai de santo"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Mulheres denunciam pai de santo por violência sexual durante rituais religiosos em MS",
+    "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/26/mulheres-denunciam-pai-de-santo-por-violencia-sexual-durante-rituais-religiosos-em-ms.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2024/WhatsApp%20Image%202024-01-05%20at%2008.36.58.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-26T09:08:06+00:00"
+ },
+ {
   "id": "dc8f1c0d5d",
   "slug": "noroeste-contrata-o-lateral-eric-melo-ex-cuiaba-e-ceara-para-2027-dc8f1c",
   "editoria": "esportes",
@@ -20729,418 +21147,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-24T03:43:53+00:00"
- },
- {
-  "id": "2f053af088",
-  "slug": "globonews-estreia-documentario-sobre-o-segundo-turno-entre-lula-e-flav-2f053a",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "GloboNews estreia documentário sobre o segundo turno entre Lula e Flávio Bolsonaro",
-  "linha_fina": "Produção com imagens inéditas da disputa presidencial de 2026 será exibida neste domingo (27), às 23h.",
-  "corpo": [
-   "A GloboNews estreia neste domingo (27), às 23h, o documentário \"Finalistas\", que acompanha os bastidores do segundo turno das eleições presidenciais de 2026. A disputa final foi travada entre Lula (PT) e Flávio Bolsonaro (PL).",
-   "Segundo a emissora, a produção reúne imagens inéditas do embate entre os dois candidatos, mostrando o que se passou longe dos palanques e dos debates públicos."
-  ],
-  "tags": [
-   "GloboNews",
-   "documentário",
-   "eleições 2026",
-   "segundo turno"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "GloboNews lança documentário sobre segundo turno entre Lula e Flávio Bolsonaro",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globonews-lanca-documentario-sobre-segundo-turno-entre-lula-e-flavio-bolsonaro.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/gfD8Bxrq1Mg8kdXdQhckzaJ4dUo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/04/0d4a2062.jpg?itok=SXhxG8l6",
-   "credito": "© Joédson Alves/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:43:57+00:00"
- },
- {
-  "id": "c74f8164f5",
-  "slug": "prefeitura-de-macae-entrega-nova-ponte-metalica-em-sao-bento-no-sana-c74f81",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Prefeitura de Macaé entrega nova ponte metálica em São Bento, no Sana",
-  "linha_fina": "Estrutura de cerca de 26 metros substitui a antiga ponte de madeira e busca mais segurança e mobilidade para moradores da região serrana.",
-  "corpo": [
-   "A Prefeitura de Macaé entregou na tarde da última sexta-feira (18) a nova ponte da localidade de São Bento, no Sana, na região serrana do município. A estrutura metálica, com aproximadamente 26 metros de comprimento, substituiu a antiga ponte de madeira e foi apresentada como uma forma de ampliar a segurança, o conforto e as condições de deslocamento dos moradores.",
-   "As obras começaram na quarta-feira (16), com a retirada da estrutura de madeira. Na quinta-feira (17), as equipes iniciaram a instalação da ponte nova. A travessia passa a atender diretamente moradores, estudantes que utilizam o transporte escolar e produtores rurais que dependem do acesso para suas atividades diárias.",
-   "A substituição integra um trabalho contínuo da administração municipal de modernização da infraestrutura viária da zona rural, que prioriza a troca das principais pontes de madeira da região serrana por estruturas metálicas. Segundo a prefeitura, a medida também contribui para o escoamento da produção agrícola.",
-   "A ação faz parte das iniciativas voltadas à melhoria das áreas rurais do município, com foco na mobilidade e na qualidade de vida de quem vive e trabalha na região serrana de Macaé."
-  ],
-  "tags": [
-   "Macaé",
-   "São Bento",
-   "ponte metálica",
-   "região serrana"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Prefeitura entrega nova ponte metálica na localidade de São Bento",
-    "url": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/24/prefeitura-entrega-nova-ponte-metalica-na-localidade-de-sao-bento.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://graphql.portalfacil.srv.br/public/og-images/%7BB0D46704-C2DF-44DA-9252-B3AD710762A7%7D?origin=colatina.es.gov.br",
-   "credito": "COLATINA-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:44:01+00:00"
- },
- {
-  "id": "fba4113fc4",
-  "slug": "datafolha-35-esperam-governo-lula-4-ruim-ou-pessimo-maior-indice-da-se-fba411",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Datafolha: 35% esperam governo Lula 4 ruim ou péssimo, maior índice da série",
-  "linha_fina": "Pesquisa realizada em dezembro mostra expectativa negativa mais alta desde o governo Collor; 43% acreditam em gestão ótima ou boa.",
-  "corpo": [
-   "Pesquisa do Datafolha realizada nos dias 16 e 17 de dezembro, com 2.002 pessoas com mais de 16 anos em 117 cidades, indica que 35% dos entrevistados esperam que o quarto mandato do presidente Luiz Inácio Lula da Silva (PT) seja ruim ou péssimo. Segundo o instituto, trata-se do índice mais pessimista já registrado desde que a série começou a ser medida, no governo de Fernando Collor, entre 1990 e 1992.",
-   "Na contramão, 43% dos ouvidos acreditam que a nova gestão será ótima ou boa, e 21% apostam em um período regular. Antes de o atual mandato começar, a expectativa de ótimo ou bom era de 49%, e a de ruim ou péssimo, de 26%, de acordo com a pesquisa.",
-   "Na comparação com outros presidentes reeleitos, o levantamento aponta que apenas Michel Temer (MDB) teve expectativa negativa maior, com 38%, dentro da margem de erro de dois pontos percentuais. Temer, porém, não foi eleito e assumiu após o impeachment de Dilma Rousseff (PT). Fernando Henrique Cardoso (PSDB) iniciou seu segundo mandato com 41% de visão positiva e 23% negativa, e Dilma, com 50% e 21%, respectivamente.",
-   "O recorte por perfil segue a divisão política do eleitorado. A expectativa positiva é mais alta entre nordestinos (57%), menos escolarizados (54%) e moradores das faixas de renda mais baixa (48%). Entre evangélicos, apenas 30% projetam um governo positivo, contra 48% dos católicos. Mulheres somam 47% de expectativa ótima ou boa, ante 38% dos homens.",
-   "Quando questionados se o próximo governo será melhor que o atual, 36% responderam que sim e 35% que não, empate técnico, enquanto 26% avaliam que será igual. Na eleição de outubro, Lula venceu o senador Flávio Bolsonaro (PL-RJ), e a pesquisa registra avaliação atual do governo como negativa para 39% e positiva para 36%."
-  ],
-  "tags": [
-   "Datafolha",
-   "Lula",
-   "governo federal",
-   "pesquisa de opinião"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Datafolha: Expectativa negativa para o governo Lula 4 é recorde",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/YuRtNdscbYF-eLIx9EMxkPkPwAQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/05/54185106411_08e5cee702.jpg?itok=cLNAmENU",
-   "credito": "© Ricardo Stuckert / PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:44:07+00:00"
- },
- {
-  "id": "0970c8222d",
-  "slug": "rafael-camara-estreia-na-f1-pela-haas-e-chega-a-temporada-de-2027-como-0970c8",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Rafael Câmara estreia na F1 pela Haas e chega à temporada de 2027 como titular",
-  "linha_fina": "Piloto pernambucano terminou em 20º no GP de São Paulo e foi anunciado com contrato plurianual; Gabriel Bortoleto teve temporada de afirmação na Audi.",
-  "corpo": [
-   "O Brasil terá dois pilotos no grid da Fórmula 1 em 2027. Rafael Câmara, de 21 anos, natural de Pernambuco, foi confirmado como titular da Haas para a próxima temporada, com contrato plurianual, e se soma a Gabriel Bortoleto, que completará seu terceiro ano na categoria. A equipe antecipou a estreia do pernambucano e o colocou no grid do GP de São Paulo, em Interlagos, em novembro, quando ele cruzou a linha de chegada em 20º e última colocação. Ao tratar da expectativa para a estreia, o chefe da equipe, Ayao Komatsu, afirmou: \"A meta é terminar a corrida\".",
-   "A chance surgiu após um teste privado realizado em agosto, no autódromo Internacional do Algarve, em Portugal, em que Câmara foi mais rápido que o japonês Ryo Hirakawa e impressionou Komatsu. Segundo o dirigente, a sensibilidade para sentir a aderência do carro é uma característica que o piloto tem ou não tem, e não algo que se ensina. O desempenho abriu a vaga deixada pelo francês Esteban Ocon, dispensado em outubro, após desentendimentos com a equipe no GP do México.",
-   "Integrante da Academia de Pilotos da Ferrari, Câmara construiu uma trajetória rápida: foi campeão da Fórmula Regional Europeia em 2024 e da Fórmula 3 em 2025, antes de estrear na F2 pela Invicta Racing. Na categoria, somou sete pódios, incluindo vitórias em Baku, Barcelona e Spa-Francorchamps, e terminou o campeonato em terceiro, com 207 pontos. A promoção impediu sua participação nas duas últimas etapas da F2, no Qatar e em Abu Dhabi. Em sua passagem pela F1, o brasileiro também recebeu o prêmio de ultrapassagem do ano, promovido pela própria categoria, por uma manobra dupla na última volta do GP de Abu Dhabi sobre Fernando Alonso e Alexander Albon.",
-   "Já Gabriel Bortoleto enfrentou uma temporada de afirmação em uma equipe em transformação. Ele permaneceu na escuderia que passou a representar a Audi, antes conhecida como Kick Sauber, e foi companheiro do alemão Nico Hülkenberg. Após a primeira etapa, em Melbourne, onde terminou em nono e somou seus primeiros pontos, o paulista voltou a figurar entre os dez primeiros em Silverstone, Spa-Francorchamps e no México, com oitavos lugares em algumas dessas provas, beneficiadas por punições a outros pilotos. Em Interlagos, escapou da pista na classificação, deixou a sessão antes do fim e terminou em 16º na corrida, sem pontuar. Em Abu Dhabi, um problema hidráulico causou seu abandono. Bortoleto encerrou o campeonato em 14º, com 15 pontos, um a mais que o companheiro de equipe.",
-   "Com a chegada de Câmara à F1, o Brasil fica sem representantes na F2, mas mantém presença na F3 em 2027, com Pedro Clerot, que renovou com a Rodin Motorsport, e Gabriel Gomez, estreante na categoria pela LN4 Fusion, equipe de Lando Norris."
-  ],
-  "tags": [
-   "Fórmula 1",
-   "Rafael Câmara",
-   "Gabriel Bortoleto",
-   "Haas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Câmara faz 'estágio' na F1 antes de temporada completa, e Bortoleto sofre em ano de afirmação",
-    "url": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/camara-faz-estagio-na-f1-antes-de-temporada-completa-e-bortoleto-sofre-em-ano-de-afirmacao.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-24T03:44:14+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "8a7f65bc42",
-  "slug": "eua-e-china-prorrogam-tregua-comercial-por-seis-meses-8a7f65",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "EUA e China prorrogam trégua comercial por seis meses",
-  "linha_fina": "Acordo adia até julho de 2027 a retomada de tarifas punitivas, em meio a novas tensões sobre a venda de chips de inteligência artificial.",
-  "corpo": [
-   "Os Estados Unidos e a China concordaram em estender por seis meses a trégua comercial que vigora entre os dois países, segundo anunciou o secretário do Tesouro americano, Scott Bessent. A prorrogação, a segunda desde o acordo firmado em Busan no ano passado, leva o prazo para 10 de julho de 2027. O entendimento original venceria no mês passado e já havia sido adiado para 10 de janeiro de 2027.",
-   "Em declaração conjunta com o representante de Comércio, Jamieson Greer, publicada na rede social X, Bessent afirmou que a medida evita transtornos desnecessários à economia enquanto o governo busca recuperar setores considerados essenciais. Ele também ressaltou que a segurança nacional, a resiliência das cadeias de suprimentos e a prosperidade econômica seguem como prioridades.",
-   "A continuidade da trégua impede a volta de tarifas punitivas, que chegaram a 145% no início do mandato do presidente Donald Trump, durante uma guerra comercial que abalou os mercados globais. Trump, em evento na Flórida, elogiou o acordo e afirmou ter uma \"relação sólida\" com o presidente chinês, Xi Jinping, citando um jantar entre os dois na cúpula do G20 da semana anterior.",
-   "A decisão ocorre em um momento de crescente tensão. Na segunda-feira (21), legisladores americanos aprovaram por unanimidade controles mais rígidos à venda de chips avançados de inteligência artificial para a China, projeto que aguarda a sanção de Trump. Ainda segundo o material, parlamentares questionam o diretor-presidente da Nvidia, Jensen Huang, após a revelação de um caso com uma mulher que os serviços de inteligência suspeitam ser espiã chinesa. Trump disse apenas que está analisando a legislação.",
-   "Segundo o texto, autoridades americanas já sinalizavam que não esperavam grandes negociações com Pequim e que a trégua seria mantida caso a China continuasse comprando produtos agrícolas dos EUA e liberasse a venda de minerais críticos. A ex-autoridade comercial Wendy Cutler avaliou que o país \"não tinha alternativa\" além de manter a trégua, já que a China controla a maior parte do fornecimento mundial de terras raras, e que a renovação de curto prazo é a única forma de os EUA manterem pressão sobre Pequim."
-  ],
-  "tags": [
-   "EUA",
-   "China",
-   "trégua comercial",
-   "Donald Trump"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "EUA e China concordam em prorrogar trégua comercial por seis meses, diz secretário do Tesouro americano",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/O61XrO-QIKY6IW6HoVw9j8dAK-0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/alta_e13b2704-1fec-4c46-a443-f5376f8bcbbe_jv.jpg?itok=It-pOMwx",
-   "credito": "© MAPA/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T03:44:21+00:00"
- },
- {
-  "id": "4ba1ea258d",
-  "slug": "transicao-da-educacao-infantil-para-o-1o-ano-como-ajudar-a-crianca-nas-4ba1ea",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Transição da Educação Infantil para o 1º ano: como ajudar a criança nas férias",
-  "linha_fina": "Especialista do Colégio Bandeirantes orienta famílias sobre acolhimento, rotina e leitura para facilitar a entrada no Ensino Fundamental.",
-  "corpo": [
-   "Com o recesso escolar, famílias de crianças que encerram a Educação Infantil e vão para o 1º ano do Ensino Fundamental começam a se preparar para o próximo ano letivo. A etapa traz rotina mais estruturada, professores especialistas, novas responsabilidades e o início da alfabetização sistemática.",
-   "Segundo Patrícia Cintra, diretora dos anos iniciais do Ensino Fundamental do Colégio Bandeirantes, a forma como os adultos conduzem o período de férias influencia a adaptação. Para ela, o momento de descanso também pode servir de preparação, desde que a mudança seja tratada com naturalidade. \"Descansar também prepara\", afirmou, ao recomendar que os pais ouçam as perguntas das crianças sem transformar as férias em período de cobrança.",
-   "Entre as orientações apontadas pela especialista estão envolver a criança na escolha da mochila, do estojo e dos lápis, o que reforça o senso de pertencimento; mostrar fotos da nova escola e percorrer o trajeto até a entrada para tornar o ambiente familiar; incentivar a leitura por prazer, com histórias antes de dormir ou listas escritas em conjunto; e retomar gradualmente os horários de sono e refeições antes do início das aulas. Também recomenda evitar comparações de desempenho na leitura e na escrita, já que cada criança chega ao 1º ano com experiências e ritmos distintos.",
-   "Na chegada à escola, o choro durante a despedida é considerado uma reação comum. Segundo a especialista, a melhor atitude é evitar sair sem avisar, chegar de mãos dadas, fazer uma despedida breve e afetuosa e cumprir o que foi combinado sobre o retorno. Ela ressalta que, se o choro persistir ou surgirem resistência à escola, queixas físicas, alterações no sono e no apetite ou excesso de quietude nas primeiras semanas, a orientação é procurar os educadores para alinhar estratégias de acolhimento."
-  ],
-  "tags": [
-   "Educação Infantil",
-   "Ensino Fundamental",
-   "alfabetização",
-   "volta às aulas"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Da Educação Infantil ao 1º ano: veja como ajudar as crianças na transição durante as férias",
-    "url": "https://www.agazeta.com.br/brasil/da-educacao-infantil-ao-1-ano-veja-como-ajudar-as-criancas-na-transicao-durante-as-ferias-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/o26xT7GYZZ5n4YtPDqWTfZSk__U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2023-06-06_at_20.43.45.jpeg?itok=ZdA2LpwC",
-   "credito": "© Pref. São Caetano do Sul/ Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T02:43:21+00:00"
- },
- {
-  "id": "45c5dc0f53",
-  "slug": "pedir-desculpas-por-tudo-pode-indicar-medo-de-conflitos-e-inseguranca-45c5dc",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Pedir desculpas por tudo pode indicar medo de conflitos e insegurança, diz psicóloga",
-  "linha_fina": "Coordenadora do curso de Psicologia da Faculdade Anhanguera explica quando o hábito de se desculpar em excesso pode merecer atenção e como mudar a comunicação.",
-  "corpo": [
-   "Pedir desculpas de forma automática, mesmo quando não houve erro ou ofensa, é um comportamento que pode aparecer em situações cotidianas, como ao expressar uma opinião, fazer um pedido, estabelecer limites ou demonstrar insatisfação. Segundo a psicóloga Luana Mello, coordenadora do curso de Psicologia da Faculdade Anhanguera, reconhecer erros e se desculpar é importante para as relações sociais, mas o excesso pode revelar dificuldades que vão além da educação.",
-   "Entre os fatores que podem estar por trás desse hábito, a especialista cita o medo de conflitos, a insegurança, o receio de rejeição e a necessidade constante de aprovação. Em algumas relações, a pessoa pode aprender que concordar, recuar ou assumir rapidamente a responsabilidade evita discussões. Com o tempo, essa resposta pode surgir até em conflitos nos quais ela não teve participação direta. No ambiente profissional, o comportamento pode se manifestar quando a pessoa pede desculpas antes de apresentar uma ideia ou fazer uma pergunta.",
-   "Para Luana Mello, a forma como o indivíduo percebe o próprio valor também influencia. Quando há muita insegurança, necessidades legítimas, como pedir ajuda, discordar ou dizer \"não\", podem ser vistas como inconvenientes, e a expressão \"desculpa\" passa a funcionar como uma espécie de autorização para falar. A psicóloga ressalta, porém, que isso não significa que quem pede desculpas com frequência tenha baixa autoestima ou algum transtorno, pois o significado do comportamento depende da frequência, do contexto e do quanto ele interfere nas relações e no bem-estar.",
-   "A especialista sugere pequenas mudanças na linguagem, como trocar \"desculpa incomodar\" por \"você tem alguns minutos para conversarmos?\" ou \"desculpa perguntar\" por \"tenho uma dúvida\". Ela ressalta que a proposta não é eliminar as desculpas, e sim diferenciar a situação em que há responsabilidade real, como um atraso, daquela em que a culpa é assumida automaticamente para evitar desagradar alguém.",
-   "Segundo Luana Mello, o padrão merece atenção quando o medo de decepcionar ou de entrar em conflito começa a impedir a pessoa de expressar opiniões, estabelecer limites, tomar decisões ou recusar pedidos. Nesses casos, o acompanhamento psicológico pode ajudar a identificar fatores emocionais associados ao comportamento e a desenvolver autoconfiança e uma comunicação mais adequada."
-  ],
-  "tags": [
-   "psicologia",
-   "comportamento",
-   "autoestima",
-   "comunicação"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Você pede desculpas por tudo? Entenda o que pode estar por trás desse comportamento",
-    "url": "https://www.agazeta.com.br/se-cuida/voce-pede-desculpas-por-tudo-entenda-o-que-pode-estar-por-tras-desse-comportamento-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/ZqYYlxLCi098cQ-FjHrHHZvF5s4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/_mg_6289_0.jpg?itok=3d1bXnd-",
-   "credito": "© Bruno Peres/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T02:43:25+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "82fd59cc8a",
-  "slug": "sao-paulo-encaminha-contratacao-do-zagueiro-kanu-do-bahia-para-2027-82fd59",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "São Paulo encaminha contratação do zagueiro Kanu, do Bahia, para 2027",
-  "linha_fina": "Negociação entre os clubes está em fase avançada, com bases salariais de contrato de dois anos já acertadas.",
-  "corpo": [
-   "O São Paulo encaminhou a contratação do zagueiro Kanu, atualmente no Bahia. Segundo a reportagem, o acordo prevê pagamentos progressivos atrelados a metas esportivas do defensor no novo clube, além de o time nordestino manter uma porcentagem sobre o atleta.",
-   "De acordo com as informações, o clube paulista e o jogador já definiram as bases salariais para um contrato de dois anos. Os dois clubes ainda ajustam detalhes para concluir a liberação do atleta, mas as conversas são consideradas muito avançadas.",
-   "Aos 29 anos, o zagueiro é destro, característica que o São Paulo buscava para compor o elenco da temporada de 2027. Kanu tem vínculo com o Bahia apenas até o fim de 2027, o que facilitou a liberação.",
-   "O defensor perdeu espaço nos últimos dois anos. Chegou ao Bahia vindo do Botafogo em 2023, quando disputou 50 jogos, e repetiu o número de partidas no ano seguinte. Desde então, atuou 21 vezes em 2025 e 16 vezes em 2026. Ele se profissionalizou no Botafogo, após passar pelas categorias de base de Flamengo, Vasco e Botafogo.",
-   "A contratação é o segundo reforço encaminhado pela gestão do novo executivo de futebol, Cícero Souza. Antes, o zagueiro canhoto Patrick, do Novorizontino, também teve acerto encaminhado. Os anúncios oficiais, porém, só devem ocorrer após 1º de janeiro, quando o presidente eleito, Marcelo Portugal Gouvêa, assume o clube."
-  ],
-  "tags": [
-   "São Paulo",
-   "Kanu",
-   "Bahia",
-   "contratação"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "São Paulo encaminha a contratação do zagueiro Kanu, do Bahia; veja detalhes do acordo",
-    "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-encaminha-contratacao-de-zagueiro-kanu-do-bahia-veja-detalhes-do-acordo.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/8reUqeP9c2Uzc4qUHK4FnjXRL8I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pedrorocha_athletico_pr.jpg?itok=bMeVqEyf",
-   "credito": "© Jose Tramontin / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T02:43:31+00:00"
- },
- {
-  "id": "3009a7bf2c",
-  "slug": "serie-harry-potter-e-a-pedra-filosofal-estreia-na-hbo-max-na-vespera-d-3009a7",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Série 'Harry Potter e a Pedra Filosofal' estreia na HBO Max na véspera de Natal",
-  "linha_fina": "Dois dos oito episódios chegam às 5h de Brasília; os demais serão liberados semanalmente a partir de 3 de janeiro.",
-  "corpo": [
-   "A nova adaptação do primeiro livro da saga de J.K. Rowling, a série \"Harry Potter e a Pedra Filosofal\", chega à plataforma de streaming HBO Max nesta sexta-feira (25). A produção é uma das mais aguardadas do catálogo recente do serviço.",
-   "Os dois primeiros capítulos serão disponibilizados às 5h, no horário de Brasília, na madrugada de Natal. Os episódios seguintes irão ao ar aos domingos, às 22h, a partir de 3 de janeiro, com um capítulo por semana. A série terá oito episódios no total.",
-   "A história acompanha o garoto que descobre ser bruxo e ingressa na escola de magia de Hogwarts, onde faz amizade com Rony Weasley e Hermione Granger. Juntos, os três investigam uma tentativa de roubo da Pedra Filosofal, artefato capaz de tornar imortal quem o possui.",
-   "A trama já foi levada aos cinemas há 25 anos. Segundo a reportagem, a versão seriada deve ter cerca de oito horas de duração, quase o triplo do filme, e trará mais detalhes da história. Também há promessa de cenas inéditas em relação ao livro, como a investigação conduzida por Alvo Dumbledore após a tentativa de roubo, episódio que não aparece na obra original."
-  ],
-  "tags": [
-   "Harry Potter",
-   "HBO Max",
-   "série",
-   "Pedra Filosofal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Que horas estreia a série 'Harry Potter e a Pedra Filosofal' na HBO Max?",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/que-horas-estreia-a-serie-harry-potter-e-a-pedra-filosofal-na-hbo-max.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-24T02:43:36+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "1391dc10af",
-  "slug": "indultos-presidenciais-mudaram-de-perfil-ao-longo-das-decadas-aponta-l-1391dc",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Indultos presidenciais mudaram de perfil ao longo das décadas, aponta levantamento",
-  "linha_fina": "Sob Bolsonaro, decretos passaram a beneficiar policiais e militares e condenados por corrupção com mais de 70 anos; Lula retomou critérios mais amplos.",
-  "corpo": [
-   "O perfil dos decretos de indulto presidencial mudou ao longo das últimas décadas. Segundo o levantamento, o governo de Jair Bolsonaro (PL) alterou os padrões tradicionais ao conceder benefícios a policiais e militares, além de estender o perdão a condenados por corrupção com mais de 70 anos. Os presidentes desde a redemocratização, por sua vez, costumavam priorizar mães presas e condenados por crimes sem violência e com penas curtas.",
-   "O indulto é um perdão de pena coletivo concedido pelo presidente, geralmente em datas como o Natal ou o Dia das Mães, embora possa ser editado em qualquer época do ano. Nos decretos coletivos, os beneficiários não são identificados nominalmente: são estabelecidos critérios, e a defesa de cada preso precisa acionar a Justiça, que decide caso a caso. Por isso, não há um levantamento oficial sobre quantos presos foram beneficiados por cada presidente. A Constituição veda o indulto para crimes hediondos, tortura, tráfico de drogas e terrorismo.",
-   "Nos primeiros governos após a redemocratização, José Sarney (MDB) e Fernando Collor (1985 a 1992) miraram penas de até quatro anos, doentes graves e mães de filhos menores de 14 anos. Itamar Franco ampliou o limite para seis anos e incluiu pais. Fernando Henrique Cardoso (PSDB) criou o indulto condicional, que exigia dois anos de bom comportamento para tornar-se definitivo. Lula e Dilma Rousseff (PT) ampliaram o alcance a condenados a até 12 anos por crimes sem violência ou grave ameaça. Já Michel Temer (MDB) passou a indultar quem tivesse cumprido um quinto da pena por crimes sem violência, sem limite máximo de condenação, o que abriu margem para beneficiar condenados por corrupção e lavagem de dinheiro.",
-   "Bolsonaro concentrou os indultos de 2019 a 2021 em presos com problemas graves de saúde e em agentes de segurança pública e militares condenados por excesso culposo. Em 2022, último ano do mandato, o decreto estendeu o benefício a condenados por crimes com pena máxima de até cinco anos, independentemente do tempo cumprido, e a agentes de segurança condenados por atos praticados havia mais de 30 anos, o que alcançou policiais militares condenados pelo massacre do Carandiru, ocorrido em 1992 em São Paulo. Especialistas classificaram o texto como o mais benéfico assinado por um presidente nas últimas décadas. O decreto também permitiu o perdão a condenados com mais de 70 anos que tivessem cumprido um terço da pena, critério que beneficiou o empresário e ex-senador Luiz Estevão, condenado por corrupção ativa, peculato e estelionato. Além dos decretos coletivos, Bolsonaro concedeu a graça constitucional ao ex-deputado Daniel Silveira, medida derrubada pelo Supremo Tribunal Federal.",
-   "O atual governo Lula (2023 a 2025) adotou critérios mais amplos, com atenção especial a mulheres, avós, responsáveis por crianças, condenados por crimes sem violência e pessoas com doenças graves ou deficiências. Em 2025, câncer e HIV em estágios terminais passaram a constar entre as doenças que dão direito ao benefício. Diferentemente de Bolsonaro, Lula editou apenas indultos natalinos e excluiu do benefício crimes como organização criminosa, racismo, tráfico de pessoas, trabalho escravo, crimes contra o Estado democrático de Direito, incluindo condenados pelo 8 de Janeiro e pela trama golpista, além de quem firmou delação premiada. Os decretos também excluíram expressamente o tráfico de drogas, mas não o tráfico privilegiado, que não consta entre as hipóteses de exclusão."
-  ],
-  "tags": [
-   "indulto presidencial",
-   "decretos",
-   "Bolsonaro",
-   "Lula"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Indultos mudaram de perfil ao longo dos anos e beneficiaram policiais e ex-senador sob Bolsonaro",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/indultos-mudaram-de-perfil-ao-longo-dos-anos-e-beneficiaram-policiais-e-ex-senador-sob-bolsonaro.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/cGk5YMUGlxGm5ppuG-qNdCr6BgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_161019904.jpg?itok=tBq8bfjS",
-   "credito": "© Marcello Casal Jr/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T02:43:43+00:00"
- },
- {
-  "id": "1d95fff510",
-  "slug": "cobranca-da-cbs-e-do-ibs-e-adiada-para-1o-de-marco-de-2027-1d95ff",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Cobrança da CBS e do IBS é adiada para 1º de março de 2027",
-  "linha_fina": "Receita Federal e Comitê Gestor do IBS confirmam nova data após acordo homologado pelo STF; empresas devem manter o cronograma de adaptação.",
-  "corpo": [
-   "A Receita Federal e o Comitê Gestor do IBS (CGIBS) confirmaram nesta quarta-feira (23) que a cobrança dos novos tributos da reforma tributária do consumo terá início em 1º de março de 2027, e não mais em 1º de janeiro. A informação consta de comunicado conjunto dos dois órgãos.",
-   "O adiamento decorre de decisão do ministro Dias Toffoli, do Supremo Tribunal Federal (STF), que homologou acordo entre a União, o Comitê Gestor do IBS e confederações representativas de setores econômicos para ampliar em dois meses o período de adaptação à reforma. Por ter sido tomada monocraticamente, a decisão foi levada ao plenário virtual, mas a votação foi suspensa após pedido de destaque do ministro Flávio Dino, que transfere o julgamento ao plenário físico. A decisão de Toffoli tem validade por si só, mas persistia a dúvida sobre se o julgamento presencial manteria ou não o adiamento.",
-   "Segundo os órgãos, mesmo com a mudança, as empresas deverão seguir o cronograma de adaptação ao novo sistema, incluindo a emissão de documentos fiscais com destaque da CBS (Contribuição sobre Bens e Serviços) e do IBS (Imposto sobre Bens e Serviços). Janeiro e fevereiro serão usados para a continuidade dos testes e a preparação de contribuintes e administrações tributárias, sem incidência ou recolhimento dos novos tributos. PIS, Cofins, IPI e IOF-Seguros continuam sendo cobrados pelas regras atuais até 28 de fevereiro de 2027.",
-   "A partir de 1º de janeiro, os documentos fiscais deverão destacar as alíquotas de referência da CBS, de 10,4%, e do IBS, de 0,1%, com redutores aplicados quando cabíveis. A indicação terá caráter apenas informativo e de teste até o fim de fevereiro. Empresas optantes do Simples Nacional que permanecerem no regime regular de recolhimento unificado, sem aderir ao regime da CBS e do IBS, não precisarão alterar procedimentos até 28 de fevereiro de 2027. O Imposto Seletivo só deverá ser destacado a partir de 1º de março, e até lá segue valendo a sistemática atual do IPI.",
-   "Os órgãos informaram ainda que créditos de PIS e Cofins apurados em janeiro e fevereiro de 2027 poderão ser aproveitados no cálculo da CBS devida a partir de março, e que a Receita fará ajustes na instrução normativa sobre o tema. O Programa de Conformidade de 2026 foi prorrogado até 28 de fevereiro de 2027, e o cadastro de CNPJ técnico ficará aberto para regularização. O ambiente beta, que processa documentos fiscais reais, será reaberto em 4 de janeiro e voltará a ficar indisponível em meados de fevereiro; o ambiente piloto seguirá disponível para testes. Já as famílias inscritas no CadÚnico que atenderem aos requisitos terão direito ao cashback de tributos sobre compras e serviços a partir de março de 2027. A transição completa para o novo modelo de tributação do consumo continua prevista até 2033."
-  ],
-  "tags": [
-   "reforma tributária",
-   "CBS",
-   "IBS",
-   "Receita Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/AXM9w1Crwik52TdQIRIVAF-THNA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb0207.jpg?itok=A9Xjnt4d",
-   "credito": "© Antônio Cruz/ Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-24T02:43:50+00:00"
- },
- {
-  "id": "bfc2e50ec2",
-  "slug": "com-vitoria-democrata-washington-entra-em-2027-dividida-entre-dois-gru-bfc2e5",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Com vitória democrata, Washington entra em 2027 dividida entre dois grupos",
-  "linha_fina": "Após as eleições legislativas de novembro, a elite federal da capital americana passa a se separar em eventos, restaurantes e funções públicas.",
-  "corpo": [
-   "A capital americana vive um clima de polarização crescente após a vitória democrata nas eleições legislativas de meio de mandato, realizadas em novembro. Segundo a reportagem, Washington passou a se dividir entre dois grupos que cada vez menos se encontram em funções públicas, eventos sociais e restaurantes, embora não haja expectativa de confrontos nas ruas.",
-   "A jornalista Sally Quinn, uma das anfitriãs mais conhecidas da cidade, percebeu a mudança meses antes da votação, quando cresceram as projeções de sucesso dos candidatos democratas. Ela relatou ter passado a se reservar em sua casa do século 18, no bairro de Georgetown, onde antes se reuniam, em festas, integrantes do governo e da oposição. A escala da derrota republicana, de acordo com a reportagem, colocou a elite instalada no governo federal na defensiva.",
-   "Ainda segundo a apuração, ao menos seis integrantes do gabinete do presidente Donald Trump passaram a morar em instalações militares, entre eles os secretários do Tesouro, Scott Bessent, e de Estado, Marco Rubio, além do chefe de gabinete Stephen Miller. A reportagem associa a medida a episódios de hostilidade em restaurantes contra aliados do presidente, como ocorreu recentemente com Bessent. Festas de apoiadores do governo passaram a ser organizadas em circuitos próprios, sobretudo por Katie Miller.",
-   "Os gabinetes de parlamentares democratas, por sua vez, vêm contratando funcionários para lidar com o aumento de denúncias de irregularidades vindas de servidores do governo Trump, segundo o texto. A reportagem também registra que a maior firma de advocacia do mundo em receita, a Kirkland & Ellis, procurou discretamente democratas do Congresso para revelar ter prestado US$ 11,8 milhões em trabalho gratuito ao governo, após pressões da Casa Branca sobre escritórios de advocacia no início do segundo mandato.",
-   "O texto cita ainda o caso de Miles Taylor, ex-chefe de gabinete do Departamento de Segurança Interna que, em 2017, assinou anonimamente artigo no New York Times criticando o governo. Ao se revelar como autor, em 2020, afirma a reportagem, Taylor precisou mudar de endereço dez vezes e passou a receber constantes ameaças de morte. O material indica, porém, que não há sinais de hostilidade anônima semelhante contra os novos parlamentares que fiscalizarão o Executivo a partir de 2027."
-  ],
-  "tags": [
-   "Washington",
-   "Donald Trump",
-   "eleições legislativas",
-   "polarização política"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Com vitória democrata, a Washington de 2027 será uma cidade dividida",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/com-vitoria-democrata-a-washington-de-2027-sera-uma-cidade-dividida.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1581097543550-b3cbe2e6ea6e?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8V2FzaGluZ3RvbiUyMERDJTIwY2FwaXRvbHxlbnwxfDB8fHwxNzk4MDgwNTU5fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1581097543550-b3cbe2e6ea6e?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8V2FzaGluZ3RvbiUyMERDJTIwY2FwaXRvbHxlbnwxfDB8fHwxNzk4MDgwNTU5fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Harold Mendoza / Unsplash",
-   "autor": "Harold Mendoza",
-   "autor_url": "https://unsplash.com/@haroldrmendoza?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "white concrete building under cloudy sky during daytime",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-24T02:43:56+00:00"
  }
 ]
