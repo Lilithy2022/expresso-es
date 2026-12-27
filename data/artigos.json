@@ -164,7 +164,12 @@
     "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/27/gremio-prudente-anuncia-a-contratacao-do-zagueiro-guilherme-cerqueira.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/VstYUIK7Zdev3pSPcU1q6wfbWFo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/225834739_900679363883369_5774499730423127943_n.jpg?itok=ULOMGRSP",
+   "credito": "© Arena do Grêmio/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-27T05:43:08+00:00",
   "sem_foto_ok": true
  },
@@ -977,7 +982,12 @@
     "url": "https://g1.globo.com/go/goias/noticia/2026/12/26/maiara-aceita-pedido-de-casamento-de-cantor-felipe-cavalliere-video.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://saude.es.gov.br/media/3%20fase%20inquerito/WhatsApp%20Image%202025-06-12%20at%2015.41.45.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=%2BYV6xuuEKfO1yIa9ZtsXA4ixDorZYcIStMeRA8u3S0A%3D",
+   "credito": "https://www.flickr.com/photos/188374953@N05/albums/72177720326812031 / Sesa-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-27T01:43:08+00:00",
   "sem_foto_ok": true
  },
