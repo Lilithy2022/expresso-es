@@ -1,5 +1,378 @@
 [
  {
+  "id": "a61289286d",
+  "slug": "idosa-morre-e-quatro-ficam-feridas-em-incendio-em-casa-de-repouso-na-z-a61289",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Idosa morre e quatro ficam feridas em incêndio em casa de repouso na zona leste de SP",
+  "linha_fina": "Imóvel não tinha Auto de Vistoria do Corpo de Bombeiros; Polícia Civil investiga possível curto-circuito em ventilador como origem do fogo.",
+  "corpo": [
+   "Uma idosa de 78 anos morreu neste domingo (27) em decorrência de um incêndio em uma casa de repouso na zona leste de São Paulo, onde ela vivia. Outras quatro idosas, com idades entre 60 e 96 anos, ficaram feridas.",
+   "Segundo a Secretaria da Segurança Pública (SSP), o imóvel não possuía o Auto de Vistoria emitido pelo Corpo de Bombeiros, documento que atesta que o local tem condições adequadas para funcionar. A pasta informou que o responsável pelo estabelecimento obteve licença de funcionamento e protocolou o projeto técnico junto à corporação, mas a inspeção e o documento que a comprovaria ficaram pendentes.",
+   "De acordo com a SSP, a Polícia Civil apura as circunstâncias do fogo. Os primeiros indícios apontam que as chamas começaram durante a madrugada, após um ventilador entrar em curto-circuito. O caso foi registrado no 63º Distrito Policial (Vila Jacuí), e a investigação ficará a cargo do 22º Distrito Policial (São Miguel Paulista).",
+   "O episódio ocorre dias depois de outro incêndio em uma casa de repouso, em Porto Belo (SC), que deixou 14 moradores mortos na última sexta-feira (25). Naquele caso, o material do imóvel, parcialmente feito de madeira e PVC, teria contribuído para a propagação rápida das chamas.",
+   "Em Porto Belo, a Prefeitura decretou luto oficial de sete dias e disponibilizou acolhimento e apoio psicológico à comunidade direta ou indiretamente afetada. O atendimento está centralizado no Ambulatório de Saúde Mental da UPA 24h, na Avenida Governador Celso Ramos, 1927, bairro Jardim Dourado, com reforço de uma equipe da Força Nacional do SUS."
+  ],
+  "tags": [
+   "incêndio",
+   "casa de repouso",
+   "São Paulo",
+   "idosos"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-27T19:43:05+00:00"
+ },
+ {
+  "id": "84a8cb7eae",
+  "slug": "russo-condenado-por-falsidade-ideologica-e-extraditado-a-moscou-no-mes-84a8cb",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Russo condenado por falsidade ideológica é extraditado a Moscou no mesmo dia em que brasileiros presos na Rússia voltam ao país",
+  "linha_fina": "Sergey Cherkasov deixou o Brasil neste domingo (27/12); a jogadora Letícia Villar e outros cinco brasileiros chegaram a Brasília após acordo diplomático.",
+  "corpo": [
+   "O russo Sergey Cherkasov, condenado no Brasil por falsidade ideológica e apontado por autoridades como agente da inteligência russa, foi extraditado para Moscou neste domingo (27/12), segundo apurou a BBC News Brasil. No mesmo dia, a jogadora de futebol de areia Letícia Villar e outros cinco brasileiros que estavam detidos na Rússia chegaram a Brasília.",
+   "Em nota conjunta, os ministérios das Relações Exteriores e da Justiça e Segurança Pública confirmaram que o grupo retornou ao país após a expulsão determinada pelo governo russo, depois da análise dos casos pelas autoridades russas e de negociações entre as diplomacias dos dois países. Segundo a nota, o governo brasileiro também concluiu a extradição de um cidadão russo que cumpria pena no Brasil, em cumprimento a decisão definitiva do Supremo Tribunal Federal (STF) baseada em tratado bilateral de 2002. O documento não identifica o homem, mas uma fonte do governo próxima ao caso confirmou à reportagem que se tratava de Cherkasov. A advogada dele, Claudia Tereza Sales Duarte, disse que ele deixou o país por volta das 12h30.",
+   "Autoridades russas vinham vinculando, em reuniões reservadas em Brasília, a liberação dos brasileiros à entrega de Cherkasov havia pelo menos cinco meses. Letícia Villar, que atuou pela seleção brasileira e pelo clube Lokomotiv, de São Petersburgo, foi presa em julho de 2025 na fronteira entre a Estônia e a Rússia, com 6,13 gramas de haxixe encontrados em sua bagagem, e condenada em janeiro de 2026 a cinco anos e dois meses de prisão. Em carta ao presidente Luiz Inácio Lula da Silva, ela relatou jornadas de trabalho longas, dificuldades para falar com a família, racismo e perseguição. Outros três brasileiros haviam sido condenados na Rússia por crimes ligados a drogas, com penas de até 12 anos.",
+   "Cherkasov cumpria pena de cinco anos no Brasil por usar documentos falsos em nome de Victor Muller Ferreira. Segundo a Polícia Federal e o FBI, ele atuou como agente ilegal de inteligência russa. Em 2022, foi barrado ao tentar um estágio no Tribunal Penal Internacional, em Haia. O governo russo não reconhece que ele seja oficial de inteligência e pediu sua extradição alegando procura por tráfico de drogas, acusação que investigadores brasileiros e americanos ouvidos pela BBC consideraram pretexto. Em julho de 2026, o Ministério da Justiça publicou portaria determinando sua expulsão após o cumprimento da pena ou liberação judicial. Até o momento, não foram identificadas atividades de espionagem dele contra alvos no Brasil."
+  ],
+  "tags": [
+   "Sergey Cherkasov",
+   "Letícia Villar",
+   "extradição",
+   "Rússia"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros",
+    "url": "https://www.agazeta.com.br/mundo/suposto-espiao-russo-e-extraditado-em-acordo-para-volta-de-jogadora-de-futebol-de-areia-e-outros-brasileiros-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-27T19:43:14+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "0b0c4ecace",
+  "slug": "mirassol-inicia-preparacao-para-a-temporada-de-2027-com-mozart-de-volt-0b0c4e",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Mirassol inicia preparação para a temporada de 2027 com Mozart de volta",
+  "linha_fina": "Clube se reapresentou neste domingo, com testes físicos e treinos, e já tem datas de estreia no Paulistão e no Brasileirão.",
+  "corpo": [
+   "O Mirassol se reapresentou neste domingo para dar início à preparação visando a temporada de 2027. Foi o primeiro trabalho oficial comandado pelo técnico Mozart, que retornou ao clube para uma segunda passagem. Na atividade, os atletas passaram por testes com a fisioterapia, ativação física na academia e treinamento no campo.",
+   "Para o próximo ano, o Leão disputará três competições: o Campeonato Paulista, a Copa do Brasil e o Brasileirão. A estreia no estadual está marcada para 10 de janeiro, um domingo, às 18h30, contra o São Paulo, no Morumbis. Já na Série A, a primeira partida será em 27 de janeiro, uma quarta-feira, diante do Fluminense, no Maracanã.",
+   "Em relação ao elenco, 19 jogadores têm contratos garantidos até o fim de 2027. O zagueiro Gabriel Knesowitsch, por sua vez, está emprestado ao clube até 30 de junho. Sete atletas renovaram após o Brasileirão: o goleiro Walter, os laterais Daniel Borges e Reinaldo, o zagueiro Lucas Oliveira, os meias Shaylon e Chico Kim e o atacante Zé Roberto.",
+   "Segundo apuração do ge, devem ser anunciados como reforços o zagueiro Léo Pelé, emprestado pelo Athletico, e o atacante Spinelli, cedido pelo Vasco. Por outro lado, 11 jogadores deixaram o clube ao fim da temporada de 2026, entre eles os goleiros Alex Muralha e Georgemy, os volantes Neto Moura e Japa e os atacantes Fernandinho, Carlos Eduardo, André Luis e Renato Marques."
+  ],
+  "tags": [
+   "Mirassol",
+   "temporada 2027",
+   "Mozart",
+   "pré-temporada"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Mirassol se reapresenta para a temporada de 2027",
+    "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/27/mirassol-se-reapresenta-para-a-temporada-de-2027.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/cpc8HSpANVTTqL8_aXN36J2JJP8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/17/rodada_ajuda_e_flamengo_volta_a_depender_apenas_de_si_no_brasileirao.jpg?itok=I1jOT559",
+   "credito": "© JP Pinheiro/Agência Mirassol / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-27T19:43:18+00:00"
+ },
+ {
+  "id": "d0900e10d2",
+  "slug": "tatiana-tarasova-lendaria-treinadora-russa-de-patinacao-artistica-morr-d0900e",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Tatiana Tarasova, lendária treinadora russa de patinação artística, morre aos 79 anos",
+  "linha_fina": "Responsável por formar campeões olímpicos e mundiais, ela morreu após uma doença grave, segundo a federação russa da modalidade.",
+  "corpo": [
+   "A treinadora russa Tatiana Tarasova, considerada uma das mais influentes da história da patinação artística, morreu aos 79 anos. A informação foi divulgada neste domingo (27) pela Federação Russa de Patinação Artística, que atribuiu a morte a \"uma doença grave\", sem dar mais detalhes sobre o caso.",
+   "Em nota, a entidade lamentou o falecimento. O presidente da Rússia, Vladimir Putin, também manifestou condolências à família, destacando o prestígio que Tarasova tinha no esporte do país.",
+   "Filha de Anatoly Tarasov, técnico que comandou a seleção soviética a três ouros olímpicos, Tatiana começou sua trajetória como patinadora. Uma lesão, porém, a obrigou a encerrar a carreira de atleta aos 18 anos, e ela passou a se dedicar ao treinamento.",
+   "Como técnica, construiu um currículo extenso. Os patinadores que orientou somaram sete medalhas de ouro olímpicas e 41 títulos mundiais, em duplas, dança no gelo e na categoria individual, masculina e feminina, ao longo de várias décadas.",
+   "Entre os nomes de maior destaque estão a dupla Irina Rodnina e Aleksandr Zaitsev, campeões olímpicos em 1976 e 1980. Na dança no gelo, figuram Natalia Bestemianova e Andrei Boukin, campeões olímpicos em 1988, e Oksana Grichuk e Yevgeni Platov, campeões olímpicos em 1994 e 1998. Na categoria individual, ela treinou Aleksei Yagudin, campeão olímpico em 2002, e as japonesas Shizuka Arakawa, campeã olímpica em 2006, e Mao Asada, que venceu o Mundial três vezes."
+  ],
+  "tags": [
+   "Tatiana Tarasova",
+   "patinação artística",
+   "Rússia",
+   "morte"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Tatiana Tarasova, lendária treinadora russa de patinação artística, morre aos 79 anos",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/27/tatiana-tarasova-lendaria-treinadora-russa-de-patinacao-artistica-morre-aos-79-anos.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1682953390639-381112a2c4f0?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8ZmlndXJlJTIwc2thdGluZyUyMGNvYWNofGVufDF8MHx8fDE3OTg0MDA4Mjd8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1682953390639-381112a2c4f0?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8ZmlndXJlJTIwc2thdGluZyUyMGNvYWNofGVufDF8MHx8fDE3OTg0MDA4Mjd8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Natalya Karpeka / Unsplash",
+   "autor": "Natalya Karpeka",
+   "autor_url": "https://unsplash.com/@nktalya?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "a group of people skating on an ice rink",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-27T19:43:23+00:00"
+ },
+ {
+  "id": "3936923ad9",
+  "slug": "palestinos-em-gaza-seguem-pagando-emprestimos-de-casas-destruidas-pela-393692",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Palestinos em Gaza seguem pagando empréstimos de casas destruídas pela guerra",
+  "linha_fina": "Bancos retomaram descontos automáticos em salários e aposentadorias, mesmo para imóveis que já não existem mais.",
+  "corpo": [
+   "Milhares de palestinos na Faixa de Gaza estão sendo obrigados a continuar pagando empréstimos contraídos para comprar moradias e outros bens, mesmo após a destruição desses imóveis durante a ofensiva militar israelense. Segundo a reportagem, desde o ano passado os bancos palestinos passaram a descontar parcelas automaticamente das contas de funcionários públicos e de outras pessoas com renda regular.",
+   "A Autoridade Monetária Palestina havia suspendido os pagamentos logo após o início da ofensiva israelense, em resposta ao ataque do Hamas em 7 de outubro de 2023. Em meados de 2025 e em 2026, porém, a autoridade monetária de fato do território emitiu novas determinações autorizando os bancos a retomar os descontos. A medida ocorre em meio às tentativas das instituições financeiras de recuperar sua saúde, abalada pela guerra e pela pressão israelense sobre a economia palestina.",
+   "Segundo a Organização das Nações Unidas, mais de 80% dos edifícios de Gaza foram destruídos ou danificados, e a maior parte dos 2,1 milhões de habitantes foi deslocada para tendas ou acomodações precárias. A agência da ONU para comércio e desenvolvimento descreveu a situação econômica como a mais grave crise já registrada no mundo.",
+   "A moradora Ibtesam Ismail, que paga desde 2019 um financiamento de um apartamento no campo de refugiados de Jabalia, disse que seu banco desconta cerca de US$ 150 por mês, um quarto do seu salário. \"Estou pagando por algo que agora é apenas ar, ou uma miragem\", afirmou. Segundo uma fonte ouvida pela reportagem, os bancos concederam cerca de US$ 1 bilhão em empréstimos em Gaza, e cerca de US$ 600 milhões estavam com entre 22 mil e 25 mil servidores públicos. Os descontos chegaram a consumir metade dos salários, limite que a autoridade reduziu para 25% em julho deste ano.",
+   "Fiadores também têm sido cobrados. O policial aposentado Tareq al-Majzoub destina um quarto de sua aposentadoria às parcelas de dívidas de dois filhos, embora os imóveis tenham sido destruídos. Os bancos negociam, segundo a fonte, a venda dessas dívidas à Autoridade Palestina. A UNRWA, agência da ONU para refugiados palestinos, afirmou que a suspensão dos pagamentos de uma funcionária não é viável neste momento, por causa da necessidade de preservar seu fundo de previdência. O Ministério das Finanças e a autoridade monetária não responderam aos pedidos de comentário, no caso da autoridade."
+  ],
+  "tags": [
+   "Faixa de Gaza",
+   "empréstimos",
+   "bancos palestinos",
+   "crise econômica"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Palestinos em Gaza pagam empréstimos por casas destruídas",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/palestinos-em-gaza-pagam-emprestimos-por-casas-destruidas.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1764758009546-5f7437489be0?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8ZGVzdHJveWVkJTIwYnVpbGRpbmdzJTIwcnViYmxlfGVufDF8MHx8fDE3OTg0MDA4Mjh8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1764758009546-5f7437489be0?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8ZGVzdHJveWVkJTIwYnVpbGRpbmdzJTIwcnViYmxlfGVufDF8MHx8fDE3OTg0MDA4Mjh8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Mohammed Ibrahim / Unsplash",
+   "autor": "Mohammed Ibrahim",
+   "autor_url": "https://unsplash.com/@mohammed_ibrahim_mi?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "Damaged buildings and rubble in a city",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-27T19:43:31+00:00"
+ },
+ {
+  "id": "0559515c18",
+  "slug": "bahia-anuncia-o-espanhol-andreu-freixes-como-novo-diretor-de-futebol-055951",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Bahia anuncia o espanhol Andreu Freixes como novo diretor de futebol",
+  "linha_fina": "Ex-diretor do Montevideo City Torque, ele chega ao clube com a missão de montar o elenco para quatro competições em 2027.",
+  "corpo": [
+   "O Esporte Clube Bahia SAF anunciou, em comunicado oficial divulgado na tarde deste domingo, o espanhol Andreu Freixes como seu novo diretor de futebol. Natural de Barcelona, ele já integrava o Grupo City, conglomerado internacional de clubes ao qual também pertence o Montevideo City Torque, do Uruguai, onde atuava até aceitar o convite do Tricolor.",
+   "Segundo a nota do clube, Freixes tem experiência em direção esportiva, scouting e recrutamento internacional. No Montevideo City Torque, conquistou o acesso à Primeira Divisão uruguaia, conduziu a equipe à semifinal da Copa Sul-Americana de 2026 e terminou o Campeonato Uruguaio em segundo lugar. Antes, trabalhou no Tottenham, da Inglaterra, como consultor de futebol e olheiro do time profissional.",
+   "Em sua primeira declaração como diretor do clube, Freixes afirmou estar feliz e animado para trabalhar em uma instituição de grande porte e disse aguardar para ver a torcida baiana. Ele já morou e trabalhou na Espanha, na Inglaterra e no Uruguai, e agora inicia sua trajetória no Brasil.",
+   "Sua principal tarefa no primeiro ano é montar o elenco que disputará quatro competições: Campeonato Baiano, Copa do Brasil, Copa Libertadores e Campeonato Brasileiro. O clube já anunciou duas movimentações para reforçar o time e, nos próximos dias, deve apresentar o zagueiro Wagner Leonardo e o lateral-direito Bruno Gomes."
+  ],
+  "tags": [
+   "Bahia",
+   "Andreu Freixes",
+   "diretoria de futebol",
+   "Grupo City"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Bahia anuncia espanhol do Grupo City como novo diretor de futebol",
+    "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/27/bahia-anuncia-espanhol-do-grupo-city-como-novo-diretor-de-futebol.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/KSJTwmDVNX-H_zJxdXv7Ivqe4Uc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/16/55274476589_08fc26b4cd_o.jpg?itok=1eguYbbb",
+   "credito": "© Letícia Martins/EC Bahia / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-27T19:43:35+00:00"
+ },
+ {
+  "id": "04a994eff5",
+  "slug": "pm-usa-agentes-quimicos-para-dispersar-aglomeracao-no-centro-de-jau-04a994",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "PM usa agentes químicos para dispersar aglomeração no Centro de Jaú",
+  "linha_fina": "Equipes foram acionadas após denúncia de bloqueio de via e motociclistas em manobras; policiais relataram arremesso de garrafas e ninguém foi preso.",
+  "corpo": [
+   "A Polícia Militar utilizou agentes químicos para dispersar uma aglomeração na madrugada deste domingo (27), nas proximidades da Rua Campos Salles, no Centro de Jaú, no interior de São Paulo.",
+   "Segundo a corporação, equipes de Radiopatrulhamento e da Força Tática foram ao local por volta da 1h, após denúncia de bloqueio da via e de motociclistas que faziam manobras em alta velocidade e provocavam barulho excessivo. Um vídeo divulgado registra o momento da abordagem.",
+   "De acordo com a PM, os policiais foram alvo de arremessos de garrafas de vidro durante a ação e recorreram aos agentes químicos para dispersar as pessoas reunidas no local. A corporação informou que ninguém foi preso e que não houve policiais feridos.",
+   "Até a última atualização da reportagem, não havia informação sobre atendimento a possíveis feridos na Santa Casa de Jaú."
+  ],
+  "tags": [
+   "Polícia Militar",
+   "Jaú",
+   "aglomeração",
+   "agentes químicos"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "VÍDEO: Polícia Militar usa agentes químicos para dispersar aglomeração em Jaú",
+    "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/27/video-policia-militar-usa-agentes-quimicos-para-dispersar-aglomeracao-em-jau.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-27T19:43:38+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "09544d095f",
+  "slug": "ala-do-psd-de-oposicao-a-lula-nao-deve-criar-resistencia-a-ida-de-kass-09544d",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Ala do PSD de oposição a Lula não deve criar resistência à ida de Kassab ao governo",
+  "linha_fina": "Aliados de Gilberto Kassab avaliam que a maior parte da bancada da legenda no Congresso apoia participar da gestão Lula.",
+  "corpo": [
+   "A ida do presidente nacional do PSD, Gilberto Kassab, para o Ministério das Cidades não deve encontrar resistência da ala da legenda que faz oposição ao governo de Luiz Inácio Lula da Silva, segundo informações publicadas pela Folha de S.Paulo em 27 de dezembro de 2026.",
+   "De acordo com um aliado de Kassab, a maior parte das bancadas do partido no Congresso defende hoje a participação na gestão Lula. Pessoas próximas ao dirigente afirmam que os opositores ao petista dentro da sigla perderam força na última eleição, quando Ronaldo Caiado, de quem Kassab foi vice, terminou em quinto lugar na disputa presidencial. Os governadores Ratinho Jr. (PR) e Eduardo Leite (RS) não conseguiram eleger seus sucessores, e Mateus Simões (MG) não foi reeleito.",
+   "O governador do Rio Grande do Sul, Eduardo Leite, afirmou que movimentos do presidente em direção a uma agenda econômica defendida pelo partido, somados às indicações para o Ministério da Fazenda, indicam que o governo também se aproxima de posições da legenda. Segundo ele, a eventual entrada de Kassab no ministério não representa abrir mão da identidade partidária, mas uma leitura da realidade do sistema político.",
+   "Já Mateus Simões, de Minas Gerais, disse que, embora mantenha posição de oposição pessoal a Lula, considera Kassab um nome capacitado para o ministério. Ele lembrou que o PSD já integrava o governo, com Carlos Favaro e Alexandre Silveira, e afirmou compreender a decisão do presidente."
+  ],
+  "tags": [
+   "Gilberto Kassab",
+   "PSD",
+   "Lula",
+   "Ministério das Cidades"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Ala anti-Lula no PSD diz apoiar ida de Kassab para o governo",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ala-anti-lula-no-psd-diz-apoiar-ida-de-kassab-para-o-governo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/L2kxCoiUe9d13IkFxkfFA-UKmSg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/fatimakassab.jpg?itok=pN0KkBsZ",
+   "credito": "© Fabio Rodrigues-Pozzebom e Wilson Dias/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-27T19:43:42+00:00"
+ },
+ {
+  "id": "b313a12843",
+  "slug": "torneio-de-beach-tennis-reune-atletas-com-mais-de-50-anos-em-itanhaem-b313a1",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Torneio de beach tennis reúne atletas com mais de 50 anos em Itanhaém",
+  "linha_fina": "Etapa final do Dinos Litoral encerrou a temporada de 2026 com premiações nas categorias 50+, 60+ e 67+ na Arena 7.",
+  "corpo": [
+   "A cidade de Itanhaém, no litoral paulista, recebeu a etapa final do Dinos Litoral de Beach Tennis, competição destinada a atletas com mais de 50 anos. O evento encerrou a temporada de 2026 na Arena 7 e reuniu disputas, premiações e um momento de confraternização entre os participantes.",
+   "Durante a programação, foram premiados os campeões dos rankings 50+, 60+ e 67+. Amoroso foi reconhecido como MVP do torneio. As participantes femininas também disputaram a Mista Jurássica, categoria que integrou o encerramento do campeonato.",
+   "Para Alexandre Volpi, proprietário da arena, sediar a competição deu visibilidade aos atletas da Baixada Santista. Segundo ele, trata-se de talentos que disputam campeonatos no estado e representam a região, e a arena pretende seguir viabilizando eventos desse tipo.",
+   "Os participantes também destacaram a importância da modalidade para a saúde e a convivência. Paulo Roberto Martins, competidor com mais de 60 anos, afirmou que o esporte reúne famílias e pessoas de todas as idades e que a amizade construída nas quadras é o principal ganho. Dado Caruso incentivou pessoas de diferentes faixas etárias a começarem a praticar a modalidade, mencionando seu caráter inclusivo.",
+   "Ao final do evento, Paulo Santos agradeceu aos participantes e apoiadores e reforçou o propósito do projeto de promover a união entre os atletas."
+  ],
+  "tags": [
+   "beach tennis",
+   "Itanhaém",
+   "esporte 50+",
+   "Baixada Santista"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Torneio de beach tennis reúne atletas com mais de 50 anos em Itanhaém",
+    "url": "https://ge.globo.com/sp/santos-e-regiao/noticia/2026/12/27/torneio-de-beach-tennis-reune-atletas-com-mais-de-50-anos-em-itanhaem.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-27T19:43:46+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "924b679473",
+  "slug": "helena-e-maria-cecilia-lideram-nomes-mais-registrados-no-piaui-em-2026-924b67",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Helena e Maria Cecília lideram nomes mais registrados no Piauí em 2026",
+  "linha_fina": "Levantamento da Arpen-Brasil aponta Maria Cecília como nome mais registrado no estado, com 254 registros, e Miguel como o mais escolhido para meninos.",
+  "corpo": [
+   "Maria Cecília é o nome mais registrado no Piauí em 2026, com 254 registros, segundo levantamento da Associação Nacional dos Registradores de Pessoas Naturais (Arpen-Brasil). Os dados têm como base o Portal da Transparência do Registro Civil e foram atualizados em 23 de dezembro de 2026.",
+   "Entre os nomes femininos, Aurora aparece em segundo lugar, com 234 registros, seguida por Helena, com 215, e Maria Helena, com 213. Já entre os meninos, Miguel lidera a lista estadual com 195 registros e ocupa a 5ª posição no ranking geral. Logo atrás aparecem Heitor, com 183 registros, e Theo, com 173.",
+   "Noah, Anthony e Mavie figuram entre os 50 nomes mais registrados no estado, mas ficaram fora dos 20 primeiros colocados. Eles ocupam, respectivamente, a 27ª, a 28ª e a 29ª posições, com 101, 97 e 92 registros.",
+   "No cenário nacional, Helena segue na liderança pelo terceiro ano consecutivo, com 28.430 registros. Maria Cecília, líder no Piauí, aparece em 4º lugar no ranking do país, com 19.090 registros, e Miguel é o nome masculino mais registrado no Brasil, com 20.831 registros."
+  ],
+  "tags": [
+   "registro civil",
+   "nomes",
+   "Piauí",
+   "Arpen-Brasil"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Noah, Anthony ou Mavie? Veja os nomes mais registrados no Piauí em 2026",
+    "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/nomes-mais-registrados-no-piaui-em-2026.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/B5vm3nWYOFwwXvkouKAqLhzO638=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/16/bebe01.jpg?itok=NvjER9-S",
+   "credito": "© Marcello Casal Jr/Agência Brasi / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-27T19:43:50+00:00"
+ },
+ {
+  "id": "0b9aa5e937",
+  "slug": "flamengo-pi-anuncia-goleiro-luis-carlos-para-o-piauiense-2027-0b9aa5",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Flamengo-PI anuncia goleiro Luís Carlos para o Piauiense 2027",
+  "linha_fina": "Jogador de 39 anos chega para a vaga deixada por Marcelo Barbosa, que foi para o Campinense, e já treina sob comando de Fernando Tonet.",
+  "corpo": [
+   "O Flamengo-PI anunciou oficialmente a contratação do goleiro Luís Carlos, de 39 anos, para a disputa do Campeonato Piauiense de 2027. O jogador já foi integrado ao elenco e participou da primeira atividade sob o comando do técnico Fernando Tonet, realizada neste domingo, após a pausa para o Natal, no campo do Cfap, na zona Sul de Teresina.",
+   "A contratação preenche a vaga deixada por Marcelo Barbosa, que acertou transferência para o Campinense, da Paraíba. Antes de chegar ao Rubro-Negro piauiense, Luís Carlos defendia o Andraus-PR no Campeonato Paranaense deste ano. Ele tem formação nas categorias de base do Paraná Clube e passagens por equipes como o Ceará, clube pelo qual conquistou a Copa do Nordeste de 2015.",
+   "Na preparação, o Flamengo-PI retomou os treinos após quatro dias de folga e havia vencido o Tiradentes-PI por 5 a 0 em jogo-treino antes da pausa. O próximo amistoso será contra o Teresina, no dia 30 de dezembro, às 15h30, no campo da UFPI, na zona Leste da capital.",
+   "O clube, segundo maior campeão do Campeonato Piauiense, com 17 títulos, volta à elite estadual após cinco anos, já que sua última participação foi em 2022. Na próxima temporada, o estadual será a única competição oficial do calendário. A estreia está marcada para 10 de janeiro, às 16h, contra o Altos, no estádio Lindolfo Monteiro, em Teresina."
+  ],
+  "tags": [
+   "Flamengo-PI",
+   "Luís Carlos",
+   "Campeonato Piauiense",
+   "Fernando Tonet"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Flamengo-PI anuncia e integra goleiro Luís Carlos ao elenco para o Piauiense 2027",
+    "url": "https://ge.globo.com/pi/futebol/noticia/2026/12/27/flamengo-pi-anuncia-e-integra-goleiro-luis-carlos-ao-elenco-para-o-piauiense-2027.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-27T19:43:54+00:00",
+  "sem_foto_ok": true
+ },
+ {
   "id": "a8bfe4e5b1",
   "slug": "sao-silvestre-pode-ter-mudancas-na-programacao-por-causa-do-calor-em-s-a8bfe4",
   "editoria": "esportes",
@@ -20738,392 +21111,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-25T12:43:29+00:00"
- },
- {
-  "id": "013dea4873",
-  "slug": "natal-tera-calor-de-ate-39-c-no-es-e-sem-previsao-de-chuva-013dea",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Natal terá calor de até 39 °C no ES e sem previsão de chuva",
-  "linha_fina": "Instituto prevê temperaturas elevadas em todas as regiões do estado enquanto alerta vermelho de onda de calor segue vigente até segunda-feira.",
-  "corpo": [
-   "Os termômetros podem chegar a 39 °C no Espírito Santo durante o feriado de Natal, e nenhuma região do estado tem chuva prevista para aliviar o calor. A previsão foi divulgada pelo Instituto Capixaba de Pesquisa, Assistência Técnica e Extensão Rural (Incaper).",
-   "Segundo o instituto, o tempo deve permanecer estável, sem indícios de mudanças relevantes. A onda de calor se mantém e sustenta as temperaturas altas, com sensação de abafamento sobretudo entre o fim da manhã e a tarde.",
-   "Pela previsão, a temperatura máxima chega a 37 °C na Grande Vitória, 39 °C na Região Sul, 33 °C na Região Serrana, 38 °C na Região Norte e 39 °C na Região Noroeste.",
-   "O Instituto Nacional de Meteorologia (Inmet) mantém alerta vermelho de onda de calor para o estado, classificado como de grande perigo, o nível mais alto da escala do órgão. O alerta começou às 12h25 de quarta-feira (23) e vai até as 18h de segunda-feira (28).",
-   "Na manhã desta sexta-feira (25), a Defesa Civil Estadual emitiu um novo alerta para todo o Espírito Santo, reforçando a previsão de temperaturas elevadas."
-  ],
-  "tags": [
-   "calor",
-   "Espírito Santo",
-   "onda de calor",
-   "Natal"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Natal com calor de até 39 °C no ES e sem previsão de chuva",
-    "url": "https://www.agazeta.com.br/clima/natal-com-calor-de-ate-39-c-no-es-e-sem-previsao-de-chuva-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2019/01/21/74379/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:43:31+00:00"
- },
- {
-  "id": "35bf9340df",
-  "slug": "nasa-divulga-imagem-de-aglomerado-de-estrelas-que-lembra-arvore-de-nat-35bf93",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Nasa divulga imagem de aglomerado de estrelas que lembra árvore de Natal",
-  "linha_fina": "Formação na constelação de Monoceros, a cerca de 2.500 anos-luz da Terra, foi registrada com dados de raios X do telescópio Chandra.",
-  "corpo": [
-   "A Nasa, agência espacial dos Estados Unidos, divulgou uma imagem de um aglomerado de estrelas jovens que lembra uma árvore de Natal iluminada. A formação está a cerca de 2.500 anos-luz da Terra e faz parte da Via Láctea.",
-   "O aglomerado fica na região conhecida como NGC 2264, também chamada de Aglomerado Estelar da Árvore de Natal, na constelação de Monoceros, o Unicórnio. Na imagem, as estrelas aparecem em tons de azul e rosa.",
-   "As cores são resultado de uma técnica chamada de \"falsa cor\", que converte em cores radiações fora do espectro visível. Segundo a agência, as emissões de raios X foram captadas pelo Observatório Chandra, telescópio espacial que orbita a Terra. Esse método também revela o gás e a poeira interestelar que cercam as estrelas e ajudam a delinear o contorno da \"árvore\". Por se tratar de um telescópio de raios X, muitas das estrelas só podem ser observadas nesse tipo de comprimento de onda.",
-   "De acordo com a Nasa, as estrelas têm entre um e cinco milhões de anos, idade muito inferior à do Sol, que tem cerca de 4,5 bilhões de anos. Algumas delas apresentam variações periódicas de brilho, que podem indicar características e composição. A agência brincou que essas oscilações são sutis e lentas demais para servir como luzes piscantes de Natal de boa qualidade."
-  ],
-  "tags": [
-   "Nasa",
-   "árvore de Natal",
-   "NGC 2264",
-   "Observatório Chandra"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
-    "url": "https://www.agazeta.com.br/mundo/a-arvore-de-natal-feita-de-estrelas-que-fica-a-2-500-anos-luz-da-terra-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/3qYq24xlIWtsbA8FOza3-H0GqcI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/10/natal_ibirapuera_06.jpg?itok=mdxl8KAM",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:43:35+00:00"
- },
- {
-  "id": "ba1522f7dd",
-  "slug": "papa-leao-xiv-alerta-para-desafios-da-tecnologia-e-pede-paz-no-natal-ba1522",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Papa Leão XIV alerta para desafios da tecnologia e pede paz no Natal",
-  "linha_fina": "Em mensagem de Natal na Basílica de São Pedro, pontífice ligou guerras e injustiças à negação da dignidade humana.",
-  "corpo": [
-   "O Papa Leão XIV fez um alerta sobre os desafios do avanço tecnológico e pediu que a paz se espalhe pelo mundo durante a tradicional mensagem de Natal da Igreja Católica, nesta sexta-feira (25). A celebração ocorreu na Basílica de São Pedro, no Vaticano, e foi marcada por reflexões sobre a dignidade humana, a solidariedade e os conflitos internacionais.",
-   "Segundo o pontífice, os desafios do progresso tecnológico e científico são cada vez mais complexos e urgentes. Ele defendeu que a evolução nessas áreas tenha o ser humano como referência, em contraponto a uma cultura que valoriza a eficiência e o sucesso individual. Para ele, avanços dessa natureza só ganham sentido quando reconhecem a pessoa como critério do próprio desenvolvimento.",
-   "Leão XIV também associou as guerras e as injustiças sociais à falta de reconhecimento da dignidade humana. Segundo ele, os conflitos armados, o sofrimento dos pobres e a violência contra os mais vulneráveis têm origem na incapacidade de enxergar o outro como pessoa.",
-   "A missa de Natal foi a segunda presidida pelo líder da Igreja Católica nesta semana. Na noite de quinta-feira (24), durante a Missa do Galo, ele já havia feito um apelo para que a paz do Natal alcance diferentes regiões do mundo, destacando a solidariedade e a esperança diante dos conflitos. A celebração desta sexta-feira ocorreu em meio a uma pausa nos combates entre Rússia e Ucrânia durante as festividades natalinas.",
-   "Milhares de fiéis acompanharam a cerimônia por telões instalados na Praça de São Pedro. Antes do início da missa, Leão XIV saiu para cumprimentar o público e se dirigiu aos presentes em diferentes idiomas, desejando bênçãos: \"Deus abençoe todos vocês\"."
-  ],
-  "tags": [
-   "Papa Leão XIV",
-   "Natal",
-   "Vaticano",
-   "paz"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Papa Leão XIV alerta para desafios da tecnologia e pede paz no Natal",
-    "url": "https://www.folhavitoria.com.br/religiao/papa-leao-xiv-alerta-para-desafios-da-tecnologia-e-pede-paz-no-natal/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/RT2b5sbBZIzExdseAvJytBvrD54=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/22/dom-sergio-da-rocha_divulgacao-cnbb.jpg?itok=mbcbrnak",
-   "credito": "© Gabriel de Asevêdo Fontana/CNBB / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:43:38+00:00"
- },
- {
-  "id": "7a9480a6a9",
-  "slug": "semaglutida-tirzepatida-e-alcool-o-que-mudar-no-verao-para-evitar-risc-7a9480",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Semaglutida, tirzepatida e álcool: o que mudar no verão para evitar riscos",
-  "linha_fina": "Especialistas alertam que o calor, a desidratação e a queda de pressão podem se somar ao consumo de bebidas em pacientes que usam medicamentos para emagrecer.",
-  "corpo": [
-   "Com a chegada do verão e o aumento de festas, encontros e viagens, cresce a preocupação com o consumo de bebidas alcoólicas entre pessoas que fazem tratamento com medicamentos como semaglutida e tirzepatida, indicados no combate à obesidade. A questão tem sido levantada com frequência em consultórios médicos, segundo a reportagem apurou no material analisado.",
-   "De acordo com o texto, estudos já observaram que a semaglutida pode reduzir o desejo e o consumo de álcool, porque os remédios atuam em regiões do cérebro ligadas à recompensa e ao prazer. Pesquisas ainda preliminares sugerem que essa classe de medicamentos pode alterar a velocidade de absorção do álcool e a percepção de seus efeitos. Ainda assim, os especialistas ressaltam que esses resultados não autorizam o uso desses remédios para tratar a dependência alcoólica nem garantem segurança para aumentar a quantidade ingerida.",
-   "Os médicos apontam que o calor favorece a perda de líquidos e a dilatação dos vasos sanguíneos, o que pode reduzir a pressão arterial. Como esses medicamentos podem causar náuseas, vômitos, diarreia e diminuição da ingestão de alimentos e líquidos, a combinação com altas temperaturas e álcool aumenta o risco de desidratação, tonturas, desmaios e comprometimento da função renal. Pacientes que usam anti-hipertensivos, sobretudo diuréticos, e pessoas com diabetes tratadas com insulina ou sulfonilureias também exigem atenção, pelo risco de hipoglicemia em períodos de pouca alimentação.",
-   "Segundo a orientação apresentada, não há uma quantidade de álcool comprovadamente segura para todos os pacientes nesse tratamento, e a recomendação deve considerar a condição clínica individual e os remédios em uso. O consumo excessivo também está associado ao aumento da pressão arterial e ao risco de arritmias, como a fibrilação atrial. Hidratação, alimentação adequada, evitar a exposição prolongada ao calor e optar por bebidas sem álcool são citadas como medidas recomendadas. O material ressalta ainda que água e eletrólitos não neutralizam os efeitos do álcool, e que dor abdominal intensa ou persistente, vômitos repetidos, desmaios ou dificuldade para se manter hidratado exigem avaliação médica."
-  ],
-  "tags": [
-   "semaglutida",
-   "tirzepatida",
-   "álcool",
-   "verão"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Medicamentos para emagrecer, álcool e verão; o que você precisa saber antes de brindar",
-    "url": "https://www.folhavitoria.com.br/saude/medicamentos-para-emagrecer-alcool-e-verao-o-que-voce-precisa-saber-antes-de-brindar/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2023/11/17/122285/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:43:43+00:00"
- },
- {
-  "id": "38863ada1f",
-  "slug": "central-divulga-preco-e-regras-de-venda-para-amistoso-contra-o-murici-38863a",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Central divulga preço e regras de venda para amistoso contra o Murici-AL",
-  "linha_fina": "Ingresso custará R$ 10 e será vendido somente no dia da partida, marcada para domingo, às 15h30, no Lacerdão, em Caruaru.",
-  "corpo": [
-   "O Central divulgou os valores e as condições de venda dos ingressos para o amistoso contra o Murici-AL, que será disputado no próximo domingo, às 15h30, no Estádio Luiz José de Lacerda, o Lacerdão, em Caruaru.",
-   "O ingresso terá preço único de R$ 10. A venda será feita exclusivamente no dia do jogo, a partir das 13h, na bilheteria localizada na Rua Campos Salles, que também será a única entrada para o estádio.",
-   "A partida é a segunda do Central na pré-temporada e marcará a apresentação oficial do elenco à torcida e à imprensa. Segundo o material divulgado, o confronto será o último do ano no Lacerdão e permitirá que os torcedores acompanhem de perto os reforços contratados para o Campeonato Pernambucano de 2027.",
-   "Outro ponto de destaque é o gramado, que passou por troca recente. Com isso, o time terá a primeira partida diante do próprio público no novo campo."
-  ],
-  "tags": [
-   "Central",
-   "Lacerdão",
-   "amistoso",
-   "pré-temporada"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Central divulga ingressos para amistoso contra o Murici-AL",
-    "url": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/central/noticia/2026/12/25/central-divulga-ingressos-para-amistoso-contra-o-murici-al.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/3DFC_O8hHcFdTu0tTTluLk9RVxc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2021-07-18_at_16.58.34.jpeg?itok=_E56CwEg",
-   "credito": "© Vinicius Schmidt/Metrópoles / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:43:47+00:00"
- },
- {
-  "id": "afdc8967e6",
-  "slug": "dois-suspeitos-sao-detidos-e-fuzis-apreendidos-em-operacao-em-volta-re-afdc89",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Dois suspeitos são detidos e fuzis apreendidos em operação em Volta Redonda",
-  "linha_fina": "Ação no bairro Coqueiros, na manhã desta sexta-feira, teve confronto com agentes; um dos homens foi operado após ser ferido.",
-  "corpo": [
-   "Dois suspeitos foram detidos e dois fuzis e 209 munições foram apreendidos na manhã desta sexta-feira (25), durante a Operação Impacto, no bairro Coqueiros, em Volta Redonda, no Sul Fluminense do Rio de Janeiro.",
-   "Segundo a Prefeitura de Volta Redonda, a ação tem como objetivo combater o crime organizado e impedir o avanço de uma organização criminosa no município. A operação foi conduzida por equipes do Serviço Reservado, do Grupamento de Ações Táticas e do Grupamento Aeromóvel Militar, após informações sobre a movimentação de suspeitos armados no local.",
-   "De acordo com a administração municipal, houve confronto entre os agentes e os suspeitos. Um dos homens ficou ferido, foi socorrido e encaminhado ao hospital, onde passou por cirurgia. O outro suspeito foi levado à delegacia.",
-   "Também foram apreendidos dois coletes balísticos com placas de cerâmica e dois rádios transmissores. O caso foi registrado na delegacia de Volta Redonda, responsável pelas investigações. A ação ainda estava em andamento no fim da manhã desta sexta-feira."
-  ],
-  "tags": [
-   "Volta Redonda",
-   "Operação Impacto",
-   "crime organizado",
-   "apreensão de fuzis"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Dois suspeitos são detidos e fuzis são apreendidos durante Operação Impacto em Volta Redonda",
-    "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/25/dois-suspeitos-sao-detidos-e-fuzis-sao-apreendidos-durante-operacao-impacto-em-volta-redonda.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://sesp.es.gov.br/media/Fotos/IMG-20220216-WA0010.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=axYXc%2F5Vxzu1%2B2nYL9nV4HxYvFA2nO0bgJnrDYzGeag%3D",
-   "credito": "Sesp-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:43:52+00:00"
- },
- {
-  "id": "c7aae58246",
-  "slug": "rei-charles-lidera-familia-real-em-missa-de-natal-camilla-fica-ausente-c7aae5",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Rei Charles lidera família real em missa de Natal; Camilla fica ausente por gripe",
-  "linha_fina": "Charles, William, Kate e os netos compareceram à cerimônia em Norfolk, enquanto a rainha se recupera de uma gripe sazonal.",
-  "corpo": [
-   "A família real britânica participou da tradicional missa de Natal nesta sexta-feira (25), na Igreja de Santa Maria Madalena, na propriedade de Sandringham, no leste da Inglaterra. O rei Charles conduziu o grupo, acompanhado do príncipe William, da princesa Kate e dos três netos do monarca.",
-   "A rainha Camilla não esteve presente. Em comunicado divulgado antes da cerimônia, o Palácio de Buckingham informou que ela lamentou não poder comparecer e não agradecer pessoalmente ao público pelo apoio recebido. Segundo o porta-voz do palácio, a rainha está se recuperando de uma gripe sazonal e foi orientada pelos médicos a priorizar o descanso. A expectativa é que ela se una à família nas comemorações privadas do fim do dia.",
-   "Pessoas que queriam ver a família real chegaram horas antes do início da cerimônia, na esperança de acompanhar a aparição tradicional do dia de Natal. Camilla, de 79 anos, é casada com Charles, de 78, que segue em tratamento contra um câncer. Em 2018, ela também havia faltado à missa por causa de um resfriado.",
-   "Ainda nesta sexta-feira, o rei deve fazer seu pronunciamento anual de Natal, às 15h (horário de Greenwich), em uma gravação feita em sua residência particular de Highgrove, em Gloucestershire. Já o príncipe Harry e a mulher, Meghan, passam o feriado nos Estados Unidos, em meio a uma relação com a família real que há anos é marcada por tensões."
-  ],
-  "tags": [
-   "Rei Charles",
-   "família real britânica",
-   "missa de Natal",
-   "Camilla"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Rei Charles, William e Kate participam de missa de Natal; Camilla se recupera de gripe",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/25/rei-charles-missa-natal.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/jsblhy9ytN6S-ZQyxHoMQKl2eF0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52873675578_23ee28a7ca_o.jpg?itok=Xs1xNffU",
-   "credito": "© Ian Jones/Buckingham Palace / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:43:57+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "2a0d46ff42",
-  "slug": "luis-osorio-zagueiro-de-20-anos-pode-ganhar-espaco-no-sao-paulo-em-202-2a0d46",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Luis Osorio, zagueiro de 20 anos, pode ganhar espaço no São Paulo em 2027",
-  "linha_fina": "Com lesões e indefinições no setor, o jovem formado em Uberaba surge como uma das alternativas para a defesa tricolor na próxima temporada.",
-  "corpo": [
-   "O São Paulo pode iniciar a temporada de 2027 com um zagueiro formado na própria base entre as opções disponíveis para o setor defensivo. Trata-se de Luis Osorio, de 20 anos, natural de Uberaba, no Triângulo Mineiro, que pode ter mais minutos no time principal do clube.",
-   "A possibilidade decorre do cenário no elenco. Domingos Duarte se recupera de uma lesão no ligamento cruzado anterior do joelho direito, com retorno previsto apenas para perto do meio do ano. Sabino, operado do joelho direito em novembro, pode voltar na reta final do Campeonato Paulista. Já Rafael Tolói tem contrato até o fim de 2026 e não deve renovar, enquanto Arboleda manifestou o desejo de voltar ao futebol equatoriano. Alan Franco está emprestado ao Tigres, do México, até junho de 2027. Sem reforços definidos até o momento, Osorio pode ser o zagueiro com experiência recente no profissional disponível para o técnico Rafael Guanaes.",
-   "A trajetória do jogador começou longe dos grandes estádios, no Independente Atlético Clube, no Bairro Estados Unidos, em Uberaba. Segundo relatou, começou a jogar nas ruas e praças e, por volta dos 7 ou 8 anos, passou a frequentar o campo do clube. Foi orientado pelo treinador Carlos José, o Chiclete, que acompanhou as dificuldades enfrentadas até a chegada ao futebol profissional. Aos 13 anos, Osorio deixou a cidade mineira em definitivo para se mudar para São Paulo. Antes disso, já havia treinado no Desportivo Brasil, no interior paulista, em períodos que exigiam longas viagens e temporadas longe de casa.",
-   "Em 2023, o jogador chegou às categorias de base do São Paulo e integrou a geração campeã da Copa São Paulo de Futebol Júnior de 2025, além dos títulos da Copa do Brasil Sub-20 de 2024 e 2025. Sua estreia no profissional ocorreu em maio de 2026, em empate sem gols com o O'Higgins, no Chile, pela Copa Sul-Americana. Na ocasião, o então técnico Roger Machado elogiou a atuação, destacando o controle do setor e o jogo aéreo. Osorio também recebeu oportunidades no Campeonato Brasileiro e na Copa do Brasil. Em março, antes da estreia, o clube renovou seu contrato até fevereiro de 2030, com multa rescisória de 100 milhões de euros para transferências internacionais.",
-   "O São Paulo tem sua próxima partida no Campeonato Paulista de 2027 marcada contra o Mirassol, em 10 de janeiro."
-  ],
-  "tags": [
-   "São Paulo",
-   "Luis Osorio",
-   "zagueiro",
-   "Uberaba"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Quem é Luis Osorio, zagueiro do São Paulo que pode ganhar espaço em 2027",
-    "url": "https://ge.globo.com/mg/triangulo-mineiro/futebol/noticia/2026/12/25/quem-e-luis-osorio-zagueiro-do-sao-paulo-que-pode-ganhar-espaco-em-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Kg8PRdEvhjTiX_YlvYu1JmU9J3o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/19/palmeiras_libertadores.jpg?itok=w2bmwowS",
-   "credito": "© CESAR OLMEDO / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:44:02+00:00"
- },
- {
-  "id": "fc4b0ed235",
-  "slug": "quatro-cidades-do-sertao-de-alagoas-estao-sob-alerta-vermelho-de-onda-fc4b0e",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Quatro cidades do Sertão de Alagoas estão sob alerta vermelho de onda de calor",
-  "linha_fina": "Aviso de grande perigo do Inmet vale até as 18h de segunda-feira (28) e prevê temperaturas até 5°C acima da média por mais de cinco dias.",
-  "corpo": [
-   "Quatro municípios do Sertão de Alagoas estão sob alerta vermelho de onda de calor nesta sexta-feira (25), segundo o Instituto Nacional de Meteorologia (Inmet). O aviso de grande perigo, o mais alto da escala do órgão, vale até as 18h de segunda-feira (28). As cidades atingidas são Água Branca, Delmiro Gouveia, Mata Grande e Pariconha.",
-   "De acordo com o Inmet, as temperaturas podem ficar 5°C acima da média por um período superior a cinco dias, o que representa risco à saúde da população. O alerta está em vigor desde a última quarta-feira (23).",
-   "Em caso de emergência, a população pode acionar a Defesa Civil pelo telefone 199.",
-   "Pelos critérios do Inmet, uma onda de calor é caracterizada por aumento de 5°C em relação à média mensal. Quando esse padrão persiste por dois a três dias, o órgão emite aviso amarelo, de perigo potencial. Entre três e cinco dias consecutivos, o alerta é laranja, de perigo. Acima de cinco dias, como ocorre agora nas cidades alagoanas, o instituto emite o aviso vermelho, de grande perigo."
-  ],
-  "tags": [
-   "onda de calor",
-   "Alagoas",
-   "Inmet",
-   "alerta vermelho"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Onda de calor: quatro cidades de Alagoas estão sob alerta vermelho",
-    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/25/onda-de-calor-quatro-cidades-de-alagoas-estao-sob-alerta-vermelho.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/QEb9szlercHuGIkF4YvNpsVpBMs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/27/pint9750.jpg?itok=wNJh0UiS",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:44:06+00:00"
- },
- {
-  "id": "86e3873b8e",
-  "slug": "o-que-muda-com-as-novas-restricoes-dos-eua-a-chips-de-ia-para-a-china-86e387",
-  "editoria": "tecnologia",
-  "modo": "original",
-  "titulo": "O que muda com as novas restrições dos EUA a chips de IA para a China",
-  "linha_fina": "Trump diz que vai sancionar a lei aprovada por unanimidade no Congresso. Pequim ameaça reagir, e pontos centrais ainda estão em aberto.",
-  "corpo": [
-   "O presidente dos Estados Unidos, Donald Trump, afirmou nesta quinta-feira (24) que vai sancionar o projeto que endurece o controle sobre a exportação de semicondutores avançados e limita o acesso da China a essa tecnologia. Em entrevista por telefone, ele admitiu que o texto pode causar \"muitos problemas\", mas disse que vai transformá-lo em lei mesmo assim.",
-   "Pelo que o texto prevê, o Congresso americano passa a ter mais poder sobre as exportações de chips avançados. As empresas terão de adotar novas formas de rastrear seus semicondutores, para combater o contrabando. A lei também prevê restrições às vendas de equipamentos de fabricação de chips à China por países aliados dos EUA, o que despertou preocupação entre esses parceiros, incluindo a União Europeia.",
-   "A tramitação foi rápida e sem oposição. O Senado aprovou o pacote por unanimidade no domingo (20), e a Câmara deu aval na segunda-feira (21), por 331 votos a 0. O texto foi enviado à Casa Branca no mesmo dia, e o presidente podia sancioná-lo ou vetá-lo. Trump já havia demonstrado hesitação: na quarta-feira (23), disse que a lei poderia derrubar o valor de ações do setor e prejudicar a indústria americana de chips.",
-   "Há versões diferentes sobre a origem da iniciativa. Uma delas atribui a medida ao escândalo envolvendo a Nvidia, líder em chips de inteligência artificial. Outra afirma que a proposta partiu dos parlamentares, em meio a temores de espionagem chinesa na corrida tecnológica da IA. Em mensagem posterior, Trump defendeu que os EUA protejam apenas os chips Blackwell, da Nvidia, e os futuros modelos de ponta, e que o restante seja vendido aos chineses.",
-   "Pequim reagiu com firmeza. O porta-voz da diplomacia chinesa, Guo Jiakun, disse que o projeto prejudica gravemente as relações bilaterais e contraria consensos entre os dois presidentes. Segundo ele, a lei também afetaria a ordem econômica internacional e a cooperação em IA. A embaixada chinesa em Washington pediu que o processo legislativo seja interrompido e avisou que, caso contrário, a China adotará \"contramedidas resolutas\".",
-   "O contexto é o de uma trégua comercial que acaba de ser prorrogada por seis meses. No acordo anterior, Washington adiou restrições que atingiriam milhares de empresas chinesas, e Pequim suspendeu novos controles sobre terras raras. Um alto funcionário do governo americano disse que a extensão tem alcance limitado e não abrange os controles de exportação. Também há informações de que o governo chinês avalia novas restrições às terras raras, até uma proibição total, se a lei entrar em vigor. Vários setores da economia dependem desses elementos e dos ímãs feitos a partir deles.",
-   "Os próximos passos ainda dependem da assinatura de Trump, cuja data não foi informada no material disponível. Também não está claro como as regras serão aplicadas na prática, nem quais chips serão atingidos, já que o presidente sugeriu limitar a proteção aos modelos mais avançados. Outro ponto em aberto é a resposta chinesa: Pequim fala em retaliação, mas não detalhou quais medidas pretende adotar."
-  ],
-  "tags": [
-   "Estados Unidos",
-   "China",
-   "Semicondutores",
-   "Inteligência artificial"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Trump diz que vai sancionar restrições à exportação de chips para a China",
-    "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-sancionara-novas-restricoes-a-exportacao-de-chips.shtml"
-   },
-   {
-    "nome": "g1",
-    "titulo": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/g9EL2CEID30ld7xm-cJi6YNX86I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/image-1200-7b1750e9ddf236b8ed5b32b5197a5316.jpeg?itok=ogpjHs-q",
-   "credito": "© Divulgação/Gov.Br / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T12:44:30+00:00"
- },
- {
-  "id": "7c044ecad9",
-  "slug": "como-o-natal-e-celebrado-em-diferentes-partes-do-mundo-7c044e",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Como o Natal é celebrado em diferentes partes do mundo",
-  "linha_fina": "Da Islândia, com 13 papais noéis, ao México, com nove noites de procissões, costumes natalinos variam bastante entre países.",
-  "corpo": [
-   "O Natal é celebrado de formas distintas em vários países, mas mantém significados comuns, como união, esperança e confraternização. A saudação natalina também muda conforme o idioma, com expressões como Merry Christmas, Buon Natale, Frohe Weihnachten e Feliz Navidad.",
-   "Na Islândia, a jornalista brasileira Anna Kellen Bull, que vive no país, contou à reportagem que há 13 papais noéis, chamados Jólasveinar ou Yule Lads. A partir de 12 de dezembro, as crianças deixam um sapato na janela, e quem se comportou mal recebe uma batata podre. Também é tradicional presentear com livros, e muitas pessoas leem na noite de Natal. Já a arraia fermentada é um prato típico servido no almoço de 23 de dezembro.",
-   "Em Caracas, na Venezuela, parte dos moradores vai às missas de patins, costume conhecido como Las Patinatas, surgido na década de 1950 e hoje menos praticado. No Japão, a data não é feriado nacional e tem caráter comercial e romântico, com o frango frito virando tradição após a introdução do Natal pelos estadunidenses depois da Segunda Guerra Mundial.",
-   "Na Espanha, o sorteio da Loteria Nacional no dia 22 de dezembro marca o início das festividades, e a noite de 24, chamada Nochebuena, reúne famílias para a ceia. No México, as Las Posadas acontecem entre 16 e 24 de dezembro, com procissões, músicas religiosas e piñatas, em referência à busca de Maria e José por abrigo.",
-   "Nas Filipinas, o Festival das Lanternas Gigantes, ou Ligligan Parul, ilumina a cidade de San Fernando com estruturas inspiradas no parol, lanterna que representa a Estrela de Belém. Na Noruega, há a superstição de esconder as vassouras na véspera de Natal. Na Áustria e na Alemanha, a criatura Krampus acompanha São Nicolau e assusta crianças mal comportadas na noite de 5 de dezembro."
-  ],
-  "tags": [
-   "Natal",
-   "tradições natalinas",
-   "costumes do mundo",
-   "festas de fim de ano"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "“Merry Christmas”: como o Natal é celebrado em diferentes partes do mundo?",
-    "url": "https://www.folhavitoria.com.br/mundo/dia-25-merry-christmas-como-o-natal-e-celebrado-em-diferentes-partes-do-mundo/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/2bmw9p_eUK2jmZh1o5ybvs39Jck=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/natal-sp_rvrsa_2012215403.jpg?itok=8jACNj2o",
-   "credito": "© Rovena Rosa/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T11:43:08+00:00"
  }
 ]
