@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://mapa.cultura.es.gov.br/files/space/207/file/288095/blob-21609b94363544078281d81ce9ce2a2f.png",
+  "credito": "Governo do ES",
+  "titulo": "Mosaico Fotogaleria - Mapa Cultural ES",
+  "descricao": "Entrar\nSubespaços de {{ entity.name }}\nver todos\n{{ space.name }}\nApresentação\nRecursos de acessibilidade\nEsse espaço não compartilhou dados de endereço.\nDados do endereço\nver mapa\nLocalização\nLocalização não informada\nProprietário (1)\nDúvidas? Fale conosco\n:",
+  "fonte": "Governo do ES",
+  "data": ""
+ },
+ {
+  "url": "https://agenciabrasil.ebc.com.br/sites/default/files/styles/foto_1140x760/public/thumbnails/image/fpzzb_abr_17112018-5612.jpg?itok=yEP0e-oM",
+  "credito": "Agência Brasil",
+  "titulo": "Exame Nacional de Revalidação de Diplomas Médicos (Revalida)",
+  "descricao": "Mais notícias\n    Esportes\n    Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes\n    \n      sab, 26/12/2026 - 16:04\n    \n  \n    Política\n    Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres\n    \n      sab, 26/12/2026 - 14:51",
+  "fonte": "Agência Brasil",
+  "data": ""
+ },
+ {
   "url": "https://imagens.ebc.com.br/OTpQrikpAnU_vJxk4v-_w7tAhM4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ffraz_abr_12091923059.jpg?itok=ZXSX3Vta",
   "credito": "© Fernando Frazão/Agência Brasil",
   "titulo": "Incêndio é controlado e pacientes são removidos de hospital no Rio",
@@ -15981,22 +15997,6 @@
   "titulo": "Vítima de tragédia de Brumadinho é identificada após seis anos",
   "descricao": "Vítima de tragédia de Brumadinho é identificada após seis anos\nA Polícia Civil de Minas Gerais confirmou nesta sexta-feira (7) que segmentos corpóreos encontrados na região atingida pelo rompimento da barragem da mineradora Vale pertencem à corretora de imóveis Maria de Lurdes da Costa Bueno. Ela é ",
   "fonte": "Agência Brasil",
-  "data": ""
- },
- {
-  "url": "https://imagens.ebc.com.br/dHtncImYWZwXd0IyG0-AfhLQ_xQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/26/toms1981.jpg?itok=iSBuZJBY",
-  "credito": "© Tomaz Silva/Agência Brasil",
-  "titulo": "Inhotim vai celebrar 20 anos com três novas atrações no 2º semestre",
-  "descricao": "Inhotim vai celebrar 20 anos com três novas atrações no 2º semestre\nO Instituto Inhotim, em Brumadinho (MG), vai inaugurar três exposições no segundo semestre de 2026 como parte das comemorações dos seus 20 anos. A primeira delas, em setembro, será comemorativa sobre as duas décadas de funcionamento",
-  "fonte": "Agência Brasil",
-  "data": ""
- },
- {
-  "url": "https://planejamento.es.gov.br/media/Galeria%20de%20Fotos/Samu%201.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=XHm3ipdyEXw%2B1IFi5SLXbNt9p35HelGPoOwZl%2FYcNno%3D",
-  "credito": "Helio Filho/Secom-ES",
-  "titulo": "Governador oficializa início do funcionamento do SAMU 192 na Região Norte",
-  "descricao": "Governador oficializa início do funcionamento do SAMU 192 na Região Norte\nO Governo do Estado oficializou, nesta quarta-feira (20), o início do funcionamento do Serviço de Atendimento Móvel de Urgência (SAMU 192) na Região Norte de Saúde, que faz parte do Programa “Samu para Todos”. Inicialmente, 11",
-  "fonte": "PLANEJAMENTO-ES",
   "data": ""
  }
 ]
