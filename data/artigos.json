@@ -1,5 +1,79 @@
 [
  {
+  "id": "5bd5895fcb",
+  "slug": "amigos-de-infancia-proporcionam-a-beto-rizzo-visita-a-interlagos-com-a-5bd589",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Amigos de infância proporcionam a Beto Rizzo visita a Interlagos com acesso aos pilotos",
+  "linha_fina": "Carlos Alberto Rizzo viveu dois dias de corrida de Stock Car em Interlagos, com acesso ao paddock e contato com pilotos conhecidos do automobilismo.",
+  "corpo": [
+   "O empresário Carlos Alberto Rizzo, conhecido como Beto, realizou o sonho de acompanhar de perto uma corrida no autódromo de Interlagos, em São Paulo. A visita foi viabilizada por Ingrid Thebaldi e João Bosco Reis, amigo de infância de Rizzo e diretor de Sustentabilidade e Relações Institucionais da ArcelorMittal.",
+   "Ao longo de dois dias, Rizzo acompanhou o barulho dos motores e a energia da plateia, além de circular pelo paddock e pelos camarotes, com acesso direto aos pilotos. Segundo ele, o contato com nomes como Felipe Massa, Rubens Barrichello e Tony Kanaan foi marcante, por se tratar de figuras que acompanhava havia anos pela televisão.",
+   "Rizzo trabalha com marcas e patentes, mas diz ser apaixonado por carros e motores. Ele afirma que sempre quis conhecer o autódromo para assistir a uma corrida da Stock Car ou da Fórmula 1."
+  ],
+  "tags": [
+   "Stock Car",
+   "Interlagos",
+   "automobilismo",
+   "Beto Rizzo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Sonho de infância realizado: corrida de stock car com acesso vip aos pilotos",
+    "url": "https://www.folhavitoria.com.br/social/sonho-de-infancia-realizado-corrida-de-stock-car-com-acesso-vip-aos-pilotos/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/2GDZNaa8NqSGYLGtb5F-NY-p2rA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2022-09-20t162750z_1_lynxmpei8j0wj_rtroptp_4_motor-f1-monaco.jpg?itok=-sKoHORY",
+   "credito": "© CHRISTIAN BRUNA / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T04:43:27+00:00"
+ },
+ {
+  "id": "b6c1e7da85",
+  "slug": "singapura-apresenta-acusacoes-de-crimes-financeiros-contra-a-megaspeed-b6c1e7",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Singapura apresenta acusações de crimes financeiros contra a Megaspeed",
+  "linha_fina": "Promotores acusam a empresa de participar de conspiração ligada à venda de servidores com chips de IA da Nvidia.",
+  "corpo": [
+   "Promotores de Singapura apresentaram nesta segunda-feira acusações de crimes financeiros contra a Megaspeed International, empresa investigada por suspeita de desviar chips de inteligência artificial da Nvidia para a China, em desacordo com os controles de exportação dos Estados Unidos. Segundo o promotor público adjunto David Koh, as acusações foram formalizadas no mesmo dia, após uma audiência judicial. O caso foi adiado para 22 de fevereiro.",
+   "As duas acusações, baseadas em uma lei local voltada ao combate à lavagem de dinheiro e ao confisco de bens oriundos de atividades criminosas, afirmam que a Megaspeed teria participado de uma conspiração com a Aperia International. Segundo a denúncia, a Aperia transferiu servidores considerados benefícios de conduta criminosa. Uma das acusações refere-se à venda de 512 servidores Dell H800, avaliados em US$ 142,8 milhões, à Superphi Pte Ltd. A outra trata da venda de 64 servidores Asus H800, no valor de US$ 19,04 milhões, também à Superphi. As acusações foram apresentadas pelo Departamento de Assuntos Comerciais da Força Policial de Singapura.",
+   "A investigação das autoridades de Singapura sobre a Megaspeed começou em fevereiro de 2025 e apura possíveis violações às leis locais, incluindo declarações falsas na compra de servidores e outros delitos relacionados. A empresa de computação em nuvem é alvo de um escrutínio crescente, que inclui audiências no Congresso dos Estados Unidos. A Megaspeed foi representada no tribunal por uma equipe de advogados liderada por Sreenivasan Narayanan, que pediu mais tempo para analisar as acusações.",
+   "Na semana passada, o governo de Singapura nomeou um inspetor para investigar a Megaspeed e outras três empresas, com o objetivo de ampliar a apuração para suas atividades comerciais, transações financeiras e gestão, segundo o Ministério das Finanças. Balanços apresentados pela Megaspeed neste mês à autoridade reguladora de contabilidade e empresas do país mostraram aumento substancial de receita e de ativos em 2025, o que levantou dúvidas sobre o alcance de suas operações e de entidades relacionadas.",
+   "O caso também envolve a Aperia Cloud Services, parceira oficial da Nvidia com sede em Singapura. Segundo informações da Bloomberg News, a empresa comprou da Dell Technologies servidores equipados com chips H800 da Nvidia, que depois teriam chegado à Shanghai Longteng, conforme documentos apresentados ao governo chinês. O escândalo também colocou em destaque o presidente-executivo da Nvidia, Jensen Huang, devido à relação dele com Alice Huang, ex-executiva da Megaspeed que autoridades de inteligência dos Estados Unidos suspeitam ser espiã chinesa."
+  ],
+  "tags": [
+   "Megaspeed",
+   "Singapura",
+   "Nvidia",
+   "chips de IA"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Singapura acusa Megaspeed de crimes financeiros",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/singapura-acusa-megaspeed-de-crimes-financeiros.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1739036868260-c26b292cd85d?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8QUklMjBjb21wdXRlciUyMGNoaXBzfGVufDF8MHx8fDE3OTg0MzMyMzN8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1739036868260-c26b292cd85d?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8QUklMjBjb21wdXRlciUyMGNoaXBzfGVufDF8MHx8fDE3OTg0MzMyMzN8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Igor Omilaev / Unsplash",
+   "autor": "Igor Omilaev",
+   "autor_url": "https://unsplash.com/@omilaev?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "A black computer processor chip with gold pins on a dark circuit board",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-28T04:43:35+00:00"
+ },
+ {
   "id": "68f35d5032",
   "slug": "mexico-reafirma-apoio-a-soberania-de-cuba-em-meio-a-pressao-dos-eua-68f35d",
   "editoria": "mundo",
@@ -21033,71 +21107,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-25T21:43:46+00:00"
- },
- {
-  "id": "fa95527bd9",
-  "slug": "milei-preve-fim-inevitavel-da-inflacao-na-argentina-e-mira-reeleicao-fa9552",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Milei prevê 'fim inevitável' da inflação na Argentina e mira reeleição",
-  "linha_fina": "Em vídeo de Natal, presidente argentino diz que a inflação está caindo, sem definir prazo, a dez meses das eleições de outubro.",
-  "corpo": [
-   "O presidente da Argentina, Javier Milei, afirmou em uma mensagem de Natal que a inflação no país está em queda e se aproxima de seu \"fim inevitável\". A declaração foi feita em um vídeo de um minuto publicado na noite de quinta-feira (24) em sua conta no TikTok. Milei não informou quando espera alcançar essa meta.",
-   "Na mensagem, o presidente disse que 2026 será o ano mais importante da história do país, quando pretende reafirmar o rumo adotado em 2023 e confirmado nas eleições legislativas de 2025. Ele também declarou que todo o esforço feito pelo governo não pode ter sido em vão. A eleição presidencial está marcada para outubro, quando Milei tentará um segundo mandato.",
-   "O combate à inflação é uma das principais bandeiras do governo. Economista que chegou à política e se define como liberal libertário, Milei desvalorizou a moeda logo no início do mandato, em 2023, e adotou medidas drásticas de austeridade fiscal. Segundo o material, a inflação anual caiu de 211% para cerca de 32% desde então.",
-   "Os dados mais recentes, porém, mostram um cenário mais difícil. A inflação acumulada até novembro chegou a 28,3%, acima dos 18% previstos pelo governo para 2026. O orçamento aprovado pelo Congresso na terça-feira (22) projeta inflação de 18% e crescimento econômico de 4% em 2027. Já analistas consultados pelo Banco Central estimam inflação de 23,2% e crescimento de 1,7%.",
-   "Segundo dados oficiais, a economia argentina está em recessão técnica. O desemprego subiu de 6,6% no terceiro trimestre de 2025 para 8,3% no mesmo período de 2026."
-  ],
-  "tags": [
-   "Javier Milei",
-   "Argentina",
-   "inflação",
-   "economia argentina"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Qnj2te0HUJqTwIxY9rPQRW2NFyw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/18/toms0366.jpg?itok=Rf5o-VYz",
-   "credito": "© Tomaz Silva/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T21:43:51+00:00"
- },
- {
-  "id": "f6c3f984ad",
-  "slug": "bears-vencem-packers-por-21-a-19-no-natal-e-confirmam-vaga-nos-playoff-f6c3f9",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Bears vencem Packers por 21 a 19 no Natal e confirmam vaga nos playoffs",
-  "linha_fina": "Com virada no fim do jogo e o retorno de D'Andre Swift, Chicago garante a 12ª vitória da temporada e complica a situação do Green Bay na NFC Norte.",
-  "corpo": [
-   "O Chicago Bears venceu o Green Bay Packers por 21 a 19 nesta sexta-feira (25), no Soldier Field, em Chicago, em clássico divisional da Conferência Nacional (NFC) disputado no dia de Natal. Com o resultado, a equipe da casa somou a 12ª vitória na temporada 2026-27 e confirmou matematicamente a classificação antecipada para os playoffs.",
-   "Segundo a reportagem, a classificação marca a primeira vez em 20 anos que o time de Chicago avança à pós-temporada em duas temporadas seguidas. Na última vez em que isso ocorreu, em 2006, a franquia chegou ao Super Bowl. Já o Green Bay, agora com campanha de 8 vitórias e 7 derrotas, viu suas chances de classificação caírem de 21% para 6%, a duas semanas do fim da temporada regular. O resultado também garantiu a presença do Detroit Lions nos playoffs antes de sua partida na rodada.",
-   "O destaque ofensivo foi o running back D'Andre Swift, autor de dois touchdowns em 19 corridas para 63 jardas. Com as duas marcações, ele igualou o recorde histórico da franquia em touchdowns terrestres, com 14. Pelo lado dos visitantes, o wide receiver Matthew Golden anotou um dos touchdowns após receber um passe completamente livre.",
-   "A partida foi decidida nos minutos finais. Após uma campanha do Green Bay que terminou em touchdown, os visitantes tentaram a conversão de dois pontos, sem sucesso, e recorreram ao onside kick. A bola bateu no capacete de um retornador dos Bears, ficou viva em campo, e a equipe de Chicago conseguiu garantir a posse e segurar a vitória. Os Bears também converteram suas quatro tentativas em quarta descida ao longo do jogo, e controlaram o relógio com 36 minutos e 19 segundos de posse, contra 23 minutos e 41 segundos do adversário.",
-   "A partida foi a primeira de três jogos da liga nesta data. Na sequência, Buffalo Bills e Denver Broncos disputam a liderança da Conferência Americana (AFC), às 18h30 (horário de Brasília), e, à noite, Los Angeles Rams e Seattle Seahawks se enfrentam em clássico divisional que pode definir qual dos dois se classificará aos playoffs, com transmissão do sportv a partir das 22h15."
-  ],
-  "tags": [
-   "Chicago Bears",
-   "Green Bay Packers",
-   "NFL",
-   "playoffs"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Bears vencem Packers no Natal, confirmam vaga nos playoffs e complicam rival na NFL",
-    "url": "https://ge.globo.com/futebol-americano/nfl/noticia/2026/12/25/bears-vencem-packers-no-natal-confirmam-vaga-nos-playoffs-e-complicam-rival-na-nfl.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-25T21:43:56+00:00",
-  "sem_foto_ok": true
  }
 ]
