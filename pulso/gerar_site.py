@@ -218,7 +218,12 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     # Home: o Espírito Santo abre a página
     es = [a for a in artigos if editorias[a["editoria"]].get("grupo") == "es"]
     fortes_es = [a for a in es if a["modo"] != "resumo"]
-    destaque = (fortes_es or es or artigos or [None])[0]
+    # Matéria de capa escolhida no painel (vale até a data marcada); a mais recente marcada vence
+    from datetime import datetime as _dt, timezone as _tz
+    agora_capa = _dt.now(_tz.utc).isoformat()
+    de_capa = sorted([a for a in artigos if (a.get("capa_ate") or "") > agora_capa],
+                     key=lambda a: a.get("capa_desde", ""), reverse=True)
+    destaque = (de_capa or fortes_es or es or artigos or [None])[0]
     usados = {id(destaque)}
     # explicadores vão para a faixa "Para entender"; os secundários preferem matérias completas
     secundarios = [a for a in ([x for x in fortes_es if x["modo"] == "oficial"] + es) if id(a) not in usados]

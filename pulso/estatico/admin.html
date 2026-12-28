@@ -112,6 +112,8 @@
   .foto-item img{width:96px;height:72px;object-fit:cover;border-radius:6px}
   .foto-item .col{padding:0;border:0;gap:6px}
   .so-celular{display:none}
+  .bloco-capa{display:flex;flex-direction:column;gap:8px;background:#FAFBFE;border:1px solid var(--linha);border-radius:10px;padding:12px}
+  .na-capa{color:#9E2A5A}
   @media (max-width:960px){.nova-grade{grid-template-columns:1fr}.previa-col{display:none;position:static}.previa-col.aberta{display:block}.so-celular{display:inline-block}.dupla{grid-template-columns:1fr}}
   .login{max-width:520px;margin:60px auto;background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:30px}
   .login h1{font-size:28px;font-stretch:85%;margin:0 0 8px}
@@ -357,11 +359,49 @@ async function pedirEdicao(titulo, pedido){
   const corpo="Pedido feito pelo painel.\n\n```json\n"+JSON.stringify(pedido,null,1)+"\n```\n";
   await gh("/issues",{method:"POST",body:JSON.stringify({title:titulo,body:corpo,labels:["edicao"]})});
 }
+// ---------- matéria de capa (destaque no topo da página inicial)
+function capaHTML(a){
+  const ativa=a && a.capa_ate && new Date(a.capa_ate)>new Date();
+  const ate=ativa?new Date(a.capa_ate).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"";
+  return `<div class="bloco-capa">
+    <label class="dica"><input type="checkbox" data-capa ${ativa?"checked":""}> <b>Matéria de capa</b> (destaque no topo da página inicial)</label>
+    ${ativa?`<p class="dica">Está na capa até <b>${ate}</b>. Desmarque para tirar, ou escolha outro prazo.</p>`:""}
+    <div class="dupla" data-capa-op ${ativa?"":"hidden"}>
+      <label class="campo">Ficar na capa por<select data-capa-horas>
+        <option value="2">2 horas</option><option value="6">6 horas</option><option value="12">12 horas</option>
+        <option value="24" selected>24 horas</option><option value="48">2 dias</option><option value="72">3 dias</option>
+        <option value="168">7 dias</option><option value="ate">Até a data e hora…</option></select></label>
+      <label class="campo" data-capa-data hidden>Até<input type="datetime-local" data-capa-ate></label>
+    </div></div>`;
+}
+function capaLigar(raiz, aoMudar){
+  const chk=raiz.querySelector("[data-capa]"), op=raiz.querySelector("[data-capa-op]"), sel=raiz.querySelector("[data-capa-horas]"), dt=raiz.querySelector("[data-capa-data]");
+  const estado={mexeu:false};
+  chk.addEventListener("change",()=>{ estado.mexeu=true; op.hidden=!chk.checked; aoMudar&&aoMudar(); });
+  sel.addEventListener("change",()=>{ estado.mexeu=true; dt.hidden=sel.value!=="ate"; });
+  raiz.querySelector("[data-capa-ate]").addEventListener("input",()=>estado.mexeu=true);
+  return {
+    pedido(){ // só manda a capa quando ela foi mexida
+      if(!estado.mexeu) return {};
+      if(!chk.checked) return {capa:false};
+      if(sel.value==="ate"){ const v=raiz.querySelector("[data-capa-ate]").value; if(!v) throw new Error("Escolha a data e a hora até quando a matéria fica na capa."); return {capa:true,capa_ate:v}; }
+      return {capa:true,capa_horas:Number(sel.value)};
+    },
+    marcada(){ return chk.checked; }
+  };
+}
+
 let ARTIGOS=[];
 async function carregarPublicadas(){
   await carregarEditorias();
   const lista=$("#lista-pub"); lista.innerHTML='<p class="intro" style="padding:14px">Carregando…</p>';
   ARTIGOS=JSON.parse(await gh("/contents/data/artigos.json",{raw:true}));
+  try{ // aplica as mudanças feitas pelo painel (ajustes.json), como o site faz
+    const aj=JSON.parse(await gh("/contents/data/ajustes.json",{raw:true}));
+    const ids=new Set(ARTIGOS.map(a=>a.id));
+    (aj.novas||[]).forEach(n=>{ if(!ids.has(n.id)) ARTIGOS.unshift(n); });
+    ARTIGOS=ARTIGOS.filter(a=>!((aj.artigos||{})[a.id]||{}).remover).map(a=>Object.assign(a,(aj.artigos||{})[a.id]||{}));
+  }catch(e){}
   const no_ar=ARTIGOS.filter(a=>a.imagem||a.sem_foto_ok).sort((a,b)=>b.publicado_em.localeCompare(a.publicado_em)).slice(0,60);
   if(!no_ar.length){ lista.innerHTML='<div class="vazio">Nenhuma matéria ainda.</div>'; return; }
   lista.innerHTML="";
@@ -369,7 +409,7 @@ async function carregarPublicadas(){
     const el=document.createElement("div"); el.className="pub-linha";
     el.innerHTML=`${a.imagem?`<img src="${esc(a.imagem.url_pequena||a.imagem.url)}" alt="" loading="lazy">`:'<span class="sem"></span>'}
       <span><strong><a href="${SITE}/materia/${a.slug}.html" target="_blank" rel="noopener">${esc(a.titulo)}</a></strong>
-      <span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})} · ${esc((EDITORIAS.find(e=>e.id===a.editoria)||{}).nome||a.editoria)}${a.imagem?` · Foto: ${esc(a.imagem.credito||a.imagem.autor||"")}`:""}${a.patrocinado?" · <b>Patrocinado</b>":""}</span></span>
+      <span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})} · ${esc((EDITORIAS.find(e=>e.id===a.editoria)||{}).nome||a.editoria)}${a.imagem?` · Foto: ${esc(a.imagem.credito||a.imagem.autor||"")}`:""}${a.patrocinado?" · <b>Patrocinado</b>":""}${a.capa_ate&&new Date(a.capa_ate)>new Date()?` · <b class="na-capa">★ Na capa até ${new Date(a.capa_ate).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}</b>`:""}</span></span>
       <button class="btn fantasma">Editar</button>`;
     el.querySelector("button").addEventListener("click",()=>abrirEditor(a,el));
     lista.appendChild(el);
@@ -389,6 +429,7 @@ function abrirEditor(a,el){
       <div class="soltar" tabindex="0" role="button" aria-label="Trocar foto">${a.imagem?`<img src="${esc(a.imagem.url)}" alt="Foto atual">`:""}<span>Toque para trocar a foto</span><input type="file" accept="image/*"></div>
       <label class="campo">Crédito da foto<input type="text" data-c="credito" value="${esc(a.imagem?.credito||"")}" placeholder="Ex.: João Silva/Secom-ES"></label>
       ${a.imagem?'<label class="dica"><input type="checkbox" data-c="sem_foto"> Tirar a foto (fica a capa desenhada)</label>':""}
+      ${capaHTML(a)}
       <label class="dica"><input type="checkbox" data-c="patrocinado" ${a.patrocinado?"checked":""}> Conteúdo patrocinado</label>
       <label class="campo">Empresa que pagou<input type="text" data-c="patrocinador" value="${esc(a.patrocinado?.empresa||"")}"></label>
       <button class="btn" data-a="salvar">Salvar alterações</button>
@@ -398,13 +439,14 @@ function abrirEditor(a,el){
   el.appendChild(ed);
   const soltar=ed.querySelector(".soltar"); areaSoltar(soltar);
   const v=c=>ed.querySelector(`[data-c=${c}]`);
+  const capa=capaLigar(ed);
   ed.querySelector("[data-a=salvar]").addEventListener("click",async e=>{
     const erro=ed.querySelector(".erro-msg"); erro.textContent="";
     if(!v("titulo").value.trim()||!v("texto").value.trim()){ erro.textContent="Título e texto não podem ficar vazios."; return; }
     if(soltar.arquivo && !v("credito").value.trim()){ erro.textContent="Escreva o crédito da nova foto."; return; }
     e.target.disabled=true; e.target.textContent="Salvando…";
     try{
-      const pedido={acao:"editar",id:a.id,titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value,patrocinado:v("patrocinado").checked,patrocinador:v("patrocinador").value};
+      const pedido={acao:"editar",id:a.id,titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value,patrocinado:v("patrocinado").checked,patrocinador:v("patrocinador").value,...capa.pedido()};
       if(soltar.arquivo) pedido.foto=await enviarImagem(soltar.arquivo,`edicao-${a.id}`);
       if(v("sem_foto")?.checked) pedido.sem_foto=true;
       await pedirEdicao(`Edição: ${a.titulo.slice(0,120)}`,pedido);
@@ -450,6 +492,7 @@ async function carregarNova(){
       </div>
       <div class="lista-fotos" data-lista></div>
 
+      ${capaHTML(null)}
       <label class="dica"><input type="checkbox" data-c="patrocinado"> Conteúdo patrocinado (publieditorial)</label>
       <label class="campo" data-pat hidden>Empresa que pagou<input type="text" data-c="patrocinador" placeholder="Ex.: Clínica Bem-Estar"></label>
       <p class="dica" data-pat hidden>A matéria sai com a faixa “Publicidade · Conteúdo patrocinado”, como exige o CONAR.</p>
@@ -462,6 +505,7 @@ async function carregarNova(){
     </div>`;
 
   const v=c=>f.querySelector(`[data-c=${c}]`);
+  const capa=capaLigar(f);
   const principal=f.querySelector("[data-principal]"); areaSoltar(principal,()=>atualizar());
   const extras=[]; let proximo=2;   // fotos no meio do texto: [[foto 2]], [[foto 3]]…
   const ta=v("texto"), lista=f.querySelector("[data-lista]"), inpExtra=f.querySelector("[data-extra]");
@@ -553,6 +597,7 @@ async function carregarNova(){
     if(principal.arquivo && !v("credito").value.trim()){ erro.textContent="Escreva o crédito da foto principal."; return; }
     const semCredito=extras.find(x=>!x.credito.trim()); if(semCredito){ erro.textContent=`Escreva o crédito da [[foto ${semCredito.n}]].`; return; }
     if(v("patrocinado").checked && !v("patrocinador").value.trim()){ erro.textContent="Escreva o nome da empresa que pagou."; return; }
+    try{ capa.pedido(); }catch(err){ erro.textContent=err.message; return; }
     e.target.disabled=true; e.target.textContent="Enviando fotos…";
     try{
       let texto=ta.value;
@@ -564,7 +609,7 @@ async function carregarNova(){
         texto=texto.replace(marca,`[[foto:${p}|${limpa(foto.credito)}|${limpa(foto.legenda)}]]`);
       }
       e.target.textContent="Publicando…";
-      const pedido={acao:"nova",titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto,credito:v("credito").value,legenda:v("legenda").value,patrocinado:v("patrocinado").checked,patrocinador:v("patrocinador").value};
+      const pedido={acao:"nova",titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto,credito:v("credito").value,legenda:v("legenda").value,patrocinado:v("patrocinado").checked,patrocinador:v("patrocinador").value,...capa.pedido()};
       if(principal.arquivo) pedido.foto=await enviarImagem(principal.arquivo,"nova");
       await pedirEdicao(`Nova matéria: ${pedido.titulo.slice(0,120)}`,pedido);
       f.className="";

@@ -362,6 +362,28 @@ def _paragrafos(texto: str, url_site: str = "") -> list[str]:
     return [b for b in blocos if b.strip()]
 
 
+def _aplicar_capa(a: dict, pedido: dict) -> None:
+    """capa: true + capa_horas (número) ou capa_ate (data e hora ISO) põe a matéria na capa; capa: false tira."""
+    if "capa" not in pedido:
+        return
+    if not pedido.get("capa"):
+        a["capa_ate"] = None
+        return
+    ate = None
+    if pedido.get("capa_ate"):
+        try:
+            ate = datetime.fromisoformat(str(pedido["capa_ate"]).replace("Z", "+00:00"))
+            if ate.tzinfo is None:
+                ate = ate.replace(tzinfo=timezone(timedelta(hours=-3)))  # horário de Brasília
+        except ValueError:
+            ate = None
+    if ate is None:
+        horas = max(1, min(24 * 30, int(float(pedido.get("capa_horas") or 24))))
+        ate = datetime.now(timezone.utc) + timedelta(hours=horas)
+    a["capa_ate"] = ate.astimezone(timezone.utc).isoformat(timespec="minutes")
+    a["capa_desde"] = agora_iso()
+
+
 def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
     if not ativo():
         return 0
@@ -401,6 +423,7 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
                 "imagem": foto, "sem_foto_ok": not foto, "publicado_em": agora_iso(), "manual": True,
                 "patrocinado": {"empresa": (pedido.get("patrocinador") or "").strip()[:80]} if pedido.get("patrocinado") else None,
             })
+            _aplicar_capa(artigos[0], pedido)
             _fechar(n, f"Matéria publicada: {url_site}/materia/{artigos[0]['slug']}.html (aparece em alguns minutos)")
             feitos += 1
             continue
@@ -411,6 +434,9 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
         if acao == "tirar":
             artigos[:] = [x for x in artigos if x["id"] != a["id"]]
             _fechar(n, f"Matéria retirada do site: {a['titulo']}")
+        elif acao == "capa":
+            _aplicar_capa(a, {**pedido, "capa": pedido.get("capa", True)})
+            _fechar(n, "Capa atualizada: " + (f"{a['titulo']} fica na capa até {a['capa_ate']}" if a.get("capa_ate") else f"{a['titulo']} saiu da capa"))
         elif acao == "editar":
             if (pedido.get("titulo") or "").strip():
                 a["titulo"] = pedido["titulo"].strip()
@@ -429,6 +455,7 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
                 a["imagem"], a["sem_foto_ok"] = None, True
             elif a.get("imagem") and (pedido.get("credito") or "").strip():
                 a["imagem"] = {**a["imagem"], "credito": limpar_credito(pedido["credito"])}
+            _aplicar_capa(a, pedido)
             a["editado_em"] = agora_iso()
             _fechar(n, f"Alterações salvas: {url_site}/materia/{a['slug']}.html (aparecem em alguns minutos)")
         else:
