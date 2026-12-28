@@ -1,5 +1,342 @@
 [
  {
+  "id": "6ccc5a3392",
+  "slug": "obra-de-rotatoria-em-vila-velha-vai-alterar-transito-a-partir-desta-se-6ccc5a",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Obra de rotatória em Vila Velha vai alterar trânsito a partir desta segunda-feira",
+  "linha_fina": "Intervenção no cruzamento das avenidas Coronel Pedro Maia de Carvalho e João Mendes terá prazo de até 90 dias e desvios para motoristas.",
+  "corpo": [
+   "A construção de uma rotatória no cruzamento da Avenida Coronel Pedro Maia de Carvalho com a Avenida João Mendes e a Rua Itaoca, em Vila Velha, começa nesta segunda-feira (28). A obra deve provocar interdições e mudanças no trânsito da região e tem prazo de execução de até 90 dias.",
+   "Segundo a Prefeitura de Vila Velha, a intervenção será realizada na região dos bairros Praia das Gaivotas, Santa Mônica e Praia de Itaparica. Os trabalhos incluem a retirada de parte da estrutura de um antigo dique e o nivelamento do terreno, que apresenta diferença de altura entre os trechos da via.",
+   "De acordo com a administração municipal, a rotatória tem como objetivo melhorar a visibilidade e a segurança dos motoristas que passam pelo cruzamento.",
+   "Durante a execução da obra, quem trafega pela Avenida Coronel Pedro Maia de Carvalho deverá utilizar um desvio pelas ruas João Cipreste Filho e Chico Mendes para acessar a Avenida João Mendes. A prefeitura orienta os condutores a respeitarem a sinalização provisória e as instruções das equipes de trânsito que atuarão no local."
+  ],
+  "tags": [
+   "Vila Velha",
+   "rotatória",
+   "trânsito",
+   "obras"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Obra de nova rotatória vai alterar trânsito em Vila Velha a partir desta segunda (28)",
+    "url": "https://www.folhavitoria.com.br/transito/obra-de-nova-rotatoria-vai-alterar-transito-em-vila-velha-a-partir-desta-segunda-28/"
+   }
+  ],
+  "imagem": {
+   "url": "https://ceturb.es.gov.br/media/foto/IMG_5946.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=Fe0z35999SLFYHH%2FLxLespAhYtvj94S7diOlyLoMh6U%3D",
+   "credito": "CETURB-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T01:43:17+00:00"
+ },
+ {
+  "id": "d83cc97f2c",
+  "slug": "lele-villar-chega-ao-espirito-santo-apos-repatriacao-da-russia-d83cc9",
+  "editoria": "esporte-es",
+  "modo": "resumo",
+  "titulo": "Lelê Villar chega ao Espírito Santo após repatriação da Rússia",
+  "linha_fina": "Jogadora ficou um ano e cinco meses presa na Rússia por porte de haxixe; advogado descreve negociação e período de angústia da família",
+  "corpo": [
+   "A jogadora de futebol de areia Letícia Villar, conhecida como Lelê Villar, chegou ao Brasil no domingo, 27, e já está com a família em Vitória, no Espírito Santo. Ela havia ficado presa na Rússia por um ano e cinco meses, acusada de porte de haxixe. A repatriação ocorreu após um acordo entre o Governo Federal e as autoridades russas, que envolveu a extradição do espião Sergei Cherkasov.",
+   "Segundo Rodrigo Sardenberg, advogado da atleta, Lelê não terá pena a cumprir no Brasil, já que não foi transferida para o país, mas foi expulsa da Rússia, o que, na avaliação dele, não gera nenhum registro jurídico em território brasileiro. Ele também afirmou que o retorno para a Rússia não será possível. O defensor disse que as informações oficiais sobre o caso ainda serão buscadas junto ao governo.",
+   "Sardenberg relatou que o período da prisão foi marcado por forte angústia e medo entre os familiares. O momento considerado mais crítico, segundo ele, foi a transferência da jogadora para uma unidade prisional em Mordóvia, região que, de acordo com o advogado, é conhecida por violações de direitos humanos. Ele afirmou ter pedido ao governo brasileiro uma intervenção em favor da vida da atleta, entendendo que havia risco concreto e pedindo sua transferência ou expulsão do território russo.",
+   "O advogado comparou o caso ao da jogadora de basquete norte-americana Brittney Griner, que ficou cerca de dez meses detida em Mordóvia após ser presa com maconha e só foi libertada em troca de prisioneiros com a Casa Branca. Sardenberg disse que Lelê está bem e que a família celebra o retorno, mas que a atleta passará por um processo de reflexão sobre o que viveu. Segundo ele, os familiares pretendem preservar a privacidade da jogadora neste primeiro momento e cuidar de sua saúde mental."
+  ],
+  "tags": [
+   "Lelê Villar",
+   "Rússia",
+   "repatriação",
+   "haxixe"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Advogado de Lelê Villar detalha negociação para repatriar brasileira: ‘Meses de agonia e medo’",
+    "url": "https://www.folhavitoria.com.br/cotidiano/advogado-de-lele-villar-detalha-negociacao-para-repatriar-brasileira-meses-de-agonia-e-medo/"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-28T01:43:21+00:00",
+  "_aviso": 177,
+  "_aviso_em": "2026-12-28T01:46:05+00:00"
+ },
+ {
+  "id": "30129fe179",
+  "slug": "espiao-russo-e-extraditado-em-acordo-que-libertou-a-jogadora-lele-vill-30129f",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Espião russo é extraditado em acordo que libertou a jogadora Lelê Villar",
+  "linha_fina": "Sergei Cherkasov, apontado como agente de inteligência russo, foi entregue à Rússia na mesma negociação que devolveu seis brasileiros presos no país europeu.",
+  "corpo": [
+   "O governo brasileiro extraditou neste domingo (27) o russo Sergei Vladimirovich Cherkasov, apontado por autoridades brasileiras, americanas e holandesas como espião. A entrega foi feita dentro de um acordo entre Brasil e Rússia que resultou na libertação de seis brasileiros detidos no país europeu, entre eles a jogadora capixaba de futebol de areia Letícia Villar, a Lelê Villar.",
+   "Cherkasov estava preso no Brasil desde abril de 2022, quando foi detido pela Polícia Federal ao desembarcar no país. Ele é acusado de usar documentos brasileiros falsos para construir uma identidade e se infiltrar em instituições internacionais. Segundo o Estadão, ele se apresentava como Victor Muller Ferreira e possuía passaporte brasileiro falso, carteira de trabalho, documentos de identidade emitidos em São Paulo e no Distrito Federal e Carteira Nacional de Habilitação.",
+   "De acordo com autoridades brasileiras e americanas, com a identidade falsa Cherkasov conseguiu estudar na Universidade Johns Hopkins, nos Estados Unidos, e buscou vagas em agências governamentais e organizações internacionais. Depois, obteve uma vaga no Tribunal Internacional de Haia, na Holanda. Foi nesse processo que as autoridades holandesas descobriram sua verdadeira identidade e o deportaram para o Brasil. Segundo as investigações holandesas, ele trabalhava para o Serviço de Inteligência Militar da Rússia, o GRU, e buscava documentos sobre possíveis crimes de guerra cometidos pela Rússia na Ucrânia.",
+   "Para sustentar a identidade, Cherkasov carregava um documento de quatro páginas com uma biografia fictícia, escrita em português. Segundo o Estadão, a história teria sido elaborada pelo serviço secreto russo e usada desde pelo menos 2012.",
+   "O governo russo apresenta outra versão. Segundo comunicado do Itamaraty divulgado no domingo, o cidadão russo deverá responder em seu país por acusações de tráfico de drogas e formação de quadrilha. A extradição foi feita em cumprimento a decisão definitiva do Supremo Tribunal Federal, com base em tratado bilateral firmado em 2002.",
+   "Lelê Villar estava detida desde julho de 2025, após ser encontrada com cerca de seis gramas de haxixe na fronteira entre a Estônia e a Rússia. Em janeiro de 2026 foi condenada a cinco anos e dois meses de prisão. Após mais de um ano de detenção, retornou ao Brasil neste domingo e desembarcou em Vitória, onde reencontrou a família. A operação foi confirmada pelos ministérios das Relações Exteriores e da Justiça e Segurança Pública."
+  ],
+  "tags": [
+   "Lelê Villar",
+   "espião russo",
+   "extradição",
+   "Rússia"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Quem era o espião russo extraditado em acordo que libertou a jogadora Lelê Villar",
+    "url": "https://www.folhavitoria.com.br/esportes/quem-era-o-espiao-russo-extraditado-em-acordo-que-libertou-a-jogadora-lele-villar/"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T01:43:26+00:00"
+ },
+ {
+  "id": "e58208e554",
+  "slug": "sandra-annenberg-conta-que-chorou-ao-descobrir-que-tinha-cancer-osseo-e58208",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Sandra Annenberg conta que chorou ao descobrir que tinha câncer ósseo sem saber",
+  "linha_fina": "Jornalista relata que retirou um condrossarcoma grau 2 em abril e diz que a experiência a fez repensar a vida.",
+  "corpo": [
+   "A jornalista Sandra Annenberg contou ao Fantástico que chorou ao descobrir que havia enfrentado um câncer sem saber. Ela recebeu o diagnóstico de condrossarcoma grau 2, um tipo raro de câncer ósseo, após uma cirurgia realizada em abril de 2026. Segundo ela, a notícia veio acompanhada de forte impacto emocional, e ela relembrou a reação ao lado do marido, Ernesto Paglia.",
+   "Na entrevista, Sandra afirmou que casos desse tipo podem ser silenciosos, por se desenvolverem dentro do osso. Ela revelou o diagnóstico nas redes sociais nesta semana e disse que está bem. Explicou que decidiu tornar a experiência pública para estimular a empatia e porque, ao fazer uma retrospectiva pessoal de 2026, percebeu que não havia parado para refletir sobre o que tinha vivido.",
+   "De acordo com o relato da apresentadora, há cerca de 20 anos ela havia retirado um tumor da tíbia, considerado sem gravidade. Nos últimos dez anos, acompanhou duas manchas, uma em cada fêmur, que não cresciam. Em 2024, após uma queda que atingiu os joelhos, procurou atendimento e constatou que uma das lesões havia aumentado. A cirurgia para retirada ocorreu em abril de 2026, e a biópsia confirmou o condrossarcoma grau 2.",
+   "Sandra disse que não precisou de quimioterapia nem de radioterapia, tratamentos que, segundo ela, seriam necessários caso o grau fosse 3. Voltou ao trabalho três semanas após a operação. Ela mostrou a cicatriz na perna esquerda, onde a sensibilidade ainda não foi totalmente recuperada; segundo ela, o médico explicou que o retorno dessa sensibilidade pode ou não acontecer.",
+   "A jornalista também se prepara para apresentar, ao lado de William Bonner, a Retrospectiva 2026 da TV Globo, marcada para quarta-feira (30). Será a primeira vez que os dois dividirão a bancada do programa."
+  ],
+  "tags": [
+   "Sandra Annenberg",
+   "condrossarcoma",
+   "câncer ósseo",
+   "Fantástico"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "'Foi um impacto forte', diz Sandra Annenberg ao descobrir que tumor retirado era câncer",
+    "url": "https://g1.globo.com/fantastico/noticia/2026/12/27/foi-um-impacto-forte-diz-sandra-annenberg-sobre-diagnostico-de-cancer.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-28T01:43:31+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "cec7e77cef",
+  "slug": "cbat-pede-antecipacao-da-largada-da-sao-silvestre-em-duas-horas-por-ca-cec7e7",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "CBAt pede antecipação da largada da São Silvestre em duas horas por causa do calor",
+  "linha_fina": "Entidade enviou ofício aos organizadores da 101ª edição, prevista para 31 de dezembro, em São Paulo, após previsão de 35°C na capital.",
+  "corpo": [
+   "A Confederação Brasileira de Atletismo (CBAt) pediu aos organizadores da 101ª Corrida Internacional de São Silvestre que a largada seja antecipada em duas horas, diante da previsão de calor intenso na capital paulista no último dia do ano. O pedido foi formalizado em ofício enviado neste domingo (27) à Fundação Cásper Líbero e à Vega Sports, a promotora da prova.",
+   "Segundo a entidade, a previsão é de temperatura máxima de 35°C em São Paulo no dia 31 de dezembro, em meio a uma onda de calor que, de acordo com a CBAt, deve continuar no estado até a data da corrida. A confederação também considerou as altas temperaturas registradas nos últimos dias em todo o país.",
+   "Pelo cronograma atual, a primeira largada está marcada para as 7h25 e a do pelotão geral, para as 8h08. Com a antecipação sugerida, as saídas passariam para as 5h25 e as 6h08, respectivamente. A CBAt também indicou um limite mínimo aceitável de uma hora e meia de antecipação, o que levaria as largadas às 5h55 e às 6h38. Para a entidade, uma mudança menor não reduziria de forma suficiente a exposição dos participantes às horas mais quentes da manhã.",
+   "Além do horário, o ofício pede a confirmação de que os protocolos do programa Corrida Segura estão sendo seguidos e o envio do planejamento médico da prova, exigido pela Norma 7 da CBAt, que regulamenta as corridas de rua no país. A entidade exige ainda um posicionamento formal dos organizadores sobre as medidas previstas para a segurança dos corredores. A São Silvestre possui o Permit Ouro da CBAt."
+  ],
+  "tags": [
+   "São Silvestre",
+   "CBAt",
+   "calor",
+   "corrida de rua"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "CBAt pede antecipação da largada da São Silvestre em duas horas devido à previsão de calor intenso",
+    "url": "https://ge.globo.com/atletismo/noticia/2026/12/27/por-conta-do-calor-cbat-solicita-antecipacao-da-largada-da-sao-silvestre-em-duas-horas.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/hQHuxRfxTFTNeqa0WxkWlW6I3c0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/31/pint2269.jpg?itok=deFi9iAP",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T01:43:36+00:00"
+ },
+ {
+  "id": "af84bb5008",
+  "slug": "filha-ajuda-pai-fotojornalista-a-reconstruir-a-propria-historia-apos-p-af84bb",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Filha ajuda pai fotojornalista a reconstruir a própria história após perda de memória",
+  "linha_fina": "Aurora Gaudério usa o acervo fotográfico do pai, Antônio Gaudério, para apresentar a ele trabalhos que já não lembra ter feito após um acidente doméstico.",
+  "corpo": [
+   "A filha mais velha do fotojornalista Antônio Gaudério, que trabalhou durante grande parte da carreira para a Folha de S.Paulo, encontrou no acervo fotográfico do pai uma forma de reconstruir a trajetória profissional e a história da família. Aurora, hoje com 32 anos, localizou negativos, disquetes e fotografias guardados havia mais de dez anos e passou a apresentá-los ao pai, que perdeu a memória após um grave acidente doméstico. O caso foi relatado pelo Fantástico.",
+   "O acidente ocorreu quando Aurora tinha 13 anos, durante uma viagem da família. Gaudério, que também havia estudado Arquitetura e projetava uma casa para uma irmã, caiu em um vão destinado a uma escada durante uma visita à obra. Ele sofreu traumatismo cranioencefálico e hemorragia cerebral, passou por cirurgias no Rio de Janeiro e ficou cerca de um mês em coma. Ao acordar, conseguia se movimentar, mas não lembrava de grande parte da própria vida. Segundo a filha, os médicos deram poucas esperanças de recuperação à família.",
+   "Com a perda de memória, o fotógrafo precisou reaprender atividades básicas, e Aurora passou a ensiná-lo, em um processo que, nas palavras dela, inverteu os papéis entre pai e filha. A rotina exigia repetição, já que ele esquecia o que havia aprendido e também o nome da filha. Foi durante a faculdade que Aurora decidiu usar as fotografias do pai em um trabalho acadêmico e passou a organizar o acervo que permanecia guardado em casa.",
+   "Hoje, a filha mostra ao pai imagens que ele mesmo registrou, entre elas uma fotografia de Ayrton Senna, e reconstrói com ele os bastidores de cada uma. Um dos episódios recuperados ocorreu no feriado de Ano-Novo de 1998, quando Gaudério foi designado para fotografar o trânsito na saída de São Paulo. Segundo Aurora, ele registrou um outdoor com uma praia sobre uma fila de carros e voltou à redação em 40 minutos. A imagem foi publicada na capa da Folha de S.Paulo de 1º de janeiro e premiada pelo jornal.",
+   "A organização do material levou à criação de um perfil nas redes sociais com as fotografias de Gaudério e à realização de uma exposição em São Paulo. Segundo a mãe, Rose, o trabalho também contribui para a recuperação da memória do fotógrafo. Gaudério, por sua vez, afirmou que a fotografia é uma atividade que não pode ser comparada a outra."
+  ],
+  "tags": [
+   "Antônio Gaudério",
+   "fotojornalismo",
+   "perda de memória",
+   "Folha de S.Paulo"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Filha ajuda pai fotojornalista a reconstruir a própria história após perda de memória",
+    "url": "https://g1.globo.com/fantastico/noticia/2026/12/27/filha-ajuda-pai-fotojornalista-a-reconstruir-a-propria-historia-apos-perda-de-memoria.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/4Rcev15wLJDtsXLe1lw_Nnounbc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/21/videbula_alzheimer.jpg?itok=pl28lx4v",
+   "credito": "© Arte/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T01:43:47+00:00"
+ },
+ {
+  "id": "4d79333a95",
+  "slug": "colisoes-traseiras-matam-cerca-de-duas-pessoas-por-dia-nas-rodovias-fe-4d7933",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Colisões traseiras matam cerca de duas pessoas por dia nas rodovias federais, aponta levantamento",
+  "linha_fina": "Celular, excesso de velocidade e pouca distância entre veículos estão entre os principais fatores de risco, segundo especialistas.",
+  "corpo": [
+   "As colisões traseiras provocaram 641 mortes nas rodovias federais brasileiras entre janeiro e novembro de 2026, o que representa uma média de cerca de duas vítimas por dia. Os dados foram apresentados em reportagem do Fantástico, que ouviu especialistas em segurança viária.",
+   "Segundo os especialistas, esse tipo de acidente está entre os mais comuns nas estradas do país e costuma estar ligado ao comportamento dos condutores. O uso do celular ao volante, o excesso de velocidade e a falta de distância entre os veículos aparecem entre os principais fatores de risco. Stênio Pires, coordenador-geral de Segurança Viária da Polícia Rodoviária Federal, afirmou que o aparelho é um dos fatores que mais tiram a atenção do motorista e está entre as principais causas desse tipo de colisão. Já Carlos Costa, gerente de operações da concessionária Entrevias, disse que o fator humano é a causa provável de 92% dos acidentes.",
+   "A reportagem registrou casos em rodovias do interior de São Paulo. Na Rodovia Cândido Portinari, em Jardinópolis, uma motorista tentou fazer uma ultrapassagem considerada imprudente e atingiu a traseira de outro veículo; dois carros foram parar nos canteiros, e ninguém ficou gravemente ferido. Na Rodovia Armando Salles Oliveira (SP-322), em Monte Azul Paulista, um motociclista morreu após colidir com a traseira de um carro que havia mudado de faixa. Segundo a concessionária, os motociclistas participavam de um racha, com velocidade média estimada em 237 km/h. Em outro acidente naquela mesma rodovia, ocorrido há dois anos, uma bebê de seis meses e a avó morreram após uma motocicleta atingir a traseira do carro em que viajavam. Segundo a operadora do centro de controle, os avós viajavam para conhecer a criança pela primeira vez. O motociclista foi condenado por homicídio culposo.",
+   "Entre as recomendações dos especialistas estão manter distância de segurança do veículo da frente, reduzir a velocidade gradualmente, sinalizar mudanças de faixa com antecedência, evitar frenagens bruscas, não usar o celular ao dirigir e verificar o funcionamento das luzes do veículo. Stênio Pires sugeriu que motoristas que viajam sozinhos deixem o celular desligado ou no modo silencioso. Os especialistas também alertaram para o risco aos profissionais de socorro que atuam na pista e pediram que motoristas reduzam a velocidade ao perceber movimentação de equipes. A reportagem aponta que a atenção ao volante é fundamental, sobretudo no período de festas de fim de ano, quando o fluxo de veículos nas estradas aumenta."
+  ],
+  "tags": [
+   "colisão traseira",
+   "rodovias federais",
+   "segurança viária",
+   "trânsito"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Celular, velocidade e imprudência: colisões traseiras mataram 641 pessoas em rodovias federais em 2026",
+    "url": "https://g1.globo.com/fantastico/noticia/2026/12/27/celular-velocidade-e-imprudencia-colisoes-traseiras-mataram-641-pessoas-em-rodovias-federais-em-2026.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jPIg7hf3_Bivl_RyAqSBn7LWeyo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/acidente_de_transito_abr_260620145821.jpg?itok=m8xf6Uke",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T01:43:52+00:00"
+ },
+ {
+  "id": "874b81a3a5",
+  "slug": "incendio-atinge-predio-da-secretaria-de-desenvolvimento-economico-em-s-874b81",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Incêndio atinge prédio da Secretaria de Desenvolvimento Econômico em São Luís",
+  "linha_fina": "Chamas ficaram restritas a uma sala, não houve vítimas e o imóvel foi interditado para avaliação da Defesa Civil.",
+  "corpo": [
+   "Um incêndio atingiu, no início da noite deste domingo (27), o prédio que abriga a Secretaria de Estado de Desenvolvimento Econômico e Programas Estratégicos (Sedepe), em São Luís. As chamas foram controladas pelo Corpo de Bombeiros Militar do Maranhão (CBMMA), e não houve registro de vítimas.",
+   "Segundo o Corpo de Bombeiros, três equipes de combate a incêndio foram mobilizadas. Embora o fogo tenha ficado restrito a uma sala, a fumaça se espalhou por outras áreas do edifício. Após o controle das chamas, os militares iniciaram o rescaldo, etapa destinada a eliminar possíveis focos de calor e impedir a retomada do fogo.",
+   "Em nota, a pasta informou que o episódio causou apenas danos materiais na sala da Secretaria Adjunta de Desenvolvimento Econômico e Programas Estratégicos. De acordo com a secretaria, o vigilante de plantão acionou os bombeiros às 18h55, e a equipe chegou ao local às 19h06. O prédio também abriga as secretarias extraordinárias de Pesca e Aquicultura e de Política de Apoio às Comunidades.",
+   "O imóvel ficará interditado até que a Defesa Civil avalie as condições da estrutura. As causas do incêndio serão apuradas por meio de perícia."
+  ],
+  "tags": [
+   "incêndio",
+   "São Luís",
+   "Sedepe",
+   "Corpo de Bombeiros"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Incêndio atinge prédio da Secretaria de Desenvolvimento Econômico do MA",
+    "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/27/incendio-atinge-predio-da-secretaria-de-desenvolvimento-economico-do-ma.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://cb.es.gov.br/media/Noticias/2020/Setembro/queimadas-noticia-site.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=smNU0oWdm4%2Fn2a%2BmBr8wNoHU6iwPFet%2B6%2B5ti2qnvIQ%3D",
+   "credito": "CB-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T01:43:56+00:00"
+ },
+ {
+  "id": "aebeaa1340",
+  "slug": "incendio-atinge-area-de-vegetacao-na-estrada-pico-da-caledonia-em-nova-aebeaa",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Incêndio atinge área de vegetação na Estrada Pico da Caledônia, em Nova Friburgo",
+  "linha_fina": "Bombeiros foram acionados no domingo (27) e trabalhavam no combate às chamas durante a noite; não há registro de feridos.",
+  "corpo": [
+   "Um incêndio atingiu uma área de vegetação na Estrada Pico da Caledônia, no bairro Cascatinha, em Nova Friburgo, na Região Serrana do Rio de Janeiro, na tarde deste domingo (27).",
+   "Segundo o Corpo de Bombeiros, o quartel do município foi acionado às 15h13 para combater as chamas. O trabalho das equipes seguia durante a noite. Imagens publicadas nas redes sociais mostram a fumaça se espalhando e alcançando uma área residencial, além de bombeiros atuando às margens da estrada, em meio à vegetação atingida pelo fogo.",
+   "Até a última atualização da reportagem, não havia registro de feridos. Também não foi divulgada informação sobre a extensão da área queimada.",
+   "O local já havia sido atingido pelo fogo em agosto deste ano, quando uma área equivalente a cerca de 42 campos de futebol, ou 30 hectares, foi devastada no Pico da Caledônia, segundo o Instituto Estadual do Ambiente (Inea). A região fica no Parque Estadual dos Três Picos. Na ocasião, a visitação ao Pico da Caledônia foi suspensa temporariamente."
+  ],
+  "tags": [
+   "Nova Friburgo",
+   "incêndio",
+   "Pico da Caledônia",
+   "Corpo de Bombeiros"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Incêndio atinge área de vegetação na região do Caledônia, em Nova Friburgo",
+    "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/27/incendio-atinge-area-de-vegetacao-na-regiao-do-caledonia-em-nova-friburgo-video.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/nfzNnE0Si9vVMUVTX6zlvojrzn8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/993624-11012016_dsc9209a-.jpg?itok=Ah9Dr2Ij",
+   "credito": "© Tânia Rêgo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T01:44:00+00:00"
+ },
+ {
+  "id": "65d6a795d9",
+  "slug": "silvia-seabra-mae-do-vocalista-da-plebe-rude-morre-aos-89-anos-em-bras-65d6a7",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Silvia Seabra, mãe do vocalista da Plebe Rude, morre aos 89 anos em Brasília",
+  "linha_fina": "Jornalista e primeira prefeita comunitária de Brasília, ela também foi uma incentivadora do rock da capital nos anos 1980.",
+  "corpo": [
+   "Silvia Seabra, de 89 anos, morreu neste domingo (27) em Brasília. Mãe de Philippe Seabra, vocalista da banda Plebe Rude, ela teve a morte confirmada pelo próprio filho à TV Globo.",
+   "Natural de Belém, no Pará, Silvia era jornalista. Ela se mudou para Brasília em 1976 e, três anos depois, participou da fundação da prefeitura do Lago Norte, região nobre da capital federal. Foi a primeira prefeita comunitária da cidade e é lembrada como grande incentivadora do rock produzido na década de 1980.",
+   "Segundo Philippe, o início da série de shows conhecida como Rock Lazer se deu a partir de uma tomada elétrica cedida pela mãe durante a inauguração da ciclovia do Lago Norte, em 1981. Os eventos ficaram conhecidos como Rock na Ciclovia, palco de alguns dos primeiros shows da Plebe Rude e de Renato Russo. A primeira apresentação da Legião Urbana também aconteceu no Rock na Ciclovia, em 1982.",
+   "Viúva do diplomata Alexandre José Jorge de Seabra, que atuou como intérprete da Casa Branca, Silvia deixa três filhos e um neto."
+  ],
+  "tags": [
+   "Silvia Seabra",
+   "Plebe Rude",
+   "Brasília",
+   "Rock na Ciclovia"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Silvia Seabra, mãe do vocalista da Plebe Rude, morre em Brasília",
+    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/27/silvia-seabra-mae-plebe-rude-brasilia.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/HOyL13lXwIN54tJ8RgzqfXA9Vq0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/tv-brasil-meu-pedaco-do-brasil-bruno-barros-e-ian-coury-divulgacao-tv-brasil.jpg?itok=wFxEI3Vr",
+   "credito": "© TV Brasil/ Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T01:44:04+00:00"
+ },
+ {
   "id": "6dad2e2872",
   "slug": "camara-de-sao-luis-pagou-a-mais-de-3-7-mil-pessoas-fora-do-portal-da-t-6dad2e",
   "editoria": "brasil",
@@ -20747,352 +21084,5 @@
    "conferida": true
   },
   "publicado_em": "2026-12-25T19:43:26+00:00"
- },
- {
-  "id": "b413829e82",
-  "slug": "sassa-admite-que-precisa-da-esposa-apos-compra-de-toalha-que-nao-seca-b41382",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Sassá admite que precisa da esposa após compra de toalha que não seca em Manaus",
-  "linha_fina": "Atacante do Nacional-AM contou em vídeo nas redes sociais que, após uma semana sozinho em apartamento alugado, comprou uma toalha de baixa qualidade e reconheceu a importância de Juliana na organização da casa.",
-  "corpo": [
-   "O atacante Sassá, do Nacional-AM, usou as redes sociais para relatar um problema doméstico vivido em Manaus. Em vídeo publicado recentemente, ele afirmou que a toalha que comprou para a casa alugada não cumpre a função de secar o corpo, e disse ter concluído que a rotina do lar exige a presença da esposa.",
-   "Segundo o jogador, o apartamento foi alugado sem mobília e sem qualquer item básico. Depois de cerca de uma semana sozinho na capital amazonense, ele saiu para comprar o necessário e acabou escolhendo mal a toalha. No vídeo, Sassá brincou com a própria falha e disse que a compra mostrou a importância de a mulher estar dentro de casa para organizar o ambiente.",
-   "Na gravação, o atacante também comentou que a convivência a dois traz harmonia e que a esposa precisa estar presente para que as coisas funcionem. A fala foi feita em tom bem-humorado, como costuma acontecer nos conteúdos que ele publica sobre o cotidiano e a vida de casado com Juliana.",
-   "De acordo com o próprio Sassá, Juliana chegou recentemente a Manaus e passará o Natal com ele e a família. O jogador demonstrou expectativa de que, com a companhia da esposa, a rotina doméstica tenha menos contratempos.",
-   "O atacante é conhecido pelo perfil irreverente nas redes sociais, onde já viralizou com outras histórias do dia a dia, incluindo uma falha de comunicação durante uma ida à padaria."
-  ],
-  "tags": [
-   "Sassá",
-   "Nacional-AM",
-   "Manaus",
-   "futebol"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Sassá se rende à esposa após comprar toalha que não enxuga em Manaus: \"Tem que ter mulher dentro de casa\"",
-    "url": "https://ge.globo.com/am/futebol/noticia/2026/12/25/sassa-se-rende-a-esposa-apos-comprar-toalha-que-nao-enxuga-em-manaus-tem-que-ter-mulher-dentro-de-casa.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-25T19:43:31+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "966158bb18",
-  "slug": "sobe-para-73-o-numero-de-mortos-em-avalanche-de-lama-no-sul-do-peru-966158",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Sobe para 73 o número de mortos em avalanche de lama no sul do Peru",
-  "linha_fina": "Deslizamento ocorrido na região de Puno deixou ainda 60 desaparecidos, segundo boletins oficiais; chuvas intensas dificultam buscas.",
-  "corpo": [
-   "O número de mortos em uma avalanche de lama registrada na região de Puno, no sudeste do Peru, subiu para 73, segundo informou nesta sexta-feira (25) o prefeito do distrito de San Gabán, Antonio Escobar. Na quinta-feira, a Defesa Civil havia reportado 61 vítimas fatais. Os boletins oficiais também registram 60 desaparecidos.",
-   "O deslizamento ocorreu na noite de segunda-feira em uma rodovia nos arredores de San Gabán, área de mata aos pés da cordilheira dos Andes, cerca de 1.400 km a sudeste de Lima. A massa de lama atingiu dois quilômetros da via, soterrou veículos, incluindo dois ônibus de transporte interprovincial, e destruiu 19 casas, de acordo com o Centro de Operações de Emergência Regional (COER) de Puno.",
-   "Imagens divulgadas nas redes sociais mostram militares atuando nas operações de resgate e conversando com familiares e autoridades locais. Um militar não identificado afirmou que alguns corpos ainda estão cobertos de lama, o que dificulta sua localização. O Ministério da Defesa informou que as equipes seguirão até o local, mas que a área está intransitável por causa de novas chuvas registradas desde a noite de quinta-feira.",
-   "Os temporais na região estão associados ao fenômeno El Niño, que, segundo a Organização Meteorológica Mundial (OMM), é o mais forte já registrado. O fenômeno natural altera as temporadas de chuvas e as temperaturas em grande parte do planeta. Em razão da situação de emergência, a presidente peruana, Keiko Fujimori, cancelou uma viagem aos Estados Unidos prevista para 29 de dezembro.",
-   "Na semana anterior, outro deslizamento em um morro da cidade de Huancavelica, nos Andes centrais, deixou 25 mortos e destruiu dezenas de casas. O Serviço Nacional de Meteorologia e Hidrologia (Senamhi) emitiu alerta de chuvas de intensidade moderada a forte para a região serrana do centro e do sul do país até a quarta-feira."
-  ],
-  "tags": [
-   "Peru",
-   "avalanche de lama",
-   "El Niño",
-   "Puno"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/25/numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/YCcyQ-m2n-K3uW1NmVSY5g3OcR4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/sudao_do_sul.jpg?itok=KKay3G4d",
-   "credito": "© Acnur/Rocco Nuri/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T19:43:36+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "aedf3c3643",
-  "slug": "pf-ve-indicios-de-peculato-e-lavagem-em-caso-de-folha-paralela-no-tce-aedf3c",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "PF vê indícios de peculato e lavagem em caso de 'folha paralela' no TCE-MT",
-  "linha_fina": "Relatório parcial enviado ao STJ aponta saques em espécie e pagamentos fora da folha; presidente afastado está preso preventivamente.",
-  "corpo": [
-   "A Polícia Federal entende que há elementos para indiciar o presidente afastado do Tribunal de Contas de Mato Grosso (TCE-MT), o conselheiro Sérgio Ricardo de Almeida, e outras cinco pessoas por suspeita de desvio de recursos do órgão. Segundo a corporação, os investigados podem responder por peculato, desvio de dinheiro por funcionário público, e lavagem de dinheiro. As conclusões constam de um relatório parcial de 147 páginas enviado na segunda-feira (21) ao Superior Tribunal de Justiça (STJ), cujo relator, o ministro Marco Aurélio Bellizze, deverá analisar o material.",
-   "De acordo com a PF, Sérgio Ricardo recebeu R$ 48,7 milhões do tribunal entre janeiro de 2023 e outubro de 2026, dos quais R$ 41,9 milhões não tinham correspondência na folha de pagamento. Os investigadores afirmam que o dinheiro era transferido por meios clandestinos, não previstos em folha e não informados à Receita Federal. Ainda conforme o relatório, ao menos R$ 34,8 milhões foram sacados em espécie em 412 operações, em um caixa instalado no próprio prédio do TCE-MT. Até outubro de 2025, a polícia calcula que, para cada dez reais recebidos, nove eram retirados em dinheiro vivo.",
-   "Segundo a investigação, os saques eram feitos sobretudo pela chefe de gabinete do conselheiro, que tinha procuração para movimentar as contas, e por um ex-cunhado dele, também servidor do órgão. Ambos estão entre os seis suspeitos. Duas testemunhas do setor de folha de pagamento relataram à PF que recebiam ordens avulsas, em geral em papel, autorizadas pela presidência e devolvidas a ela após o cumprimento. O esquema ficou conhecido como 'folha paralela' justamente por causa dos pagamentos que não constavam da folha regular.",
-   "Entre os demais citados está Grhegory Maia, consultor jurídico-geral do TCE-MT e procurador da Assembleia Legislativa cedido ao órgão, apontado como o servidor com maior valor atribuído: R$ 149,8 milhões recebidos no período, dos quais R$ 144,2 milhões acima do previsto em folha, segundo o relatório. Ele também é suspeito de peculato e lavagem.",
-   "Sérgio Ricardo está preso preventivamente, sem prazo determinado, na Papudinha, unidade do 19º Batalhão da Polícia Militar do Distrito Federal, em Brasília. Procurada, a defesa do presidente afastado disse que analisará o relatório e não se manifestará no momento. A reportagem não conseguiu contato com a defesa de Grhegory Maia."
-  ],
-  "tags": [
-   "TCE-MT",
-   "Polícia Federal",
-   "folha paralela",
-   "lavagem de dinheiro"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "PF vê suspeita de lavagem de dinheiro por presidente afastado do TCE-MT em caso de 'folha paralela'",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/pf-ve-suspeita-de-lavagem-de-dinheiro-por-presidente-afastado-do-tce-mt-em-caso-de-folha-paralela.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.mpc.es.gov.br/wp-content/uploads/2016/08/stj-fachada-2.jpg",
-   "credito": "MPC-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T19:43:41+00:00"
- },
- {
-  "id": "7298eff4ce",
-  "slug": "homem-e-morto-a-golpes-de-arma-branca-na-madrugada-de-natal-em-terra-s-7298ef",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Homem é morto a golpes de arma branca na madrugada de Natal em Terra Santa",
-  "linha_fina": "Erick Costa da Silva foi socorrido pelo Samu e levado ao hospital municipal, onde morreu; Polícia Civil investiga o caso.",
-  "corpo": [
-   "Um homem identificado como Erick Costa da Silva morreu na madrugada desta sexta-feira (25), dia de Natal, após ser ferido com arma branca no bairro Aparecida, em Terra Santa, no oeste do Pará.",
-   "Segundo a Polícia Civil, equipes da Polícia Militar e do Serviço de Atendimento Móvel de Urgência (Samu) foram acionadas para atender a ocorrência. A vítima foi levada ao hospital municipal, onde a morte foi constatada.",
-   "A Polícia Civil informou que investiga o homicídio para esclarecer as circunstâncias do crime. Até o momento, outros detalhes não foram divulgados, a fim de não prejudicar o andamento das apurações.",
-   "Informações que possam auxiliar o trabalho policial podem ser repassadas à Delegacia de Polícia Civil de Terra Santa ou pelo Disque-Denúncia 181, com garantia de sigilo."
-  ],
-  "tags": [
-   "Terra Santa",
-   "homicídio",
-   "Pará",
-   "Polícia Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Homem é morto a golpes de arma branca na madrugada de Natal em Terra Santa",
-    "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/25/homem-e-morto-a-golpes-de-arma-branca-na-madrugada-de-natal-em-terra-santa.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/KPkihTzK1UsCox0vCWTK6FCrsm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/05/pm.jpg?itok=wAKNzo-s",
-   "credito": "© PMBA/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T19:43:44+00:00"
- },
- {
-  "id": "e05b4be371",
-  "slug": "casos-de-srag-seguem-em-alta-no-pais-aponta-boletim-da-fiocruz-e05b4b",
-  "editoria": "ciencia-saude",
-  "modo": "oficial",
-  "titulo": "Casos de SRAG seguem em alta no país, aponta boletim da Fiocruz",
-  "linha_fina": "Seis estados e oito capitais têm incidência em nível de alerta ou risco, com a covid-19 entre os principais fatores do aumento.",
-  "corpo": [
-   "Os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam em crescimento em todo o país, segundo a atualização do Boletim InfoGripe divulgada nesta quinta-feira (24) pela Fiocruz. O levantamento indica que a tendência de alta persiste na análise referente à Semana Epidemiológica 50, que abrange o período de 13 a 19 de dezembro.",
-   "De acordo com o boletim, seis dos 27 estados apresentam incidência de SRAG em nível de alerta, risco ou alto risco, com tendência de crescimento no longo prazo. São eles Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Santa Catarina.",
-   "Segundo a Agência Fiocruz de Notícias, o avanço da SRAG em Mato Grosso do Sul, Minas Gerais e Rio de Janeiro continua sendo puxado pela covid-19. No Rio de Janeiro e no Pará, a influenza A também contribui para o aumento dos casos.",
-   "No recorte das capitais, oito das 27 apresentam atividade de SRAG em alerta, risco ou alto risco com sinal de crescimento na tendência de longo prazo. São elas Belém, Belo Horizonte, Boa Vista, Campo Grande, Florianópolis, João Pessoa, Porto Velho e Rio de Janeiro.",
-   "Nos casos de SRAG provocados pela covid-19, o crescimento permanece na região Centro-Sul e em alguns estados do Nordeste, como Pernambuco, Sergipe, Paraíba e Ceará. Espírito Santo, Minas Gerais, Mato Grosso do Sul, Paraná, Santa Catarina e Rio de Janeiro registram níveis de incidência entre moderados e muito altos. Já no Distrito Federal e na Bahia, há sinais de desaceleração ou início de queda.",
-   "O boletim também aponta diferenças por faixa etária: a incidência semanal média de SRAG por covid-19 é maior entre crianças menores de dois anos, enquanto a mortalidade é mais elevada entre idosos. Segundo a análise, o aumento coincide com a maior circulação da variante PJ.2.1 do Sars-CoV-2, que levantamento do Instituto Oswaldo Cruz (IOC/Fiocruz) identificou em 17 unidades federativas e que passou a ser a linhagem mais frequente entre as amostras sequenciadas no Brasil."
-  ],
-  "tags": [
-   "SRAG",
-   "covid-19",
-   "Fiocruz",
-   "InfoGripe"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/W6l42QD9y_Eco1pOQrHVnlrHXK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/faixa_de_pedestre_no_df_completa_20_anos_-_arquivo_agencia_brasil.jpg?itok=7Adk_l91",
-   "credito": "© Marcello Casal Jr/Arquivo Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-25T18:43:19+00:00"
- },
- {
-  "id": "978509aa66",
-  "slug": "mulher-que-se-passou-por-medico-em-namoro-virtual-e-condenada-a-9-anos-978509",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Mulher que se passou por médico em namoro virtual é condenada a 9 anos de prisão no ES",
-  "linha_fina": "Golpe durou mais de três anos e causou prejuízo estimado entre R$ 50 mil e R$ 75 mil à vítima; condenada pode recorrer em liberdade.",
-  "corpo": [
-   "A Justiça do Espírito Santo condenou uma mulher a nove anos e dois meses de prisão por estelionato mediante fraude eletrônica. Ela se passou por um médico obstetra e manteve um falso relacionamento amoroso pela internet com outra mulher. A sentença foi assinada em 18 de outubro pelo juiz Marcelo Menezes Loureiro. Segundo o processo, o golpe ocorreu entre março de 2021 e julho de 2024 e provocou prejuízo estimado entre R$ 50 mil e R$ 75 mil à vítima.",
-   "Pelo que consta no processo, a vítima conheceu a condenada por morarem no mesmo bairro e por ter utilizado seus serviços de transporte por aplicativo. A partir dali passou a receber mensagens de um perfil que se apresentava como o médico, o que deu início ao relacionamento virtual. Ao longo de mais de três anos, o suposto namorado pediu dinheiro com justificativas como despesas médicas, internações, aluguéis e viagens. A ré também criou um perfil em nome de uma médica oftalmologista, apresentada como filha do suposto namorado, e atuava como intermediária no recebimento dos valores por Pix e transferências bancárias. Para atender aos pedidos, a vítima vendeu o carro que usava para trabalhar e contraiu empréstimos bancários.",
-   "O esquema foi descoberto em julho de 2024, quando a vítima foi pessoalmente ao consultório da oftalmologista. Surpresa com as mensagens e fotografias apresentadas, a profissional cancelou os atendimentos do dia e procurou a polícia. Ela relatou que a condenada havia trabalhado como secretária em uma clínica onde prestava serviços, tendo acesso a informações pessoais e profissionais. O obstetra também depôs e afirmou nunca ter conhecido a vítima, dizendo que seu contato com a ré fora exclusivamente profissional.",
-   "Ao fixar a pena, o magistrado considerou a duração do golpe, a manipulação emocional, o uso indevido da identidade dos médicos e os prejuízos financeiros e psicológicos. Além da prisão e da multa, a Justiça determinou indenizações de pelo menos R$ 15 mil, sendo R$ 10 mil à vítima e R$ 5 mil à médica cuja identidade foi usada. O regime inicial é o fechado, mas a condenada pode recorrer em liberdade. Segundo consulta processual feita pela reportagem, não havia registro de recurso no Tribunal de Justiça do Espírito Santo até a última atualização.",
-   "Durante o processo, a acusada negou ter criado os perfis falsos e afirmou que os valores recebidos eram destinados à guarda de dinheiro ou ao pagamento de despesas da própria vítima. A defesa questionou a validade das capturas de tela das conversas por não ter havido perícia nos celulares. O juiz rejeitou os argumentos, apontando que as mensagens foram corroboradas por extratos bancários, depoimentos de testemunhas e informações de operadoras de telefonia. A reportagem tentou contato com a defesa pelos dados da OAB, sem sucesso, e o espaço segue aberto para esclarecimentos."
-  ],
-  "tags": [
-   "estelionato",
-   "golpe do namoro",
-   "Espírito Santo",
-   "fraude eletrônica"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Mulher finge ser médico em namoro virtual e é condenada a 9 anos de prisão no ES",
-    "url": "https://www.agazeta.com.br/es/cotidiano/mulher-finge-ser-medico-em-namoro-virtual-e-e-condenada-a-9-anos-de-prisao-no-es-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2025/WhatsApp%20Image%202025-10-08%20at%2010.03.17%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T18:43:25+00:00"
- },
- {
-  "id": "636a63b8fd",
-  "slug": "serra-e-cariacica-podem-ganhar-corredores-exclusivos-para-onibus-636a63",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Serra e Cariacica podem ganhar corredores exclusivos para ônibus",
-  "linha_fina": "Projetos da Semobi preveem faixa exclusiva na Avenida Mestre Álvaro, na Serra, e estudo de faixa preferencial entre Cinco Pontes e Alto Lage, em Cariacica.",
-  "corpo": [
-   "A Secretaria de Mobilidade e Infraestrutura do Espírito Santo (Semobi) planeja mudanças no transporte coletivo da Grande Vitória que podem reduzir o tempo dos passageiros parados no trânsito. As propostas, em etapas diferentes de desenvolvimento, incluem intervenções na Avenida Mestre Álvaro, na Serra, e no trecho entre as Cinco Pontes e Alto Lage, em Cariacica.",
-   "Na Serra, o projeto prevê um corredor exclusivo para ônibus no padrão BRT (Bus Rapid Transit), com cerca de dois quilômetros de extensão na Avenida Mestre Álvaro. Segundo a Semobi, a obra incluiria três estações de embarque e desembarque, dois mergulhões, um viaduto e uma ciclovia, além de melhorias na infraestrutura viária. A intenção, de acordo com a secretaria, é dar mais prioridade ao transporte coletivo no município, com viagens mais regulares e previsíveis.",
-   "Em Cariacica, a proposta ainda está em fase de estudo. A Semobi avalia a implantação de uma faixa preferencial para ônibus entre as Cinco Pontes e Alto Lage, com o objetivo de reduzir a interferência do tráfego geral na circulação dos coletivos e ampliar a ligação entre os bairros e os principais eixos metropolitanos. O traçado detalhado, as intervenções necessárias, os investimentos e o cronograma ainda não foram definidos.",
-   "A secretaria também estuda o Urbano GV, um sistema de trem urbano com cerca de 26 quilômetros de extensão. A proposta prevê ligação entre o Terminal de Jardim América e a Estação Pedro Nolasco, em Cariacica, e a região do Terminal de Carapina, na Serra, aproveitando parte da infraestrutura ferroviária existente e dispensando a passagem por Vitória. Assim como as faixas exclusivas, o projeto depende de análise de viabilidade e de etapas posteriores de planejamento, sem prazos divulgados."
-  ],
-  "tags": [
-   "transporte coletivo",
-   "Serra",
-   "Cariacica",
-   "Semobi"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Cariacica e Serra podem ganhar corredores exclusivos para ônibus; veja onde",
-    "url": "https://www.folhavitoria.com.br/transito/cariacica-e-serra-podem-ganhar-corredores-exclusivos-para-onibus/"
-   }
-  ],
-  "imagem": {
-   "url": "https://ceturb.es.gov.br/media/foto/IMG_5946.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=Fe0z35999SLFYHH%2FLxLespAhYtvj94S7diOlyLoMh6U%3D",
-   "credito": "CETURB-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T18:43:29+00:00"
- },
- {
-  "id": "320483ab92",
-  "slug": "stj-mantem-condenacao-de-advogado-capixaba-a-pagar-cerca-de-r-3-5-milh-320483",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "STJ mantém condenação de advogado capixaba a pagar cerca de R$ 3,5 milhões por contrato irregular",
-  "linha_fina": "Decisão do ministro Paulo Sérgio Domingues mantém penas por contratação sem licitação de consultoria tributária pela prefeitura de São Cristóvão (SE).",
-  "corpo": [
-   "O Superior Tribunal de Justiça (STJ) manteve a condenação por improbidade administrativa do advogado Antônio Luiz Castelo Fonseca, inscrito na OAB-ES, o que pode obrigá-lo a pagar cerca de R$ 3,5 milhões. A decisão, assinada pelo ministro Paulo Sérgio Domingues no dia 18 e publicada na terça-feira (22), também manteve as punições da empresa Castelo Fonseca Assessoria Institucional Ltda., com sede em Piúma, no Sul do Espírito Santo, e do ex-prefeito de São Cristóvão (SE), Alexsander Oliveira de Andrade.",
-   "O caso teve origem em ação do Ministério Público Federal (MPF), que questionou a contratação direta, sem licitação, da empresa capixaba pela Prefeitura de São Cristóvão para recuperar valores de contribuições previdenciárias. Segundo o Tribunal Regional Federal da 5ª Região (TRF5), a escolha da empresa e os valores cobrados não tiveram justificativas adequadas. Entre abril de 2010 e janeiro de 2012, o município fez compensações tributárias que somaram R$ 1.912.646,05, e a empresa recebeu R$ 647.935,89 em honorários.",
-   "Para o TRF5, os envolvidos agiram de forma deliberada ao realizar compensações de créditos que sabiam inexistentes, sem autorização judicial válida, o que resultou em abatimentos indevidos nas contribuições previdenciárias. O ministro do STJ destacou que essas compensações foram feitas antes de a decisão judicial que as autorizava se tornar definitiva, contrariando a legislação, e que houve prejuízo à receita previdenciária da União.",
-   "As penalidades impostas ao advogado incluem ressarcimento de R$ 1.912.646,05 aos cofres federais, perda de R$ 647.935,89 em honorários, multa civil de cerca de R$ 956,3 mil, suspensão dos direitos políticos por oito anos e proibição de contratar com o poder público por dez anos. A empresa recebeu as mesmas penalidades financeiras e a mesma proibição de contratar por uma década. Já o ex-prefeito foi condenado ao ressarcimento, à multa de cerca de R$ 956,3 mil, à suspensão dos direitos políticos por oito anos e à proibição de contratar com o poder público por cinco anos.",
-   "Nos recursos, o advogado e a empresa alegaram que não houve intenção de irregularidade nem prejuízo aos cofres públicos, e questionaram a competência da Justiça Federal e a atuação do MPF. O ex-prefeito defendeu a legalidade da contratação sem licitação e afirmou que os serviços foram prestados por valores compatíveis com os de mercado. O ministro não admitiu o recurso do ex-prefeito e rejeitou a parte analisável do recurso do advogado e da empresa, por entender que reavaliar as condenações exigiria nova análise de provas, o que não é permitido nesse tipo de recurso. Segundo o relator, as mudanças na Lei de Improbidade Administrativa de 2021 não afastam as condenações, já que o tribunal de origem reconheceu a atuação intencional e o prejuízo efetivo.",
-   "A reportagem tentou contato com o advogado por telefone e pelo Instagram, sem sucesso, e não localizou a defesa do ex-prefeito. O espaço segue aberto para manifestações das defesas."
-  ],
-  "tags": [
-   "improbidade administrativa",
-   "OAB-ES",
-   "STJ",
-   "Antônio Luiz Castelo Fonseca"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Advogado do ES é condenado a pagar R$ 3,5 milhões por irregularidade em contrato",
-    "url": "https://www.agazeta.com.br/es/politica/advogado-do-es-e-condenado-a-pagar-r-3-5-milhoes-por-irregularidade-em-contrato-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.mpc.es.gov.br/wp-content/uploads/2014/11/STJ.jpg",
-   "credito": "MPC-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T18:43:34+00:00"
- },
- {
-  "id": "e5f48966e8",
-  "slug": "ferias-de-verao-como-manter-a-alimentacao-equilibrada-em-viagens-e-em-e5f489",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Férias de verão: como manter a alimentação equilibrada em viagens e em casa",
-  "linha_fina": "Com a chegada das férias escolares, especialistas da marca Ateliê reúnem orientações para planejar refeições, hidratação e lanches das crianças.",
-  "corpo": [
-   "Com a chegada do verão e das férias escolares, muitas famílias mudam a rotina e enfrentam mais dificuldade para manter uma alimentação planejada, seja na estrada, seja em casa. Quem viaja costuma recorrer a refeições fora de hora e a paradas em postos e lojas de conveniência, enquanto quem permanece na cidade precisa ajustar a rotina às crianças sem aula, aos passeios e às mudanças nos horários de sono.",
-   "Segundo pesquisa da Ipsos encomendada pela Allianz Partners, 55% dos brasileiros pretendem viajar nas férias de verão, sendo 39% dentro do país e 13% para o exterior. Entre os que não vão viajar, 63% afirmam não ter dinheiro ou não querer gastar com viagens.",
-   "A marca de alimentos Ateliei reuniu seis recomendações para manter a alimentação equilibrada durante o período. Entre elas estão planejar as refeições e identificar, nas rotas de viagem, pontos de parada com geladeira; manter intervalos regulares entre as refeições, mesmo com horários mais flexíveis; e beber água ao longo do dia, sobretudo em dias quentes, em atividades ao ar livre e quando há consumo de bebida alcoólica, já que a sede pode ser confundida com fome.",
-   "A empresa também orienta sobre a conservação dos produtos refrigerados, que devem ser mantidos entre 1 °C e 6 °C. Em passeios, praia ou clube, a recomendação é usar bolsa térmica com gelo reutilizável e consumir o alimento próximo do horário da compra. Para os lanches das crianças, a sugestão é definir horários fixos e separar opções na geladeira, evitando que os lanches substituam as refeições principais.",
-   "Segundo a Ateliei, seus produtos prontos para consumo, como sanduíches, saladas, wraps e baguetes, estão disponíveis em supermercados, minimercados e lojas de conveniência das regiões Sul e Sudeste."
-  ],
-  "tags": [
-   "férias",
-   "alimentação",
-   "verão",
-   "hidratação"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Verão e férias escolares: como manter uma alimentação equilibrada",
-    "url": "https://www.agazeta.com.br/hz/viver-bem/verao-e-ferias-escolares-como-manter-uma-alimentacao-equilibrada-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/21/151121/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T18:43:38+00:00"
- },
- {
-  "id": "22821591cc",
-  "slug": "grande-vitoria-tem-15-pontos-improprios-ou-interditados-para-banho-no-228215",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Grande Vitória tem 15 pontos impróprios ou interditados para banho no verão",
-  "linha_fina": "Levantamentos das prefeituras de Vitória, Vila Velha e Serra apontam trechos com restrições para banho no fim de ano.",
-  "corpo": [
-   "Com a chegada do verão e o período de férias e festas de fim de ano, as praias da Grande Vitória voltaram a receber moradores e turistas. O calor também pesa na procura pelo mar, com previsão de temperaturas de até 39°C durante o feriado de Natal. Antes de entrar na água, porém, levantamentos divulgados pelas prefeituras indicam que há 15 pontos com restrições para banho em Vitória, Vila Velha e Serra.",
-   "Desse total, 11 pontos foram classificados como impróprios para banho nos testes de qualidade da água, e outros quatro estão interditados. As restrições atingem trechos específicos das praias e de outros locais monitorados pelos municípios.",
-   "Em Vitória, dos 27 pontos monitorados, quatro estão interditados e três foram classificados como impróprios. Entre os trechos impróprios estão a Praia de Santa Helena, na Enseada do Suá, a Praia do Suá, ao lado da Capitania dos Portos, e a Praia do Meio, embaixo da Terceira Ponte. Já os interditados incluem trechos da Praia de Camburi, no Canal de Camburi, da Praia de Santo Antônio, próximo à Academia Popular, e o Canal da Passagem, próximo à Ponte da Passagem, em Jardim da Penha. Os resultados são válidos até 30 de dezembro.",
-   "Em Vila Velha, três dos 17 pontos monitorados foram classificados como impróprios para banho, segundo o boletim mais recente da prefeitura, de 21 de dezembro. São eles a Prainha, no Centro, a Praia do Ribeiro, na Praia da Costa, e a Praia da Barrinha, na Barra do Jucu.",
-   "Na Serra, cinco dos 29 pontos monitorados estão impróprios para banho. Os trechos são Reis Magos, em Nova Almeida; Guaxindiba, entre Bicanga e Manguinhos; Córrego Maringá, em Manguinhos; Foz do Irema, em Castelândia, próximo à Praia da Baleia; e Jacaraípe VI, próximo ao Quiosque Encontro das Águas, também em Castelândia. O boletim de balneabilidade do município é atualizado às quintas-feiras, e os resultados atuais valem até 31 de dezembro.",
-   "Os dados são das prefeituras e devem ser consultados antes de entrar no mar, já que as condições podem mudar a cada nova coleta."
-  ],
-  "tags": [
-   "balneabilidade",
-   "praias",
-   "Grande Vitória",
-   "verão"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Deu praia? Grande Vitória tem 15 pontos impróprios ou interditados para banho",
-    "url": "https://www.agazeta.com.br/es/cotidiano/deu-praia-grande-vitoria-tem-15-pontos-improprios-ou-interditados-para-banho-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2019/01/21/74379/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-25T18:43:43+00:00"
  }
 ]
