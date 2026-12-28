@@ -1,5 +1,419 @@
 [
  {
+  "id": "4f2356f655",
+  "slug": "enxurrada-em-sao-paulo-deixa-um-morto-e-dois-feridos-estado-soma-23-mo-4f2356",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Enxurrada em São Paulo deixa um morto e dois feridos; estado soma 23 mortes desde setembro",
+  "linha_fina": "Chuva forte no domingo atingiu a zona norte da capital, e alertas foram emitidos em todo o estado.",
+  "corpo": [
+   "Um homem morreu após ser arrastado por uma enxurrada na zona norte da cidade de São Paulo, durante a chuva que atingiu a região no começo da noite de domingo (27). Duas outras pessoas também foram retiradas com vida e encaminhadas a hospitais. Com essa ocorrência, o estado contabiliza 23 mortes relacionadas às chuvas desde setembro.",
+   "De acordo com a Defesa Civil estadual, caíram 71 milímetros de chuva em duas horas, volume que representa parte dos 172 milímetros esperados para dezembro na região. A enxurrada se formou por volta das 19h30, na Rua Cláudio Ghirelli, no bairro Brasilândia.",
+   "Segundo as informações divulgadas, o homem foi arrastado pela força da água e ficou preso sob um veículo. Quando foi resgatado, estava em parada cardiorrespiratória e recebeu atendimento do Serviço de Atendimento Móvel de Urgência (Samu), mas não resistiu e morreu após ser levado ao Pronto-Socorro Cachoeirinha. As outras duas vítimas ficaram feridas ao cair durante o alagamento.",
+   "A chuva também provocou transtornos em outras partes do estado. Foram emitidos 95 alertas no domingo. Em Presidente Prudente, no extremo oeste, duas casas foram interditadas por danos estruturais. Em Ribeirão Preto, no noroeste paulista, houve deslizamento de terra. Em Roseira e Sumaré, rios invadiram residências; em Roseira, a Defesa Civil ainda atendia as famílias afetadas e não havia informação sobre a extensão dos danos, enquanto em Sumaré 30 casas foram atingidas, mas os moradores optaram por permanecer nelas."
+  ],
+  "tags": [
+   "chuvas",
+   "São Paulo",
+   "enxurrada",
+   "Defesa Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "SP soma 23 mortes em decorrência das chuvas desde setembro",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-soma-23-mortes-em-decorrencia-das-chuvas-desde-setembro"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ObqG2MbHWpOtvVQEmgdQhbkMPtQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/deslizamento_sp4.jpg?itok=_40Qavd1",
+   "credito": "© Imagens de divulgação/Defesa Civil-SP / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:07+00:00"
+ },
+ {
+  "id": "35df1f42cc",
+  "slug": "homem-e-preso-apos-agredir-familia-e-ameacar-filhos-gemeos-em-cariacic-35df1f",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Homem é preso após agredir família e ameaçar filhos gêmeos em Cariacica",
+  "linha_fina": "Suspeito de 44 anos teria incendiado a própria casa e mantido dois bebês de 1 ano e 8 meses reféns; crianças foram resgatadas pela PM.",
+  "corpo": [
+   "Um homem de 44 anos foi preso em Cariacica, na Grande Vitória, suspeito de agredir familiares, provocar um incêndio na própria casa e manter dois dos três filhos reféns. Segundo a Polícia Militar, as vítimas são os gêmeos de 1 ano e 8 meses. O caso ocorreu no último domingo (27).",
+   "De acordo com a PM, a ocorrência começou com agressões contra a esposa e a filha do casal, de 16 anos. O suspeito também teria empurrado a sogra, de 69 anos, de uma escada. Em seguida, ele trancou-se na residência com os dois bebês. Durante a negociação com os policiais, o homem apareceu em uma janela e jogou álcool sobre o próprio corpo e sobre as crianças.",
+   "Diante do fogo, da fumaça e do risco à vida dos bebês, os policiais entraram pela garagem para resgatá-los. Houve luta corporal com o suspeito, que tentou impedir a ação e fugir, mas acabou contido. O Corpo de Bombeiros controlou o incêndio. Os gêmeos apresentaram pequenas escoriações e foram atendidos pelo Serviço de Atendimento Móvel de Urgência (Samu). O suspeito também recebeu atendimento e foi levado à delegacia.",
+   "O sogro do suspeito, que pediu para não ser identificado, afirmou que o homem havia consumido bebida alcoólica antes das agressões e que já havia feito ameaças de morte contra a filha. Segundo ele, o casal estava junto há cerca de 20 anos e a filha já havia sido agredida outras vezes.",
+   "A Polícia Civil foi procurada para informar pelos crimes em que o homem foi autuado, mas não houve retorno até a publicação desta reportagem. Os nomes dos envolvidos e o bairro não foram divulgados para preservar a identidade das vítimas, conforme prevê o Estatuto da Criança e do Adolescente (ECA)."
+  ],
+  "tags": [
+   "Cariacica",
+   "violência doméstica",
+   "incêndio",
+   "Polícia Militar"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Homem agride a esposa e joga álcool em bebês mantidos reféns em Cariacica",
+    "url": "https://www.agazeta.com.br/es/policia/homem-agride-a-esposa-e-joga-alcool-em-bebes-mantidos-refens-em-cariacica-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2024/WhatsApp%20Image%202024-11-21%20at%2011.05.31.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Adriana Nascimento Amaral / Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:11+00:00"
+ },
+ {
+  "id": "53fe2c0c53",
+  "slug": "dermatologista-deve-avaliar-manchas-e-pintas-que-mudam-e-nao-so-quando-53fe2c",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Dermatologista deve avaliar manchas e pintas que mudam, e não só quando incomodam",
+  "linha_fina": "Especialista alerta que proteção solar diária e consultas de rotina são essenciais para o diagnóstico precoce do câncer de pele, o mais frequente no país.",
+  "corpo": [
+   "Com a chegada do verão e a campanha Dezembro Laranja, promovida pela Sociedade Brasileira de Dermatologia (SBD), a entidade chama atenção para a prevenção e o diagnóstico precoce do câncer de pele, o tipo mais frequente no Brasil. Segundo a dermatologista que assina o texto, a exposição ao sol sem proteção é o principal fator de risco para a doença.",
+   "A recomendação central é usar diariamente protetor solar de amplo espectro, aplicado cerca de meia hora antes da exposição e refeito ao longo do dia, sobretudo após suar ou entrar na água. Chapéu, óculos e roupas de proteção completam os cuidados. A especialista afirma que é possível equilibrar o uso do protetor com a produção de vitamina D, tomando sol por 10 a 15 minutos ao dia em horários de menor incidência, como entre 7h30 e 9h, desde que não haja queimaduras.",
+   "Uma pesquisa Datafolha encomendada pela SBD indicou que cerca de 96 milhões de brasileiros nunca consultaram um dermatologista. A médica orienta que pessoas com histórico de câncer de pele ou com casos na família mantenham o acompanhamento em dia, e que qualquer alteração seja avaliada, como manchas novas, pintas que mudam de cor, formato ou sangram, e feridas que não cicatrizam. Ela ressalta que, quando diagnosticado cedo, o câncer de pele tem altas chances de cura.",
+   "A profissional também destaca que a consulta de rotina funciona como prevenção e que o cuidado com a pele se relaciona com hábitos como alimentação, atividade física, sono e bem-estar emocional."
+  ],
+  "tags": [
+   "câncer de pele",
+   "dermatologista",
+   "protetor solar",
+   "Dezembro Laranja"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Câncer de pele: quando procurar um dermatologista para avaliar manchas?",
+    "url": "https://www.folhavitoria.com.br/saude/cancer-de-pele-quando-procurar-um-dermatologista-para-avaliar-manchas/"
+   }
+  ],
+  "imagem": {
+   "url": "https://saude.es.gov.br/media/Noticias/Capa%20Dezembro%20Laranja.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=%2BYV6xuuEKfO1yIa9ZtsXA4ixDorZYcIStMeRA8u3S0A%3D",
+   "credito": "Sesa-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:14+00:00"
+ },
+ {
+  "id": "5d50733fa9",
+  "slug": "rayana-servare-conquista-tudo-em-2026-e-vence-neymar-em-partida-de-fut-5d5073",
+  "editoria": "esporte-es",
+  "modo": "resumo",
+  "titulo": "Rayana Servare conquista tudo em 2026 e vence Neymar em partida de futevôlei",
+  "linha_fina": "Atleta capixaba de 27 anos forma com Natalia Guitler a melhor dupla do Brasil e fecha o ano com sete títulos em nove finais.",
+  "corpo": [
+   "A capixaba Rayana Servare, de 27 anos, conhecida como Ray, encerrou a temporada de 2026 como uma das principais nomes do futevôlei brasileiro. Ela forma com a carioca Natalia Guitler, de 39 anos, a dupla considerada a melhor do país, e as duas foram campeãs de todas as competições disputadas no ano.",
+   "Segundo a atleta, a dupla disputou nove finais e venceu sete. Ray foi eleita melhor jogadora e melhor dupla do ano, além de campeã geral da Liga Brasileira de Futevôlei (LBF) e da Team Águia Futevôlei Cup (TAFC), considerada a maior competição do país na modalidade. Na TAFC, a parceria rendeu quatro títulos, e as duas são as maiores vencedoras do circuito, com 14 conquistas cada. Ray também soma seis títulos mundiais.",
+   "Ray começou a praticar o esporte em uma quadra montada no quintal de casa, em Espírito Santo, e hoje é referência internacional da modalidade. Ao comentar o crescimento do futevôlei entre as mulheres, observado nas redes da orla capixaba, ela afirmou que se sente parcialmente responsável por essa evolução e disse ver mulheres se profissionalizando no esporte.",
+   "Em dezembro, a dupla também jogou na casa do atacante Neymar, do Santos, e venceu o jogador. Ao relatar o encontro, Ray disse não acompanhar muito futebol e que passou a admirar o craque após conhecê-lo.",
+   "Atualmente de férias, a atleta afirmou que não pretende pensar em treinos até a virada do ano e projetou uma temporada ainda melhor em 2027, com foco em corrigir erros e aprimorar o desempenho da dupla."
+  ],
+  "tags": [
+   "futevôlei",
+   "Rayana Servare",
+   "Natalia Guitler",
+   "Neymar"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Craque capixaba do futevôlei ganha tudo em 2026 e vira “parça” de Neymar",
+    "url": "https://www.folhavitoria.com.br/esportes/craque-capixaba-do-futevolei-ganha-tudo-em-2026-e-vira-parca-de-neymar/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Noticias/393960618_1472497509979240_4547000223574394565_n.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:18+00:00"
+ },
+ {
+  "id": "43e6f5ac7b",
+  "slug": "maiara-da-dupla-com-maraisa-fica-noiva-de-felipe-cavalliere-em-pedido-43e6f5",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Maiara, da dupla com Maraísa, fica noiva de Felipe Cavalliere em pedido em Pirenópolis",
+  "linha_fina": "Sertaneja compartilhou no Instagram o vídeo do pedido feito durante viagem a Pirenópolis (GO), a um mês do casamento da irmã gêmea.",
+  "corpo": [
+   "A cantora Maiara, da dupla com Maraísa, ficou noiva do cantor Felipe Cavalliere. O pedido foi feito durante uma viagem a Pirenópolis (GO), e o vídeo foi publicado por ela no Instagram neste sábado (26). Aos 38 anos, a sertaneja celebrou a noivado a cerca de um mês do casamento da irmã gêmea.",
+   "No registro, Maiara aparece percorrendo um caminho de pétalas de rosas até o quarto de uma pousada onde o casal estava hospedado. No chão, a pergunta \"Quer casar comigo?\" também foi montada com pétalas, e sobre a mesa havia um buquê, uma garrafa de vinho e uma tábua de frios. Ao aceitar, a cantora brincou que já estava casada antes de beijar o noivo.",
+   "No domingo (27), Maiara voltou às redes sociais com uma sequência de fotos ao lado de Cavalliere e escreveu que havia dito sim ao amor, à família, aos sonhos e a tudo o que pretendem construir juntos. Entre as manifestações de famosos nos comentários estão as de Naiara Azevedo e Lucas Lima.",
+   "Segundo a publicação, os dois eram amigos havia cerca de quatro anos e assumiram o romance em março deste ano, com as primeiras fotos como casal divulgadas no mês seguinte. Antes de Cavalliere, Maiara namorou Matheus Gabriel entre junho e outubro de 2023, e os dois chegaram a reatar em fevereiro do ano seguinte, por pouco mais de uma semana.",
+   "A cantora também esteve noiva de Fernando Zor, da dupla com Sorocaba, após ser pedida em casamento em Dubai, em fevereiro de 2021. Na época, o noivado durou sete meses e foi desfeito; os dois reataram no ano seguinte, mas voltaram a se separar. O relacionamento com Zor ocorreu entre idas e vindas de 2019 a 2023."
+  ],
+  "tags": [
+   "Maiara",
+   "Felipe Cavalliere",
+   "casamento",
+   "Maraísa"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Maiara, da dupla com Maraísa, é pedida em casamento por Felipe Cavalliere",
+    "url": "https://www.agazeta.com.br/hz/tv-e-famosos/maiara-da-dupla-com-maraisa-e-pedida-em-casamento-por-felipe-cavalliere-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-28T12:44:23+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "726dab6d72",
+  "slug": "reveillon-antecipado-reune-multidao-na-orla-de-cariacica-com-show-de-f-726dab",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Réveillon antecipado reúne multidão na orla de Cariacica com show de fogos",
+  "linha_fina": "Festa de domingo também marcou os três anos de inauguração da Nova Orla do município, com programação musical variada.",
+  "corpo": [
+   "Uma multidão ocupou a orla de Cariacica, na Grande Vitória, neste domingo (27), para a celebração do Réveillon antecipado. O evento teve show de fogos de artifício e uma extensa programação musical.",
+   "A festa também comemorou os três anos de inauguração da Nova Orla do município. Para a queima de fogos, estava previsto um espetáculo com duração de sete minutos.",
+   "A programação reuniu diferentes estilos musicais, como sertanejo, pagode, forró, rock, axé e música católica. Entre as atrações estiveram Felipe Brava e Padre Anderson, além dos artistas Wallace Aguiar, Matheus Araújo, Rony e Ricy, Rickson Maioli e DJ Ceará."
+  ],
+  "tags": [
+   "Cariacica",
+   "Réveillon antecipado",
+   "Nova Orla",
+   "show de fogos"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Réveillon antecipado lota orla de Cariacica com show de fogos; veja fotos e vídeo",
+    "url": "https://www.folhavitoria.com.br/cotidiano/reveillon-antecipado-lota-orla-de-cariacica-com-show-de-fogos-veja-fotos-e-video/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ZTGYyc5prHR48-NaLdRZFjv_De8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/01/as.jpg?itok=ALlugqhy",
+   "credito": "© Sérgio Barzaghi/Prefeitura SP / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:25+00:00"
+ },
+ {
+  "id": "d93624ca86",
+  "slug": "luana-piovani-diz-que-perdeu-convites-de-trabalho-em-portugal-apos-se-d93624",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Luana Piovani diz que perdeu convites de trabalho em Portugal após se manifestar nas redes",
+  "linha_fina": "Atriz afirma que está há quase três anos sem propostas e atribui a situação a posicionamentos sobre violência doméstica e a Justiça portuguesa.",
+  "corpo": [
+   "A atriz Luana Piovani, de 50 anos, afirmou que deixou de receber convites para trabalhar em Portugal, país onde vive desde 2019, após passar a se manifestar nas redes sociais sobre casos de violência doméstica e a criticar a Justiça local. A declaração foi dada em entrevista ao programa Dona da Casa, da rádio portuguesa RTP Antena 3, publicada no sábado (26) no YouTube.",
+   "Na conversa, Piovani atualizou uma informação dada anteriormente, quando havia dito estar um ano e meio sem propostas de trabalho. Segundo ela, o período já chega a quase três anos. \"Eu nunca mais recebi nenhum convite. O que é que mudou? Nada\", afirmou, ao dizer que sua aparência, seu telefone, seu empresário e seu endereço permanecem os mesmos.",
+   "A atriz lembrou que, nos primeiros anos no país, recebia propostas regularmente e chegou a atuar nas séries Auga Seca e na novela Sangue Oculto, além de participar da versão portuguesa do programa The Masked Singer, intitulada A Máscara. Ela também disse que Portugal esperava outro perfil de artista e afirmou que não se encaixava nessa expectativa.",
+   "Piovani citou ainda sua disputa judicial com o ex-marido, o surfista Pedro Scooby, sobre pensão e responsabilidades na criação dos três filhos. Ela criticou o sistema judiciário português e afirmou que o processo de separação é uma vergonha. Também relatou que, após o ex-marido recorrer à Justiça para impedi-la de falar sobre ele nas redes, acumulou multas de 2.500 euros a cada manifestação, e disse que não vai deixar de se posicionar.",
+   "Questionada sobre se vale a pena se posicionar publicamente diante das possíveis consequências para a carreira, a atriz respondeu que sim, por entender que fala em nome de muitas mulheres. O material não traz resposta de Scooby nem de representantes do sistema judiciário português sobre as declarações."
+  ],
+  "tags": [
+   "Luana Piovani",
+   "Portugal",
+   "Pedro Scooby",
+   "violência doméstica"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Luana Piovani diz que deixou de receber convites para atuar em Portugal por se posicionar nas redes",
+    "url": "https://www.agazeta.com.br/hz/tv-e-famosos/luana-piovani-diz-que-deixou-de-receber-convites-para-atuar-em-portugal-por-se-posicionar-nas-redes-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/vj4tjwZnSHGWMUJKo44q6QKheJ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/08/06/large.jpg?itok=p3Qz8qBB",
+   "credito": "TV Brasil - TV Brasil A partir de sexta (8\\/8), a emissora p\\u00fablica mostra a s\\u00e9 / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:29+00:00"
+ },
+ {
+  "id": "d975ccec86",
+  "slug": "wagner-leonardo-se-despede-do-gremio-e-agradece-oportunidade-no-clube-d975cc",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Wagner Leonardo se despede do Grêmio e agradece oportunidade no clube",
+  "linha_fina": "Zagueiro, que deixa o Tricolor rumo ao Bahia, valorizou o carinho recebido em duas temporadas em Porto Alegre.",
+  "corpo": [
+   "O zagueiro Wagner Leonardo se despediu do Grêmio nesta segunda-feira, em publicação feita em sua conta no Instagram. Ele está de saída do clube gaúcho para defender o Bahia. Na mensagem, o jogador de 27 anos agradeceu a oportunidade de representar a instituição e estendeu os agradecimentos a companheiros, comissão técnica, funcionários e a todos que fizeram parte da trajetória.",
+   "Apesar da passagem pela Arena, o defensor não conseguiu se firmar como titular no Tricolor. Desde agosto, quando foi titular pela última vez, ele atuou apenas uma vez, entrando nos minutos finais da partida contra o Athletico-PR. Em duas temporadas, somou 63 jogos, com dois gols e duas assistências.",
+   "A transferência para o Bahia ocorre após um pedido do técnico Rogério Ceni, que já havia sido alvo do clube baiano em janeiro de 2025, quando comandava o Vitória. Wagner chegou ao Grêmio em fevereiro de 2025, em negociação de 4,5 milhões de dólares, a maior venda da história do Vitória. Contrato vai até o fim de 2028.",
+   "Há, porém, uma pendência financeira entre os dois clubes. O Vitória afirma não ter recebido parte do valor da venda e acionou a Câmara Nacional de Resolução de Disputas (CNRD), da CBF, relatando dívida de 2,5 milhões de dólares. O clube baiano também mantém 20% dos direitos econômicos do jogador. Em setembro, o presidente do Vitória, Fábio Mota, chamou o Grêmio de caloteiro. Segundo a reportagem, há risco de o Grêmio sofrer transfer ban caso não quite a dívida."
+  ],
+  "tags": [
+   "Wagner Leonardo",
+   "Grêmio",
+   "Bahia",
+   "Vitória"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Wagner Leonardo se despede do Grêmio: \"Minha eterna gratidão\"",
+    "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/28/wagner-leonardo-se-despede-do-gremio-minha-eterna-gratidao.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/ehGwww8yJEO5B1bxhXaOGKEkKcQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/08/vitoria_se_afasta_do_z-4_e_mantem_gremio_ameacado_no_brasileirao.jpg?itok=7P1cZWgT",
+   "credito": "© Celio Gil/Grêmio FBPA / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:35+00:00"
+ },
+ {
+  "id": "8858820376",
+  "slug": "propriedade-rural-e-multada-em-r-1-milhao-por-desmatamento-em-alvorada-885882",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Propriedade rural é multada em R$ 1 milhão por desmatamento em Alvorada, no Tocantins",
+  "linha_fina": "Área de reserva legal de 204,94 hectares teve regeneração impedida por lavoura; terreno foi embargado após fiscalização ambiental.",
+  "corpo": [
+   "Uma propriedade rural localizada em Alvorada, no sul do Tocantins, foi autuada em R$ 1.025.000 por desmatamento ilegal. A infração foi constatada neste domingo (27) durante fiscalização do Batalhão de Polícia Militar Ambiental (BPMA).",
+   "Segundo o BPMA, o monitoramento identificou uma área de 204,94 hectares de reserva legal cuja regeneração natural vinha sendo impedida por atividades de lavoura. Além da autuação administrativa, a área degradada foi embargada, conforme determina a Lei de Crimes Ambientais.",
+   "A ação contou com o apoio do Batalhão de Operações Especiais (BOPE) e integrou a Operação Protetor dos Biomas. O nome do responsável pela propriedade não foi divulgado, e a reportagem não conseguiu contato com a defesa do proprietário até a publicação deste texto."
+  ],
+  "tags": [
+   "desmatamento",
+   "reserva legal",
+   "Tocantins",
+   "meio ambiente"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Propriedade rural é autuada em R$ 1 milhão por desmatar área de reserva legal no Tocantins",
+    "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/28/propriedade-rural-e-autuada-em-r-1-milhao-por-desmatar-area-de-reserva-legal-no-tocantins.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1607117982551-086ef53ea2cc?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8ZGVmb3Jlc3RhdGlvbiUyMGZhcm1sYW5kJTIwYWVyaWFsfGVufDF8MHx8fDE3OTg0NjIzNzd8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1607117982551-086ef53ea2cc?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8M3x8ZGVmb3Jlc3RhdGlvbiUyMGZhcm1sYW5kJTIwYWVyaWFsfGVufDF8MHx8fDE3OTg0NjIzNzd8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Hugo Delauney / Unsplash",
+   "autor": "Hugo Delauney",
+   "autor_url": "https://unsplash.com/@ugodly?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "aerial view of green trees and brown field during daytime",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-28T12:44:39+00:00"
+ },
+ {
+  "id": "cab7617e4e",
+  "slug": "russia-e-china-condenam-ataque-dos-eua-a-cuba-e-falam-em-violacao-do-d-cab761",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Rússia e China condenam ataque dos EUA a Cuba e falam em violação do direito internacional",
+  "linha_fina": "Moscou acusa Washington de usar instalação militar em Havana como pretexto para derrubar o governo cubano; Pequim pede fim das operações.",
+  "corpo": [
+   "A Rússia e a China condenaram, nesta segunda-feira (28), o ataque militar dos Estados Unidos contra Cuba, que classificaram como violação do direito internacional e da soberania de um Estado membro da ONU.",
+   "Em nota do Ministério das Relações Exteriores, Moscou afirmou que o uso da força foi ilegal, premeditado e injustificado e atribuiu à Casa Branca a responsabilidade pelas consequências da crise. A chancelaria russa também disse que o ataque a uma instalação militar em Havana serviu de pretexto e que o objetivo declarado de Washington seria desmantelar o sistema político cubano.",
+   "Já a China, por meio de um porta-voz de sua chancelaria, afirmou que o ato ameaça a paz e a segurança na América Latina e no Caribe. Pequim pediu que os EUA interrompam imediatamente as operações militares, o bloqueio e as sanções contra Cuba, e disse que trabalhará com a comunidade internacional para apoiar a defesa da soberania cubana.",
+   "O chanceler do Irã, Abbas Araghchi, também classificou a ofensiva como ilegal e injustificada, e afirmou que os Estados Unidos representam uma ameaça à paz e à segurança internacionais.",
+   "A ofensiva foi anunciada pelo presidente dos EUA, Donald Trump, em publicação na rede Truth Social. Segundo ele, as Forças Armadas e o Comando Sul americano realizaram um ataque de precisão para eliminar o programa cubano de drones e mísseis, destruindo uma instalação militar e um estaleiro naval no Porto de Havana, onde, segundo Trump, o regime cubano montava e testava drones de ataque."
+  ],
+  "tags": [
+   "Cuba",
+   "Estados Unidos",
+   "Rússia",
+   "China"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Rússia chama ataque a Cuba de pretexto para derrubar regime, e China condena ofensiva dos EUA",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-chama-ataque-a-cuba-de-pretexto-para-derrubar-regime-e-china-condena-ofensiva-dos-eua.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/QVy4PjM79sWPafWb8akQAQM-Blk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/14/aleida_guevara01.jpg?itok=XAOaH-Sm",
+   "credito": "© Fabio Rodrigues-Pozzebom/ Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:46+00:00"
+ },
+ {
+  "id": "023fcb9cc4",
+  "slug": "brasil-tera-dez-feriados-nacionais-em-2027-sete-caem-em-dias-uteis-023fcb",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Brasil terá dez feriados nacionais em 2027; sete caem em dias úteis",
+  "linha_fina": "Calendário traz dois dias úteis a mais de feriado que em 2026 e reúne regras sobre folgas e pagamento de quem trabalha nessas datas.",
+  "corpo": [
+   "O calendário de feriados nacionais de 2027 terá dez datas, sendo que sete delas cairão em dias úteis e três no sábado. O número representa dois dias úteis a mais do que em 2026, ano em que nove dos dez feriados caíram em dias úteis.",
+   "Alguns feriados criarão fins de semana prolongados. Em 1º de janeiro, uma sexta-feira, será celebrada a Confraternização Universal; em 26 de março, a Sexta-feira Santa; e em 15 de novembro, uma segunda-feira, a Proclamação da República, o que resultará em três dias de folga. Já 7 de setembro, 12 de outubro e 2 de novembro caem em uma terça-feira e podem render quatro dias de descanso caso a segunda-feira seja liberada como emenda. Tiradentes, em 21 de abril, será numa quarta-feira.",
+   "Quem trabalhar em feriados tem direito a pagamento em dobro ou a folga compensatória, conforme a Lei 605/1949. Também pode ser adotado o banco de horas, que precisa ser usado dentro do prazo previsto na legislação ou em negociação coletiva. Na escala 12x36, a compensação já está incluída na remuneração mensal, de acordo com o artigo 59-A da CLT.",
+   "Hospitais, farmácias, postos de combustíveis, hotéis e restaurantes costumam funcionar normalmente ou com horário reduzido nessas datas. Já o comércio em geral, incluindo supermercados, só pode abrir com autorização prevista em convenção coletiva de trabalho.",
+   "Carnaval e Quarta-feira de Cinzas são pontos facultativos, e não feriados nacionais, assim como Corpus Christi. Nesses casos, a folga depende de decretos estaduais e municipais. Levantamento da Folha com prefeituras e governos estaduais aponta que ao menos 19 capitais decretam feriado municipal em Corpus Christi, entre elas São Paulo, situação em que os trabalhadores têm direito ao descanso remunerado."
+  ],
+  "tags": [
+   "feriados 2027",
+   "calendário",
+   "direitos trabalhistas",
+   "pontos facultativos"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Confira o calendário de feriados nacionais de 2027 e quais os direitos dos trabalhadores",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/confira-o-calendario-de-feriados-nacionais-de-2027-e-quais-os-direitos-dos-trabalhadores.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/JIbf5yCzFedMDU1XGxdQkBY61Ng=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/08/calendario-de-pagamentos-do-inss-em-2027-aposentadoria-previdencia-social-beneficios-1796762554984_v2_750x421.png.jpg?itok=9mw7qJJC",
+   "credito": "© INSS/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:52+00:00"
+ },
+ {
+  "id": "53dfbadc7e",
+  "slug": "atletico-mg-demite-auxiliar-de-campo-que-trabalhava-no-clube-desde-os-53dfba",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Atlético-MG demite auxiliar de campo que trabalhava no clube desde os anos 1970",
+  "linha_fina": "Clube optou pela saída de Lucas Gonçalves, da comissão fixa, e de Rubens Pinheiro, o Ligeirinho, em meio a mudanças no departamento de futebol.",
+  "corpo": [
+   "O Atlético-MG deixou de contar com dois profissionais que atuavam no clube há anos. Segundo a reportagem apurou no material disponível, a saída de Lucas Gonçalves, auxiliar da comissão técnica fixa, e de Rubens Pinheiro, conhecido como Ligeirinho, faz parte de uma sequência de mudanças no departamento de futebol do Galo nos últimos dias.",
+   "Gonçalves integrava o clube desde agosto de 2016, quando foi contratado como analista de desempenho. Depois, passou a auxiliar-técnico e, em 2020, passou a fazer parte da comissão fixa. Nesse período, ele comandou a equipe em treinos e partidas em momentos de transição entre comissões técnicas, como ocorreu antes da chegada de Cuca, em 2021, período em que o time conquistou o Campeonato Mineiro, a Copa do Brasil e o Brasileirão.",
+   "Já Ligeirinho estava no Atlético-MG desde a década de 1970 e tinha cerca de 50 anos de vínculo com o clube. Antes de atuar no futebol, ele trabalhou no Atletismo do Galo, onde disputou mais de 50 maratonas. Inicialmente, chegou ao futebol como preparador físico das categorias de base e depois atuou no futsal e no futebol feminino, até se integrar ao futebol profissional masculino.",
+   "Como auxiliar de campo, Ligeirinho era responsável por cuidar dos materiais de treinamento e ajudava a comissão técnica a montar as atividades no gramado da Cidade do Galo. O material não informa os motivos oficiais das demissões nem novos nomes para as funções."
+  ],
+  "tags": [
+   "Atlético-MG",
+   "Lucas Gonçalves",
+   "Ligeirinho",
+   "futebol mineiro"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Atlético-MG demite auxiliar fixo e funcionário que estava no clube desde a década de 1970",
+    "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/atletico-mg-demite-auxiliar-fixo-e-funcionario-que-estava-no-clube-desde-a-decada-de-1970.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/z_a3TjPJVhegH2bQkHkCHVl4LNk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/55290145392_88a1b04af4_o-scaled.jpg?itok=8O1oOkxf",
+   "credito": "© Pedro Souza/Atlético / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T12:44:57+00:00"
+ },
+ {
   "id": "f162062531",
   "slug": "itamaraty-condena-ataques-dos-eua-a-cuba-e-cobra-fim-do-bloqueio-f16206",
   "editoria": "mundo",
@@ -20609,422 +21023,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-26T08:43:35+00:00"
- },
- {
-  "id": "4a30a92549",
-  "slug": "igor-thiago-relata-bastidores-com-ancelotti-e-a-trajetoria-ate-a-copa-4a30a9",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Igor Thiago relata bastidores com Ancelotti e a trajetória até a Copa de 2026",
-  "linha_fina": "Atacante do Brentford, que estreou como titular contra o Marrocos, conta como superou a falta de base e fala sobre os planos para a Seleção.",
-  "corpo": [
-   "O atacante Igor Thiago, do Brentford, revelou em entrevista ao ge os bastidores da conversa com o técnico Carlo Ancelotti na véspera da estreia do Brasil na Copa do Mundo de 2026. Escolhido para comandar o ataque na partida contra o Marrocos, que terminou em empate por 1 a 1, o jogador afirmou que o treinador lhe disse que estava ali porque confiava em seu trabalho e porque havia conquistado a vaga.",
-   "Segundo o jogador, ao chegar ao sub-20 do Cruzeiro em 2019, após passagem pelo Verê, do Paraná, percebeu que tinha lacunas nos fundamentos básicos, como dominar e chutar a bola, em comparação aos companheiros que haviam passado por mais anos de formação. Para compensar, passou a fazer treinos extras de finalização e preparação física, enquanto outros atletas encerravam suas atividades.",
-   "A trajetória passou pelo Ludogorets, da Bulgária, em 2022, e pelo Brugge, da Bélgica, até o Brentford, onde se firmou no Campeonato Inglês. Na temporada 2025/26, marcou 22 gols na Premier League, recorde de um brasileiro em uma única edição da competição. Na atual temporada, soma cinco gols e três assistências em 16 jogos pelo clube, que ocupa a sexta colocação da tabela.",
-   "Após a estreia como titular, o atacante teve menos oportunidades ao longo do Mundial. Ele afirmou que ficou frustrado, mas destacou a gratidão por ter disputado a competição e reconheceu que outros atletas também mereciam chances. Para ele, a experiência ajudou a identificar pontos a aprimorar para seguir nos planos da Seleção rumo à Copa de 2030."
-  ],
-  "tags": [
-   "Igor Thiago",
-   "Seleção Brasileira",
-   "Copa do Mundo 2026",
-   "Brentford"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "De \"muito cru\" no Cruzeiro ao sonho da Seleção: Igor Thiago conta bastidores com Ancelotti na Copa",
-    "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/de-muito-cru-no-cruzeiro-ao-sonho-da-selecao-igor-thiago-conta-bastidores-com-ancelotti-na-copa.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/KUSOzaNWYJdkyvf_yiZ6EKFzfL4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/30/coletiva-carlo-ancelotti-30052026.png?itok=NOqasHGX",
-   "credito": "© Rafael Ribeiro/CBF / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T08:43:39+00:00"
- },
- {
-  "id": "22d9f1e3f4",
-  "slug": "justica-federal-concede-liberdade-provisoria-a-apontado-chefe-do-trafi-22d9f1",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Justiça Federal concede liberdade provisória a apontado chefe do tráfico no Triângulo Mineiro",
-  "linha_fina": "Douglas Batista Segalla Oliveira, investigado na Operação Fake Rice, deixa a prisão preventiva com uso de tornozeleira e outras medidas cautelares.",
-  "corpo": [
-   "A Justiça Federal concedeu liberdade provisória a Douglas Batista Segalla Oliveira, conhecido como 'Douglinhas', apontado por investigadores como um dos chefes de uma organização criminosa dedicada ao tráfico internacional de drogas no Triângulo Mineiro. A decisão foi tomada em 22 de dezembro pelo Tribunal Regional Federal da 1ª Região, em Belo Horizonte. Segundo o órgão, a prisão preventiva pôde ser substituída por medidas cautelares, como o uso de tornozeleira eletrônica.",
-   "Douglas estava preso preventivamente desde setembro, após ser capturado em 27 de setembro, quatro meses depois de fugir de casa na madrugada em que foi deflagrada a Operação Fake Rice, em maio. Segundo a Polícia Federal e a Força Integrada de Combate ao Crime Organizado (Ficco), ele integrava o núcleo de liderança do grupo, que atuava entre Uberaba e Uberlândia com importação de drogas de alto padrão e lavagem de dinheiro. De acordo com os documentos da investigação, ele cuidava da logística de veículos e motoristas para o transporte de cargas e chegou a cogitar a compra de um caminhão bitrem e de um avião para buscar entorpecentes na Venezuela.",
-   "Ainda segundo a investigação, o grupo importava maconha, inclusive variedades mais caras, e haxixe do Paraguai e da Colômbia, e somou quase 27 toneladas de maconha apreendidas ao longo das apurações. Imóveis de alto padrão e um rancho em condomínio de luxo, registrados em nome de terceiros, também foram identificados pela polícia, levantando suspeitas de lavagem de dinheiro.",
-   "Na decisão, o desembargador federal Ricardo Machado Rabelo considerou que o processo mudou desde a prisão: a denúncia foi aceita, o réu foi citado formalmente e teve bens bloqueados. Ele também destacou que os principais fatos investigados ocorreram entre 2022 e 2024 e que não há registro de tentativa de intimidar testemunhas ou comprometer provas. Douglas não foi absolvido e segue respondendo à ação penal.",
-   "Para permanecer em liberdade, ele deverá usar tornozeleira eletrônica por 90 dias, até 22 de março de 2027, não poderá deixar Uberlândia sem autorização judicial nem sair do país, e terá de recolher-se em casa no período noturno, das 20h às 6h. Também está proibido de manter contato com outros acusados e testemunhas e de se aproximar de um imóvel na rua Bem Te Vis, em Uberlândia, ligado a uma apreensão investigada em outro inquérito. A partir de janeiro de 2027, deverá comparecer à Justiça mensalmente, até o dia 10, para justificar suas atividades. Segundo a Justiça, o descumprimento de qualquer condição sem justificativa pode levar ao restabelecimento imediato da prisão preventiva."
-  ],
-  "tags": [
-   "Operação Fake Rice",
-   "tráfico de drogas",
-   "Triângulo Mineiro",
-   "Justiça Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Chefão do tráfico de drogas 'premium' em MG é solto pela justiça",
-    "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/26/chefao-do-trafico-de-drogas-premium-em-mg-e-solto-pela-justica.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/2TTGHlOLZ2QajWoo0_oWH9HId78=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pf3.jpg?itok=JuN5jg25",
-   "credito": "© Divulgação/Polícia Federal / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T08:43:45+00:00"
- },
- {
-  "id": "63754e2621",
-  "slug": "inter-busca-reforcos-ligados-a-jair-ventura-e-julio-rondinelli-para-20-63754e",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Inter busca reforços ligados a Jair Ventura e Júlio Rondinelli para 2027",
-  "linha_fina": "Clube aposta em atletas que já trabalharam com o técnico ou o executivo, mas precisa quitar cinco transfer bans e respeitar teto de gastos.",
-  "corpo": [
-   "O Internacional montou a estratégia para o elenco de 2027 com foco em jogadores que já tiveram passagem pelo técnico Jair Ventura ou pelo executivo de futebol Júlio Rondinelli. Segundo a reportagem do ge, a maioria dos nomes encaminhados tem essa ligação com a nova comissão técnica e a direção, o que, na avaliação do clube, facilita a busca por reforços em meio às dificuldades financeiras.",
-   "As contratações acertadas incluem o goleiro Tadeu e o lateral-esquerdo Djalma, ambos do Goiás, os atacantes Dadá Belmonte, do CRB, e Pedro Raul, do Corinthians, além do zagueiro Lyncon, do Vasco. Três dos quatro atletas citados já foram comandados por Jair Ventura: Tadeu, Dadá Belmonte e Pedro Raul fizeram parte do elenco do Goiás em 2022, período em que o treinador dirigia a equipe. Dadá Belmonte também atuou com Rondinelli no Água Santa, entre 2019 e 2022.",
-   "Antes de registrar os novos jogadores, o Inter precisa derrubar cinco transfer bans ativos. Em entrevista ao ge, Jair Ventura afirmou que o clube já dispõe de investidores para quitar essas pendências.",
-   "Ao falar sobre o perfil dos atletas, o treinador disse que a experiência prévia não é requisito para as contratações. \"Jogador bom, não tem que 'já trabalhou comigo'\", declarou. Ele ressaltou, porém, que conhecer as características dos jogadores e a metodologia de trabalho ajuda na adaptação ao modelo de jogo.",
-   "Jair Ventura também afirmou que a situação financeira será determinante nas escolhas. Segundo ele, a nova gestão trabalha com um teto de gastos pré-estabelecido e não pretende realizar investimentos que comprometam ainda mais as contas do clube.",
-   "O volante Caíque, atualmente no Vitória, esteve no radar do Inter e tem histórico com Jair Ventura, no Juventude e no Vitória, e com Rondinelli, no Juventude e no Água Santa. A negociação, porém, esbarra no valor pedido pelo Vitória pela saída do jogador, considerado inviável neste momento pelo Colorado."
-  ],
-  "tags": [
-   "Inter",
-   "Jair Ventura",
-   "Júlio Rondinelli",
-   "reforços 2027"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Inter aposta em reforços conhecidos de Jair Ventura e executivo para 2027",
-    "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/26/inter-aposta-em-reforcos-conhecidos-de-jair-ventura-e-executivo-para-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/IEtFh7aq_hYt8XTKZrvP0w8osZM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/54718382412_053ac802c5_3k.jpg?itok=u7WFOfn1",
-   "credito": "© Henrique Lima/BFR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T08:43:50+00:00"
- },
- {
-  "id": "802adaf93b",
-  "slug": "empresaria-de-braganca-paulista-e-incluida-na-lista-forbes-under-30-20-802ada",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Empresária de Bragança Paulista é incluída na lista Forbes Under 30 2026",
-  "linha_fina": "Letícia Vaz, de 29 anos, foi reconhecida na categoria Marketing e Publicidade e também foi escolhida destaque de marketing do ano.",
-  "corpo": [
-   "A empresária e criadora de conteúdo Letícia Vaz, de 29 anos, foi incluída na lista Forbes Under 30 de 2026, na categoria Marketing e Publicidade. Natural de Bragança Paulista, no interior de São Paulo, ela também foi escolhida como destaque de marketing do ano. A lista reúne jovens que se destacam em diferentes áreas de atuação.",
-   "Em entrevista ao g1, Letícia celebrou o reconhecimento. Segundo ela, a conquista representa mais de uma década de trabalho, decisões difíceis e dedicação ao negócio que construiu. Ela também afirmou ter satisfação em representar mulheres empreendedoras e empresários do interior do país.",
-   "A trajetória no empreendedorismo começou quando Letícia cursava Jornalismo e precisava de recursos para pagar os estudos. Com um investimento inicial de R$ 500, passou a comprar roupas no Brás, em São Paulo, para revender a colegas da faculdade. Em 2015, nasceu sua marca de moda feminina. Dois anos depois, começou a desenvolver e fabricar as próprias peças, a primeira delas um cropped. A produção foi instalada em Bragança Paulista, onde a empresa mantém fábrica própria. Aos 20 anos, já contava com mais de 20 funcionários.",
-   "Atualmente, Letícia lidera um grupo de nove empresas que atuam nos segmentos de moda, educação, tecnologia, dados e comunicação, com mais de 100 funcionários diretos. Nas redes sociais, ela reúne mais de um milhão de seguidores e, conforme afirmou, alcança cerca de 15 milhões de pessoas por mês. Ela também lançou um livro sobre estratégias de marketing.",
-   "Ao comentar a própria trajetória, a empresária destacou que a internet foi essencial para que negócios sediados fora dos grandes centros conquistassem espaço no mercado nacional. Ela disse esperar que sua história inspire outros empreendedores a entender que a dimensão dos sonhos não precisa ser proporcional aos recursos disponíveis no início."
-  ],
-  "tags": [
-   "Letícia Vaz",
-   "Forbes Under 30",
-   "Bragança Paulista",
-   "empreendedorismo"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Empresária do interior de SP entra para lista da Forbes e celebra: 'Representar mulheres empreendedoras'",
-    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/26/empresaria-do-interior-de-sp-entra-para-lista-da-forbes-e-celebra-representar-mulheres-empreendedoras.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-26T08:43:55+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "1fb9695d5d",
-  "slug": "joao-klauss-chega-ao-gremio-e-reabre-disputa-pela-vaga-de-centroavante-1fb969",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "João Klauss chega ao Grêmio e reabre disputa pela vaga de centroavante",
-  "linha_fina": "Reforço de 29 anos, artilheiro da MLS em 2026, disputa posição com Braithwaite após a saída de Carlos Vinicius para o Vasco.",
-  "corpo": [
-   "O Grêmio reabriu a disputa pela posição de centroavante titular com a chegada de João Klauss, de 29 anos. A vaga ficou aberta após a saída do artilheiro Carlos Vinicius para o Vasco, que assinou pré-contrato com o clube carioca em novembro e deixou o Grêmio no fim deste ano sem que houvesse acerto para renovação.",
-   "Por enquanto, Klauss divide a posição com o dinamarquês Braithwaite, que segue no elenco, embora seja considerado internamente um atleta de salário elevado. O jogador tem contrato até o fim de 2027 e tenta recuperar espaço no grupo. Ele treinou no CT da base, em Eldorado do Sul, durante as férias de dezembro, para chegar em melhores condições físicas à próxima temporada. Em 2026, Braithwaite perdeu parte da pré-temporada por causa da recuperação de uma lesão no tendão de Aquiles, sofrida em setembro de 2025. Naquele ano, foi o jogador com mais gols do time, com 15 em 35 jogos.",
-   "O elenco também conta com Matheus Nascimento, de 22 anos, contratado em julho, que até agora atuou em cinco jogos sem marcar gols e não passou da condição de terceiro reserva na posição.",
-   "Klauss chega do Los Angeles Galaxy, da Major League Soccer (MLS), onde foi o artilheiro da equipe com 10 gols em 17 jogos. A equipe americana terminou na 10ª colocação da Conferência Oeste e não se classificou para os playoffs. Ele estava livre no mercado após encerrar o contrato e assina com o Grêmio por dois anos, com opção de renovação por mais um. Cria da base gremista, o centroavante deixou o São José em 2016, passou por clubes pequenos e mercados alternativos da Europa, e teve suas melhores temporadas no HJK, da Finlândia, em 2018, com 24 gols em 42 jogos, e no LASK Linz, da Áustria, em 2019/2020, com 20 gols em 45 partidas.",
-   "Segundo a reportagem, a direção avalia que manter Braithwaite no elenco é preferível a rescindir o contrato, já que a rescisão também geraria custos elevados ao clube. Braithwaite foi comandado por Renato Portaluppi em sua passagem anterior, em 2024, e uma eventual saída poderia ocorrer por meio de uma oportunidade de negociação."
-  ],
-  "tags": [
-   "Grêmio",
-   "João Klauss",
-   "Braithwaite",
-   "Carlos Vinicius"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Centroavante da MLS reabre disputa pela posição no Grêmio após saída de Carlos Vinicius",
-    "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/26/centroavante-da-mls-reabre-disputa-pela-posicao-no-gremio-apos-saida-de-carlos-vinicius.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/I2ODFcIPdDGxYy19Fis8hoQdP_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/renato_portaluppi_renova_com_gremio.jpg?itok=RhReYFn3",
-   "credito": "© Lucas Uebel / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T08:44:00+00:00"
- },
- {
-  "id": "7f1ee2e180",
-  "slug": "nove-policiais-civis-recem-aprovados-sao-presos-durante-escolha-de-lot-7f1ee2",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Nove policiais civis recém-aprovados são presos durante escolha de lotação no Ceará",
-  "linha_fina": "Suspeitos de fraudar o concurso da Polícia Civil foram capturados na sede da corporação, em Fortaleza, e outras oito pessoas também foram presas.",
-  "corpo": [
-   "Nove policiais civis recém-ingressos na corporação foram presos na última quarta-feira (23), na sede da Polícia Civil do Ceará, em Fortaleza, durante uma operação que apura fraude no último concurso da instituição. Os servidores acreditavam que estavam ali para escolher o local onde trabalhariam, mas foram levados para outro espaço, onde os mandados foram cumpridos pela Delegacia de Repressão às Ações Criminosas Organizadas (Draco).",
-   "Segundo a Polícia Civil, uma turma de aprovados para o cargo de oficial investigador havia sido convocada justamente após ter sido reprovada no curso de formação da Academia Estadual de Segurança Pública (Aesp). Uma lista com 122 nomes de reprovados foi publicada no Diário Oficial em 21 de outubro, e esses candidatos passaram por uma nova avaliação antes da convocação para a escolha de lotação. Não há informações sobre quantos dos 122 foram chamados na quarta-feira; os nove presos, porém, estavam no local.",
-   "Entre os detidos está Maria de Lourdes da Silva Moraes, que havia sido aprovada em primeiro lugar. Ao todo, 17 pessoas foram presas em ações simultâneas em Fortaleza, na região do Cariri, além de Pernambuco e Alagoas. Além dos nove servidores, oito pessoas apontadas como responsáveis pela execução do esquema foram capturadas. Em Parnamirim (PE), um dos operadores foi preso com uma arma de fogo e munições. Quatro outros servidores tiveram mandados de busca e apreensão cumpridos e foram afastados da função. Ao todo, 21 suspeitos foram alvos da operação.",
-   "O concurso investigado foi aberto em 2025 para oficial investigador, com 500 vagas e 250 em cadastro reserva, e as provas foram aplicadas em agosto daquele ano. Em 3 de fevereiro de 2026, a Polícia Civil já havia deflagrado uma operação contra um grupo de atuação nacional acusado de fraudar concursos com meios tecnológicos ilícitos para repassar respostas a candidatos, e a investigação apontava que o certame da própria corporação estava entre os fraudados.",
-   "A defesa de Joao Paulo Sampaio Magalhaes afirmou, em nota, que ainda não teve acesso à decisão que decretou a prisão de seu cliente, apesar de já ter feito o pedido formal à Justiça. O advogado Anderson da Silva Santos disse que o cliente nega envolvimento nos fatos e que pretende adotar as medidas judiciais cabíveis assim que tiver acesso aos elementos da decisão. O g1 tentou contato com a defesa dos demais suspeitos, sem sucesso até a publicação."
-  ],
-  "tags": [
-   "Polícia Civil do Ceará",
-   "fraude em concurso",
-   "Draco",
-   "oficial investigador"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Policiais civis suspeitos de fraude foram presos ao se apresentarem para escolher local de trabalho no Ceará",
-    "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/26/policiais-civis-suspeitos-de-fraude-foram-presos-ao-se-apresentarem-para-escolher-local-de-trabalho-no-ceara.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2024/WhatsApp%20Image%202024-07-04%20at%2014.38.33%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T08:44:06+00:00"
- },
- {
-  "id": "fe73c96545",
-  "slug": "santa-cruz-paga-parte-dos-salarios-atrasados-e-planeja-quitar-dividas-fe73c9",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Santa Cruz paga parte dos salários atrasados e planeja quitar dívidas na próxima semana",
-  "linha_fina": "Clube quitou o salário de outubro de funcionários do setor administrativo; novembro, dezembro e 13º seguem em aberto, com previsão de liquidação até quarta-feira.",
-  "corpo": [
-   "O Santa Cruz pagou, na última sexta-feira, uma parte dos salários atrasados dos funcionários do setor administrativo do clube. Segundo a reportagem apurou, a gestão tricolor quitou os vencimentos referentes ao mês de outubro.",
-   "Ainda permanecem em aberto os salários de novembro e dezembro, além do pagamento do 13º salário. De acordo com informações obtidas pelo ge junto a funcionários do clube, a diretoria sinalizou que os débitos devem ser liquidados até a próxima quarta-feira.",
-   "Os pagamentos correntes do clube continuam sob responsabilidade da associação Santa Cruz Futebol Clube. A implementação da Sociedade Anônima do Futebol (SAF) com a Matix Capital ainda está em fase final de trâmites e não pode aportar recursos antes da conclusão da operação. O clube pretende concluir a transferência das ações do futebol até 31 de dezembro.",
-   "Enquanto isso, os investidores atuam nos bastidores, principalmente na montagem do elenco para a próxima temporada. O futuro CEO da SAF, Thairo Arruda, e o novo executivo de futebol, Eduardo Freeland, já estão à frente da operação do futebol, segundo a mesma apuração.",
-   "Após o recesso de fim de ano, os funcionários e atletas retomam as atividades neste sábado. A partir das 9h, o elenco e a comissão técnica reiniciam os trabalhos no CT do Retrô, em Camaragibe, com treinos em dois períodos."
-  ],
-  "tags": [
-   "Santa Cruz",
-   "salários atrasados",
-   "SAF",
-   "Matix Capital"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Santa Cruz paga parte de atrasados a funcionários e estima zerar dívidas até a próxima semana",
-    "url": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/26/santa-cruz-paga-parte-de-atrasados-a-funcionarios-e-estima-zerar-dividas-ate-a-proxima-semana.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/hykma7xxLs7Bkb9drxvJG7jYbpA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/948229-professores_greve-3.jpg?itok=8G0hFN_O",
-   "credito": "© Antonio Cruz/Agência Barsil) / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T08:44:13+00:00"
- },
- {
-  "id": "12330cc515",
-  "slug": "prefeituras-e-estados-se-preparam-para-cenario-fiscal-dificil-em-2027-12330c",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Prefeituras e estados se preparam para cenário fiscal difícil em 2027",
-  "linha_fina": "Pesquisa da CNM aponta que 23% dos municípios devem fechar 2026 no vermelho; no Espírito Santo, o índice é de 11%.",
-  "corpo": [
-   "Estados e municípios começam a se preparar para um cenário econômico considerado crítico em 2027, marcado por juros altos, queda do Produto Interno Bruto (PIB), endividamento crescente do setor público, das famílias e das empresas, além do risco de recessão. Segundo o material analisado, governadores eleitos ou reeleitos já trabalham com a perspectiva de queda de receitas e desequilíbrios orçamentários, o que tem levado a medidas como a redução de gastos, o adiamento de investimentos públicos e a busca por Parcerias Público Privadas (PPPs) e financiamentos internacionais.",
-   "No âmbito municipal, o presidente da Confederação Nacional de Municípios (CNM), Paulo Ziulkoski, afirmou que há um agravamento da situação dos caixas das prefeituras. Uma pesquisa da própria entidade, divulgada nesta semana e que abrange 4.410 prefeituras, indica que 23% dos municípios não devem fechar as contas de 2026 e devem encerrar o ano com déficit. Ainda de acordo com o levantamento, 37% das prefeituras já atrasaram pagamentos a fornecedores por causa de dificuldades financeiras.",
-   "Ziulkoski defendeu a necessidade de apoio da União para que os municípios consigam manter a responsabilidade fiscal. \"Para praticar responsabilidade fiscal na ponta, precisamos de um suporte federativo contínuo e de medidas estruturais\", disse o dirigente.",
-   "No Espírito Santo, 11% das prefeituras que responderam à pesquisa preveem fechar 2026 com déficit, percentual abaixo da média nacional. A CNM não divulga os nomes dos municípios. Mesmo entre os que não devem registrar rombo, há casos de estresse fiscal apontados pelo Tribunal de Contas do Estado (TCES): Alfredo Chaves tem pressão com despesa de pessoal do Executivo; Guarapari apresenta atrasos com fornecedores e caixa apertado; e Linhares enfrenta pressão estrutural de déficit atuarial do instituto de previdência. Já Ibatiba, Jaguaré, Laranja da Terra, Marechal Floriano e São José do Calçado receberam alertas do TCES sobre os mínimos de saúde e educação no 4º bimestre, o que indica pressão para aumentar gastos até 31 de dezembro, mas não aponta déficit.",
-   "Para 2027, o material indica que estados e municípios precisarão avaliar reformas administrativas e previdenciárias e melhorar a qualidade e a racionalidade dos gastos. Também são citadas a estruturação de PPPs em áreas como infraestrutura, saúde, educação, mobilidade e habitação, a elaboração de projetos para captação de recursos em bancos de desenvolvimento como Banco Mundial (BIRD), BID e Novo Banco de Desenvolvimento do BRICS, além da ampliação de consórcios intermunicipais e da continuidade de consórcios interestaduais, como os do Nordeste e do Sul e Sudeste.",
-   "No plano federal, o material informa que o presidente Lula concluía, ao fim de 2026, a formação de seu novo ministério para o terceiro mandato, sinalizando uma mudança de rota rumo à compatibilidade entre a política fiscal e a política monetária. Segundo a análise, a tendência seria a transição de um modelo baseado no consumo e na demanda agregada para outro centrado no investimento e na oferta agregada, com crescimento do PIB acima das despesas públicas."
-  ],
-  "tags": [
-   "finanças municipais",
-   "CNM",
-   "déficit fiscal",
-   "Espírito Santo"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Diante do cenário econômico crítico para 2027 estados e municípios estão em alerta",
-    "url": "https://www.agazeta.com.br/colunas/antonio-carlos-medeiros/diante-do-cenario-economico-critico-para-2027-estados-e-municipios-estao-em-alerta-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/SgnUFMdRtJPNTHPG5q90__2MSS4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/11/0d4a1789.jpg?itok=9dpF2vXe",
-   "credito": "© Antonio Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T07:43:12+00:00"
- },
- {
-  "id": "e930e28664",
-  "slug": "adolescente-de-16-anos-morre-baleado-na-cidade-de-deus-familia-aponta-e930e2",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Adolescente de 16 anos morre baleado na Cidade de Deus; família aponta PM como autor",
-  "linha_fina": "Moradores protestaram após a morte de Daniel dos Santos, que foi atingido por disparo enquanto soltava bombinhas na rua, segundo familiares.",
-  "corpo": [
-   "Um adolescente de 16 anos morreu após ser baleado na madrugada deste sábado (26), na Cidade de Deus, Zona Sudoeste do Rio de Janeiro. A vítima, identificada como Daniel dos Santos, não resistiu aos ferimentos depois de ser levada a uma Unidade de Pronto Atendimento (UPA) da região.",
-   "De acordo com familiares, Daniel estava na rua com outros jovens, soltando bombinhas, quando foi atingido por um disparo. A família afirma que o tiro partiu da arma de um policial militar.",
-   "Em protesto, moradores bloquearam a Estrada Miguel Salazar Mendes de Moraes com um ônibus atravessado. Aos gritos de \"assassino\", eles se manifestaram em frente à Unidade de Polícia Pacificadora (UPP) da Cidade de Deus.",
-   "Os órgãos responsáveis foram procurados pela reportagem. A Polícia Civil, a Polícia Militar e a concessionária Rio Ônibus foram questionadas sobre o caso, mas não se manifestaram até a publicação desta matéria."
-  ],
-  "tags": [
-   "Cidade de Deus",
-   "violência policial",
-   "Rio de Janeiro",
-   "protesto"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Adolescente de 16 anos morre baleado na Cidade de Deus; família diz que tiro partiu de PM",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/adolescente-morre-baleado-cidade-de-deus.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T07:43:16+00:00"
- },
- {
-  "id": "70a769e1c3",
-  "slug": "inundacoes-e-deslizamentos-ligados-ao-el-nino-deixam-17-mortos-no-equa-70a769",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Inundações e deslizamentos ligados ao El Niño deixam 17 mortos no Equador",
-  "linha_fina": "Chuvas intensas atingiram a região costeira de Esmeraldas e Atacames, e autoridades mobilizam resgate e abrigo para famílias desabrigadas.",
-  "corpo": [
-   "Pelo menos 17 pessoas morreram em consequência de inundações e deslizamentos de terra no Equador, segundo informou nesta sexta-feira (25) o ministro de Infraestrutura e Tecnologia, Roberto Luque. Ele atribuiu as mortes às fortes chuvas registradas nos cantões de Esmeraldas e Atacames, na região costeira do noroeste do país.",
-   "As inundações começaram na quinta-feira (24). Segundo as autoridades, a água e a lama arrastaram casas e soterraram corpos na região de Esmeraldas, onde equipes de resgate foram enviadas. Imagens publicadas nas redes sociais mostram moradores vasculhando escombros e caminhando por trechos alagados com água na altura da cintura.",
-   "Em sua manifestação na rede social X, Luque afirmou que as equipes de emergência permanecerão mobilizadas na região para prestar assistência humanitária e recuperar a infraestrutura afetada. Segundo ele, três abrigos temporários foram abertos para receber famílias desabrigadas, e máquinas pesadas foram empregadas para desobstruir vias bloqueadas por árvores caídas e pelo colapso de bueiros.",
-   "O episódio está associado ao fenômeno climático El Niño, que eleva a temperatura das águas do Oceano Pacífico tropical e pode provocar secas severas em algumas regiões e inundações intensas em outras. Segundo a Organização Meteorológica Mundial, da ONU, o El Niño deste ano é o mais forte desde o início dos registros modernos, em 1950.",
-   "O governo do presidente Daniel Noboa decretou estado de emergência por 90 dias no início deste mês, com a liberação de mais recursos para lidar com os danos. Dados da Secretaria Nacional de Gestão de Riscos mostram que 101 mortes foram registradas por eventos climáticos extremos entre 29 de agosto e 25 de dezembro. Na sexta-feira anterior (18), pelo menos 19 pessoas morreram em uma inundação no povoado de San Vicente, no oeste do Equador."
-  ],
-  "tags": [
-   "Equador",
-   "El Niño",
-   "inundações",
-   "deslizamentos"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Inundações e deslizamentos ligados ao El Niño deixam 17 mortos no Equador",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/inundacoes-e-deslizamentos-ligados-ao-el-nino-deixam-17-mortos-no-equador.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/2vT661GfU85owC3uGbZH4NoqXlg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/1669946037.jpg?itok=SfwZmDTv",
-   "credito": "© Prefeitura Municipal de Macaé / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T07:43:22+00:00"
- },
- {
-  "id": "63dbfa82cb",
-  "slug": "cal-santos-ex-volante-e-auxiliar-do-vilavelhense-assume-o-comando-tecn-63dbfa",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Cal Santos, ex-volante e auxiliar do Vilavelhense, assume o comando técnico do clube em 2027",
-  "linha_fina": "Aos 46 anos, o treinador fará sua primeira experiência como técnico principal de uma equipe profissional, após um ano como auxiliar de Jonílson Veloso.",
-  "corpo": [
-   "O ex-volante Cal Santos foi anunciado como treinador principal do Vilavelhense para a temporada de 2027. Aos 46 anos, ele terá sua primeira oportunidade à frente de uma equipe profissional, após atuar como auxiliar de Jonílson Veloso ao longo de 2026, período em que o clube fez a melhor campanha em duas décadas.",
-   "Em 2026, o Vilavelhense chegou às semifinais do Campeonato Capixaba, onde foi eliminado pelo Serra, e da Copa Espírito Santo, na qual empatou duas vezes com o Vitória-ES e perdeu nos pênaltis. Sem títulos na temporada, o clube se manteve entre os quatro melhores das duas principais competições estaduais, em um ano que marcou os 20 anos da conquista da Copa Espírito Santo de 2006, maior título da história da equipe.",
-   "Cal Santos, natural de Salvador (BA), construiu carreira como volante, com passagens por clubes baianos, capixabas e pelo futebol suíço. No Espírito Santo, atuou por Rio Bananal, Vitória-ES, com quem foi campeão da Copa Espírito Santo de 2009, e Aracruz, onde conquistou o Campeonato Capixaba de 2012. Sua última partida como jogador foi pela Série D do Campeonato Brasileiro, em agosto de 2013, pelo próprio Aracruz.",
-   "A transição para o cargo de treinador foi gradual. Após encerrar a carreira, ele iniciou o curso de Educação Física e, em 2015, criou um projeto voltado a crianças e adolescentes em Rio Bananal. Em 2016, começou a formação de treinador pela Associação Suíça de Futebol, obtendo os diplomas D e C, e, em 2026, concluiu a Licença B da CBF Academy.",
-   "Ao comentar a nomeação, Cal Santos afirmou que recebe o desafio com alegria e responsabilidade. Segundo ele, a convivência com Jonílson Veloso foi decisiva em sua formação, mas pretende imprimir identidade própria ao trabalho. A primeira missão será dar sequência ao desempenho recente da equipe.",
-   "O Vilavelhense disputará o Campeonato Capixaba e a Copa Espírito Santo em 2027, sem vaga em competições nacionais. A estreia no Capixabão está marcada para 12 de janeiro, contra o Forte FC, às 18h30, em local ainda não definido."
-  ],
-  "tags": [
-   "Vilavelhense",
-   "Cal Santos",
-   "Campeonato Capixaba",
-   "Copa Espírito Santo"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Campeão por Aracruz e Vitória-ES, Cal Santos terá primeira experiência como técnico no Vilavelhense",
-    "url": "https://ge.globo.com/es/futebol/times/vilavelhense/noticia/2026/12/26/campeao-por-aracruz-e-vitoria-es-cal-santos-tera-primeira-experiencia-como-tecnico-no-vilavelhense.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/BZTb3P7-7OEDAeROAUZS3afXC0o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/13/55584945307_efff84768d_b.jpg?itok=4p43OiXv",
-   "credito": "© Ari Ferreira/Red Bull Bragantino / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T07:43:28+00:00"
- },
- {
-  "id": "d1588fe95e",
-  "slug": "janones-pede-arquivamento-de-inquerito-sobre-rachadinha-apos-pagar-aco-d1588f",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Janones pede arquivamento de inquérito sobre 'rachadinha' após pagar acordo com a PGR",
-  "linha_fina": "Pedido aguarda decisão do ministro Luiz Fux no STF; PGR concordou com a medida em setembro, após comprovação do pagamento de R$ 157,8 mil.",
-  "corpo": [
-   "O pedido de arquivamento do inquérito que apura suposta 'rachadinha' no gabinete do deputado André Janones (Rede-MG) está há três meses sob análise do ministro Luiz Fux, do Supremo Tribunal Federal (STF), sem decisão. A Procuradoria-Geral da República (PGR) manifestou concordância com a medida em setembro, depois que a defesa comprovou o pagamento integral de R$ 157,8 mil previstos em acordo de não persecução penal (ANPP) firmado com o Ministério Público Federal em março de 2025.",
-   "Pelo acordo, R$ 131,5 mil deveriam ressarcir a Câmara dos Deputados, e R$ 26,3 mil, equivalentes a 20% do prejuízo aos cofres públicos, teriam caráter de multa. O valor foi quitado em 13 parcelas: R$ 80 mil logo após a homologação e 12 mensalidades de cerca de R$ 6.500, entre maio de 2025 e abril de 2026. Janones pediu o arquivamento no início de julho deste ano.",
-   "Os comprovantes finais foram apresentados em bloco após cobrança de Fux. Em 19 de fevereiro, o ministro determinou que a secretaria do STF verificasse a situação de pagamento; a certidão emitida no dia seguinte registrou que apenas quatro das 12 parcelas mensais estavam comprovadas no processo. Em 23 de fevereiro, a defesa anexou os recibos e afirmou não haver parcela vencida sem quitação. Segundo o calendário apresentado pelos advogados, sete das parcelas foram pagas com atraso de um dia a um mês. O parecer da PGR, de 10 de setembro, não menciona esses atrasos e afirma que os documentos confirmam o cumprimento do acordo.",
-   "O caso veio a público em novembro de 2023, após o site Metrópoles divulgar áudio de 2019 em que Janones orienta assessores a devolverem parte dos salários para quitar dívidas da campanha derrotada à Prefeitura de Ituiutaba (MG), em 2016. Dois ex-assessores disseram à Folha que o esquema de 'rachadinha' existia no gabinete. Em dezembro de 2023, Fux autorizou a abertura de inquérito, a pedido da PGR. Em setembro de 2024, a Polícia Federal indiciou Janones por suspeita de corrupção passiva, peculato e associação criminosa, junto com dois assessores. Em outubro daquele ano, a PGR propôs o acordo. Segundo a confissão divulgada pelo órgão, Janones admitiu ter solicitado a um assessor um cartão de crédito adicional, usado para despesas pessoais em 2019 e 2020, cujas faturas foram pagas pelo funcionário sem ressarcimento.",
-   "Após a homologação, o deputado afirmou que não confessou crime e que aceitou pagar a multa para evitar um processo longo. Na Câmara, o Conselho de Ética arquivou em junho de 2024 uma representação sobre o mesmo tema, por entender que não cabia falar em quebra de decoro por fatos anteriores ao atual mandato. Em março de 2025, o PL apresentou nova representação ao colegiado, acusando Janones de ter mentido em sua defesa de 2024. Em vídeo nas redes sociais, o deputado negou ter mentido e classificou o acordo como 'questão administrativa'. A reportagem procurou a assessoria de Janones, que não se manifestou."
-  ],
-  "tags": [
-   "André Janones",
-   "rachadinha",
-   "Luiz Fux",
-   "acordo de não persecução penal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Janones pede para arquivar caso de 'rachadinha' após acordo, e Fux vai decidir",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-pede-para-arquivar-caso-de-rachadinha-apos-acordo-e-fux-vai-decidir.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/jVZLpCHuNgXyIudGKuASgQs2-A4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/11/img20260304104419464.jpg?itok=PVUhGLjT",
-   "credito": "© Bruno Spada/Câmara dos Deputados / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T07:43:34+00:00"
  }
 ]
