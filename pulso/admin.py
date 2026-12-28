@@ -339,11 +339,27 @@ def processar_banners(cfg: dict) -> int:
 
 
 # ----------------------------------------------------------------- edições pelo painel (corrigir, criar, tirar do ar)
-def _paragrafos(texto: str) -> list[str]:
+def _paragrafos(texto: str, url_site: str = "") -> list[str]:
+    """Texto do painel → parágrafos. Linhas "## …" viram intertítulos e "[[foto:…]]" fotos no meio do texto."""
     partes = re.split(r"\n\s*\n", (texto or "").strip())
-    if len(partes) == 1:
+    if len(partes) == 1 and not re.search(r"^(##\s|\[\[foto:)", texto or "", re.M):
         partes = (texto or "").strip().split("\n")
-    return [re.sub(r"\s+", " ", p).strip() for p in partes if p.strip()]
+    blocos = []
+    for parte in partes:
+        atual = []
+        for linha in parte.split("\n"):
+            l = linha.strip()
+            if l.startswith("## ") or l.startswith("[[foto:"):
+                if atual:
+                    blocos.append(" ".join(atual)); atual = []
+                if l.startswith("[[foto:midia/") and url_site:
+                    l = "[[foto:" + url_site + "/" + l[len("[[foto:"):]
+                blocos.append(re.sub(r"\s+", " ", l))
+            elif l:
+                atual.append(l)
+        if atual:
+            blocos.append(re.sub(r"\s+", " ", " ".join(atual)))
+    return [b for b in blocos if b.strip()]
 
 
 def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
@@ -369,10 +385,10 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
             caminho = _baixar(pedido["foto"], f"edicao-{hash_curto(pedido['foto'])[:8]}")
             if caminho:
                 foto = {"url": url_site + caminho, "credito": limpar_credito(pedido.get("credito")) or "Divulgação",
-                        "ilustrativa": False, "manual": True}
+                        "ilustrativa": False, "manual": True, "legenda": (pedido.get("legenda") or "").strip()[:200]}
         if acao == "nova":
             titulo = (pedido.get("titulo") or "").strip()
-            corpo = _paragrafos(pedido.get("texto"))
+            corpo = _paragrafos(pedido.get("texto"), url_site)
             editoria = pedido.get("editoria") if pedido.get("editoria") in cfg["editorias"] else "grande-vitoria"
             if not titulo or not corpo:
                 _fechar(n, "Faltou título ou texto. A matéria não foi criada.")
@@ -401,7 +417,7 @@ def processar_edicoes(artigos: list[dict], cfg: dict) -> int:
             if "linha_fina" in pedido:
                 a["linha_fina"] = (pedido.get("linha_fina") or "").strip()
             if (pedido.get("texto") or "").strip():
-                a["corpo"] = _paragrafos(pedido["texto"])
+                a["corpo"] = _paragrafos(pedido["texto"], url_site)
             if pedido.get("editoria") in cfg["editorias"]:
                 a["editoria"] = pedido["editoria"]
             if "patrocinado" in pedido:

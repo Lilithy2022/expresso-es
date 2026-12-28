@@ -166,7 +166,11 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     env.filters["onda"] = lambda a, densa=True: capa_marca(a["id"], editorias[a["editoria"]]["cor"], editorias[a["editoria"]]["nome"])
     anuncio, espacos, contato = criar_anuncio(cfg)
     env.globals["anuncio"] = anuncio
-    env.filters["palavras"] = lambda a: sum(len(p.split()) for p in a["corpo"])
+    def foto_corpo(p: str) -> dict:
+        partes = (p[len("[[foto:"):].rstrip("]") + "||").split("|")
+        return {"url": partes[0].strip(), "credito": partes[1].strip(), "legenda": partes[2].strip()}
+    env.filters["foto_corpo"] = foto_corpo
+    env.filters["palavras"] = lambda a: sum(len(p.split()) for p in a["corpo"] if not p.startswith("[[foto:"))
 
     hoje = datetime.now(fuso)
     base = {
@@ -197,7 +201,7 @@ def construir(arquivo_dados: Path | None = None, aviso: str | None = None) -> Pa
     shutil.copy(AQUI / "estatico" / "admin.html", SAIDA / "admin" / "index.html")  # painel do administrador
     import json as _json
     (SAIDA / "admin" / "editorias.json").write_text(_json.dumps(
-        [{"id": k, "nome": v["nome"], "grupo": v.get("grupo", "")} for k, v in editorias.items()], ensure_ascii=False), encoding="utf-8")
+        [{"id": k, "nome": v["nome"], "grupo": v.get("grupo", ""), "cor": v.get("cor", "#1F4FA8")} for k, v in editorias.items()], ensure_ascii=False), encoding="utf-8")
     from .util import DADOS as _D
     if (_D / "midia").exists():  # fotos e banners enviados pelo administrador
         shutil.copytree(_D / "midia", SAIDA / "midia")

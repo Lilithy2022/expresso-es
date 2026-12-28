@@ -26,11 +26,11 @@
 
   <figure class="materia-capa">
     {{ capa(a) }}
-    {% if a.imagem %}<figcaption>{% if a.imagem.ilustrativa %}{% if legenda_foto %}{{ legenda_foto }}. {% endif %}{% if a.imagem.autor %}Foto: <a href="{{ a.imagem.autor_url }}" rel="noopener" target="_blank">{{ a.imagem.autor }}</a> / <a href="{{ a.imagem.banco_url }}" rel="noopener" target="_blank">{{ a.imagem.banco }}</a>{% endif %}{% else %}Foto: {{ a.imagem.credito }}{% if a.imagem.arquivo %} (arquivo){% endif %}{% endif %}</figcaption>{% endif %}
+    {% if a.imagem %}<figcaption>{% if a.imagem.ilustrativa %}{% if legenda_foto %}{{ legenda_foto }}. {% endif %}{% if a.imagem.autor %}Foto: <a href="{{ a.imagem.autor_url }}" rel="noopener" target="_blank">{{ a.imagem.autor }}</a> / <a href="{{ a.imagem.banco_url }}" rel="noopener" target="_blank">{{ a.imagem.banco }}</a>{% endif %}{% else %}{% if a.imagem.legenda %}{{ a.imagem.legenda }} · {% endif %}Foto: {{ a.imagem.credito }}{% if a.imagem.arquivo %} (arquivo){% endif %}{% endif %}</figcaption>{% endif %}
   </figure>
 
   <div class="materia-corpo">
-    {% for p in a.corpo %}<p>{{ p }}</p>{% if loop.index == 2 and not loop.last %}{{ anuncio('materia', raiz) }}{% endif %}{% endfor %}
+    {% for p in a.corpo %}{% if p.startswith('## ') %}<h2 class="intertitulo">{{ p[3:] }}</h2>{% elif p.startswith('[[foto:') %}{% set f = p|foto_corpo %}<figure class="foto-corpo"><img src="{{ f.url }}" alt="{{ f.legenda }}" loading="lazy">{% if f.legenda or f.credito %}<figcaption>{% if f.legenda %}{{ f.legenda }}{% endif %}{% if f.legenda and f.credito %} · {% endif %}{% if f.credito %}Foto: {{ f.credito }}{% endif %}</figcaption>{% endif %}</figure>{% else %}<p>{{ p }}</p>{% endif %}{% if loop.index == 2 and not loop.last %}{{ anuncio('materia', raiz) }}{% endif %}{% endfor %}
     {% if a.corpo|length <= 2 %}{{ anuncio('materia', raiz) }}{% endif %}
 
     {% if oculto %}

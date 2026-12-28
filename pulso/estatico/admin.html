@@ -92,6 +92,27 @@
   .form-nova{background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px;display:grid;grid-template-columns:1fr 280px;gap:24px}
   .form-nova .col{display:flex;flex-direction:column;gap:12px}
   @media (max-width:760px){.editor,.form-nova{grid-template-columns:1fr}.pub-linha{grid-template-columns:72px 1fr}.pub-linha img,.pub-linha .sem{width:72px;height:52px}.pub-linha .btn{grid-column:1/-1}}
+  .nova-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+  .nova-grade .col{display:flex;flex-direction:column;gap:14px;background:var(--papel);border:1px solid var(--linha);border-radius:12px;padding:20px}
+  .previa-col{position:sticky;top:12px;background:var(--papel);border:1px solid var(--linha);border-radius:12px;overflow:hidden}
+  .previa-cab{padding:10px 14px;border-bottom:1px solid var(--linha);font-weight:700}
+  .previa-cab small{font-weight:400;color:var(--suave);margin-left:6px}
+  iframe.previa{width:100%;height:calc(100vh - 140px);min-height:520px;border:0;display:block;background:#f4f6fb}
+  .rotulo-campo{font-size:13px;font-weight:600;color:var(--suave);margin:0}
+  .bloco-foto{display:flex;flex-direction:column;gap:8px}
+  .dupla{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  label.campo input,label.campo select,label.campo textarea{width:100%;min-width:0;box-sizing:border-box}
+  .editor-texto{display:flex;flex-direction:column;gap:8px}
+  .editor-texto .barra{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .editor-texto .barra .rotulo-campo{margin-right:auto}
+  .editor-texto textarea{border:1.5px solid var(--linha);border-radius:8px;padding:11px 12px;min-height:320px;font-family:var(--texto);font-size:16px;line-height:1.55;resize:vertical}
+  .btn.mini{padding:6px 12px;font-size:14px}
+  .lista-fotos{display:flex;flex-direction:column;gap:10px}
+  .foto-item{display:grid;grid-template-columns:96px 1fr auto;gap:12px;align-items:start;border:1px solid var(--linha);border-radius:10px;padding:10px}
+  .foto-item img{width:96px;height:72px;object-fit:cover;border-radius:6px}
+  .foto-item .col{padding:0;border:0;gap:6px}
+  .so-celular{display:none}
+  @media (max-width:960px){.nova-grade{grid-template-columns:1fr}.previa-col{display:none;position:static}.previa-col.aberta{display:block}.so-celular{display:inline-block}.dupla{grid-template-columns:1fr}}
   .login{max-width:520px;margin:60px auto;background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:30px}
   .login h1{font-size:28px;font-stretch:85%;margin:0 0 8px}
   .login ol{font-family:var(--texto);color:var(--suave);padding-left:20px}
@@ -144,7 +165,7 @@
       <div class="lista-pub" id="lista-pub"></div>
     </section>
     <section id="aba-nova" hidden>
-      <p class="intro">Escreva uma matéria sua. Ela sai assinada pela Redação Expresso ES.</p>
+      <p class="intro">Escreva uma matéria sua. Ela sai assinada pela Redação Expresso ES. A prévia ao lado mostra como vai ficar no site.</p>
       <div class="form-nova" id="form-nova"></div>
     </section>
   </main>
@@ -402,35 +423,152 @@ function abrirEditor(a,el){
 async function carregarNova(){
   await carregarEditorias();
   const f=$("#form-nova");
+  f.className="nova-grade";
   f.innerHTML=`<div class="col">
       <label class="campo">Título<input type="text" data-c="titulo" placeholder="Ex.: Prefeitura de Vitória abre inscrições para…"></label>
-      <label class="campo">Linha fina (resumo abaixo do título)<input type="text" data-c="linha_fina"></label>
+      <label class="campo">Subtítulo (linha fina, aparece abaixo do título)<input type="text" data-c="linha_fina" placeholder="Uma frase que resume a notícia"></label>
       <label class="campo">Editoria<select data-c="editoria">${opcoesEditoria("grande-vitoria")}</select></label>
-      <label class="campo">Texto<textarea data-c="texto" placeholder="Escreva a matéria aqui. Deixe uma linha em branco entre os parágrafos."></textarea></label>
-    </div>
-    <div class="col">
-      <div class="soltar" tabindex="0" role="button" aria-label="Escolher foto"><span>Toque para escolher a foto<br><small>opcional</small></span><input type="file" accept="image/*"></div>
-      <label class="campo">Crédito da foto<input type="text" data-c="credito" placeholder="Ex.: João Silva/Secom-ES"></label>
+
+      <div class="bloco-foto">
+        <p class="rotulo-campo">Foto principal</p>
+        <div class="soltar" tabindex="0" role="button" aria-label="Escolher foto principal" data-principal><span>Toque para escolher a foto principal<br><small>opcional</small></span><input type="file" accept="image/*"></div>
+        <div class="dupla">
+          <label class="campo">Crédito<input type="text" data-c="credito" placeholder="Ex.: João Silva/Secom-ES"></label>
+          <label class="campo">Legenda<input type="text" data-c="legenda" placeholder="O que aparece na foto"></label>
+        </div>
+      </div>
+
+      <div class="editor-texto">
+        <div class="barra">
+          <span class="rotulo-campo">Texto</span>
+          <button type="button" class="btn fantasma mini" data-a="intertitulo">+ Intertítulo</button>
+          <button type="button" class="btn fantasma mini" data-a="foto-texto">+ Foto no texto</button>
+          <input type="file" accept="image/*" multiple hidden data-extra>
+        </div>
+        <textarea data-c="texto" placeholder="Escreva a matéria aqui. Deixe uma linha em branco entre os parágrafos.&#10;&#10;Use os botões acima para colocar intertítulos e fotos no meio do texto."></textarea>
+        <p class="dica">Intertítulos aparecem como <b>## Texto</b> e fotos como <b>[[foto 2]]</b>: pode mudar de lugar recortando e colando.</p>
+      </div>
+      <div class="lista-fotos" data-lista></div>
+
       <label class="dica"><input type="checkbox" data-c="patrocinado"> Conteúdo patrocinado (publieditorial)</label>
       <label class="campo" data-pat hidden>Empresa que pagou<input type="text" data-c="patrocinador" placeholder="Ex.: Clínica Bem-Estar"></label>
       <p class="dica" data-pat hidden>A matéria sai com a faixa “Publicidade · Conteúdo patrocinado”, como exige o CONAR.</p>
-      <button class="btn" data-a="publicar">Publicar matéria</button>
+      <div class="acoes"><button class="btn" data-a="publicar">Publicar matéria</button><button class="btn fantasma so-celular" data-a="ver-previa">Ver prévia</button></div>
       <p class="erro-msg"></p>
+    </div>
+    <div class="previa-col">
+      <div class="previa-cab">Prévia <small>como vai aparecer no site</small></div>
+      <iframe class="previa" title="Prévia da matéria" data-previa></iframe>
     </div>`;
-  const soltar=f.querySelector(".soltar"); areaSoltar(soltar);
+
   const v=c=>f.querySelector(`[data-c=${c}]`);
-  v("patrocinado").addEventListener("change",()=>f.querySelectorAll("[data-pat]").forEach(x=>x.hidden=!v("patrocinado").checked));
+  const principal=f.querySelector("[data-principal]"); areaSoltar(principal,()=>atualizar());
+  const extras=[]; let proximo=2;   // fotos no meio do texto: [[foto 2]], [[foto 3]]…
+  const ta=v("texto"), lista=f.querySelector("[data-lista]"), inpExtra=f.querySelector("[data-extra]");
+
+  function inserir(trecho){
+    const ini=ta.selectionStart??ta.value.length, fim=ta.selectionEnd??ini;
+    const antes=ta.value.slice(0,ini), depois=ta.value.slice(fim);
+    const sep1=antes && !antes.endsWith("\n\n") ? (antes.endsWith("\n")?"\n":"\n\n") : "";
+    const sep2=depois && !depois.startsWith("\n") ? "\n\n" : "";
+    ta.value=antes+sep1+trecho+sep2+depois;
+    const pos=(antes+sep1+trecho).length; ta.focus(); ta.setSelectionRange(pos,pos); atualizar();
+  }
+  f.querySelector("[data-a=intertitulo]").addEventListener("click",()=>{
+    inserir("## Escreva o intertítulo");
+    const p=ta.value.lastIndexOf("Escreva o intertítulo"); if(p>=0) ta.setSelectionRange(p,p+21);
+  });
+  f.querySelector("[data-a=foto-texto]").addEventListener("click",()=>inpExtra.click());
+  inpExtra.addEventListener("change",()=>{
+    for(const arq of inpExtra.files){
+      if(!arq.type.startsWith("image/")) continue;
+      const foto={n:proximo++,arquivo:arq,url:URL.createObjectURL(arq),credito:"",legenda:""};
+      extras.push(foto); inserir(`[[foto ${foto.n}]]`);
+    }
+    inpExtra.value=""; desenharLista();
+  });
+  function desenharLista(){
+    lista.innerHTML=extras.length?'<p class="rotulo-campo">Fotos no texto</p>':"";
+    for(const foto of extras){
+      const el=document.createElement("div"); el.className="foto-item";
+      el.innerHTML=`<img src="${foto.url}" alt=""><div class="col"><b>[[foto ${foto.n}]]</b>
+        <label class="campo">Crédito<input type="text" value="${esc(foto.credito)}" data-k="credito" placeholder="Obrigatório"></label>
+        <label class="campo">Legenda<input type="text" value="${esc(foto.legenda)}" data-k="legenda"></label></div>
+        <button type="button" class="btn perigo mini" title="Tirar esta foto">Tirar</button>`;
+      el.querySelectorAll("input").forEach(i=>i.addEventListener("input",()=>{ foto[i.dataset.k]=i.value; atualizar(); }));
+      el.querySelector("button").addEventListener("click",()=>{
+        extras.splice(extras.indexOf(foto),1); ta.value=ta.value.replace(new RegExp(`\\n*\\[\\[foto ${foto.n}\\]\\]\\n*`),"\n\n").trim(); desenharLista(); atualizar();
+      });
+      lista.appendChild(el);
+    }
+  }
+
+  // ---- prévia: a matéria montada com o visual do próprio site
+  const iframe=f.querySelector("[data-previa]"); let timer;
+  function blocos(texto){
+    return texto.split(/\n\s*\n/).flatMap(p=>{
+      const out=[]; let atual=[];
+      for(const l of p.split("\n").map(x=>x.trim())){
+        if(/^##\s/.test(l)||/^\[\[foto[ :]/.test(l)){ if(atual.length){out.push(atual.join(" "));atual=[];} out.push(l); }
+        else if(l) atual.push(l);
+      }
+      if(atual.length) out.push(atual.join(" "));
+      return out;
+    });
+  }
+  function htmlPrevia(){
+    const ed=EDITORIAS.find(e=>e.id===v("editoria").value)||{nome:"",cor:"#1F4FA8"};
+    const pat=v("patrocinado").checked, emp=v("patrocinador").value.trim();
+    const corpo=blocos(ta.value).map(b=>{
+      if(/^##\s/.test(b)) return `<h2 class="intertitulo">${esc(b.slice(3))}</h2>`;
+      const m=b.match(/^\[\[foto (\d+)\]\]$/);
+      if(m){ const foto=extras.find(x=>x.n==m[1]); if(!foto) return `<p style="color:#b4233c">[foto ${m[1]} não encontrada]</p>`;
+        const cap=[foto.legenda,foto.credito&&("Foto: "+foto.credito)].filter(Boolean).join(" · ");
+        return `<figure class="foto-corpo"><img src="${foto.url}" alt="">${cap?`<figcaption>${esc(cap)}</figcaption>`:""}</figure>`; }
+      return `<p>${esc(b)}</p>`;
+    }).join("") || '<p style="color:#8a8fa3">O texto aparece aqui enquanto você escreve.</p>';
+    const fp=principal.arquivo?URL.createObjectURL(principal.arquivo):"";
+    const capPrin=[v("legenda").value.trim(), v("credito").value.trim()&&("Foto: "+v("credito").value.trim())].filter(Boolean).join(" · ");
+    const agora=new Date().toLocaleString("pt-BR",{day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"});
+    return `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><base href="${SITE}/">
+      <link rel="stylesheet" href="${SITE}/estatico/estilo.css"><style>body{margin:0;padding:22px;background:var(--fundo,#f4f6fb)}.materia{max-width:760px}</style></head>
+      <body><article class="materia" style="--cor:${ed.cor}"><header class="materia-cab">
+      ${pat?`<p class="faixa-patrocinado">Publicidade · Conteúdo patrocinado${emp?` por <strong>${esc(emp)}</strong>`:""}</p>`:""}
+      <span class="tag">${esc(ed.nome)}</span>
+      <h1>${esc(v("titulo").value)||'<span style="color:#b9bdcc">Título da matéria</span>'}</h1>
+      ${v("linha_fina").value?`<p class="linha-fina">${esc(v("linha_fina").value)}</p>`:""}
+      <p class="materia-meta"><time>${agora}</time><br>${pat?`Informe publicitário${emp?" de "+esc(emp):""}`:"Por Redação Expresso ES"}</p></header>
+      ${fp?`<figure class="materia-capa"><div class="capa"><img src="${fp}" alt=""></div>${capPrin?`<figcaption>${esc(capPrin)}</figcaption>`:""}</figure>`:""}
+      <div class="materia-corpo">${corpo}</div></article></body></html>`;
+  }
+  function atualizar(){ clearTimeout(timer); timer=setTimeout(()=>{ iframe.srcdoc=htmlPrevia(); },250); }
+  f.querySelectorAll("input,textarea,select").forEach(el=>el.addEventListener("input",atualizar));
+  v("patrocinado").addEventListener("change",()=>{ f.querySelectorAll("[data-pat]").forEach(x=>x.hidden=!v("patrocinado").checked); atualizar(); });
+  f.querySelector("[data-a=ver-previa]").addEventListener("click",()=>{ atualizar(); f.querySelector(".previa-col").classList.toggle("aberta"); });
+  atualizar();
+
   f.querySelector("[data-a=publicar]").addEventListener("click",async e=>{
     const erro=f.querySelector(".erro-msg"); erro.textContent="";
-    if(!v("titulo").value.trim()||!v("texto").value.trim()){ erro.textContent="Escreva pelo menos o título e o texto."; return; }
-    if(soltar.arquivo && !v("credito").value.trim()){ erro.textContent="Escreva o crédito da foto."; return; }
+    if(!v("titulo").value.trim()||!ta.value.trim()){ erro.textContent="Escreva pelo menos o título e o texto."; return; }
+    if(principal.arquivo && !v("credito").value.trim()){ erro.textContent="Escreva o crédito da foto principal."; return; }
+    const semCredito=extras.find(x=>!x.credito.trim()); if(semCredito){ erro.textContent=`Escreva o crédito da [[foto ${semCredito.n}]].`; return; }
     if(v("patrocinado").checked && !v("patrocinador").value.trim()){ erro.textContent="Escreva o nome da empresa que pagou."; return; }
-    e.target.disabled=true; e.target.textContent="Publicando…";
+    e.target.disabled=true; e.target.textContent="Enviando fotos…";
     try{
-      const pedido={acao:"nova",titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto:v("texto").value,credito:v("credito").value,patrocinado:v("patrocinado").checked,patrocinador:v("patrocinador").value};
-      if(soltar.arquivo) pedido.foto=await enviarImagem(soltar.arquivo,"nova");
+      let texto=ta.value;
+      for(const foto of extras){
+        const marca=`[[foto ${foto.n}]]`;
+        if(!texto.includes(marca)) texto+=`\n\n${marca}`;   // foto sem lugar marcado vai para o fim
+        const p=await enviarImagem(foto.arquivo,`texto-${foto.n}`);
+        const limpa=s=>s.replace(/[|\]\[]/g," ").trim();
+        texto=texto.replace(marca,`[[foto:${p}|${limpa(foto.credito)}|${limpa(foto.legenda)}]]`);
+      }
+      e.target.textContent="Publicando…";
+      const pedido={acao:"nova",titulo:v("titulo").value,linha_fina:v("linha_fina").value,editoria:v("editoria").value,texto,credito:v("credito").value,legenda:v("legenda").value,patrocinado:v("patrocinado").checked,patrocinador:v("patrocinador").value};
+      if(principal.arquivo) pedido.foto=await enviarImagem(principal.arquivo,"nova");
       await pedirEdicao(`Nova matéria: ${pedido.titulo.slice(0,120)}`,pedido);
-      f.innerHTML='<div class="feito" style="grid-column:1/-1">Matéria enviada! Ela aparece no site em alguns minutos. <a href="#" id="outra">Escrever outra</a></div>';
+      f.className="";
+      f.innerHTML='<div class="feito">Matéria enviada! Ela aparece no site em alguns minutos. <a href="#" id="outra">Escrever outra</a></div>';
       $("#outra").addEventListener("click",ev=>{ ev.preventDefault(); carregarNova(); });
     }catch(err){ erro.textContent="Não deu certo: "+err.message; e.target.disabled=false; e.target.textContent="Publicar matéria"; }
   });
