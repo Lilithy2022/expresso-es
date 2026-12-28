@@ -1,5 +1,626 @@
 [
  {
+  "id": "f336ec9941",
+  "slug": "bc-cria-regras-para-emprestimos-oferecidos-durante-pagamentos-por-pix-f336ec",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "BC cria regras para empréstimos oferecidos durante pagamentos por Pix",
+  "linha_fina": "Novas exigências de transparência e autorização prévia passam a valer a partir de julho de 2027, com controles para o consumidor.",
+  "corpo": [
+   "O Banco Central anunciou nesta segunda-feira (28) novas regras para a oferta de empréstimos feita no momento de um pagamento por Pix. A medida busca ampliar a transparência, a segurança e a proteção do consumidor, e as exigências deverão começar a valer em 1º de julho de 2027.",
+   "Pelas novas normas, as instituições financeiras terão de informar com clareza o custo e as condições do crédito, evitar estímulos à contratação por impulso e garantir que o cliente saiba que está assumindo uma dívida. Atualmente, algumas instituições já permitem contratar empréstimos durante a realização de um Pix. Nesses casos, quem recebe a transferência tem acesso imediato ao valor integral, enquanto o cliente passa a dever o montante à instituição financeira.",
+   "Uma das principais mudanças é a necessidade de autorização prévia. Só poderão ser apresentadas ofertas de crédito durante um pagamento se o cliente tiver aceitado previamente o recebimento dessas propostas. Mesmo com a autorização, a primeira oferta só poderá ser feita após pelo menos 24 horas. Os aplicativos também deverão deixar explícito que o usuário está contratando um empréstimo, e não apenas escolhendo outra forma de pagamento.",
+   "Antes da contratação, o consumidor deverá receber informações sobre o valor do crédito, o número e o valor das parcelas, as condições de pagamento, o custo total da operação em reais e o custo efetivo total (CET), que reúne juros, tarifas e demais encargos. As instituições também ficam proibidas de induzir o cliente a tomar crédito em vez de usar o dinheiro já disponível na conta.",
+   "Os aplicativos deverão ainda disponibilizar uma área chamada \"Empréstimo no Pix\", na qual o usuário poderá simular operações, consultar contratos e acompanhar pagamentos. O espaço deverá trazer alertas sobre os riscos do endividamento e as consequências de atrasos. Segundo o BC, as regras de segurança e de devolução de valores do Pix seguem válidas mesmo quando a transferência for feita com recursos de empréstimos.",
+   "O pacote também altera as cobranças híbridas, que permitem quitar a mesma conta por Pix ou boleto bancário. Para evitar pagamentos em duplicidade, os aplicativos deverão apresentar informações mais claras sobre a situação da cobrança, inclusive quando o Pix deixar de estar disponível, além de orientações sobre devoluções e pagamentos agendados.",
+   "Por fim, a atualização estabelece requisitos para o uso do Pix Automático em contas-salário, modalidade voltada a pagamentos recorrentes. O serviço dependerá de autorização prévia do titular, que poderá acompanhar e administrar as permissões concedidas, os limites definidos e os pagamentos realizados. De acordo com o Banco Central, o objetivo é dar ao consumidor mais informações e mais controle sobre suas decisões financeiras."
+  ],
+  "tags": [
+   "Pix",
+   "Banco Central",
+   "empréstimos",
+   "proteção ao consumidor"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv",
+   "credito": "© Bruno Peres/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T21:43:25+00:00"
+ },
+ {
+  "id": "5307d6cc55",
+  "slug": "vale-cultura-passa-a-poder-ser-usado-em-eventos-esportivos-5307d6",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Vale-cultura passa a poder ser usado em eventos esportivos",
+  "linha_fina": "Nova lei sancionada permite que o benefício de R$ 50 mensais seja utilizado também no acesso a eventos esportivos.",
+  "corpo": [
+   "O vale-cultura já pode ser utilizado para o acesso a eventos esportivos. A mudança foi estabelecida pela Lei 15.596/26, promulgada na quarta-feira (23).",
+   "O benefício, de R$ 50 por mês, é destinado prioritariamente a trabalhadores que recebem até cinco salários mínimos. Até então, o valor só podia ser empregado na compra de produtos e serviços culturais. Com a nova norma, o recurso passa a valer também para eventos esportivos.",
+   "A lei tem origem no Projeto de Lei 5979/19, de autoria do deputado Afonso Hamm (PP-RS). A Comissão de Constituição e Justiça e de Cidadania aprovou o parecer sobre a proposta em setembro de 2019, e a redação final foi aprovada em outubro daquele mesmo ano. Na justificativa, o parlamentar defendeu que o esporte é uma das formas de expressão cultural.",
+   "A proposta foi aprovada pelo Senado em julho de 2024, mas recebeu veto do Executivo em seguida. O governo considerou que a medida prejudicaria o cumprimento dos objetivos constitucionais relativos ao acesso e à valorização da cultura. Em 17 de dezembro, senadores e deputados derrubaram o veto em sessão do Congresso, restabelecendo a alteração prevista no projeto.",
+   "O vale-cultura é um benefício facultativo oferecido pelas empresas. O valor é depositado mensalmente em cartão magnético do trabalhador e pode ser usado na compra de produtos e serviços culturais e no acesso a eventos esportivos. O benefício é cumulativo e não tem prazo de validade.",
+   "Para quem recebe até cinco salários mínimos, a empresa pode optar por descontar até 10% do valor do vale, ou seja, R$ 5, na folha de pagamento. Já para trabalhadores que recebem mais de cinco salários mínimos, o desconto pode variar entre 20% e 90%."
+  ],
+  "tags": [
+   "vale-cultura",
+   "eventos esportivos",
+   "Lei 15.596/26",
+   "benefício trabalhista"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Lei permite usar vale-cultura em eventos esportivos",
+    "url": "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261215152642371-768x473.jpg",
+   "credito": "Thiago Cristino / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T21:43:30+00:00"
+ },
+ {
+  "id": "26579e351e",
+  "slug": "democratas-prometem-resolucao-para-limitar-poderes-de-guerra-de-trump-26579e",
+  "editoria": "mundo",
+  "modo": "oficial",
+  "titulo": "Democratas prometem resolução para limitar poderes de guerra de Trump após ataque a Cuba",
+  "linha_fina": "Oposição no Congresso dos EUA diz que tentará restringir ação militar do presidente e obrigar integrantes do governo a depor.",
+  "corpo": [
+   "A oposição democrata nos Estados Unidos anunciou que pretende apresentar no Congresso uma resolução para restringir os poderes de guerra do presidente Donald Trump, após a ação militar contra Cuba realizada na madrugada desta segunda-feira (28).",
+   "Lideranças democratas criticaram a ofensiva e afirmaram que o governo não apresentou justificativas suficientes para um ataque à ilha caribenha. O líder da bancada no Senado, Chuck Schumer, disse que os senadores vão propor de imediato uma resolução determinando a retirada das forças militares das hostilidades contra Cuba e que pretendem convocar o secretário de Estado, Marco Rubio, e o secretário de Defesa, Pete Hegseth, para depor em público e sob juramento.",
+   "Schumer também contestou a afirmação do governo de que teria consultado o chamado \"grupo dos oito\", formado por parlamentares que recebem informações sensíveis da inteligência americana. Segundo ele, nem o Congresso nem ele próprio foram consultados antes da operação. \"A presidência não é uma licença para fazer guerra por capricho\", declarou o senador.",
+   "O líder democrata na Câmara, Hakeem Jeffries, também condenou a ação e disse que a Casa pode adotar medidas para barrar o que chamou de aventureirismo militar. Ele afirmou que nenhuma prova que justifique um ataque a Cuba foi apresentada ao Congresso ou à população americana. A oposição perdeu a maioria nas duas casas legislativas nas eleições de meio de mandato. A partir de 3 de janeiro, porém, os parlamentares eleitos em novembro assumem o Congresso, e a oposição passará a ter maioria tanto na Câmara quanto no Senado.",
+   "Especialistas ponderam, no entanto, que a resolução tem alcance limitado. O diretor-executivo da Brazil Office Alliance, Paulo Abrão, lembrou que, embora a Constituição atribua ao Congresso o poder de declarar guerra, presidentes têm ampliado suas prerrogativas para conduzir operações militares sem autorização prévia. Ele também observou que Trump poderia vetar a medida e que os democratas não têm, sozinhos, os dois terços necessários para derrubar o veto. Já o professor James N. Green, da Universidade Brown, avaliou que a oposição pode fazer muita pressão, mas que é difícil conter o presidente em ações internacionais que não sejam chamadas oficialmente de guerra.",
+   "Abrão afirmou que o instrumento mais eficaz para conter o presidente seria o orçamento, por meio da restrição de verbas para operações não autorizadas e da ampliação da fiscalização sobre a política externa e militar. O deputado Gregory Meeks, líder democrata na Comissão de Relações Exteriores da Câmara, disse em nota que a oposição usará todos os instrumentos legislativos e de fiscalização disponíveis para interromper o financiamento de uma guerra não autorizada em Cuba."
+  ],
+  "tags": [
+   "Donald Trump",
+   "Cuba",
+   "Congresso dos EUA",
+   "poderes de guerra"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Oposição quer restringir poder de guerra de Trump após agressão a Cuba",
+    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/2KhxVqEu47u-_ONUa-fUz6DhzaA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/protesto-cuba-mc_abr_28122026-1.jpg?itok=wfuIhDjI",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T21:43:36+00:00"
+ },
+ {
+  "id": "a5eb898101",
+  "slug": "arroz-feijao-e-carne-sobem-em-2026-e-cesta-de-itens-essenciais-tem-alt-a5eb89",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Arroz, feijão e carne sobem em 2026 e cesta de itens essenciais tem alta de 12,46% em Vitória",
+  "linha_fina": "Levantamento do Procon Vitória mostra que o custo dos 65 produtos pesquisados saiu de R$ 677,58 em janeiro para R$ 762,00 em dezembro.",
+  "corpo": [
+   "A conta do supermercado ficou mais pesada para as famílias de Vitória ao longo de 2026. Segundo a pesquisa de itens de primeira necessidade divulgada pelo Procon Vitória, o custo total dos 65 produtos acompanhados subiu 12,46% no período, saindo de R$ 677,58, em janeiro, para R$ 762,00, em dezembro. Arroz, feijão e carne bovina estão entre os itens que mais pressionaram o orçamento doméstico.",
+   "Entre os alimentos de consumo mais frequente, o pacote de arroz de 5 quilos foi de R$ 14,99 para R$ 20,80, alta de 38,76%. O quilo do feijão preto passou de R$ 4,59 para R$ 7,99, um aumento de 74,07%, enquanto a carne bovina do tipo acém sem osso subiu de R$ 29,90 para R$ 38,98 o quilo, avanço de 30,37%.",
+   "A pesquisa também identificou grande diferença de preços entre os estabelecimentos. A cebolinha teve a maior variação entre os supermercados, com valores de R$ 1,69 a R$ 5,60, diferença de 231,36%. Também apareceram com grandes oscilações a banana-prata (200,67%), o creme dental (171,72%) e o mamão havaí (163,61%).",
+   "Na comparação entre janeiro e dezembro, a cebola subiu 201,01%, de R$ 2,98 para R$ 8,97 o quilo, e o tomate rasteiro passou de R$ 5,99 para R$ 17,99, alta de 200,33%. Alguns produtos, porém, ficaram mais baratos no ano: o azeite de oliva caiu 12,51%, o café em pó recuou 16,07%, o filé de peito de frango teve queda de 10,41% e as toalhinhas umedecidas registraram a maior redução, de 38,78%.",
+   "Em relação ao salário mínimo, a cesta de 65 produtos de primeira necessidade comprometeu 47,01% da remuneração de R$ 1.621,00 em dezembro, ante 45,96% em novembro. Já a cesta básica essencial, composta por 13 alimentos conforme os parâmetros do DIEESE, custou R$ 858,86, equivalente a 52,98% do salário mínimo.",
+   "O secretário municipal de Cidadania, Direitos Humanos e Trabalho, Luciano Forrechi, afirmou que o acompanhamento dos preços amplia o acesso à informação e ajuda as famílias a planejar despesas. Para o gerente do Procon Vitória, Breno Panetto Morais, as diferenças entre estabelecimentos reforçam a importância de pesquisar antes de comprar, observando também qualidade, quantidade, validade e se promoções realmente representam economia.",
+   "A coleta foi feita presencialmente entre 7 e 10 de dezembro em nove estabelecimentos distribuídos pelas regiões administrativas de Vitória. Os preços podem mudar por causa de promoções, descontos e diferenças entre unidades de uma mesma rede."
+  ],
+  "tags": [
+   "Procon Vitória",
+   "cesta básica",
+   "preços",
+   "inflação alimentar"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Pesquisa: arroz, feijão e carne ficam mais caros e cesta de itens essenciais sobe 12,46% em 2026",
+    "url": "https://www.vitoria.es.gov.br/noticia/pesquisa-arroz-feijao-e-carne-ficam-mais-caros-e-cesta-de-itens-essenciais-sobe-1246-por-cento-em-2026-58082"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2021/05/03/91511/normal@2x.jpg",
+   "credito": "divulgação / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T21:43:41+00:00"
+ },
+ {
+  "id": "e4277aa1dc",
+  "slug": "prefeitura-de-vitoria-abre-inscricoes-para-o-projeto-cultural-rubem-br-e4277a",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Prefeitura de Vitória abre inscrições para o Projeto Cultural Rubem Braga 2026",
+  "linha_fina": "Edital da Instrução Normativa nº 001/2026 prevê incentivos de até R$ 90 mil por projeto e recebe propostas até 1º de março de 2027.",
+  "corpo": [
+   "A Prefeitura de Vitória, por meio da Secretaria Municipal de Cultura (Semc), publicou nesta segunda-feira (28), no Diário Oficial do Município, a Instrução Normativa nº 001/2026, que define as regras para inscrição, avaliação e seleção de projetos culturais contemplados com recursos públicos municipais. As inscrições começam nesta terça-feira (29) e vão até 1º de março de 2027.",
+   "O edital abrange 19 áreas culturais e prevê valor máximo de R$ 90 mil por projeto, com prazo de execução de até 12 meses. Entre as exigências, está a obrigatoriedade de a equipe contar com um produtor executivo com experiência comprovada na função.",
+   "Podem concorrer pessoas físicas ou jurídicas atuantes na área cultural que atendam aos critérios da norma. Pessoas físicas devem ter mais de 18 anos e residir em Vitória há pelo menos dois anos. Já as pessoas jurídicas precisam ter sede na capital há pelo menos dois anos e CNPJ constituído há o mesmo período, regra que também vale para Microempreendedores Individuais (MEIs). A abertura do processo deve ser feita pelo próprio proponente ou por seu representante legal, sem possibilidade de delegação a terceiros.",
+   "As propostas devem ser cadastradas no Portal do Cidadão, com o preenchimento dos dados solicitados e o envio da documentação exigida, conforme orientações do edital. O edital, os anexos e demais instruções estão disponíveis no Portal de Documentação Oficial da Prefeitura, na página do Projeto Cultural Rubem Braga. Dúvidas podem ser encaminhadas à Gerência do projeto pelo e-mail semc.gpcrb@vitoria.es.gov.br ou pelo telefone (27) 3332-3700.",
+   "Criado em 1991, o Projeto Cultural Rubem Braga completa 35 anos em 2026 e é a segunda lei municipal de incentivo à cultura mais antiga do país, segundo a Prefeitura. Além do edital, foram publicados nesta segunda-feira os catálogos dos projetos vinculados às Instruções Normativas nº 001/2023 e nº 001/2024. O primeiro reúne iniciativas já concluídas; o segundo apresenta projetos que ainda estão em execução."
+  ],
+  "tags": [
+   "Projeto Rubem Braga",
+   "Vitória",
+   "incentivo cultural",
+   "edital"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Lei Rubem Braga lança Instrução Normativa nº 001/2026 com inscrições abertas a partir de amanhã (29)",
+    "url": "https://www.vitoria.es.gov.br/noticia/lei-rubem-braga-lanca-instrucao-normativa-no-001-2026-com-inscricoes-abertas-a-partir-de-amanha-29-58083"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2024/12/27/135298/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T21:43:46+00:00"
+ },
+ {
+  "id": "898ce8a40a",
+  "slug": "porto-de-vitoria-completa-120-anos-e-revela-como-a-atividade-portuaria-898ce8",
+  "editoria": "grande-vitoria",
+  "modo": "oficial",
+  "titulo": "Porto de Vitória completa 120 anos e revela como a atividade portuária moldou a capital capixaba",
+  "linha_fina": "Arquivo Público Municipal recupera a trajetória que levou a cidade a aterrar manguezais, abrir canais e reorganizar sua malha urbana.",
+  "corpo": [
+   "Em 2026, o Porto de Vitória completa 120 anos desde o decreto federal de 28 de março de 1906, que autorizou sua construção. Para marcar a data, o Arquivo Público Municipal reúne fotografias, ofícios, jornais e revistas que contam como a economia portuária transformou a capital capixaba.",
+   "Antes das grandes obras, a atividade portuária de Vitória era descentralizada e acontecia em trapiches de madeira, cais de pedra e portos fluviais espalhados pela baía. Como a profundidade junto às margens era insuficiente para os navios da época, as embarcações de maior porte ficavam ancoradas no centro da baía, e o transbordo de cargas e passageiros era feito por catraias, canoas e alvarengas. Entre os pontos mais importantes estavam o Porto dos Padres, usado para escoar a produção das fazendas dos jesuítas, e o Cais das Colunas, construído em 1859 e conhecido como Cais do Imperador após a chegada de Dom Pedro II, em 1860.",
+   "Com o avanço da cafeicultura no Espírito Santo e no leste de Minas Gerais, os trapiches deixaram de dar conta do volume de exportação. Os primeiros estudos para um porto comercial são de 1881, mas a falta de financiamento e de ligação ferroviária adiou as intervenções. Em 1906, a Companhia Porto de Vitória recebeu autorização para construir 1.130 metros de cais e dragar o canal de acesso. As obras começaram entre 1908 e 1910, mas foram interrompidas pelas restrições financeiras e de importação de equipamentos provocadas pela Primeira Guerra Mundial, a partir de 1914. Em 1924, a União transferiu a concessão ao governo estadual, que instituiu a Administração do Porto de Vitória em 1925 e retomou os trabalhos.",
+   "A implantação do porto organizado exigiu uma profunda reconfiguração do litoral central da cidade. Como a ilha tinha uma faixa estreita de terra plana entre os morros e o mar, foram executados sucessivos aterros sobre áreas alagáveis, prainhas e manguezais, usando material vindo da dragagem da baía e do desmonte de morros. Esse processo afastou a linha d'água das fachadas históricas da Avenida Jerônimo Monteiro e abriu espaço para novas vias. Entre 1927 e 1932, foram entregues os primeiros armazéns e trechos do cais comercial, equipados com guindastes elétricos e linhas férreas, integrados às estradas de ferro Vitória a Minas e Leopoldina. O porto foi oficialmente inaugurado em 3 de novembro de 1940, data que também marcou o início dos embarques regulares de minério de ferro.",
+   "A pauta de cargas acompanhou as mudanças da economia capixaba e brasileira. No início do século XX, Vitória chegou a ser o terceiro maior porto exportador de café do país, com centenas de milhares de sacas de 60 quilos embarcadas por ano. Em 1957, o minério de ferro ultrapassou o café como principal carga escoada pela baía. Hoje, o Porto Organizado de Vitória movimenta contêineres, granéis sólidos e líquidos e carga geral, com destaque para rochas ornamentais, café, máquinas e veículos. Segundo os dados citados, os portos organizados da região movimentaram 8,4 milhões de toneladas em 2024 e 7,9 milhões em 2025, ano em que passaram por seus terminais 215 mil veículos."
+  ],
+  "tags": [
+   "Porto de Vitória",
+   "economia portuária",
+   "história de Vitória",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "Prefeitura de Vitória",
+    "titulo": "Dos antigos cais ao moderno porto: como a economia portuária transformou a vila de Vitória",
+    "url": "https://www.vitoria.es.gov.br/noticia/dos-antigos-cais-ao-moderno-porto-como-a-economia-portuaria-transformou-a-vila-de-vitoria-58064"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/28/151210/normal@2x.jpg",
+   "credito": "Arquivo Público Municipal / Prefeitura de Vitória",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T21:43:53+00:00"
+ },
+ {
+  "id": "abc333c6e9",
+  "slug": "mulher-e-presa-suspeita-de-matar-o-marido-por-asfixia-em-joao-neiva-abc333",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Mulher é presa suspeita de matar o marido por asfixia em João Neiva",
+  "linha_fina": "Fabiula Mineli Rampinelli confessou o crime à Polícia Militar; a investigação segue e a hipótese de legítima defesa não foi descartada.",
+  "corpo": [
+   "Uma mulher de 45 anos foi presa suspeita de matar o próprio marido, Wanderlei Guidolini, de 44 anos, na noite do último domingo (27), em João Neiva, no Norte do Espírito Santo. Segundo a Polícia Militar, Fabiula Mineli Rampinelli ligou para a corporação e informou ter matado o companheiro.",
+   "De acordo com a Polícia Civil, Fabiula confessou o crime e relatou que usou um fio de nylon, possivelmente retirado de um cobertor que estava sobre a cama, para apertar o pescoço da vítima. Ao perceber que ele não havia morrido, ela teria tentado asfixiá-lo com um travesseiro. O Serviço de Atendimento Móvel de Urgência (Samu) foi acionado e confirmou a morte de Wanderlei ao chegar ao local.",
+   "Segundo o registro da Polícia Militar, Fabiula afirmou ter sido agredida pelo sogro ao longo do fim de semana. No domingo, ela e o marido consumiram bebidas alcoólicas por boa parte do dia e depois passaram a discutir. Para a mulher, o desentendimento começou com a agressão sofrida por ela e pelo fato de Wanderlei ter ficado ao lado do pai. A discussão, segundo o delegado Ricardo Barbosa, foi acalorada e marcada por xingamentos.",
+   "A Polícia Civil informou que Fabiula já havia sido agredida pelo marido. Em outubro, Wanderlei foi preso por lesão corporal no contexto da Lei Maria da Penha, mas foi liberado após audiência de custódia, depois de menos de 24 horas detido. Mesmo com os episódios de violência, o casal seguia junto havia cerca de um ano e oito meses.",
+   "Após o crime, Fabiula foi levada à 13ª Delegacia Regional de Aracruz, autuada em flagrante por homicídio qualificado por asfixia e encaminhada ao Centro Prisional Feminino de Colatina. O corpo de Wanderlei passou por necropsia na Seção Regional de Medicina Legal, em Linhares, e foi liberado para sepultamento. A investigação continua, e a Polícia Civil não descarta que o caso seja caracterizado como legítima defesa."
+  ],
+  "tags": [
+   "João Neiva",
+   "homicídio",
+   "violência doméstica",
+   "Polícia Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Mulher é presa suspeita de matar o próprio marido asfixiado no ES",
+    "url": "https://www.folhavitoria.com.br/policia/mulher-e-presa-suspeita-de-matar-o-proprio-marido-asfixiado-no-es/"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/viaturas/beba27b7-a7a0-4012-8400-5c782b973175.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Adriana Nascimento Amaral / Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:43:57+00:00"
+ },
+ {
+  "id": "6ccceb03ba",
+  "slug": "pazolini-escolhe-thiago-waltz-para-comandar-a-seger-no-governo-do-es-6ccceb",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Pazolini escolhe Thiago Waltz para comandar a Seger no governo do ES",
+  "linha_fina": "Funcionário de carreira do Banco do Brasil, Thiago Waltz Alves tem experiência em gestão federal e paulista, segundo o governador eleito.",
+  "corpo": [
+   "O governador eleito Lorenzo Pazolini (Republicanos) anunciou nesta segunda-feira (28) Thiago Waltz Alves como secretário de Estado de Gestão e Recursos Humanos (Seger). A pasta é responsável pela gestão administrativa e pela administração dos servidores do governo estadual.",
+   "Funcionário de carreira do Banco do Brasil desde 2004, Thiago já ocupou cargos de gestão no Governo Federal e no Governo de São Paulo. Segundo o próprio Pazolini, sua experiência nas áreas de gestão e transformação digital deve contribuir para a administração estadual.",
+   "Ao fazer o anúncio, o governador eleito citou como prioridades a modernização da administração pública, a valorização dos servidores e a eficiência administrativa. \"Queremos uma administração pública cada vez mais ágil, inovadora e resolutiva, capaz de oferecer serviços de qualidade à população\", afirmou.",
+   "Thiago Waltz Alves é mestre em Gestão Estratégica de Organizações, especialista em Gestão de Projetos e graduado em Administração e Ciência da Computação, com mais de 20 anos de experiência profissional. No Governo Federal, foi diretor de Tecnologia da Informação e Inovação do Instituto Nacional do Seguro Social (INSS) e diretor de Operações Estruturadas da plataforma GOV.BR, no Ministério da Economia.",
+   "No Governo de São Paulo, atuou como subsecretário de Governo Digital e diretor de Relacionamento com Clientes da Companhia de Processamento de Dados do Estado de São Paulo (Prodesp). Nessas funções, trabalhou em iniciativas de modernização administrativa, eficiência operacional e serviços públicos, incluindo ações no programa Poupatempo e na Estratégia de Governo Digital paulista."
+  ],
+  "tags": [
+   "Seger",
+   "Lorenzo Pazolini",
+   "Thiago Waltz",
+   "gestão pública"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Pazolini anuncia Thiago Waltz como secretário de Gestão e Recursos Humanos",
+    "url": "https://www.folhavitoria.com.br/politica/pazolini-anuncia-thiago-waltz-como-secretario-de-gestao-e-recursos-humanos/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/PbE3PzaYkCvP9tTki1ClpU6WFcE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/02/lorenzo_pazolini.jpg?itok=pVrYB3n7",
+   "credito": "© Tati Beling/Ales / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:44:00+00:00"
+ },
+ {
+  "id": "d91994da15",
+  "slug": "guarapari-proibe-bicicletas-e-patinetes-eletricos-nas-praias-e-inicia-d91994",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Guarapari proíbe bicicletas e patinetes elétricos nas praias e inicia blitze educativas",
+  "linha_fina": "Decreto municipal restringe a circulação dos equipamentos em orlas, calçadões e areia; multas serão aplicadas após sinalização das áreas.",
+  "corpo": [
+   "A Prefeitura de Guarapari, no Espírito Santo, iniciou blitze de orientação para condutores de bicicletas elétricas, patinetes e outros equipamentos de mobilidade individual autopropelidos, cuja circulação nas praias do município está proibida. Segundo a administração municipal, a fiscalização começa de forma educativa, e as penalidades para quem descumprir as regras serão aplicadas posteriormente.",
+   "A restrição, prevista no Decreto Municipal nº 631/2026, veda a circulação desses veículos em ciclovias, ciclofaixas e calçadões das orlas, nas regiões da Praia do Morro, Centro, Castanheiras, Areia Preta, Meaípe, Enseada Azul e Setiba. O texto também proíbe o uso nas faixas de areia, em calçadas destinadas a pedestres que não estejam sinalizadas como compartilhadas e em vias com velocidade regulamentada superior a 40 km/h, com exceções previstas na norma.",
+   "De acordo com o titular da Secretaria Municipal de Segurança, Trânsito e Transporte, coronel Wellington Barbosa Pessanha, a preocupação se intensifica no verão, quando há grande circulação de famílias, crianças e idosos nas praias. Ele afirmou que os equipamentos devem circular pela pista de rolamento, no sentido do tráfego e pelo lado direito da via, e que a Polícia Militar poderá apoiar a fiscalização em ações que exijam medidas mais rigorosas.",
+   "Fora das orlas marítimas, bicicletas elétricas e equipamentos autopropelidos podem circular em ciclovias e ciclofaixas com limite de 20 km/h. Nos passeios compartilhados, quando autorizados e sinalizados, a velocidade máxima é de 6 km/h. O decreto ainda exige campainha sonora, sinalização noturna e dispositivos de limitação de velocidade, e recomenda o uso de capacete. Veículos que ultrapassarem os limites técnicos dessas categorias poderão ser enquadrados como ciclomotores, sujeitos a registro, emplacamento, licenciamento e habilitação do condutor.",
+   "O empresário Éverton Borges, que está em Guarapari a passeio, avaliou que a proibição pode evitar transtornos, mas afirmou que a medida também atinge quem usa os equipamentos de forma responsável. Ele relatou situações de risco envolvendo condutores que circulam na contramão e sem cuidados, e disse que uma ciclovia poderia ajudar a evitar conflitos."
+  ],
+  "tags": [
+   "Guarapari",
+   "bicicletas elétricas",
+   "patinetes elétricos",
+   "mobilidade urbana"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Blitz orienta condutores sobre proibição de bikes e patinetes elétricos nas praias de Guarapari",
+    "url": "https://www.folhavitoria.com.br/cotidiano/blitz-orienta-condutores-sobre-proibicao-de-bikes-e-patinetes-eletricos-nas-praias-de-guarapari/"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1786497219063-e30202986565?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8ZWxlY3RyaWMlMjBzY29vdGVyJTIwYmVhY2h8ZW58MXwwfHx8MTc5ODQ5NDUzMXww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1786497219063-e30202986565?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8ZWxlY3RyaWMlMjBzY29vdGVyJTIwYmVhY2h8ZW58MXwwfHx8MTc5ODQ5NDUzMXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Samuel Overla / Unsplash",
+   "autor": "Samuel Overla",
+   "autor_url": "https://unsplash.com/@luemas42?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "A pale yellow scooter parked on a sandy beach by the ocean",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-28T21:44:04+00:00"
+ },
+ {
+  "id": "8686ee8dbc",
+  "slug": "ex-marido-e-suspeito-de-atropelar-ex-mulher-e-namorado-dela-em-cariaci-8686ee",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Ex-marido é suspeito de atropelar ex-mulher e namorado dela em Cariacica",
+  "linha_fina": "Vítimas foram atingidas por carro após briga em festa; a mulher havia pedido medida protetiva contra o suspeito, que não foi localizado pela reportagem.",
+  "corpo": [
+   "Uma mulher de 40 anos e o atual namorado dela foram atropelados por um carro na noite de domingo (27), no bairro Jardim América, em Cariacica. Segundo o relato da vítima, que trabalha como tosadora de animais, o motorista seria o ex-marido dela, que teria perseguido o casal depois de encontrá-los em uma festa de pagode.",
+   "De acordo com a vítima, o episódio começou durante a festa, quando o ex-marido a viu acompanhada do namorado. O homem teria gravado o casal e enviado as imagens a ela, indicando que estava no mesmo local. Ainda conforme o relato, ele se aproximou do namorado e iniciou uma discussão, em que teria chutado o companheiro dela, que revidou com um soco. Pessoas presentes na festa ajudaram a separar a briga.",
+   "Por volta das 23h, quando o casal seguia de motocicleta em direção à residência, o carro atingiu a moto. Segundo as vítimas, o motorista passou duas vezes por cima dos dois e só interrompeu a ação após vizinhos começarem a gritar; em seguida, deixou o local. O namorado, que atua como supervisor de vendas, sofreu fratura no pé e deverá passar por cirurgia. Ambos foram socorridos e levados a um hospital.",
+   "A mulher afirmou que foi casada com o suspeito por 13 anos e está separada há cerca de três, período em que, segundo ela, ele não aceitava o fim do relacionamento e a perseguia. Ela também relatou episódios anteriores de agressões físicas, humilhações e ameaças de morte. Em um áudio apresentado por ela, uma voz atribuída ao suspeito ameaça matar a vítima e o atual namorado.",
+   "A reportagem tentou contato com o suspeito, mas não obteve retorno. Em nota, a Polícia Civil informou que a vítima solicitou medida protetiva contra ele e que o caso segue sob investigação. Informações que possam ajudar o trabalho policial podem ser repassadas anonimamente pelo Disque-Denúncia 181."
+  ],
+  "tags": [
+   "Cariacica",
+   "atropelamento",
+   "violência doméstica",
+   "medida protetiva"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Ex é suspeito de atropelar mulher e namorado após perseguição em Cariacica",
+    "url": "https://www.folhavitoria.com.br/policia/ex-e-suspeito-de-atropelar-mulher-e-namorado-apos-perseguicao-em-cariacica/"
+   }
+  ],
+  "imagem": {
+   "url": "https://sesp.es.gov.br/media/Fotos/IMG-20220216-WA0010.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=axYXc%2F5Vxzu1%2B2nYL9nV4HxYvFA2nO0bgJnrDYzGeag%3D",
+   "credito": "Sesp-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:44:08+00:00"
+ },
+ {
+  "id": "1be97d4be9",
+  "slug": "alegre-no-sul-do-es-entra-para-as-12-cidades-mais-quentes-do-pais-1be97d",
+  "editoria": "interior",
+  "modo": "resumo",
+  "titulo": "Alegre, no Sul do ES, entra para as 12 cidades mais quentes do país",
+  "linha_fina": "Município registrou 39,2°C no domingo (27), segundo o Inmet; nova onda de calor deve atingir o estado a partir de quarta-feira (30).",
+  "corpo": [
+   "A cidade de Alegre, no Sul do Espírito Santo, figura entre as 12 cidades mais quentes do Brasil. Segundo tabela divulgada pelo Instituto Nacional de Meteorologia (Inmet), o município registrou a temperatura máxima de 39,2°C no último domingo (27), ocupando a 12ª posição no ranking nacional. A primeira colocada foi Correntina, na Bahia, com 41,4°C.",
+   "Na véspera do Natal, Alegre já aparecia entre as 50 cidades mais quentes do país, com máxima de 38,3°C, 0,9°C abaixo da marca registrada no domingo.",
+   "Outros três municípios capixabas também aparecem no ranking do Inmet. Marilândia, na região Noroeste, ficou em 36º lugar, com 38,3°C. Ecoporanga, também no Noroeste, marcou 38,2°C e ocupou a 39ª posição. Já Alfredo Chaves, na região Serrana, registrou 38,1°C e ficou em 42º lugar.",
+   "De acordo com a Defesa Civil Estadual e o Inmet, que divulgaram o alerta nesta segunda-feira (28), uma nova onda de calor deve atingir o Espírito Santo a partir de quarta-feira (30), com permanência prevista até 4 de janeiro."
+  ],
+  "tags": [
+   "Alegre",
+   "onda de calor",
+   "Inmet",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Calor aumenta e cidade do ES fica entre as 12 mais quentes do país",
+    "url": "https://www.agazeta.com.br/clima/calor-aumenta-e-cidade-do-es-fica-entre-as-12-mais-quentes-do-pais-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/GWb1rIzykHPzveQF1jZ3wJB5kYk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/30/pzzb5247.jpg?itok=i8JrhTcL",
+   "credito": "© Fabio Rodrigues-Pozzebom/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:44:11+00:00"
+ },
+ {
+  "id": "4ffbac2406",
+  "slug": "es-tem-66-startups-que-criam-tecnologias-para-o-agronegocio-4ffbac",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "ES tem 66 startups que criam tecnologias para o agronegócio",
+  "linha_fina": "Levantamento da Secretaria de Agricultura mapeia empresas de robótica, fertilizantes e irrigação; metade ainda está no início da comercialização.",
+  "corpo": [
+   "O Espírito Santo possui 66 startups que atuam no agronegócio e 68 estruturas de apoio à inovação voltadas ao setor, segundo o Radar Agtech Espírito Santo 2026, primeira edição do levantamento apresentado nesta segunda-feira (28) pela Secretaria de Estado da Agricultura, Abastecimento, Aquicultura e Pesca (Seag).",
+   "Entre as soluções desenvolvidas pelas empresas estão robôs para mecanizar a cafeicultura em regiões montanhosas, fertilizantes à base de algas marinhas e sistemas que empregam radiação para combater fungos na produção de mudas de banana. Há também tecnologias para reduzir o consumo de água na irrigação e para transformar resíduos da mineração em insumos agrícolas.",
+   "Do total, 65 startups possuem cadastro em 20 municípios capixabas. A microrregião Metropolitana concentra 55,4% dessas empresas e 66,2% das estruturas de apoio à inovação. O levantamento analisou em profundidade 23 companhias, das quais 13 alcançaram os dois níveis mais elevados de maturidade tecnológica, indicador que mede o estágio de desenvolvimento de uma tecnologia. Já 47,8% delas ainda não têm clientes ou estão nas etapas iniciais de comercialização.",
+   "Segundo o secretário de Agricultura, Enio Bergoli, o mapeamento permite identificar quem desenvolve tecnologia, quais soluções estão disponíveis e onde estão as oportunidades, aproximando pesquisadores, empreendedores, investidores e produtores rurais.",
+   "No campo do fomento, o governo estadual prevê investimentos de R$ 6,5 milhões entre 2025 e 2028 em projetos de inovação no agronegócio, com recursos do Fundo Estadual de Ciência e Tecnologia. Entre eles está o Agro InventorES, com R$ 1,1 milhão para criar tecnologias a partir de desafios do campo, que recebeu 34 inscrições de 24 municípios e selecionou cinco invenções. O programa Rotas Rurais ES, com R$ 1,26 milhão, criou 50.693 endereços rurais e mapeou mais de 5,6 mil quilômetros de novas vias rurais. A Seag também lançou uma plataforma digital com dados sobre o setor, projetos e oportunidades para produtores, pesquisadores, empresas e investidores."
+  ],
+  "tags": [
+   "agronegócio",
+   "startups",
+   "inovação",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "De robô a radiação que mata fungo: ES tem 66 startups que desenvolvem tecnologias para o agro",
+    "url": "https://www.folhavitoria.com.br/economia/agronegocio/de-robo-a-radiacao-que-mata-fungo-es-tem-66-startups-que-desenvolvem-tecnologias-para-o-agro/"
+   }
+  ],
+  "imagem": {
+   "url": "https://fapes.es.gov.br/media/Fotos%20diversas/capa.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=aZLrrZ8eeOtjspiO92H34Il7UmSezras9qsXU2h5sPE%3D",
+   "credito": "FAPES-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:44:15+00:00"
+ },
+ {
+  "id": "c475603bdc",
+  "slug": "fluminense-fecha-com-o-grupo-gazin-como-novo-patrocinador-para-2027-c47560",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Fluminense fecha com o Grupo Gazin como novo patrocinador para 2027",
+  "linha_fina": "Contrato de dois anos estampa a marca nas costas da camisa e nas categorias de base, com estreia prevista para janeiro.",
+  "corpo": [
+   "O Fluminense anunciou nos últimos dias um acordo com o Grupo Gazin, que volta a patrocinar o clube carioca após quatro anos. A marca passará a ocupar a parte superior das costas da camisa do time principal, além do espaço máster nas equipes de base.",
+   "O contrato tem duração de dois anos e passa a valer a partir da próxima semana, marcando o início de 2027. A empresa já estará presente no uniforme usado pelo clube na Copinha, e a estreia da marca no time principal ocorrerá em 13 de janeiro, no primeiro jogo do ano, diante do Volta Redonda, pelo Campeonato Carioca.",
+   "O Grupo Gazin é um conglomerado que atua em varejo, atacado, indústria, comércio eletrônico, serviços financeiros e seguros, com presença em diferentes regiões do Brasil.",
+   "A negociação ocorre após a saída da Frescatto, que optou por não renovar o contrato, que se encerraria em dezembro de 2026. Segundo o presidente do Fluminense, Mattheus Montenegro, a perda foi inesperada. Ele afirmou que o clube já tinha um patrocinador para as costas da camisa e outro para substituir a Frescatto, cujo acordo ainda não estava assinado, mas cujas condições comerciais, segundo ele, já haviam sido resolvidas e seriam anunciadas em breve."
+  ],
+  "tags": [
+   "Fluminense",
+   "Grupo Gazin",
+   "patrocínio",
+   "Campeonato Carioca"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Fluminense assina contrato com novo patrocinador para o uniforme",
+    "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/28/fluminense-assina-contrato-com-novo-patrocinador-para-o-uniforme.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-28T21:44:23+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "664167d796",
+  "slug": "luciano-hang-comemora-acao-militar-dos-eua-contra-cuba-e-parabeniza-tr-664167",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Luciano Hang comemora ação militar dos EUA contra Cuba e parabeniza Trump",
+  "linha_fina": "Empresário, conhecido por embates nas redes sociais, elogiou o presidente americano após autorização de operação militar contra o regime cubano.",
+  "corpo": [
+   "O dono da rede de lojas Havan, Luciano Hang, usou as redes sociais para comemorar a decisão do presidente dos Estados Unidos, Donald Trump, de autorizar ações militares contra Cuba. A manifestação foi publicada nesta segunda-feira (28), logo após a notícia da ação.",
+   "Na publicação, Hang afirmou que o governo americano agiu contra o que classificou como a \"terrível ditadura cubana\" e criticou o que considera a destruição da economia do país e a perda de esperança de seu povo por um futuro melhor. Ele encerrou a mensagem parabenizando Trump.",
+   "Conhecido por se manifestar em temas que costumam dividir opiniões, Hang é frequentemente alvo de ironias de internautas, que o chamam de \"Veio de Havana\", apelido que surgiu em referência a declarações anteriores do empresário.",
+   "A reportagem menciona que, em 2023, quando Luciano Lula da Silva tomou posse em seu primeiro mandato de quatro anos, Hang chegou a desejar ao governo uma \"ótima administração\", gesto que gerou repercussão. Dias depois, ele também condenou os ataques de 8 de janeiro em Brasília. Às vésperas da posse do quarto mandato do presidente Lula, o empresário ainda não havia se manifestado sobre o tema."
+  ],
+  "tags": [
+   "Luciano Hang",
+   "Cuba",
+   "Donald Trump",
+   "Havan"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Luciano Hang, que já foi chamado de 'Veio de Havana', celebra ataque a Cuba",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/luciano-hang-que-ja-foi-chamado-de-veio-de-havana-celebra-ataque-a-cuba.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/q86xKVv8oksDi9H7aWJS5V9OpQ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/raf04083.jpg?itok=BBuoX2wZ",
+   "credito": "© Rafa Neddermeyer/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:44:28+00:00"
+ },
+ {
+  "id": "e359e5f975",
+  "slug": "drones-mostrados-por-trump-em-ataque-a-cuba-nao-indicam-ameaca-imediat-e359e5",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Drones mostrados por Trump em ataque a Cuba não indicam ameaça imediata aos EUA, dizem especialistas",
+  "linha_fina": "Analistas e ex-funcionários do Pentágono avaliam que os equipamentos exibidos são de curto e médio alcance e teriam pouca capacidade contra o território americano.",
+  "corpo": [
+   "Os drones que os Estados Unidos atingiram em ataques a Cuba na madrugada desta segunda-feira (28) não representariam risco imediato ao território continental americano, segundo analistas independentes e ex-funcionários do Pentágono ouvidos pelo New York Times. Eles examinaram as imagens divulgadas até agora pelo governo do presidente Donald Trump.",
+   "Trump publicou nesta segunda-feira, em sua rede Truth Social, fotos de drones marítimos e aéreos e de peças militares guardadas em galpões. Segundo ele, o material fazia parte de um programa ofensivo de drones e mísseis que Cuba vinha desenvolvendo, e que poderia ser usado contra os EUA, seus navios e rotas marítimas. O presidente também afirmou que as forças americanas atingiram uma instalação militar e que Cuba foi usada por anos como base para potências estrangeiras.",
+   "Especialistas duvidam que os drones exibidos tivessem alcance para levar carga significativa até o território americano. Na avaliação deles, o alvo mais provável de eventual ameaça seria a base americana na baía de Guantánamo, no extremo sudeste de Cuba. Renee Novakoff, ex-alta funcionária da área de inteligência do Pentágono, afirmou que, se as fotos mostram tudo o que Cuba possuía, os equipamentos seriam mais um incômodo do que uma ameaça real diante da capacidade militar dos EUA. James Stavridis, almirante aposentado que chefiou o Comando Sul, disse que a alegação de ameaça exigiria provas contundentes.",
+   "Os drones parecem ser, em sua maioria, sistemas de reconhecimento de curto e médio alcance. Wim Zwijnenburg, especialista em drones da organização holandesa Pax, afirmou que os equipamentos serviam para vigilância e que prender explosivos reduziria muito seu alcance. Fabian Hoffmann, do Instituto Norueguês de Estudos de Defesa, disse que os aparelhos eram pequenos e tinham alcance limitado, bem distantes dos drones russos de longo alcance que preocupavam autoridades americanas. Samuel Bendett, do Centro de Análises Navais, avaliou que combinavam tecnologia importada e desenvolvimento local, com componentes comerciais que poderiam permitir voos de até 100 km, ampliados se lançados de embarcações. Um dos modelos parecia ser o Skywalker X8, vendido por menos de US$ 200 por uma empresa chinesa de aeromodelismo.",
+   "Em entrevista coletiva, Trump disse que as armas fabricadas por Cuba eram menos sofisticadas e que o governo encontrou outras mais avançadas, de outras origens, além de fotos que não serão divulgadas ao público. O líder cubano, Miguel Díaz-Canel, afirmou em comunicado que Cuba não adquiriu nem desenvolveu armas ofensivas para atacar o território americano e que não o fará no futuro. Já o deputado democrata Jim Himes, principal democrata na Comissão de Inteligência da Câmara, disse não ter visto informações de inteligência que indicassem uma ameaça crível aos EUA que justificasse os ataques.",
+   "Segundo testemunhas e vídeos verificados pelo New York Times, os ataques atingiram a área de uma instalação militar e de um estaleiro no porto de Havana, na madrugada de segunda-feira, com explosões e fumaça sobre o local. Imagens de satélite ajudaram a jornal a identificar um dos galpões mostrados por Trump, que guardava dezenas de cascos de poliéster aparentemente vazios, possivelmente usados na fabricação de pequenos barcos controlados à distância. Uma foto publicada pela Associated Press mostrou o galpão seriamente danificado. Dias antes, autoridades americanas haviam dito que o planejamento militar avaliava atacar armamentos cubanos, sobretudo drones supostamente adquiridos da Rússia e do Irã."
+  ],
+  "tags": [
+   "Cuba",
+   "Donald Trump",
+   "drones",
+   "Estados Unidos"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Drones de Cuba mostrados por Trump não indicam ameaça imediata aos EUA, apontam especialistas",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/drones-de-cuba-mostrados-por-trump-nao-indicam-ameaca-imediata-aos-eua-apontam-especialistas.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/2KhxVqEu47u-_ONUa-fUz6DhzaA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/protesto-cuba-mc_abr_28122026-1.jpg?itok=wfuIhDjI",
+   "credito": "© Marcelo Camargo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:44:35+00:00"
+ },
+ {
+  "id": "5b00ef595b",
+  "slug": "show-beneficente-em-campo-grande-arrecada-17-toneladas-e-mais-de-r-111-5b00ef",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Show beneficente em Campo Grande arrecada 17 toneladas e mais de R$ 111 mil para vítimas das enchentes em MS",
+  "linha_fina": "Evento reuniu cerca de 35 mil pessoas no Parque das Nações Indígenas e artistas sertanejos do estado em apoio às famílias atingidas.",
+  "corpo": [
+   "Um show beneficente realizado no domingo (27), no Parque das Nações Indígenas, em Campo Grande, arrecadou 17 toneladas de alimentos, kits de limpeza e água potável, além de R$ 111.098 em doações feitas por Pix. O evento teve como objetivo ajudar famílias atingidas pelas enchentes em Mato Grosso do Sul.",
+   "A iniciativa partiu da dupla sul-mato-grossense Maria Cecília e Rodolfo, que reuniu cerca de 35 mil pessoas. Segundo a reportagem, os artistas decidiram organizar a campanha após acompanharem de perto os impactos das chuvas no estado.",
+   "Durante a apresentação, a dupla agradeceu ao público, aos voluntários e aos demais artistas que participaram da campanha. Emocionados, os cantores ressaltaram a importância das doações e da união para auxiliar as famílias afetadas pela tragédia.",
+   "Além de Maria Cecília e Rodolfo, o palco recebeu a dupla Jads & Jadson e outros nomes da música sertaneja local, como o Grupo Tradição, Mariano, da dupla com Munhoz, Loubet, Alberto e Onofre, Patrícia e Adriana, SambaPop, Chicão Castro, Fred e Victor, Max Henrique, Paulo Vitor, Tales Belchior e Renan e Romário."
+  ],
+  "tags": [
+   "enchentes",
+   "Mato Grosso do Sul",
+   "show beneficente",
+   "Campo Grande"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Show solidário arrecada 17 toneladas de doações e mais de R$ 100 mil para vítimas das enchentes em MS",
+    "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/28/show-solidario-arrecada-17-toneladas-de-doacoes-e-mais-de-r-100-mil-para-vitimas-das-enchentes-em-ms.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/_ralEcE7p1ZHgyfnNIYkg0O819s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/14012016-fotos_de_tacuru._1.jpg?itok=txxMyIpu",
+   "credito": "© Imagem de divulgação/Defesa Civil-MS / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:44:42+00:00"
+ },
+ {
+  "id": "0807aa072e",
+  "slug": "ataque-dos-eua-a-cuba-o-que-se-sabe-o-contexto-e-os-proximos-passos-0807aa",
+  "editoria": "brasil",
+  "modo": "original",
+  "titulo": "Ataque dos EUA a Cuba: o que se sabe, o contexto e os próximos passos",
+  "linha_fina": "Washington diz ter destruído programa de drones e mísseis; Havana nega e rompe relações. Entenda a justificativa, o cenário e o que está em aberto.",
+  "corpo": [
+   "Na madrugada de segunda-feira (28/12), caças F-35 do Comando Sul das Forças Armadas dos EUA bombardearam uma instalação militar e um estaleiro naval no porto de Havana. A Casa Branca informou o lançamento de 32 bombas em ataques que chamou de \"de precisão\". O governo cubano relata que uma pessoa ficou ferida. Segundo autoridades americanas, a operação partiu de fora do espaço aéreo de Cuba. Ainda de acordo com a cobertura, é o maior ataque armado dos EUA contra a ilha desde 1961.",
+   "A justificativa oficial vem do presidente Donald Trump. Ele afirma que o alvo era o programa cubano de drones de ataque e de mísseis, que, segundo ele, ameaçava diretamente os EUA, seus navios e suas aeronaves. Em coletiva ao lado do secretário de Defesa, Pete Hegseth, do secretário de Estado, Marco Rubio, e do chefe do Estado-Maior Conjunto, Dan Caine, Trump mostrou imagens do suposto armamento e disse que a ação deveria ter ocorrido \"há muito tempo\". Hegseth falou em drones aéreos e marítimos como alvos.",
+   "Há versões diferentes sobre o que foi atingido e sobre a existência da ameaça. O presidente cubano, Miguel Díaz-Canel, chama a justificativa de \"caluniosa e falsa\" e diz que Cuba não tem armas ofensivas para atacar território americano. Segundo ele, o alvo foi uma instalação do sistema empresarial das Forças Armadas Revolucionárias, e houve danos à infraestrutura. Trump, por sua vez, descreveu o local ora como instalação onde drones eram construídos e testados, ora como depósito com muitas armas, incluindo mísseis. Nenhuma das versões foi verificada de forma independente no material disponível.",
+   "Sobre o motivo de a ação ocorrer agora, o contexto ajuda, mas a explicação oficial é só a de Trump. Ao longo de 2026, Washington mantém uma campanha de \"pressão máxima\" sobre a ilha. Ela começou com a quase interrupção do fornecimento de petróleo, depois que os EUA tiraram Nicolás Maduro, aliado de Cuba, do poder na Venezuela no início do ano. No fim de dezembro, as Forças Armadas americanas já faziam exercícios marítimos e anfíbios perto de águas cubanas. Interlocutores do governo Lula ouvidos nas últimas semanas avaliavam que um ataque seria uma \"vitória simbólica\" de Trump junto ao eleitorado de origem cubana nos EUA, em meio a desgastes internos: o impacto dos ataques ao Irã sobre o preço dos combustíveis e a perda das duas Casas do Congresso pelos republicanos em novembro. Trata-se de uma leitura política, não de uma posição declarada pela Casa Branca.",
+   "As reações já mudaram o quadro diplomático. Cuba anunciou o rompimento das relações com os EUA. Díaz-Canel afirmou diante de uma multidão em Havana que o país nunca atacará os EUA nem outra nação, mas não abre mão do direito de se defender. O embaixador cubano no Brasil, Víctor Manuel Cairo Palomo, disse que as Forças Armadas estão preparadas para responder e que Havana fará o possível para evitar uma escalada militar. O Brasil condenou o ataque como \"flagrante violação do direito internacional\", e o governo Lula fez reunião de emergência para definir os próximos passos. O assessor Celso Amorim chamou a justificativa americana de \"absurda\". Itália, África do Sul e Rússia também condenaram a ação. A FAA, autoridade de aviação dos EUA, prorrogou até as 11h de terça-feira (29/12), no horário de Brasília, a proibição de voos comerciais americanos no espaço aéreo cubano.",
+   "No campo militar, Trump deu sinais de que o episódio pode não ser o último. Ele avisou que Cuba enfrentaria uma força \"como nunca viram\" se tentasse retaliar, e acrescentou: \"Vamos negociar por um curto período de tempo. Depois, vamos agir\". Descartou o envio de tropas terrestres, mas ameaçou uma ofensiva mais severa. Para o analista de segurança Frank Gardner, a operação foi rápida e pontual, mas \"é muito fácil iniciar essas ações militares\" e, muitas vezes, mais difícil encerrá-las.",
+   "Diversos pontos seguem em aberto. Não está claro o que os EUA exigem de Cuba nessa negociação, nem qual é o prazo do \"curto período\" citado por Trump. Também não se sabe se Havana responderá militarmente, se haverá canais de diálogo apesar do rompimento, nem como outros países da região vão reagir. O governo Lula ainda não tinha posição pessoal do presidente sobre o caso. A extensão real dos danos e a natureza do armamento atingido dependem de confirmação além das declarações das duas partes."
+  ],
+  "tags": [
+   "Cuba",
+   "Estados Unidos",
+   "Donald Trump",
+   "Diplomacia"
+  ],
+  "fontes": [
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "'Podemos ir até o fim': Trump pressiona Cuba a dar 'respostas certas' após ataques dos EUA",
+    "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nome": "g1",
+    "titulo": "Resumão diário #2272: EUA atacam Cuba com mísseis, governo cubano fala em ação criminosa; Brasil Itália, África do Sul e Rússia condenam operação; Jogadora presa na Rússia volta ao Brasil após acordo; e mais",
+    "url": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/28/resumao-diario-2272-eua-atacam-cuba-com-misseis-governo-cubano-fala-em-acao-criminosa-brasil-italia-africa-do-sul-e-russia-condenam-operacao-jogadora-presa-na-russia-volta-ao-brasil-apos-acordo-e-mais.ghtml"
+   },
+   {
+    "nome": "g1",
+    "titulo": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação'",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml"
+   },
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
+    "url": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "Trump dá ultimato a Havana para negociar após ataques: 'Depois vamos agir'",
+    "url": "https://www.bbc.com/portuguese/watch/cmlyyel51qrwo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "As imagens da destruição do bombardeio americano",
+    "url": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/YCunw5JNVZ6I6bXAkZQCw7eaF_0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/03/ataque-navio-venezuela.jpg?itok=An32t8qA",
+   "credito": "© Donald Trump Truth Social/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T21:45:07+00:00"
+ },
+ {
   "id": "8447ba0df6",
   "slug": "reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos-8447ba",
   "editoria": "brasil",
@@ -376,7 +997,12 @@
     "url": "https://ge.globo.com/pi/futebol/noticia/2026/12/28/flamengo-pi-anuncia-o-lateral-direito-matheus-miranda-ex-salgueiro-para-o-piauiense.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/8reUqeP9c2Uzc4qUHK4FnjXRL8I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pedrorocha_athletico_pr.jpg?itok=bMeVqEyf",
+   "credito": "© Jose Tramontin / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-28T20:43:49+00:00",
   "sem_foto_ok": true
  },
@@ -1757,7 +2383,12 @@
     "url": "https://www.agazeta.com.br/hz/tv-e-famosos/wanessa-camargo-relembra-inicio-de-namoro-com-bruno-bevan-sou-careta-1226"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://rtv.es.gov.br/Media/radio/Jornalismo/2019/10%20-%20Outubro/Hebe%20-%20filme.jpg",
+   "credito": "RTV-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-28T18:43:50+00:00",
   "sem_foto_ok": true
  },
@@ -20528,597 +21159,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-26T21:44:00+00:00"
- },
- {
-  "id": "6e4313b9d9",
-  "slug": "ana-paula-renault-campea-do-bbb-26-aparecera-em-comerciais-da-estreia-6e4313",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Ana Paula Renault, campeã do BBB 26, aparecerá em comerciais da estreia do BBB 27",
-  "linha_fina": "Mesmo sem contrato com a Globo, ela protagonizará duas campanhas de patrocinadores do reality previstas para o início do programa, que estreia em 8 de janeiro.",
-  "corpo": [
-   "A campeã do BBB 26, Ana Paula Renault, deverá aparecer na estreia do BBB 27, da Globo, apesar de não ter contrato com a emissora. Ela foi escalada para protagonizar duas campanhas comerciais de patrocinadores do reality show, previstas para serem exibidas no início do programa.",
-   "Segundo o material apurado, a participação de Ana Paula se dá por meio de dois acordos fechados com marcas patrocinadoras, e não por vínculo direto com a emissora. O reality show entra no ar em 8 de janeiro."
-  ],
-  "tags": [
-   "Ana Paula Renault",
-   "BBB 27",
-   "BBB 26",
-   "Globo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Fora da Globo, Ana Paula Renault vai aparecer em comerciais da estreia do BBB 27",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/fora-da-globo-ana-paula-renault-vai-aparecer-em-comerciais-da-estreia-do-bbb-27.shtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-26T21:44:03+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "b3bcde4e45",
-  "slug": "lula-chama-jornalista-que-criticou-canal-de-janones-de-miliciano-da-co-b3bcde",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Lula chama jornalista que criticou canal de Janones de 'miliciano da comunicação'",
-  "linha_fina": "Presidente voltou a atacar o colunista Demétrio Magnoli após crítica ao canal de WhatsApp 'Exército do Lula', comandado pelo deputado André Janones.",
-  "corpo": [
-   "O presidente Lula (PT) voltou a atacar, neste sábado (26), o jornalista Demétrio Magnoli, que havia classificado como milícia digital o canal de WhatsApp \"Exército do Lula\", comandado pelo deputado federal André Janones (Rede-MG). Durante uma transmissão ao vivo com o parlamentar, Lula chamou o colunista de \"imbecil\" e de \"miliciano da comunicação\". Embora não tenha citado o nome do jornalista, o presidente fez referência ao comentário feito por ele em um programa da GloboNews, cerca de duas semanas antes.",
-   "Na declaração, Lula afirmou que não conhecia o autor da crítica, disse não ter assistido à fala e sustentou que o conteúdo tratado no canal lida com \"coisas sérias\", baseadas em fatos, e que não haveria mentiras. Já Magnoli, ao comentar o canal, disse que a existência de um grupo com esse nome, com elementos e respaldo do presidente, indicaria que o governo federal mantém uma \"milícia digital não institucional\". Ele também afirmou que a linguagem do presidente é típica de quem está em campanha permanente e comparou Janones ao deputado Nikolas Ferreira.",
-   "Durante a mesma live, Lula criticou a quantidade de especialistas que, segundo ele, opinam sobre temas variados, e afirmou que parte da imprensa evita elogiar o governo para não ser vista como \"chapa-branca\". Ele defendeu que o jornalismo sério deve relatar os fatos como são, sejam eles bons ou ruins.",
-   "Janones também se manifestou sobre a cobertura jornalística. Ele afirmou haver diferença entre críticas e a exposição de dados pessoais de jornalistas ou a convocação de seguidores para atacá-los, comportamento que associou a adversários políticos no poder, em referência ao bolsonarismo. Em publicação nas redes sociais, o deputado sugeriu que apoiadores que se sentissem ofendidos pelo uso da expressão \"milícia digital\" recorressem à Justiça contra jornalistas, argumentando que os custos de defesa poderiam levar os profissionais a rever suas posições.",
-   "Advogados ouvidos pela Folha avaliaram que essa sugestão pode levar a casos de assédio judicial, prática que o STF (Supremo Tribunal Federal) reconheceu como inconstitucional em 2024."
-  ],
-  "tags": [
-   "Lula",
-   "André Janones",
-   "Demétrio Magnoli",
-   "milícia digital"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Lula diz que jornalista que criticou canal de Janones deve ser 'miliciano da comunicação'",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/jVZLpCHuNgXyIudGKuASgQs2-A4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/11/img20260304104419464.jpg?itok=PVUhGLjT",
-   "credito": "© Bruno Spada/Câmara dos Deputados / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T21:44:10+00:00"
- },
- {
-  "id": "c3816abcf2",
-  "slug": "grupo-quebra-vidro-de-carro-para-retirar-dois-caes-deixados-sob-calor-c3816a",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Grupo quebra vidro de carro para retirar dois cães deixados sob calor em Santos",
-  "linha_fina": "Segundo a PM, testemunhas tentaram localizar o responsável pelo veículo por cerca de 30 minutos antes da ação, no bairro Embaré.",
-  "corpo": [
-   "Um grupo de pessoas quebrou o vidro de um carro para retirar dois cachorros que estavam no banco de trás do veículo, sob forte calor, neste sábado (26), no bairro Embaré, em Santos, no litoral de São Paulo.",
-   "De acordo com a Polícia Militar, a corporação foi acionada por volta das 9h41 para atender a uma ocorrência de dano material na Rua São José. Segundo a PM, testemunhas relataram ter tentado localizar o responsável pelo carro por cerca de 30 minutos antes de retirar os animais.",
-   "Um morador da região, de 53 anos, que não quis se identificar, afirmou que o motorista deixou os animais no veículo no início da manhã e que os cães latiam muito enquanto permaneciam dentro do carro sob altas temperaturas.",
-   "Ainda segundo o morador, após a retirada dos cães, algumas pessoas pegaram a chave do carro para impedir que o proprietário saísse do local e acionaram a polícia. Ele recuperou a chave e deixou o local com os animais. A PM confirmou essa informação em nota.",
-   "Vídeos gravados no local mostram o momento em que o grupo quebra o vidro e retira os cachorros. Até a última atualização desta reportagem, não havia informações sobre a localização do responsável pelos animais."
-  ],
-  "tags": [
-   "Santos",
-   "maus-tratos animais",
-   "cães",
-   "Embaré"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Grupo quebra vidro de carro para retirar cachorros deixados no calor em Santos",
-    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/26/grupo-quebra-vidro-de-carro-para-retirar-cachorros-deixados-no-calor-em-santos.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2026/WhatsApp%20Image%202026-06-19%20at%2013.43.54%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:43:35+00:00"
- },
- {
-  "id": "7885e1f835",
-  "slug": "goleiro-e-zagueiro-cometem-falhas-em-gol-bizarro-na-vitoria-do-notts-c-7885e1",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Goleiro e zagueiro cometem falhas em gol bizarro na vitória do Notts County",
-  "linha_fina": "No Boxing Day, o Notts County venceu o Cambridge por 2 a 0 pela terceira divisão inglesa, em um lance marcado por erros do goleiro e do zagueiro.",
-  "corpo": [
-   "O Notts County venceu o Cambridge por 2 a 0 neste sábado, feriado do Boxing Day, em partida válida pela terceira divisão do futebol inglês. O placar foi definido com um lance que chamou a atenção pelos erros sucessivos de dois jogadores da equipe da casa.",
-   "Aos 37 minutos do primeiro tempo, o goleiro Jake Eastwood chutou a bola e acertou as costas do atacante Luka Smyth, do Cambridge. O árbitro deixou o jogo seguir. Smyth ficou com a sobra e finalizou. Eastwood fez defesa parcial, mas, em vez de acompanhar a bola, voltou a reclamar com a arbitragem enquanto ela caía diante do gol.",
-   "Na linha do gol, o zagueiro Liam Bennett tinha condições de afastar o perigo, mas furou o chute, se enrolou na disputa e acabou empurrando a bola para dentro da própria meta. O lance foi registrado como gol contra de Bennett. O técnico do Notts County, Neil Harris, reclamou da decisão, ao afirmar que deveria ter sido marcada falta no goleiro.",
-   "No segundo tempo, Conor Grant ampliou o marcador para 2 a 0 e garantiu a vitória da equipe."
-  ],
-  "tags": [
-   "Notts County",
-   "Boxing Day",
-   "terceira divisão inglesa",
-   "gol contra"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Goleiro tem duas falhas em gol bizarro no Boxing Day da Inglaterra; veja",
-    "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/goleiro-tem-duas-falhas-em-gol-bizarro-no-boxing-day-da-inglaterra-veja.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/A1l0uUIJZwxbe88OiCzngXlHBKE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/25/54878925636_3a0b77e7a6_o.jpg?itok=rgbBFVsK",
-   "credito": "© Lívia Villas Boas/CBF / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:43:40+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "1391bce4ab",
-  "slug": "alckmin-diz-que-nao-ha-decisao-sobre-transferir-o-coaf-para-a-seguranc-1391bc",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Alckmin diz que não há decisão sobre transferir o Coaf para a Segurança Pública",
-  "linha_fina": "Vice-presidente afirma que o órgão costuma ficar vinculado à Fazenda ou ao Banco Central, mas que não há dogma sobre o tema.",
-  "corpo": [
-   "O vice-presidente da República, Geraldo Alckmin (PSB), afirmou neste sábado (26) que ainda não há decisão sobre a transferência do Conselho de Controle de Atividades Financeiras (Coaf) para o Ministério da Segurança Pública, pasta que ele comandará a partir de 2027. A declaração foi dada a jornalistas durante uma visita a uma concessionária de veículos em Brasília.",
-   "Segundo Alckmin, não existe um modelo fixo para a vinculação do órgão de inteligência financeira. Ele disse que o conselho poderia ficar na Segurança, na Justiça, na Fazenda ou na Casa Civil, mas ponderou que, na maioria dos países, o órgão está subordinado ao Ministério da Fazenda ou ao Banco Central.",
-   "Atualmente, o Coaf está vinculado administrativamente ao Banco Central, mas mantém autonomia técnica e operacional. No mesmo evento, Alckmin informou que o governo ainda elabora um decreto que definirá a estrutura do novo ministério e defendeu a atuação conjunta com o Ministério da Defesa, sobretudo no controle de fronteiras, por onde, segundo ele, passam drogas, armas e contrabando.",
-   "Em novembro, o presidente do Coaf, Ricardo Saadi, já havia sido questionado sobre uma eventual mudança de vinculação. Na ocasião, ele afirmou que não cabia a ele opinar sobre o local ideal e que o órgão funcionava adequadamente no Banco Central. Saadi também disse que uma transferência para outro ministério poderia trazer vantagens e desvantagens, que precisariam ser debatidas, e declarou não saber indicar qual seria o melhor local."
-  ],
-  "tags": [
-   "Coaf",
-   "Geraldo Alckmin",
-   "Ministério da Segurança Pública",
-   "Banco Central"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Alckmin diz que não há decisão sobre transferir Coaf e que órgão costuma ficar na Fazenda ou no BC",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alckmin-diz-que-nao-ha-decisao-sobre-transferir-coaf-e-que-orgao-costuma-ficar-na-fazenda-ou-no-bc.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/z4aIjQ88ERH2-Dm2jS_tGwKFiFc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/alvorada_060120jcrz50465244.jpg?itok=mnae8Ck0",
-   "credito": "© José Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:43:44+00:00"
- },
- {
-  "id": "2728255689",
-  "slug": "lucas-guimaraes-se-emociona-em-despedida-do-sbt-apos-tres-anos-272825",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Lucas Guimarães se emociona em despedida do SBT após três anos",
-  "linha_fina": "Apresentador deixa a emissora depois que o programa Eita Lucas! teve sua última edição exibida neste sábado (26).",
-  "corpo": [
-   "O influenciador e apresentador Lucas Guimarães se emocionou ao se despedir do SBT, emissora onde permaneceu por três anos. A última edição do programa Eita Lucas! foi exibida neste sábado (26).",
-   "A atração, que estava sob comando de Guimarães, sairá do ar em 2027, segundo o material disponível. O cancelamento foi motivado pela falta de patrocinadores e pela baixa audiência do programa.",
-   "Durante a despedida, o apresentador afirmou que foi difícil estar na emissora, e não conteve o choro ao falar sobre o período em que esteve no canal."
-  ],
-  "tags": [
-   "Lucas Guimarães",
-   "SBT",
-   "Eita Lucas!",
-   "despedida"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Lucas Guimarães chora em despedida do SBT após três anos: 'Foi difícil estar aqui'",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/lucas-guimaraes-chora-em-despedida-do-sbt-apos-tres-anos-foi-dificil-estar-aqui.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1790276291490-4ff01d235bca?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8dGVsZXZpc2lvbiUyMHN0dWRpbyUyMHNldHxlbnwxfDB8fHwxNzk4MzE3OTk5fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1790276291490-4ff01d235bca?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8dGVsZXZpc2lvbiUyMHN0dWRpbyUyMHNldHxlbnwxfDB8fHwxNzk4MzE3OTk5fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Miguel A Amutio / Unsplash",
-   "autor": "Miguel A Amutio",
-   "autor_url": "https://unsplash.com/@amutiomi?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "A director chair on a stage with a camera on a tripod",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-26T20:43:49+00:00"
- },
- {
-  "id": "960eefe3ed",
-  "slug": "moradores-de-aperibe-e-frecheiras-relatam-falta-de-agua-em-meio-a-onda-960eef",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Moradores de Aperibé e Frecheiras relatam falta de água em meio à onda de calor",
-  "linha_fina": "Concessionária Águas do Rio afirma que sistema de Aperibé opera normalmente e que enviará equipe ao local de Frecheiras.",
-  "corpo": [
-   "Moradores de Aperibé e da região de Frecheiras, em Cambuci, no Noroeste Fluminense, relataram falta de água neste sábado (26), período em que a região enfrenta uma onda de calor. Segundo os relatos, a ausência de abastecimento nas residências tem dificultado atividades básicas do cotidiano, como higiene pessoal, limpeza das casas e preparo de alimentos.",
-   "Os moradores cobram providências da concessionária Águas do Rio e aguardam a normalização do fornecimento.",
-   "Em nota, a Águas do Rio informou que o sistema de abastecimento de Aperibé funciona normalmente neste sábado, sem anormalidades. A empresa explicou que o aumento do consumo provocado pelas altas temperaturas pode causar impactos pontuais no fornecimento, sobretudo em áreas elevadas ou nas extremidades da rede, caso de Frecheiras. Ainda de acordo com a concessionária, não havia pedidos de verificação registrados no local, mas uma equipe será enviada para avaliar a situação.",
-   "Nos últimos dias, problemas no abastecimento também foram relatados em outros municípios da região, como Itaperuna, Miracema, Santo Antônio de Pádua e Bom Jesus do Itabapoana. A situação ocorre em meio a temperaturas elevadas, com sensação térmica que chegou a 47°C nesta semana. Para contato, a concessionária disponibiliza o telefone 0800 195 0 195 e atendimento pelo WhatsApp."
-  ],
-  "tags": [
-   "falta de água",
-   "Aperibé",
-   "Águas do Rio",
-   "onda de calor"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Moradores de Aperibé e Frecheiras reclamam da falta de água em meio à onda de calor",
-    "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/26/moradores-de-aperibe-e-frecheiras-reclamam-da-falta-de-agua-em-meio-a-onda-de-calor.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/rJo4BKdO2T8c77C3aS3QYmnVSgM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/o-chamado-volume-morto-do-sistema-cantareira-comeca-a-ser-usado-divulgacao-sabesp.jpg?itok=Wj2eVI7p",
-   "credito": "© Divulgação/Sabesp / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:43:53+00:00"
- },
- {
-  "id": "e1beadeec6",
-  "slug": "oratorio-anuncia-22-jogadores-para-a-temporada-e-se-prepara-para-a-cop-e1bead",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Oratório anuncia 22 jogadores para a temporada e se prepara para a Copa do Brasil",
-  "linha_fina": "Clube amapaense divulgou elenco, novo treinador e comissão técnica; estreia na Copa do Brasil será contra o Cametá-PA em 7 de janeiro.",
-  "corpo": [
-   "O Oratório, clube do Amapá, anunciou 22 jogadores para a temporada, entre contratações e renovações de atletas que já integravam o elenco. Com o grupo ampliado, a equipe intensifica os treinamentos e a preparação física.",
-   "Entre os nomes divulgados estão Sanderson, Jorge Vinícius, Admilton, Adriel, João Braga, Aldair, Lucas Lobo, Arthur Fink, Lucas Oliveira, Christiel Velber, Diego Santos, Pedro Lucas, Marcos Monitou, Inácio Artifon, Ben Hur, Thalis Lucas, Thauan Pereira, Kaiky Costa, Francisco Mathirso, Dimas, Felipe Bahia e Vitor Lottis. Segundo a diretoria, a lista inclui tanto reforços quanto atletas que permanecem no clube.",
-   "A diretoria também confirmou o novo treinador, Arilson Costa, além de integrantes da comissão técnica: Anderson Cunha, preparador de goleiros, e Marcus Nobre, preparador físico.",
-   "A primeira partida do clube na Copa do Brasil está marcada para 7 de janeiro, contra o Cametá-PA, no Estádio Parque do Bacurau, com transmissão ao vivo pela CBF TV. No Campeonato Amapaense, a estreia será em 24 de janeiro, diante do São José."
-  ],
-  "tags": [
-   "Oratório",
-   "Copa do Brasil",
-   "Amapazão",
-   "futebol amapaense"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Em preparação para a Copa do Brasil, Oratório já anunciou 22 jogadores para a temporada",
-    "url": "https://ge.globo.com/ap/noticia/2026/12/26/em-preparacao-para-a-copa-do-brasil-oratorio-ja-anunciou-22-jogadores-para-a-temporada.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/eZwsAw-i_-fJZhikDn-coMSZhSw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/03/brasil_basquete_fem_bate_chile_sul_americano_2026.jpg?itok=JSdMCp0Z",
-   "credito": "© Divulgação/CBB / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:43:57+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "7b1a97617d",
-  "slug": "torcedores-do-ceara-conhecem-elenco-em-primeiro-treino-aberto-de-2027-7b1a97",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Torcedores do Ceará conhecem elenco em primeiro treino aberto de 2027",
-  "linha_fina": "Treino realizado em Porangabuçu reuniu a torcida alvinegra para apresentação dos jogadores da temporada.",
-  "corpo": [
-   "Torcedores do Ceará puderam acompanhar o primeiro treino aberto da temporada de 2027, realizado na tarde deste sábado (26) no Centro de Treinamento Porangabuçu. A atividade permitiu que os alvinegros conhecessem o grupo formado para os desafios do próximo ano.",
-   "Segundo as informações divulgadas, o clube contratou dez atletas para a temporada. Outros dez jogadores foram promovidos da base ao profissional, e seis integrantes do elenco anterior permanecem no time.",
-   "Imagens do evento mostram a torcida acompanhando as atividades, além do técnico Alex cumprimentando os presentes e de jogadores como Carlinhos, Igor Bohn e Alisson Henry, identificados na divulgação."
-  ],
-  "tags": [
-   "Ceará",
-   "Porangabuçu",
-   "temporada 2027",
-   "treino aberto"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Torcida do Ceará conhece elenco em primeiro treino aberto da temporada de 2027",
-    "url": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/26/torcida-do-ceara-conhece-elenco-em-primeiro-treino-aberto-da-temporada-de-2027.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-26T20:44:10+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "1fb88bf40d",
-  "slug": "policia-investiga-morte-de-adolescente-de-16-anos-atingido-por-tiro-na-1fb88b",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Polícia investiga morte de adolescente de 16 anos atingido por tiro na Cidade de Deus",
-  "linha_fina": "Família suspeita que disparo tenha partido de policial militar; moradores protestaram e a Corregedoria também apura o caso.",
-  "corpo": [
-   "A Polícia Civil do Rio de Janeiro investiga a morte de Daniel dos Santos, de 16 anos, atingido no tórax por um disparo na Cidade de Deus, na zona sudoeste da capital fluminense. O caso está sob responsabilidade da Delegacia de Homicídios da Capital (DHC), segundo a Secretaria de Estado da Polícia Civil (Sepol).",
-   "A família afirma que a bala partiu da arma de um policial militar. De acordo com a Sepol, essa denúncia está sendo apurada. A arma de um policial envolvido foi recolhida e será submetida à perícia, e testemunhas estão sendo ouvidas.",
-   "Em vídeos publicados nas redes sociais, moradores e parentes demonstram indignação. Em um áudio, uma mulher relata que o adolescente soltava bombinhas com outras crianças nas proximidades do Destacamento de Policiamento Ostensivo (DPO) da Polícia Militar quando foi atingido. Um parente pediu que as imagens das câmeras instaladas ao redor do DPO sejam analisadas pelos investigadores.",
-   "Daniel foi levado a uma Unidade de Pronto Atendimento (UPA) da região, mas chegou sem vida. A coordenação da unidade informou que a equipe médica tentou reanimá-lo sem sucesso, e o corpo foi encaminhado ao Instituto Médico Legal (IML).",
-   "Na madrugada deste sábado (26), moradores e familiares protestaram em frente à Unidade de Polícia Pacificadora (UPP) da Cidade de Deus. Os manifestantes bloquearam a Estrada Miguel Salazar Mendes de Moraes, uma das principais vias da localidade, com um ônibus, e atearam fogo em lixeiras.",
-   "A Secretaria de Estado de Polícia Militar (SEPM) informou que um adolescente foi atingido por disparo de arma de fogo na madrugada e não resistiu aos ferimentos. A Corregedoria-Geral da corporação também apura as circunstâncias do ocorrido e afirmou que colabora com a Polícia Civil. Segundo a SEPM, equipes de Rondas Especiais e Controle de Multidão (Recom) e do 18º BPM atuaram no local durante o protesto, a situação foi controlada e o policiamento na região foi reforçado."
-  ],
-  "tags": [
-   "Cidade de Deus",
-   "Polícia Civil",
-   "violência policial",
-   "Rio de Janeiro"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/0QJOVLaGd80OU4rgArvv9OLMCoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0205.jpg?itok=cv20m9RT",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-26T20:30:17+00:00"
- },
- {
-  "id": "e70f3b16b6",
-  "slug": "amigos-organizam-rifas-e-vaquinha-para-ajudar-universitario-ferido-em-e70f3b",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Amigos organizam rifas e vaquinha para ajudar universitário ferido em Vila Velha",
-  "linha_fina": "Frederico Pontoppidan, de 26 anos, sofreu lesão na coluna durante aula de bodyboard na Praia de Itaparica e segue internado em Vitória.",
-  "corpo": [
-   "Um grupo de amigos se mobilizou para arrecadar recursos em favor de Frederico Pontoppidan Barros Guilherme, de 26 anos, conhecido como Freddy. Ele está internado na UTI de um hospital em Vitória desde 8 de dezembro, após um acidente durante uma aula de bodyboard na Praia de Itaparica, em Vila Velha.",
-   "Segundo a família, Freddy havia experimentado o bodyboard pela primeira vez quando foi atingido por uma onda de grande porte, o que provocou uma lesão na coluna. Ele foi encontrado desacordado, de bruços no mar, já ingerindo água, e não conseguia virar o corpo. Desde então, já passou por algumas cirurgias e perdeu parte dos movimentos do corpo.",
-   "Para ajudar a família, que mora com a mãe e a avó em Vila Velha, os amigos organizaram uma vaquinha, rifas e a venda de palha italiana. A vaquinha arrecadou R$ 9 mil em menos de 24 horas e, de acordo com a mãe, Melissa Pontoppidan, já ultrapassa R$ 20 mil. Doações de fraldas, cadeira de rodas e cadeira de banho também foram recebidas, e a família aguarda a chegada de uma cama.",
-   "Melissa afirmou que as amizades do filho a surpreenderam e que a casa da família se tornou ponto de encontro do grupo. Segundo ela, os custos com a recuperação, o tratamento e a adaptação da residência para receber Freddy devem continuar altos. As divulgações das ações são feitas pelas redes sociais do grupo, sob o nome @todospelofreddy."
-  ],
-  "tags": [
-   "Frederico Pontoppidan",
-   "bodyboard",
-   "Vila Velha",
-   "vaquinha"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Amigos fazem rifas e vendem doces para ajudar universitário ferido em aula de bodyboard no ES",
-    "url": "https://www.agazeta.com.br/es/cotidiano/amigos-fazem-rifas-e-vendem-doces-para-ajudar-universitario-ferido-em-aula-de-bodyboard-no-es-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://inovacapixaba.es.gov.br/media/Noticias/Mateus%20%20%281%29.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=qASjD28%2FXEXUtxdaByunOpgBPgvFw2R6pEs3MWy%2FhtE%3D",
-   "credito": "INOVACAPIXABA-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:30:21+00:00"
- },
- {
-  "id": "09a5e1fcf5",
-  "slug": "procura-por-carne-de-porco-cresce-no-fim-do-ano-e-pernil-chega-a-falta-09a5e1",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Procura por carne de porco cresce no fim do ano e pernil chega a faltar no ES",
-  "linha_fina": "Em açougue da Vila Rubim, em Vitória, a demanda por pernil e paleta aumentou com as festas de fim de ano.",
-  "corpo": [
-   "A procura por carne suína aumentou nas festas de fim de ano no Espírito Santo. Em um açougue da Vila Rubim, em Vitória, o pernil chegou a faltar em alguns dias por causa da alta demanda.",
-   "A proprietária do estabelecimento, Lilia Heringer, afirmou que a carne de porco é mais barata e está vendendo bastante, com procura bem maior do que a da carne bovina. No movimento do sábado (26), pernil e paleta estavam entre os cortes suínos mais procurados, em um cenário de confraternizações de fim de ano.",
-   "Entre os apreciadores de carne bovina, cortes como alcatra, contrafilé e picanha seguem em destaque nos churrascos. Para quem ainda vai planejar a compra, Lilia recomenda a alcatra completa, que reúne alcatra, maminha, picanha, contrafilé, fraldinha e chã de dentro, e orienta que a compra não fique para a última hora. O açougue funciona das 6h às 18h e não fecha nos feriados.",
-   "A preferência pela carne suína na virada do ano está ligada a uma crença de origem chinesa, segundo a qual o porco atrai prosperidade por fuçar para a frente, enquanto aves, que ciscam para trás, são evitadas por parte das pessoas. De acordo com a tradição, a carne deve ser servida no centro da mesa, cercada pelos demais alimentos."
-  ],
-  "tags": [
-   "carne de porco",
-   "fim de ano",
-   "Vila Rubim",
-   "pernil"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Símbolo de prosperidade: procura por carne de porco aumenta no fim do ano no ES",
-    "url": "https://www.agazeta.com.br/es/economia/simbolo-de-prosperidade-procura-por-carne-de-porco-aumenta-no-fim-do-ano-no-es-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1628268909376-e8c44bb3153f?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8cG9yayUyMGxlZyUyMG1lYXR8ZW58MXwwfHx8MTc5ODMxNzI3MXww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1628268909376-e8c44bb3153f?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Mnx8cG9yayUyMGxlZyUyMG1lYXR8ZW58MXwwfHx8MTc5ODMxNzI3MXww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Towfiqu barbhuiya / Unsplash",
-   "autor": "Towfiqu barbhuiya",
-   "autor_url": "https://unsplash.com/@towfiqu999999?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "raw meat on brown wooden chopping board",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-26T20:30:25+00:00"
- },
- {
-  "id": "9e30b6e81e",
-  "slug": "motorista-de-25-anos-morre-apos-carro-bater-em-arvore-em-nova-mutum-mt-9e30b6",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Motorista de 25 anos morre após carro bater em árvore em Nova Mutum (MT)",
-  "linha_fina": "Acidente aconteceu na manhã de Natal, em estrada do município a 269 km de Cuiabá; outro ocupante ficou ferido e foi levado ao hospital.",
-  "corpo": [
-   "Um motorista de 25 anos morreu após o carro que conduzia colidir contra uma árvore em uma estrada de Nova Mutum, a 269 quilômetros de Cuiabá. O acidente ocorreu na manhã de quinta-feira (25), dia de Natal. A vítima foi identificada como Marcos Antônio Mendes Pereira Gomes.",
-   "Segundo o Corpo de Bombeiros, a equipe foi acionada por volta das 9h50 para atender a ocorrência, no bairro Reserva Técnica. Ao chegar ao local, os militares retiraram do veículo o outro ocupante, que estava ferido e foi encaminhado ao hospital do município. Não há informações sobre o estado de saúde dele. Já o motorista permanecia preso ao interior do carro e não apresentava sinais vitais.",
-   "O local passou por perícia. A Polícia Civil investiga as causas e as circunstâncias da batida. Até o momento, não há informações oficiais sobre o que levou o veículo a colidir com a árvore."
-  ],
-  "tags": [
-   "acidente de trânsito",
-   "Nova Mutum",
-   "Mato Grosso",
-   "Polícia Civil"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Motorista de 25 anos morre após carro bater em árvore em MT",
-    "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/26/motorista-de-25-anos-morre-apos-carro-bater-em-arvore-em-mt.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/7TCxJNm8zh1eqH_MPOqJce7e0lg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/palinha1.jpg?itok=C2gCstqN",
-   "credito": "© São Paulo Futebol Clube/Acervo / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:30:28+00:00"
- },
- {
-  "id": "9c8936b75b",
-  "slug": "volante-ronald-do-gremio-e-alvo-de-proposta-do-fcsb-da-romenia-9c8936",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Volante Ronald, do Grêmio, é alvo de proposta do FCSB, da Romênia",
-  "linha_fina": "Clube romeno fez oferta pelo jogador, que está emprestado ao Fortaleza e tem contrato com o Grêmio até o fim de 2026.",
-  "corpo": [
-   "O volante Ronald, atualmente emprestado ao Fortaleza e vinculado ao Grêmio, recebeu uma proposta do FCSB, antigo Steaua Bucareste, clube da Romênia. A negociação passaria pela liberação do atleta pelo clube gaúcho, que manteria um percentual dos direitos econômicos em uma eventual venda futura.",
-   "Segundo a reportagem, o FCSB chegou ao valor que o Grêmio pretendia, mas o negócio ainda não foi concluído. Havia também uma conversa entre o clube gaúcho e o Fortaleza, que tinha interesse em manter o jogador e discutia uma renovação até 2027. Uma das possibilidades citadas para a transação seria de 500 mil euros, cerca de R$ 3 milhões.",
-   "Ronald tem contrato com o Grêmio até o fim do próximo ano, e não há perspectiva de aproveitá-lo em Porto Alegre, de acordo com a apuração. A partir de julho, ele poderá assinar pré-contrato e deixar o clube sem custos, caso nenhuma negociação seja concretizada antes disso.",
-   "No Fortaleza desde o início de 2026, o volante disputou 33 partidas, 19 delas como titular, e participou da conquista do acesso à Série A. Cria da base do Grêmio, ele chegou ao clube cearense por empréstimo com opção de compra inicialmente prevista em 1,5 milhão de euros."
-  ],
-  "tags": [
-   "Ronald",
-   "Grêmio",
-   "Fortaleza",
-   "FCSB"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Alvo do Fortaleza, volante do Grêmio tem proposta de clube da Romênia",
-    "url": "https://ge.globo.com/rs/futebol/noticia/2026/12/26/alvo-do-fortaleza-volante-do-gremio-tem-proposta-de-clube-da-romenia.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/I2ODFcIPdDGxYy19Fis8hoQdP_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/renato_portaluppi_renova_com_gremio.jpg?itok=RhReYFn3",
-   "credito": "© Lucas Uebel / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:30:34+00:00"
- },
- {
-  "id": "6a4602a20d",
-  "slug": "ataques-israelenses-matam-nove-palestinos-em-gaza-segundo-defesa-civil-6a4602",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Ataques israelenses matam nove palestinos em Gaza, segundo Defesa Civil",
-  "linha_fina": "Ofensiva ocorre em meio à pressão internacional pelo desarmamento do Hamas e às acusações mútuas de violação do cessar-fogo.",
-  "corpo": [
-   "Ataques israelenses mataram nove palestinos, entre eles uma criança, na Faixa de Gaza neste sábado (26), segundo a Defesa Civil palestina no território, controlado pelo Hamas. A mídia local informou ainda que um dirigente do grupo também morreu. As Forças Armadas de Israel afirmaram ter realizado vários ataques contra terroristas no território e atingido um comandante sênior do Hamas. O grupo não se manifestou de imediato.",
-   "Segundo Mahmoud Basal, porta-voz da Defesa Civil, houve possivelmente mais de cinco operações contra alvos desde as primeiras horas do sábado. A mídia palestina informou que pelo menos duas pessoas mortas e várias feridas foram levadas a hospitais após os bombardeios.",
-   "Os ataques israelenses quase diários continuam desde que Gadi Eisenkot assumiu o cargo de primeiro-ministro de Israel, em 10 de dezembro. Autoridades de saúde palestinas contabilizam pelo menos 57 mortos desde então, entre eles sete crianças e quatro mulheres. As Forças Armadas israelenses citaram o nome de 24 integrantes do Hamas e da Jihad Islâmica visados no período, mas os grupos não divulgam suas baixas e a identidade dos alvos não pôde ser verificada de forma independente.",
-   "No cenário diplomático, Washington e o Conselho da Paz, presidido por Donald Trump, pressionam pelo desarmamento do Hamas. Na segunda-feira (21), o conselho afirmou que os esforços diplomáticos teriam prazo limitado e que a retirada israelense e a reconstrução de Gaza dependeriam de uma desmilitarização verificada. Trump disse, em reunião com Eisenkot, que apoiaria uma ação militar israelense caso o grupo se recuse a se desarmar. O Hamas afirma que só entregará as armas quando Israel se retirar do território. Israel e o Hamas se acusam mutuamente de violar o cessar-fogo.",
-   "Dados do Ministério da Saúde de Gaza indicam que mais de 1.800 palestinos morreram em ataques israelenses desde o cessar-fogo de 2025, muitos deles civis. No mesmo período, cinco soldados israelenses morreram em Gaza em ataques palestinos. Agências humanitárias afirmam que a mudança de governo em Israel ainda não resultou em flexibilização das restrições à entrada de ajuda, e que persiste a escassez de itens essenciais como medicamentos e alimentos.",
-   "Também neste sábado, Alon Nimrodi, pai do primeiro-sargento Tamir Nimrodi, disse que a investigação militar sobre a morte de seu filho reabriu uma ferida já exposta. Tamir, de 18 anos, foi feito refém pelo Hamas em 7 de outubro de 2023, e as Forças Armadas informaram à família que ele muito provavelmente morreu em um ataque aéreo israelense em 9 de outubro de 2023, enquanto estava mantido em um prédio no norte de Gaza. Em comunicado, o Exército classificou o episódio como um incidente grave e trágico e expressou profundo pesar pela morte."
-  ],
-  "tags": [
-   "Gaza",
-   "Israel",
-   "Hamas",
-   "cessar-fogo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Bombardeios de Israel matam nove pessoas em Gaza, dizem autoridades",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/bombardeios-de-israel-matam-nove-pessoas-em-gaza-dizem-autoridades.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/EBUahjKLofh6Yeqpmu5J2V1z644=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/465887-guterres-625x415.jpg?itok=YMzM4Vi9",
-   "credito": "© Foto: ONU/Jean-Marc Ferré (arquivo) / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:30:52+00:00"
- },
- {
-  "id": "49bb48846c",
-  "slug": "maquinas-de-venda-automatica-voltam-as-estacoes-do-metro-de-nova-york-49bb48",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Máquinas de venda automática voltam às estações do metrô de Nova York",
-  "linha_fina": "Após serem retiradas em massa nos anos 1970, equipamentos retornam com produtos de marcas conhecidas e proteção reforçada contra vandalismo.",
-  "corpo": [
-   "A Metropolitan Transportation Authority, responsável pelo sistema de transporte de Nova York, anunciou a instalação de novas máquinas de venda automática em 26 estações do metrô. Os equipamentos ocupam, em sua maioria, bancas de jornal e pontos comerciais desativados. Até o momento, sete estações já receberam as máquinas.",
-   "Segundo Marc Saadia, um dos fundadores da Transit Tech NYC, empresa responsável pelos equipamentos, as máquinas não aceitam dinheiro em espécie, trazem a marca da Coca-Cola e possuem estruturas reforçadas para resistir a um ambiente considerado hostil. O cardápio inclui produtos de consumo amplo, como água com sabor, M&M’s e Doritos. De acordo com Saadia, quem passa pela estação e faz uma compra por impulso costuma buscar algo já conhecido.",
-   "Nem todos os passageiros recebem a mudança com entusiasmo. Pete Davies, de 73 anos, lembrou que as antigas bancas de jornal, operadas por pessoas, garantiam um contato humano que, em sua avaliação, se perdeu com as máquinas. \"Você estabelecia uma conexão com alguém ao fazer aquela transação\", afirmou.",
-   "As máquinas já tiveram papel de destaque no metrô nova-iorquino. No fim do século 19, equipamentos que vendiam chicletes apareceram nas plataformas elevadas. Em 1953, havia cerca de 12 mil máquinas apenas no metrô da cidade, e os chicletes respondiam por mais da metade das vendas. Em 1974, milhares delas foram retiradas, em meio a falhas frequentes, atos de vandalismo e queda nas vendas.",
-   "A volta dos equipamentos ocorre em um contexto de expansão de serviços automatizados, como aplicativos de entrega de comida e caixas de autoatendimento, que reduzem o contato humano nas transações cotidianas."
-  ],
-  "tags": [
-   "metrô de Nova York",
-   "máquinas de venda automática",
-   "MTA",
-   "transporte público"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "A ascensão, a queda e o retorno das máquinas de venda automática",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/a-ascensao-a-queda-e-o-retorno-das-maquinas-de-venda-automatica.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1692128559152-ec9df74a955c?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8c3Vid2F5JTIwdmVuZGluZyUyMG1hY2hpbmV8ZW58MXwwfHx8MTc5ODMxNzI3M3ww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1692128559152-ec9df74a955c?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8c3Vid2F5JTIwdmVuZGluZyUyMG1hY2hpbmV8ZW58MXwwfHx8MTc5ODMxNzI3M3ww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Markus Spiske / Unsplash",
-   "autor": "Markus Spiske",
-   "autor_url": "https://unsplash.com/@markusspiske?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "a vending machine with snacks in it",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-26T20:30:58+00:00"
- },
- {
-  "id": "82ee562f39",
-  "slug": "bombeiros-brasileiros-partem-para-o-paraguai-em-missao-humanitaria-con-82ee56",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Bombeiros brasileiros partem para o Paraguai em missão humanitária contra inundações",
-  "linha_fina": "Equipe de 38 militares de PR, RS e PB vai resgatar ilhados, fazer buscas com cães e distribuir alimentos em Concepción.",
-  "corpo": [
-   "Uma missão humanitária reúne 38 bombeiros militares do Paraná, do Rio Grande do Sul e da Paraíba para atuar no Paraguai, onde chuvas intensas provocaram inundações. As atividades previstas incluem o resgate de pessoas ilhadas, buscas com cães e a distribuição de alimentos e donativos às vítimas. Dos integrantes, 20 são gaúchos e 17 são paranaenses, além de uma militar paraibana.",
-   "Segundo as informações divulgadas, a equipe concentrava-se em Foz do Iguaçu, no oeste do Paraná, e deveria partir na madrugada deste domingo (27). O grupo vai percorrer cerca de 800 quilômetros até Concepción, no norte paraguaio, onde será instalada a base da operação. A previsão é que a missão dure até 7 de janeiro de 2027, podendo ser alterada conforme as necessidades das autoridades locais.",
-   "O envio atende a um pedido de cooperação internacional feito pelo governo do Paraguai. De acordo com o governo paraguaio, mais de 200 mil pessoas tiveram de deixar suas casas desde o início da semana, e o presidente Pedro Alliana decretou estado de catástrofe climática nacional.",
-   "Para atuar nas áreas alagadas, as equipes levam dez caminhonetes 4x4, sete embarcações motorizadas, quatro barcos a remo, quatro balsas de apoio, um caminhão e um furgão de apoio logístico e um cão de busca. O capitão Fábio Lopes, comandante da equipe gaúcha, afirmou que o caminhão também funcionará como estrutura de gerenciamento da operação. Antes da partida, os militares receberiam orientações em Foz do Iguaçu, em reunião com a Secretaria Nacional de Defesa Civil.",
-   "Grande parte dos gaúchos já havia atuado nas enchentes que atingiram o Rio Grande do Sul em 2023 e 2024. Lopes declarou que todos os 20 militares do estado se voluntariaram para a missão internacional, lembrando que, em 2024, corporações de todo o país auxiliaram o Rio Grande do Sul. Os paranaenses integram a Força-Tarefa para Resposta a Desastres do Corpo de Bombeiros do Paraná, voltada a ocorrências de grande porte."
-  ],
-  "tags": [
-   "bombeiros",
-   "Paraguai",
-   "inundações",
-   "missão humanitária"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Resgate de pessoas ilhadas, buscas com cães e distribuição de alimentos: veja como será a missão de bombeiros brasileiros no Paraguai",
-    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/26/missao-bombeiros-paraguai.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/gepxnP5QRh_e8qnLHdxDm6S35QA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/02/53694733898_b1ce055ccd_o.jpg?itok=tK9Ua57B",
-   "credito": "© Foto: Ricardo Stuckert / PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T20:31:03+00:00"
  }
 ]
