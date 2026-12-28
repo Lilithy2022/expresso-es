@@ -1,5 +1,425 @@
 [
  {
+  "id": "479d82fa85",
+  "slug": "anvisa-determina-apreensao-de-lotes-falsificados-do-bioestimulador-scu-479d82",
+  "editoria": "ciencia-saude",
+  "modo": "oficial",
+  "titulo": "Anvisa determina apreensão de lotes falsificados do bioestimulador Sculptra",
+  "linha_fina": "Agência proíbe venda, uso e distribuição de unidades com lotes e validades que não correspondem a produtos legítimos da fabricante.",
+  "corpo": [
+   "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de lotes falsificados do produto Sculptra, bioestimulador de colágeno cuja substância ativa é o ácido polilático. A decisão foi publicada nesta segunda-feira (28) no Diário Oficial da União.",
+   "Segundo a agência, as unidades irregulares apresentam números de lote e datas de validade que não correspondem a nenhum item fabricado ou distribuído pela empresa. A própria detentora do registro, a Galderma Brasil Ltda., comunicou ter identificado no mercado produtos com características diferentes das previstas na embalagem original.",
+   "Foram listados seis lotes atingidos pela medida: 4J1245, 4J1242, 4J1543, 4J1541, 4J1540 e 4J1539. Além da apreensão, a Anvisa proibiu a venda, a distribuição, a fabricação, a divulgação e o uso desses itens.",
+   "A resolução também alcança outro produto. A agência determinou a apreensão e vedou a comercialização e o uso do lote A00221310 do implante bioestimulador de colágeno Radiesse + Lidocaine 1 X 1,5 ml. Esse item também foi identificado pela fabricante como falsificado, com rotulagem em inglês divergente da original.",
+   "Para o produto Radiesse falsificado, as informações informadas pela Anvisa incluem data de validade em 17 de fevereiro de 2028, marcação CE 0123 e código UDI-PI (17)280217(10)A00221310, que ajudam a identificar a unidade irregular."
+  ],
+  "tags": [
+   "Anvisa",
+   "Sculptra",
+   "bioestimulador",
+   "falsificação"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Anvisa proíbe bioestimulador de colágeno falsificado",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/LgIq_MoPTr0PTyBhtIn6CB2iTqw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/17/_mg_7826.jpg?itok=9KlHwBKe",
+   "credito": "© Bruno Peres/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T19:43:11+00:00"
+ },
+ {
+  "id": "580a35a005",
+  "slug": "comissao-da-camara-aprova-regras-para-preceptores-da-residencia-medica-580a35",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Comissão da Câmara aprova regras para preceptores da residência médica",
+  "linha_fina": "Projeto estabelece requisitos mínimos para orientadores de residentes e prevê penalidades para instituições que não cumprirem as normas.",
+  "corpo": [
+   "A Comissão de Saúde da Câmara dos Deputados aprovou, em 9 de dezembro, o Projeto de Lei 967/26, que cria a Política Nacional de Qualificação e Valorização da Preceptoria na Residência Médica. A proposta define regras e padrões mínimos para os médicos que supervisionam e orientam residentes durante a prática clínica, os chamados preceptores.",
+   "Pelo texto, quem quiser atuar como preceptor precisará ter registro no conselho regional de medicina, título de especialista e pelo menos três anos de experiência na área. Os programas de residência também deverão garantir carga horária exclusiva para a supervisão e manter uma proporção adequada entre o número de alunos e de orientadores.",
+   "As instituições que não cumprirem as normas poderão sofrer penalidades que vão da advertência à suspensão de novas vagas, podendo chegar ao descredenciamento do programa. Caberá à Comissão Nacional de Residência Médica fiscalizar e regulamentar as regras.",
+   "O relator da proposta, deputado Beto Preto (PSD-PR), apresentou parecer favorável ao projeto, de autoria do deputado Dr. Luiz Ovando (PP-MS). Para o relator, a valorização dos preceptores ajuda a fixar profissionais qualificados nos programas de residência, o que pode reduzir desigualdades regionais e fortalecer a capacidade formadora das instituições de saúde em todo o país.",
+   "Antes de virar lei, a matéria ainda será analisada, em caráter conclusivo, pela Comissão de Constituição e Justiça e de Cidadania. Depois, o texto precisa ser aprovado pela Câmara e pelo Senado."
+  ],
+  "tags": [
+   "residência médica",
+   "preceptores",
+   "Câmara dos Deputados",
+   "saúde"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Comissão aprova criação de programa para valorizar orientadores na residência médica",
+    "url": "https://www.camara.leg.br/noticias/1332436-comissao-aprova-criacao-de-programa-para-valorizar-orientadores-na-residencia-medica"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261208104234199-768x473.jpeg",
+   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T19:43:15+00:00"
+ },
+ {
+  "id": "4c32822663",
+  "slug": "casos-de-contaminacao-da-agua-aumentam-em-cidades-paulistas-atendidas-4c3282",
+  "editoria": "brasil",
+  "modo": "oficial",
+  "titulo": "Casos de contaminação da água aumentam em cidades paulistas atendidas pela Sabesp",
+  "linha_fina": "Levantamento do Ministério da Saúde aponta 238 registros de E. coli em 106 municípios; sindicato e entidades ligam queda da qualidade a cortes de pessoal após a privatização.",
+  "corpo": [
+   "Um levantamento do Sistema de Informação de Vigilância da Qualidade da Água para Consumo Humano (Sisagua), do Ministério da Saúde, divulgado no dia 18, registrou 238 ocorrências da bactéria Escherichia coli, indicativa de contaminação fecal, na água distribuída em 106 cidades paulistas atendidas pela Sabesp entre dezembro de 2025 e novembro de 2026. Segundo o ministério, esse nível de contaminação está fora dos padrões de potabilidade.",
+   "Em Itapeva, uma alteração no controle químico da água pode ter contribuído para um surto local de gastroenterite, relacionado à multiplicação de um protozoário. Os problemas começaram em setembro e só foram corretamente identificados em novembro. Uma investigação está em andamento para apurar responsabilidades.",
+   "A vereadora Marina Bragante (PSB), integrante da plataforma De Olho na Água SP, responsável pela divulgação dos dados do Sisagua, afirmou que a queda na qualidade está ligada ao modelo de privatização adotado pela companhia e à redução do quadro de funcionários. Amauri Polachi, ex-funcionário da Sabesp e integrante do Observatório dos Direitos à Água e ao Saneamento (Ondas), disse que a diminuição das equipes amplia o tempo de resposta a problemas, já que um mesmo técnico atende várias unidades, algumas em locais de difícil acesso. Ele também citou a possibilidade de economia na gestão de produtos químicos e mudanças no pH como fatores que podem provocar a coloração escura e turva da água, por desprendimento de depósitos nas tubulações de ferro.",
+   "O Ondas ajuizou ação civil pública na Justiça paulista para exigir medidas que garantam a qualidade da água, além de outras duas ações relativas a São José dos Campos e Santos. Na ação de Santos, uma liminar favorável foi concedida em 16 de dezembro, com previsão de multa de até R$ 300 mil por dia em caso de descumprimento.",
+   "A Sabesp afirmou manter ampla estrutura de controle, com mais de 1.200 equipamentos e 192 profissionais especializados, responsáveis por mais de 2 milhões de ensaios por ano. A companhia disse que episódios de coloração podem estar associados à movimentação de sedimentos acumulados nas tubulações, especialmente durante manutenções ou variações de pressão e vazão, e que realiza vistorias, descargas na rede e análises para normalizar o abastecimento.",
+   "No campo trabalhista, o Sindicato dos Trabalhadores em Água, Esgoto e Meio Ambiente do Estado de São Paulo (Sintaema) relatou sobrecarga de trabalho, pressão para pedidos de demissão e problemas na gestão de pessoas. Uma fiscalização do Ministério do Trabalho e Emprego encaminhou 346 autuações ao Ministério Público do Trabalho e identificou mais de 72 mil horas extras não pagas entre abril e setembro de 2026, no valor de R$ 3.503.073,29, devidas a 4.915 trabalhadores. Segundo o auditor-fiscal Renato Bignami, as próximas etapas devem incluir empresas terceirizadas e a apuração de mora contumaz.",
+   "Os dados financeiros da companhia mostram receita líquida ajustada de R$ 5,9 bilhões no terceiro trimestre de 2026, alta de 9% na comparação anual, atribuída pela empresa ao reajuste tarifário e ao aumento de volume. A previsão de dividendos para 2026 é de R$ 2,6 bilhões. O quadro de funcionários soma 9.057 colaboradores, redução de 2,7% em um ano. A Sabesp informou ter realizado dois programas de demissão voluntária, com cerca de 3,8 mil adesões, e contratado cerca de 2 mil profissionais para reforçar equipes de investimentos e universalização. Segundo a empresa, funcionários ouvidos pelo Ministério Público do Trabalho negaram ter sofrido assédio ou discriminação."
+  ],
+  "tags": [
+   "Sabesp",
+   "qualidade da água",
+   "privatização",
+   "saneamento"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Demissões na Sabesp após privatização afetam qualidade da água",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/048nmlAc32aZxwq3_I3qmIVAHJQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/sabesp5.jpg?itok=NrqxQJyp",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-28T19:43:21+00:00"
+ },
+ {
+  "id": "f8f9ed17ee",
+  "slug": "bia-ferreira-se-recupera-de-cirurgia-no-joelho-e-mira-a-terceira-medal-f8f9ed",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Bia Ferreira se recupera de cirurgia no joelho e mira a terceira medalha olímpica",
+  "linha_fina": "Boxeadora baiana, de 34 anos, operou o ligamento cruzado anterior e busca vaga para Los Angeles.",
+  "corpo": [
+   "A boxeadora Beatriz Ferreira, de 34 anos, enfrenta a recuperação de uma cirurgia no joelho esquerdo com o objetivo de conquistar uma terceira medalha olímpica. Considerada a maior referência do boxe feminino brasileiro, a atleta, conhecida internacionalmente como \"The Beast\", tem duas medalhas em Jogos Olímpicos: a prata em Tóquio-2021 e o bronze em Paris-2024.",
+   "A lesão ocorreu em outubro, durante o Pan-Americano de Boxe disputado em Puebla, no México, quando a atleta sofreu uma torção que rompeu o ligamento cruzado anterior. Ela foi operada em 20 de novembro e segue um programa de fisioterapia realizado em três períodos diários, com a intenção de voltar antes do prazo médio de nove meses previsto para esse tipo de recuperação.",
+   "Em entrevista exclusiva ao Estadão, Beatriz afirmou que pretende disputar a vaga brasileira para os Jogos de Los Angeles, no ano que vem, e fazer mais uma luta como profissional. Ela também declarou que planeja seguir no profissionalismo por mais dois anos após os Jogos de 2028, antes de se aposentar.",
+   "Caso conquiste o pódio pela terceira vez, a brasileira se juntaria à chinesa Li Qian, única boxeadora com três medalhas olímpicas, conquistadas no Rio-2016 (bronze), em Tóquio-2021 (prata) e em Paris-2024 (ouro).",
+   "No boxe profissional, Beatriz conquistou o título da Federação Internacional de Boxe entre abril de 2024 e dezembro de 2025, quando foi derrotada pela turca Elif Nur Turhan. Ela soma oito vitórias e uma derrota na categoria, enquanto no circuito olímpico registra 121 vitórias em 130 combates. Na entrevista, a atleta disse que a modalidade ainda sofre com preconceito no país e defendeu mais apoio e eventos para as atletas brasileiras."
+  ],
+  "tags": [
+   "Beatriz Ferreira",
+   "boxe feminino",
+   "Los Angeles 2028",
+   "ligamento cruzado"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Bia Ferreira encara recuperação de cirurgia no joelho de olho na 3ª medalha olímpica",
+    "url": "https://www.agazeta.com.br/mais-esportes/bia-ferreira-encara-recuperacao-de-cirurgia-no-joelho-de-olho-na-medalha-olimpica-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/AVTB94yWC5ecCOiCMonN_CyeGFc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/bia_ferreira_boxe-toquio.jpg?itok=E_vOGwRN",
+   "credito": "© Miriam Jeske/COB / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:43:25+00:00"
+ },
+ {
+  "id": "042151918c",
+  "slug": "pets-sao-permitidos-nas-praias-de-vitoria-caixas-de-som-portateis-sao-042151",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Pets são permitidos nas praias de Vitória; caixas de som portáteis são proibidas",
+  "linha_fina": "Prefeitura informa regras para frequentar a orla da capital na temporada de verão e reforça a fiscalização das áreas de restinga.",
+  "corpo": [
+   "Quem pretende aproveitar as praias de Vitória durante o verão precisa observar as regras de uso da orla. Segundo a Prefeitura de Vitória, animais de estimação podem frequentar a areia, desde que estejam acompanhados pelos responsáveis e usem coleira e guia adequadas ao porte. Já o uso de caixas de som portáteis é proibido, independentemente do volume ou da potência do aparelho.",
+   "A legislação municipal também exige focinheira para cães bravos ou de comportamento agressivo, qualquer que seja o porte do animal. Pela Lei Municipal nº 8.121/2011, alterada pela Lei nº 9.899/2022, o descumprimento pode gerar multa de 15 Valores de Referência do Tesouro Estadual (VRTEs) por animal, equivalente a R$ 74,07 em 2026 e R$ 77,50 a partir de 1º de janeiro de 2027. Os tutores devem ainda recolher as fezes e descartá-las em local apropriado.",
+   "No caso das caixas de som, a vedação está prevista no Decreto Municipal nº 17.304/2018 e vale em praias, calçadões e demais espaços públicos da capital durante todo o ano. Quem desrespeitar a norma pode ser multado em valores que variam de cerca de R$ 700 a R$ 2,7 mil, além de ter o equipamento apreendido.",
+   "A prefeitura também alerta para a proteção da restinga, vegetação considerada importante para a preservação ambiental das praias. É proibido instalar mesas, cadeiras e outros equipamentos sobre essa área. Segundo o município, as equipes farão ações de orientação, preferencialmente no início da manhã, além de fiscalizações ao longo da temporada de verão de 2027.",
+   "Para denunciar irregularidades, moradores e turistas podem acionar o Disque-Silêncio de Vitória, que funciona 24 horas, inclusive em fins de semana e feriados, pelo telefone 156 (Fala Vitória), pelo site da prefeitura ou pelo aplicativo Vitória Online. O atendimento geral do Fala Vitória funciona das 8h às 22h."
+  ],
+  "tags": [
+   "praias de Vitória",
+   "Prefeitura de Vitória",
+   "regras da orla",
+   "caixas de som"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Pets e caixas de som: veja o que pode e o que é proibido nas praias de Vitória",
+    "url": "https://www.folhavitoria.com.br/cotidiano/pets-e-caixas-de-som-veja-o-que-pode-e-o-que-e-proibido-nas-praias-de-vitoria/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/02/15/145123/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:43:30+00:00"
+ },
+ {
+  "id": "88d95395a0",
+  "slug": "yamaha-lanca-r15-abs-connected-2027-com-conectividade-bluetooth-e-nova-88d953",
+  "editoria": "tecnologia",
+  "modo": "resumo",
+  "titulo": "Yamaha lança R15 ABS Connected 2027 com conectividade Bluetooth e novas cores",
+  "linha_fina": "Modelo esportivo de 155 cc ganha app Yamaha Motor On, interruptor de cavalete e três opções de cor, com preço sugerido de R$ 23.790.",
+  "corpo": [
+   "A Yamaha apresentou a linha 2027 da R15 ABS, esportiva de 155 cc, agora na versão Connected. O modelo passou a contar com conectividade, interruptor de cavalete lateral e novas opções de cores e grafismos. O preço público sugerido é de R$ 23.790, sem incluir frete e seguro. A fabricante informa que a moto tem três anos de garantia e Revisão Preço Fixo.",
+   "A conexão é feita por Bluetooth com o smartphone, por meio do aplicativo Yamaha Motor On. Pelo aplicativo, o piloto pode acompanhar o consumo médio de combustível, o histórico de viagens, que pode ser compartilhado em redes sociais, e o cronograma de manutenção. O app também mostra a última localização de pareamento da moto e um ranking Eco, que compara a eficiência da condução com a de outros pilotos.",
+   "Outra novidade é o interruptor do cavalete lateral, que impede o funcionamento da motocicleta quando o descanso está abaixado, o que, segundo a Yamaha, protege o piloto de uma possível queda. A R15 ABS Connected 2027 está disponível nas cores Cinza Stone e Midnight Black, ambas metálicas, além da Racing Blue.",
+   "Segundo a fabricante, o motor tem refrigeração líquida e sistema de atuação de válvula variável (VVA), único na categoria esportiva de baixa cilindrada, de acordo com a empresa. O propulsor desenvolve 18,8 cavalos de potência a 10 mil rotações por minuto e 1,5 kgfm de torque a 8.500 rpm. A Yamaha afirma que o VVA melhora a resposta em baixas rotações e contribui para a economia de combustível, com consumo de 54,7 km/l em trajetos urbanos e autonomia de até 600 quilômetros com tanque de 11 litros.",
+   "O conjunto inclui câmbio de seis marchas, embreagem assistida e deslizante, freio a disco com ABS nas duas rodas, suspensão dianteira com garfo telescópico e traseira em alumínio, além de painel digital com indicador de troca de marcha, o Shift Light. A moto também traz quadro Deltabox e rodas de liga leve de 17 polegadas."
+  ],
+  "tags": [
+   "Yamaha R15",
+   "motos",
+   "Yamaha Motor On",
+   "lançamento"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Yamaha apresenta a nova R15 ABS com sistema Connected, novas cores e grafismos",
+    "url": "https://www.agazeta.com.br/motor/contagiante-tecnologica-e-esportiva-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-28T19:43:34+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "28f0532efb",
+  "slug": "fortaleza-nao-descarta-venda-de-mando-de-campo-na-serie-a-de-2027-28f053",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Fortaleza não descarta venda de mando de campo na Série A de 2027",
+  "linha_fina": "Clube cita obras e shows na Arena Castelão e diz que negocia com a CBF a data do jogo contra o Flamengo.",
+  "corpo": [
+   "O Fortaleza não descarta a possibilidade de vender o mando de campo de partidas da Série A do Campeonato Brasileiro de 2027. A informação foi dada pelo membro do conselho de administração da SAF tricolor, Bruno Acioli, em coletiva realizada nesta segunda-feira (28).",
+   "Segundo o dirigente, a Arena Castelão, em Fortaleza, ficará fechada durante parte do ano por causa da Copa do Mundo feminina, que terá nove partidas no estádio entre junho e julho. Acioli afirmou que, atualmente, não há perspectiva concreta de venda do mando de campo, mas disse não considerar a hipótese impossível.",
+   "Outro ponto de preocupação é a partida contra o Flamengo, marcada para o período de 7 a 9 de agosto. A data coincide com um show da cantora Xuxa, previsto para o dia 8 no mesmo estádio. De acordo com Acioli, o clube já iniciou conversas com a CBF para transferir o confronto, processo que, segundo ele, envolve questões políticas dentro da entidade, já que não seria apenas uma alteração de horário, mas o cancelamento do jogo e a remarcação para outra data. O dirigente também afirmou que levar a partida para o estádio Presidente Vargas (PV) representaria prejuízo financeiro, por ser a única alternativa na capital cearense. Além da apresentação de Xuxa, a Arena também receberá um show do tenor Andrea Bocelli no segundo semestre de 2027.",
+   "O Fortaleza também avalia outras possibilidades de estádios na região, já que a Arena Castelão estará indisponível em parte do período. A venda de mando de campo não é inédita no clube: em agosto de 2026, para arcar com a folha salarial, o time negociou a segunda partida contra o Palmeiras, pelas oitavas de final da Copa do Brasil, operação que rendeu R$ 2,2 milhões aos cofres do clube."
+  ],
+  "tags": [
+   "Fortaleza",
+   "Série A",
+   "Arena Castelão",
+   "mando de campo"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Fortaleza não descarta venda de mando de campo na Série A de 2027; entenda",
+    "url": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/28/fortaleza-nao-descarta-venda-de-mando-de-campo-na-serie-a-de-2027-entenda.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/2VGtJx_h3MCmdTGI8ZTfrSa2E_0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/1571277039392.jpg?itok=5lhY-nG1",
+   "credito": "© Alexandre vida/Flamengo/CBF / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:43:40+00:00"
+ },
+ {
+  "id": "f17c7f3b1e",
+  "slug": "lula-deve-apoiar-pedido-de-cuba-para-debate-da-onu-sobre-ataques-dos-e-f17c7f",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Lula deve apoiar pedido de Cuba para debate da ONU sobre ataques dos EUA",
+  "linha_fina": "Governo brasileiro pretende pedir participação em reunião de emergência do Conselho de Segurança após bombardeio em Havana.",
+  "corpo": [
+   "O governo do presidente Luiz Inácio Lula da Silva (PT) pretende apoiar formalmente o pedido apresentado por Cuba para que os ataques norte-americanos contra a ilha sejam discutidos em uma reunião de emergência do Conselho de Segurança da ONU. Como o Brasil não ocupa atualmente um assento rotativo no órgão, a gestão petista também deve solicitar a possibilidade de participar do encontro e fazer uma fala.",
+   "Horas após os bombardeios dos Estados Unidos contra instalações no porto de Havana, o regime cubano pediu à presidência de turno do Conselho, atualmente exercida pela Libéria, que o assunto fosse levado à mesa. O pedido de participação de um país não integrante do colegiado também deve ser encaminhado ao país africano. Segundo a agência Reuters, ainda não há data definida, mas a expectativa é de que a discussão ocorra já na terça-feira (29).",
+   "Caso seja autorizado, o Brasil poderá apresentar seus argumentos após a manifestação dos 15 integrantes do grupo, sem direito a voto em eventual deliberação. Rússia e China também pediram uma reunião de emergência sobre a ofensiva. Os Estados Unidos, por serem membros permanentes, podem vetar qualquer resolução crítica à operação. Cuba também requisitou debate na Assembleia-Geral da ONU.",
+   "Em entrevista à GloboNews, Celso Amorim, assessor especial do presidente, afirmou que Lula pretende enviar uma carta aberta ao Conselho sobre a situação, sem detalhar o conteúdo. Em nota, o Ministério das Relações Exteriores classificou a ação como \"flagrante violação do direito internacional e da Carta das Nações Unidas\" e reafirmou compromisso com a soberania e a autodeterminação dos povos.",
+   "Já o presidente Donald Trump declarou em publicação na rede Truth Social que a operação foi um ataque de \"precisão\" ordenado por ele, destinado a eliminar um programa cubano de drones e mísseis, e que a instalação militar e o estaleiro no porto de Havana foram destruídos."
+  ],
+  "tags": [
+   "Cuba",
+   "ONU",
+   "Lula",
+   "Estados Unidos"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Governo Lula deve apoiar pedido de Cuba para que Conselho da ONU discuta ataques dos EUA",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-deve-apoiar-pedido-de-cuba-para-que-conselho-da-onu-discuta-ataques-dos-eua.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/IylG5SOVGQfsGRZOj1H3GDAgCl4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/lider.jpg?itok=OFJq0Hk0",
+   "credito": "© Joedson Alves/ Marcelo Camargo/ José Cruz/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:43:46+00:00"
+ },
+ {
+  "id": "46e33bb04c",
+  "slug": "bombeiros-brasileiros-resgatam-10-pessoas-de-mesma-familia-ilhadas-por-46e33b",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Bombeiros brasileiros resgatam 10 pessoas de mesma família ilhadas por cheia no Paraguai",
+  "linha_fina": "Equipes do Paraná e do Rio Grande do Sul também retiraram outras 20 pessoas isoladas pela subida do Rio Paraguai, em Concepción.",
+  "corpo": [
+   "Bombeiros militares do Paraná e do Rio Grande do Sul resgataram 10 integrantes de uma mesma família que ficaram ilhados após a cheia do Rio Paraguai, no município de Concepción, no Paraguai. A ação ocorreu nesta segunda-feira (28), nas primeiras horas da missão humanitária brasileira em áreas alagadas. Segundo a tenente-coronel Cecília Lima, do Corpo de Bombeiros Militar da Paraíba e coordenadora operacional da missão, os moradores resistiam em deixar a casa, mas a elevação do nível do rio acabou impedindo a saída do imóvel. Além desse grupo, os militares retiraram outras 20 pessoas que também estavam isoladas.",
+   "A chegada das equipes ocorre em meio a uma crise provocada pelas chuvas no país vizinho. De acordo com o governo paraguaio, mais de 200 mil pessoas tiveram de deixar suas casas desde o início da semana. O presidente Pedro Alliana decretou estado de catástrofe climática nacional.",
+   "Com embarcações, os bombeiros percorrem áreas onde as águas do Rio Paraguai ultrapassaram o leito, com o objetivo de mapear regiões de risco e localizar pessoas e animais que ainda possam estar isolados. Nas primeiras buscas, as equipes também encontraram animais em diferentes pontos da cidade. As famílias resgatadas são encaminhadas a abrigos organizados pela Secretaria Nacional de Emergência (SEN) do Paraguai, órgão equivalente à Defesa Civil brasileira.",
+   "A missão reúne 17 bombeiros militares do Paraná e 20 do Rio Grande do Sul, mobilizados pelo Governo Federal a pedido das autoridades paraguaias. A operação integra o Programa Resposta em Ações Integradas para Atuação em Situações de Desastres (Respad), da Secretaria Nacional de Segurança Pública, tem apoio do Ministério da Integração e do Desenvolvimento Regional e é coordenada pela Agência Brasileira de Cooperação, vinculada ao Ministério das Relações Exteriores. O grupo levou caminhonetes 4x4, embarcações a motor e barcos a remo.",
+   "Além dos resgates, as equipes devem auxiliar na distribuição de alimentos e água potável às famílias acolhidas nos abrigos. As atividades seguem nesta segunda-feira e na terça-feira (29). A previsão é que a missão se estenda até 7 de janeiro de 2027, podendo ser alterada conforme as condições climáticas e as necessidades das autoridades paraguaias."
+  ],
+  "tags": [
+   "Paraguai",
+   "inundações",
+   "bombeiros",
+   "resgate"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Bombeiros brasileiros resgatam 10 pessoas da mesma família que ficaram ilhadas após inundações no Paraguai",
+    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/28/bombeiros-brasileiros-resgatam-familia-paraguai.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/gepxnP5QRh_e8qnLHdxDm6S35QA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/02/53694733898_b1ce055ccd_o.jpg?itok=tK9Ua57B",
+   "credito": "© Foto: Ricardo Stuckert / PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:43:52+00:00"
+ },
+ {
+  "id": "13fd526a35",
+  "slug": "moraes-rejeita-visita-de-malafaia-a-bolsonaro-apos-troca-de-criticas-c-13fd52",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Moraes rejeita visita de Malafaia a Bolsonaro após troca de críticas com Carlos",
+  "linha_fina": "Ministro do STF cita disputa no espectro político e diz que defesa não apresentou fundamentos específicos para o encontro com o pastor.",
+  "corpo": [
+   "O ministro do Supremo Tribunal Federal Alexandre de Moraes rejeitou, nesta segunda-feira (28), o pedido da defesa do ex-presidente Jair Bolsonaro (PL) para que ele recebesse a visita do pastor Silas Malafaia, líder da Assembleia de Deus.",
+   "Na decisão, Moraes afirmou que a defesa não apresentou fundamentos específicos que justificassem o encontro. Ele também citou as críticas trocadas nas redes sociais entre Malafaia e o senador eleito Carlos Bolsonaro (PL-SC), filho do ex-presidente, e afirmou ser notório que a reunião envolveria disputa no âmbito do espectro político do ex-presidente.",
+   "Segundo o ministro, o pedido buscava autorização para que Bolsonaro exercesse parcialmente seus direitos políticos, com reuniões e articulações para atuar diretamente nas decisões de seu campo político. Bolsonaro foi condenado a 27 anos e 3 meses de prisão por tentativa de golpe de Estado e, com a condenação, perdeu os direitos políticos, entre eles o de participar de reuniões e articular candidaturas. Atualmente ele cumpre pena em regime domiciliar por problemas de saúde.",
+   "O desentendimento começou em 22 de dezembro, quando Malafaia afirmou, em entrevista ao jornal Correio da Manhã, que os filhos do ex-presidente \"são o que são porque têm o nome de Bolsonaro\". Na ocasião, ele defendeu o deputado Nikolas Ferreira (PL-MG) da acusação de que o parlamentar deveria o sucesso político ao ex-presidente.",
+   "No sábado (26), Carlos Bolsonaro publicou no X que o pai poderia ter aceitado um pedido de visita por educação, mas nunca se colocaria contra os filhos, sem citar o pastor nominalmente. No mesmo dia, Malafaia respondeu que pedidos de visita ao ex-presidente só ocorrem com autorização do próprio Bolsonaro.",
+   "Na mesma decisão, Moraes autorizou a visita do padre Paulo Marcelo Jordão, responsável pela assistência religiosa ao ex-presidente quando ele estava preso na Papudinha, unidade do Complexo Penitenciário da Papuda voltada para autoridades e militares."
+  ],
+  "tags": [
+   "Alexandre de Moraes",
+   "Jair Bolsonaro",
+   "Silas Malafaia",
+   "STF"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-rejeita-visita-de-malafaia-a-bolsonaro-apos-pastor-criticar-filhos-do-ex-presidente.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/x8ythuPP6VjUf-vpl-GGa6grCEc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/26/lula6278.jpg?itok=n0DKQsck",
+   "credito": "© Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:43:57+00:00"
+ },
+ {
+  "id": "a2e26d9a26",
+  "slug": "prefeitura-investiga-surto-de-diarreia-e-vomito-em-predio-na-zona-oest-a2e26d",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Prefeitura investiga surto de diarreia e vômito em prédio na zona oeste de SP",
+  "linha_fina": "Cerca de 34 pessoas tiveram sintomas em edifício da avenida Pompeia; suspeita recai sobre a água, mas causa ainda não foi confirmada.",
+  "corpo": [
+   "A Prefeitura de São Paulo apura as causas de um possível surto de doença gastrointestinal em um edifício residencial da avenida Pompeia, na zona oeste da capital. Segundo a Secretaria Municipal da Saúde (SMS), o caso chegou ao órgão no sábado (26) e é investigado pela Coordenadoria de Vigilância em Saúde (Covisa). Na segunda-feira (28), técnicos estiveram no prédio para coletar amostras de água em vários pontos, inclusive dentro dos apartamentos.",
+   "Desde terça-feira (22), 34 pessoas apresentaram diarreia, vômitos e, em alguns casos, febre, conforme levantamento feito por uma moradora. Foram 32 dos 52 moradores do prédio, além de uma funcionária da portaria e uma visitante. Os casos se concentraram em cerca de 48 horas e atingiram 13 apartamentos, distribuídos por nove andares. Vários doentes precisaram de atendimento hospitalar, e parte relevante da população do edifício é formada por idosos, grupo mais exposto à desidratação.",
+   "A água do condomínio é, até agora, o único fator de exposição comum identificado, o que levanta a suspeita de transmissão hídrica. As autoridades, no entanto, afirmam que a confirmação depende de investigação técnica, epidemiológica e laboratorial. A água da região vem do sistema Cantareira, e, segundo a SMS, não foram registrados problemas semelhantes na vizinhança ou em outras áreas abastecidas pelo mesmo sistema.",
+   "Em nota, a Sabesp afirma que a água fornecida ao imóvel atende aos padrões de potabilidade do Ministério da Saúde, conforme vistoria técnica acompanhada pelo síndico. A companhia disse ter verificado outros três imóveis na avenida sem identificar alterações e não ter registros anteriores de reclamações sobre a qualidade da água na região. Afirmou ainda que a manutenção das instalações internas, incluindo a limpeza dos reservatórios, é responsabilidade do usuário.",
+   "Moradores relatam mudanças na rotina. A consultora de marketing Danielle de Oliveira, 47, disse que também teve sintomas na terça-feira e só conseguiu fazer a primeira refeição sólida no sábado. Ela cobra da Sabesp testes bacterianos de cultura e afirma que outros órgãos públicos também precisam se manifestar. O síndico, Juvenal Faria, 66, disse que consome a água do prédio sem filtrar e não teve sintomas, mas que três de seus filhos adoeceram, e que há casos tanto entre quem bebeu a água do edifício quanto entre quem não bebeu. Ele informou que uma análise particular de potabilidade foi agendada para 4 de janeiro e que tentará antecipá-la.",
+   "Ocorrências podem ser comunicadas à Sabesp pelo telefone 0800 055 0195, pelo WhatsApp (11) 3388-8000 ou pela Agência Virtual no site da companhia."
+  ],
+  "tags": [
+   "surto diarreia",
+   "Sabesp",
+   "avenida Pompeia",
+   "vigilância sanitária"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Prefeitura investiga surto de diarreia e vômito em moradores de prédio na zona oeste de São Paulo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/prefeitura-investiga-surto-de-diarreia-e-vomito-em-moradores-de-predio-na-zona-oeste-de-sao-paulo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:44:03+00:00"
+ },
+ {
+  "id": "bff338c4c4",
+  "slug": "record-antecipa-cortes-e-demite-apresentadora-do-balanco-geral-na-bahi-bff338",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Record antecipa cortes e demite apresentadora do Balanço Geral na Bahia",
+  "linha_fina": "Emissora adianta para agora reduções de custos previstas para 2027; cerca de 110 demissões devem ocorrer até março, segundo informou aos sindicatos.",
+  "corpo": [
+   "A Record antecipou para esta segunda-feira (28) os cortes que havia planejado para reduzir custos em 2027 e promoveu demissões. Entre os desligados está Tiale Acrux, que apresentava o Balanço Geral em Salvador, na Bahia.",
+   "Além da versão local do telejornal, Tiale também atuava como repórter do Fala Brasil, programa de alcance nacional da emissora.",
+   "Segundo a Record informou aos sindicatos, cerca de 110 demissões devem ocorrer até março. O material consultado não detalha os critérios adotados nem o número de desligamentos por praça ou por programa."
+  ],
+  "tags": [
+   "Record",
+   "Balanço Geral",
+   "demissões",
+   "Tiale Acrux"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Record antecipa cortes de 2027 e demite apresentadora do Balanço Geral na Bahia",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/record-antecipa-cortes-de-2027-e-demite-apresentadora-do-balanco-geral-na-bahia.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1742805382148-48e9953ad797?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Nnx8dGVsZXZpc2lvbiUyMG5ld3Nyb29tJTIwc3R1ZGlvfGVufDF8MHx8fDE3OTg0ODcyODV8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1742805382148-48e9953ad797?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Nnx8dGVsZXZpc2lvbiUyMG5ld3Nyb29tJTIwc3R1ZGlvfGVufDF8MHx8fDE3OTg0ODcyODV8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "mustafa alabri / Unsplash",
+   "autor": "mustafa alabri",
+   "autor_url": "https://unsplash.com/@musgraphic?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "This is an empty modern news studio set",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-28T19:44:07+00:00"
+ },
+ {
   "id": "be29cfad17",
   "slug": "parque-da-fonte-grande-amplia-horario-para-a-6a-edicao-do-projeto-por-be29cf",
   "editoria": "grande-vitoria",
@@ -194,10 +614,16 @@
     "url": "https://www.folhavitoria.com.br/pet/hospital-veterinario-de-cariacica-comeca-a-atender-nesta-segunda/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-28T18:52:37+00:00",
+  "imagem": {
+   "url": "https://saude.es.gov.br/media/3%20fase%20inquerito/WhatsApp%20Image%202025-06-12%20at%2015.41.45.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=%2BYV6xuuEKfO1yIa9ZtsXA4ixDorZYcIStMeRA8u3S0A%3D",
+   "credito": "https://www.flickr.com/photos/188374953@N05/albums/72177720326812031 / Sesa-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:48:09+00:00",
   "_aviso": 188,
-  "_aviso_em": "2026-12-28T19:02:30+00:00"
+  "_aviso_em": "2026-12-28T19:02:30+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "a54012d5b4",
@@ -776,7 +1202,12 @@
     "url": "https://www.agazeta.com.br/hz/tv-e-famosos/fas-se-reunem-para-fotografar-virginia-fonseca-em-casa-alugada-em-alagoas-para-o-reveillon-1226"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/qBVV7q6oQaHC-HBzlkFHi-1mAB4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/13/lula2326.jpg?itok=J0qcjobg",
+   "credito": "Lula Marques/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-28T18:43:48+00:00",
   "sem_foto_ok": true
  },
@@ -1550,10 +1981,16 @@
     "url": "https://www.folhavitoria.com.br/pet/cade-meu-pet-gatinha-de-quase-2-meses-e-resgatada-na-br-262-com-queimaduras-nas-patas-e-procura-um-lar/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-28T17:43:24+00:00",
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/Fachadas%20Delegacias/DEPMA.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-28T19:48:10+00:00",
   "_aviso": 181,
-  "_aviso_em": "2026-12-28T17:48:46+00:00"
+  "_aviso_em": "2026-12-28T17:48:46+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "3524aa24b5",
@@ -20698,428 +21135,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-26T18:43:32+00:00"
- },
- {
-  "id": "78287836ce",
-  "slug": "lula-diz-que-ja-escolheu-quase-toda-a-equipe-e-adia-anuncios-para-o-fi-782878",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Lula diz que já escolheu quase toda a equipe e adia anúncios para o fim do ano",
-  "linha_fina": "Presidente eleito confirma Gilberto Kassab nas Cidades e Fátima Bezerra nas Mulheres, e afirma que parte das indicações será divulgada na virada de 2026 para 2027.",
-  "corpo": [
-   "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que já definiu quase todos os integrantes de seu ministério para o próximo mandato, mas disse que pretende deixar parte dos anúncios para o fim do ano. Em transmissão ao vivo com o deputado federal André Janones (Avante-MG), ele confirmou os nomes de Gilberto Kassab (PSD), que será ministro das Cidades, e de Fátima Bezerra, que assumirá o Ministério das Mulheres.",
-   "Ao comentar a escolha de Kassab, Lula afirmou que um ex-prefeito de São Paulo reeleito no cargo tem direito de ocupar qualquer ministério no país. Sem citar nomes, o presidente também indicou que Domingos Neto (PSD-CE), convidado para o Ministério da Agricultura e Pecuária, fará parte da gestão. Segundo ele, algumas indicações serão divulgadas em 31 de dezembro, à meia-noite, ou no primeiro dia de janeiro de 2027, embora tenha mencionado outras datas possíveis.",
-   "Na quarta-feira (23), o presidente já havia anunciado mais dez nomes, entre eles o de Camilo Santana (PT) para a Casa Civil, Gleisi Hoffmann (PT-PR) para o Desenvolvimento e Assistência Social e Guilherme Boulos (PT-SP) para a Secretaria-Geral da Presidência. Com isso, chegou a 18 nomes confirmados. A previsão é que o novo governo, que assume em janeiro de 2027, tenha 41 ministros, número recorde.",
-   "O cenário no Congresso deve exigir negociações. O Legislativo terá maior presença de partidos de direita e centro-direita, e o Executivo não possui maioria própria nas duas Casas. Lula afirmou que os partidos que indicarem ministros assumiram o compromisso de se alinhar à base do governo e que, caso uma legenda não vote com o Executivo, seus ministros serão convidados a deixar o cargo. Ele também disse que os indicados passam por análise da Abin e da Polícia Federal para evitar nomes denunciados ou envolvidos em casos de corrupção.",
-   "Antes do Natal, o futuro ministro da Fazenda, Luiz Carlos Trabuco, também anunciou sua equipe, com George Santoro como secretário-executivo, Felipe Salto no Tesouro Nacional e Samuel Pessôa na Secretaria de Política Econômica. Na mesma semana, Lula confirmou Rui Costa (PT) para o Ministério de Minas e Energia, indicação sugerida pelo PT da Bahia."
-  ],
-  "tags": [
-   "Lula",
-   "ministério",
-   "Gilberto Kassab",
-   "governo federal"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra",
-    "url": "https://www.agazeta.com.br/brasil/lula-adia-anuncio-de-equipe-ministerial-completa-mas-confirma-kassab-e-fatima-bezerra-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/L2kxCoiUe9d13IkFxkfFA-UKmSg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/fatimakassab.jpg?itok=pN0KkBsZ",
-   "credito": "© Fabio Rodrigues-Pozzebom e Wilson Dias/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T18:43:36+00:00"
- },
- {
-  "id": "08bb16a742",
-  "slug": "homem-e-morto-a-tiros-apos-discussao-em-competicao-de-som-automotivo-e-08bb16",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Homem é morto a tiros após discussão em competição de som automotivo em Boa Vista",
-  "linha_fina": "José Alejandro Guevara, de 30 anos, foi baleado na zona Oeste da capital roraimense; polícia investiga o caso.",
-  "corpo": [
-   "Um homem identificado como José Alejandro Guevara, de 30 anos, foi morto a tiros na noite de quinta-feira (25), no bairro Alvorada, na zona Oeste de Boa Vista. De acordo com a Polícia Militar, ele foi levado para um terreno baldio após uma discussão ocorrida durante uma competição de som automotivo.",
-   "O crime aconteceu na Avenida dos Garimpeiros. A Polícia Militar foi acionada por volta das 19h45. Ao chegar ao local, os policiais encontraram José Alejandro aparentemente sem sinais vitais, com um ferimento na região da cabeça. A morte foi confirmada por um perito criminal. O suspeito não foi identificado até a publicação desta matéria.",
-   "Equipes da Delegacia-Geral de Homicídios (DGH), da Perícia Criminal e do Instituto Médico Legal (IML) estiveram no local. O caso foi encaminhado à Polícia Civil, que segue com as investigações para esclarecer a autoria do crime."
-  ],
-  "tags": [
-   "homicídio",
-   "Boa Vista",
-   "Polícia Civil",
-   "som automotivo"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Homem é morto a tiros após discussão durante competição de som automotivo em Boa Vista",
-    "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/26/homem-e-morto-a-tiros-apos-discussao-durante-competicao-de-som-automotivo-em-boa-vista.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1708534925934-cbdff25be22c?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8cG9saWNlJTIwY3JpbWUlMjBzY2VuZXxlbnwxfDB8fHwxNzk4MzEwNzU0fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1708534925934-cbdff25be22c?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8cG9saWNlJTIwY3JpbWUlMjBzY2VuZXxlbnwxfDB8fHwxNzk4MzEwNzU0fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "Roman Rezor / Unsplash",
-   "autor": "Roman Rezor",
-   "autor_url": "https://unsplash.com/@therezor?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "a police car parked on the side of the road",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-26T18:43:41+00:00"
- },
- {
-  "id": "3d8a71344c",
-  "slug": "uberlandia-anuncia-o-meia-gustavinho-revelado-pelo-america-mg-3d8a71",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Uberlândia anuncia o meia Gustavinho, revelado pelo América-MG",
-  "linha_fina": "Jogador de 25 anos tem passagens pelo Grêmio e pelo Athletic e é o sexto reforço confirmado para a temporada 2027.",
-  "corpo": [
-   "O Uberlândia anunciou neste sábado a contratação do meia Gustavinho, de 25 anos. O jogador é canhoto, tem perfil ofensivo e foi revelado pelo América-MG. Ele chega para disputar posições no setor central, onde o clube já conta com Tomas Bastos.",
-   "Gustavinho teve uma trajetória de empréstimos e clubes diferentes. Em 2023, foi emprestado pelo América-MG ao Grêmio, onde conquistou o Campeonato Gaúcho e a Recopa Gaúcha. No ano seguinte, retornou ao América-MG, mas teve poucas oportunidades. Em 2026, transferiu-se para o Athletic, onde disputou a Série B do Campeonato Brasileiro e a Copa do Brasil, somando oito partidas, sem gols ou assistências. Em cinco delas, entrou saindo do banco de reservas.",
-   "Com a contratação, o Uberlândia chegou a seis reforços confirmados para a temporada 2027. Também foram anunciados o goleiro Georgemy, o lateral Douglas Silva, o volante Kayllan e os atacantes Igor Bolt e Alason Carioca.",
-   "O clube estreia na temporada no dia 6 de janeiro, quarta-feira, às 19h30, contra o Betim, em partida fora de casa válida pela 1ª rodada do Campeonato Mineiro."
-  ],
-  "tags": [
-   "Uberlândia",
-   "Gustavinho",
-   "Campeonato Mineiro",
-   "contratações"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Uberlândia anuncia meia Gustavinho, campeão com o Grêmio e ex-Athletic",
-    "url": "https://ge.globo.com/mg/triangulo-mineiro/futebol/times/uberlandia/noticia/2026/12/26/uberlandia-anuncia-meia-gustavinho-campeao-com-o-gremio-e-ex-athletic.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/l2Kxxhe6uYON4vz7-agrE_i6wVU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/radio_nacional_am_mcajr_abr_1910221626.jpg?itok=OBX0JR5u",
-   "credito": "© Marcello Casal JrAgência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T18:43:46+00:00"
- },
- {
-  "id": "a4e0e56fdf",
-  "slug": "gilberto-kassab-e-anunciado-ministro-das-cidades-no-governo-lula-a4e0e5",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Gilberto Kassab é anunciado ministro das Cidades no governo Lula",
-  "linha_fina": "Presidente do PSD, que concorreu à Presidência em 2026 como vice de Ronaldo Caiado, assume a pasta com apoio do vice-presidente Geraldo Alckmin.",
-  "corpo": [
-   "O ex-prefeito de São Paulo Gilberto Kassab (PSD), de 66 anos, foi anunciado como ministro das Cidades no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). A nomeação ocorre cerca de dois meses após a eleição presidencial de 2026, na qual Kassab disputou como candidato a vice na chapa de Ronaldo Caiado (PSD), que terminou em quinto lugar, com 2,18% dos votos válidos.",
-   "Durante o segundo turno, enquanto Caiado declarou apoio ao senador Flávio Bolsonaro (PL), Kassab manteve-se neutro. A aproximação com o governo petista teve participação do vice-presidente Geraldo Alckmin (PSB), que já atuou em episódios anteriores da trajetória política de Kassab.",
-   "Ao longo da carreira, Kassab construiu alianças com adversários de diferentes espectros, entre eles Paulo Maluf, José Serra, Marta Suplicy e o próprio Lula. Ele deixou o DEM em 2011 para fundar o PSD, que se apresenta como um partido que não é de direita, de esquerda nem de centro.",
-   "Em março deste ano, Kassab deixou a Secretaria de Governo do governo paulista, comandado por Tarcísio de Freitas (Republicanos), para se dedicar à disputa presidencial. Após a derrota da chapa, ele afirmou que gostaria de ter lançado Tarcísio ao Planalto. Como ministro, será colega de Alckmin, titular da pasta da Segurança Pública."
-  ],
-  "tags": [
-   "Gilberto Kassab",
-   "Ministério das Cidades",
-   "Lula",
-   "PSD"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Kassab vira ministro de Lula após alianças com Maluf, Serra, Dilma, Temer e Tarcísio",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/kassab-vira-ministro-de-lula-apos-aliancas-com-maluf-serra-dilma-temer-e-tarcisio.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/VRlp0RSJHx751UZ0xdgdC7kPKmI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/wellington-dias-bdm-mc_abr_10122026-4.jpg?itok=KJ2oHmrN",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T18:43:52+00:00"
- },
- {
-  "id": "43616d4097",
-  "slug": "japao-pode-legalizar-casamento-entre-pessoas-do-mesmo-sexo-em-2027-43616d",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Japão pode legalizar casamento entre pessoas do mesmo sexo em 2027",
-  "linha_fina": "Decisão inédita de tribunal de Amagasaki reconheceu união de casal estrangeiro; caso pode chegar à Suprema Corte, com julgamento previsto para março.",
-  "corpo": [
-   "O Japão, único país do G7 que ainda não reconhece a união entre pessoas do mesmo sexo, pode viver um ano decisivo em 2027 para a legalização do casamento homoafetivo. Ativistas avaliam que a Justiça do país está próxima de dar esse reconhecimento, após uma decisão considerada inédita no início de dezembro.",
-   "Na ocasião, um tribunal de primeira instância da cidade de Amagasaki, na região de Osaka, reconheceu a validade do casamento entre a francesa Coralie Watanabe-Prosperdo e a japonesa Rei Watanabe-Prosperdo. Segundo a sentença, um casamento válido realizado em país estrangeiro também tem validade pela lei japonesa. A prefeitura da cidade recorreu, e o caso foi levado à Suprema Corte.",
-   "O prefeito Makoto Matsumoto argumentou que diferentes interpretações sobre questões familiares poderiam causar confusão considerável na sociedade. Ativistas afirmam que o recurso, embora tenha decepcionado, pode acabar fortalecendo a causa ao levar a questão a uma instância superior. A escritora Ai Takahashi, que vive em Tóquio com sua companheira, disse estar confiante de que o apoio popular está crescendo.",
-   "Do lado contrário, o Partido da Realização da Felicidade, uma pequena legenda de oposição, entregou à Suprema Corte um abaixo-assinado com 66.015 assinaturas contra a legalização. A petição cita o artigo 24 da Constituição, que fala em consentimento mútuo de ambos os sexos, e defende que o casamento seja restrito a casais heterossexuais, sem discriminar as demais uniões.",
-   "No plano local, cerca de 530 municípios japoneses já têm alguma norma que reconhece uniões, o que abrange aproximadamente 92,5% da população, segundo levantamento da organização Nijiiro Diversity e do governo de Shibuya. Em 2021, o Tribunal Distrital de Sapporo considerou que a omissão do governo violava a garantia constitucional de igualdade. Em nível nacional, porém, os avanços são mais lentos, já que o Partido Liberal Democrata, que governa o país quase ininterruptamente desde 1955, não tem tratado o tema como prioridade. A primeira-ministra Sanae Takaichi, no cargo desde outubro de 2025, já se manifestou contra o casamento entre pessoas do mesmo sexo.",
-   "A Suprema Corte deve ouvir os argumentos dos autores das ações em 24 de março de 2027, quando o governo também apresentará sua interpretação da Constituição. A expectativa é que o tribunal se pronuncie definitivamente até junho sobre a constitucionalidade da proibição. Ativistas avaliam que essa decisão pode ser o impulso final para o avanço da igualdade matrimonial no país."
-  ],
-  "tags": [
-   "Japão",
-   "casamento homoafetivo",
-   "Suprema Corte",
-   "LGBTQIA+"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Japão pode legalizar casamento entre pessoas do mesmo sexo em 2027",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/26/japao-pode-legalizar-casamento-entre-pessoas-do-mesmo-sexo-em-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/OT22FdzlqYpMiq3srqeg8z5j94k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/965437-28062015-dsc_4620.jpg?itok=tO9mUTfL",
-   "credito": "© Antonio Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T18:43:57+00:00"
- },
- {
-  "id": "0af7cc3573",
-  "slug": "calor-deve-persistir-ate-o-inicio-de-2027-e-especialistas-listam-cuida-0af7cc",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Calor deve persistir até o início de 2027 e especialistas listam cuidados para dias quentes",
-  "linha_fina": "Influenciado pelo El Niño, o calor intenso aumenta riscos à saúde, sobretudo para idosos, crianças e pacientes com doenças crônicas.",
-  "corpo": [
-   "As altas temperaturas em parte do Brasil devem seguir até o começo de 2027, período em que o país continuará sob influência do El Niño, fenômeno que intensifica o calor. Segundo o material de apuração, a condição eleva o risco de desidratação e pode agravar doenças cardiovasculares, renais e respiratórias.",
-   "Segundo o médico clínico Hugo Tanaka, especialista em oncologia pela Sociedade Brasileira de Oncologia Clínica, o calor afeta o organismo de diferentes formas. Ele afirma que idosos e crianças exigem atenção redobrada, por perderem líquidos e sais minerais com facilidade. Entre os problemas citados estão a brotoeja, causada pelo acúmulo de suor, o inchaço pela dilatação dos vasos sanguíneos e desmaios provocados pela queda de pressão ao ficar muito tempo em pé. Ele também cita insolação e descompensação de doenças como cardíacas, pulmonares, renais e diabetes.",
-   "Os primeiros sinais de desidratação, segundo o especialista, incluem sede, boca seca, cansaço, dor de cabeça, tontura e urina escura. Letargia, confusão mental e queda de pressão indicam que o quadro passou a ser uma emergência e que a pessoa deve procurar um serviço de saúde. Tanaka também alerta que o uso frequente de ar-condicionado ressseca o ambiente e, sem manutenção, pode espalhar poeira e mofo, sendo a umidificação do ar uma forma de prevenir doenças respiratórias.",
-   "Os grupos mais vulneráveis incluem idosos, crianças, pacientes oncológicos e imunossuprimidos, além de pessoas com doenças respiratórias, cardíacas e crônicas, como o diabetes. Entre os doentes respiratórios, como os portadores de DPOC, o ar quente e seco pode irritar as vias aéreas e causar chiado, tosse e sangramento nasal. Pacientes oncológicos, especialmente com tumores ou metástases nos pulmões, têm menor reserva para lidar com o calor e podem sofrer complicações como trombose pulmonar.",
-   "Para amenizar o calor dentro de casa, as recomendações incluem abrir janelas para criar corredores de vento, usar ventiladores, manter cortinas e persianas fechadas nos horários de maior radiação, optar por tecidos claros, instalar películas nas vidraças e bloquear o sol com toldos ou plantas. Lâmpadas de LED, que esquentam menos, e lençóis de algodão também são indicados. Quanto aos cuidados pessoais, a Sociedade de Cardiologia do Estado de São Paulo sugere, para uma pessoa saudável, cerca de 35 ml de água por quilo ao dia, o que equivale a aproximadamente dois litros e meio para quem pesa 70 quilos. A orientação é também evitar atividades físicas nos horários de pico de calor e, em caso de uso de medicamentos, consultar o médico, já que o calor pode potencializar efeitos colaterais de alguns remédios."
-  ],
-  "tags": [
-   "calor extremo",
-   "El Niño",
-   "saúde",
-   "desidratação"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Saiba os cuidados com o calor extremo e como refrescar a casa durante os dias quentes",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/saiba-os-cuidados-com-o-calor-extremo-e-como-refrescar-a-casa-durante-os-dias-quentes.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2019/01/21/74379/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T18:44:06+00:00"
- },
- {
-  "id": "57ae427cb7",
-  "slug": "confusao-com-guarda-municipal-deixa-integrantes-de-congo-feridos-na-se-57ae42",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Confusão com guarda municipal deixa integrantes de congo feridos na Serra",
-  "linha_fina": "Agente é suspeito de disparar balas de borracha durante festa de São Benedito; prefeitura apura o caso e o guarda foi afastado das ruas.",
-  "corpo": [
-   "Um agente da Guarda Municipal da Serra é suspeito de ter disparado balas de borracha contra integrantes de uma banda de congo durante a festa em homenagem a São Benedito, realizada na noite de sexta-feira (25), na sede do município. Pelo menos um integrante foi baleado e outro foi atingido por um golpe de cassetete na cabeça. Um outro agente também foi atingido por um disparo.",
-   "Segundo a técnica de enfermagem Karen Miranda, mãe de Juan Berçan, de 27 anos, integrante da banda atingido pelo disparo, o grupo aguardava próximo à igreja católica a chegada de outros grupos para seguir o cortejo tradicional da festa, que existe há 181 anos. Em entrevista à TV Gazeta, ela afirmou que uma confusão envolvendo pessoas que não faziam parte do congo acabou atingindo a banda. Ela relatou que o filho foi agredido e que, ao abaixar-se para não ser pisoteado, foi alvo de disparos de bala de borracha. Vinícius Nascimento, que tentou ajudar Juan, foi atingido na cabeça por um golpe de cassetete, de acordo com a mesma versão.",
-   "O presidente da Associação das Bandas de Congo da Serra, Deivid Soares, afirmou que a confusão começou fora do grupo e avaliou que a abordagem dos agentes foi inadequada, inclusive com uso de spray de pimenta contra integrantes idosos. Ele disse que, em protesto, as bandas deixaram de festejar enquanto dois integrantes estavam hospitalizados. Os feridos foram levados à UPA de Serra-Sede. Familiares relataram que um agente foi ao local e gravou os parentes dos feridos, atitude considerada intimidatória, e que ele também fez gestos de deboche.",
-   "Em nota, o prefeito Weverson Meireles (PDT) lamentou o ocorrido, manifestou solidariedade às vítimas e determinou a apuração das circunstâncias, incluindo a conduta do agente registrada na UPA. A comandante da Guarda Municipal, Laís Araújo, afirmou à TV Gazeta que os agentes foram acionados para conter uma confusão generalizada e que ainda não é possível dizer se os dois integrantes do congo atingidos estavam envolvidos. O agente que aparece nas imagens foi afastado das ruas, e toda a abordagem será apurada, assegurando o direito de defesa aos envolvidos."
-  ],
-  "tags": [
-   "Guarda Municipal da Serra",
-   "congo",
-   "São Benedito",
-   "Serra"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Confusão com guarda municipal deixa integrantes de congo feridos em festa na Serra",
-    "url": "https://www.agazeta.com.br/es/policia/confusao-com-guarda-municipal-deixa-integrantes-de-congo-feridos-em-festa-na-serra-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/11/150913/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T17:43:07+00:00"
- },
- {
-  "id": "79cc6d9d5b",
-  "slug": "calor-de-ate-40-c-e-sem-chuva-marca-fim-de-semana-no-espirito-santo-79cc6d",
-  "editoria": "interior",
-  "modo": "resumo",
-  "titulo": "Calor de até 40 °C e sem chuva marca fim de semana no Espírito Santo",
-  "linha_fina": "Onda de calor deve levar termômetros a 40 °C na Região Sul neste sábado, e alerta do Inmet vai até segunda-feira.",
-  "corpo": [
-   "O Espírito Santo enfrenta uma onda de calor que pode fazer os termômetros chegarem a 40 °C neste sábado (26), nas áreas menos elevadas da Região Sul. Segundo o Instituto Capixaba de Pesquisa, Assistência Técnica e Extensão Rural (Incaper), o dia será de sol entre poucas nuvens, sem previsão de chuva em nenhuma região do estado, e o abafamento deve se intensificar a partir do fim da manhã e persistir durante a tarde.",
-   "Pelas previsões do Incaper para este sábado, a máxima na Grande Vitória deve chegar a 37 °C, enquanto no Sul a estimativa é de 40 °C. A Região Norte deve registrar 38 °C, o Noroeste 39 °C, o Nordeste 38 °C e a Serrana 33 °C.",
-   "Para o domingo (27), a previsão do Climatempo é de tempo estável em todo o estado. Para Vitória, a empresa indica mínima de 25 °C e máxima de 33 °C, com sol entre nuvens pela manhã, sol à tarde e ausência de chuva.",
-   "O Instituto Nacional de Meteorologia (Inmet) mantém em vigor um alerta vermelho, classificado como de grande perigo, até as 18h de segunda-feira (28). O aviso aponta risco à saúde, em razão de temperaturas previstas 5 °C acima da média por mais de cinco dias nas áreas atingidas. Mesmo com o fim da vigência do alerta, a Defesa Civil Estadual afirma que o calor acima da média pode persistir até 4 de janeiro de 2027.",
-   "Diante do cenário, a Defesa Civil recomenda beber água com frequência, procurar ambientes frescos e ventilados e evitar a exposição prolongada ao sol nas horas mais quentes do dia."
-  ],
-  "tags": [
-   "onda de calor",
-   "previsão do tempo",
-   "Espírito Santo",
-   "Inmet"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Calor de até 40 °C e sem chuva: veja a previsão do tempo no ES",
-    "url": "https://www.folhavitoria.com.br/clima/calor-de-ate-40-c-e-sem-chuva-veja-a-previsao-do-tempo-no-es/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/eaqN1ehnyYNAJA_0R7KBj-G3yiE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017613_0.jpg?itok=vbDIMjVv",
-   "credito": "© Fernando Frazão/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T17:43:10+00:00"
- },
- {
-  "id": "7d0f8cd56c",
-  "slug": "instabilidade-no-pix-do-banestes-deixa-clientes-com-duvidas-sobre-juro-7d0f8c",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Instabilidade no Pix do Banestes deixa clientes com dúvidas sobre juros e multas",
-  "linha_fina": "Banco segue sem previsão para restabelecer o serviço; especialista explica quem deve arcar com encargos por atrasos.",
-  "corpo": [
-   "O Pix do Banestes segue indisponível neste sábado (26), segundo nota atualizada enviada pelo banco. A instituição afirma que as equipes técnicas trabalham para solucionar falhas nos sistemas, mas não informou prazo para o restabelecimento do serviço. Clientes relatam problemas no sistema desde a quinta-feira (20), e alguns registram dificuldades desde o domingo (20), conforme relatos publicados pelo portal.",
-   "Segundo o advogado e professor da Faculdade de Direito de Vitória (FDV) Luiz Gustavo Tardin, os bancos estão sujeitos ao Código de Defesa do Consumidor e respondem objetivamente por danos causados por falhas na prestação do serviço. Para pleitear ressarcimento, porém, o cliente precisa demonstrar a falha, o prejuízo e a relação entre um e outro.",
-   "A responsabilidade pelos juros e multas depende de quem é o credor. Quando a dívida é com o próprio banco, como fatura de cartão de crédito ou parcela de empréstimo, a instituição não deve cobrar encargos caso a falha tenha impedido o pagamento, de acordo com o especialista. Se o credor for outra empresa, como concessionárias, operadoras de telefonia ou comércios, o consumidor deve tentar negociar a isenção diretamente com ele e, caso não consiga, pagar e pedir o ressarcimento ao banco.",
-   "Tardin ressalta que o cliente deve comprovar que não havia outro meio de pagamento viável, como outra conta, cartões, caixas eletrônicos ou atendimento presencial em agências. Ele recomenda guardar prints de erros, extratos, comprovantes de pagamento com encargos, registros de tentativas por outros meios e protocolos de atendimento. Também orienta procurar o SAC, a Ouvidoria, o Procon, a plataforma Consumidor.gov.br, o Banco Central ou o Juizado Especial Cível, que julga causas de até 40 salários mínimos.",
-   "O advogado também alerta para golpes que podem se aproveitar da instabilidade, como contatos que oferecem 'regularizar o Pix'. Segundo ele, o cliente deve usar apenas os canais oficiais.",
-   "Em nota, o Banestes informou que outros serviços seguem disponíveis, como cartões nas funções crédito e débito, consulta a extratos, pagamento de boletos e operações pelo aplicativo e terminais de autoatendimento. Para atendimento, os telefones informados são (27) 3383-2030, na Grande Vitória, e 0800 645 2030, nas demais regiões."
-  ],
-  "tags": [
-   "Pix",
-   "Banestes",
-   "instabilidade",
-   "consumidor"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Pix do Banestes: não conseguiu pagar contas? Veja quem deve arcar com juros e multas",
-    "url": "https://www.folhavitoria.com.br/economia/pix-do-banestes-nao-conseguiu-pagar-contas-veja-quem-deve-arcar-com-juros-e-multas/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/VvbKvF0HMFYM6iDvMpLbW6LIOqE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_pix_caixa_0510202077.jpg?itok=xiPMzeI_",
-   "credito": "© Marcello Casal Jr/Agência Brasil/Arquivo",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T17:43:14+00:00"
- },
- {
-  "id": "297acdc8c3",
-  "slug": "numero-de-casas-de-repouso-para-idosos-mais-que-dobra-em-cerca-de-uma-297acd",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Número de casas de repouso para idosos mais que dobra em cerca de uma década",
-  "linha_fina": "Levantamentos apontam crescimento do setor no país, mas metodologias diferentes impedem medir com precisão a expansão, em meio a fiscalização após incêndio em SC.",
-  "corpo": [
-   "O número de casas de repouso e instituições de longa permanência para idosos (ILPIs) no Brasil mais que dobrou em cerca de uma década, segundo diferentes levantamentos sobre o setor. Uma pesquisa do Instituto de Pesquisa Econômica Aplicada (Ipea), realizada entre 2007 e 2010, identificou 3.548 instituições no país. Em 2021, o total chegava a 7.292 estabelecimentos, de acordo com relatório do Banco Interamericano de Desenvolvimento (BID) publicado em 2023.",
-   "Os números, porém, não são diretamente comparáveis, já que os estudos adotaram metodologias distintas para identificar as instituições. Por isso, não é possível dimensionar com precisão quanto cresceu o número de casas de repouso efetivamente em funcionamento no período. Não há um cadastro nacional público que reúna todos os estabelecimentos em atividade.",
-   "Na pesquisa do Ipea, 65,2% das instituições eram filantrópicas, 28,2% privadas e 6,6% públicas ou mistas. O estado de São Paulo concentrava 34,3% dos estabelecimentos, e a região Sudeste reunia 63,5%. Já o BID informou que, em 2021, 60% eram organizações sem fins lucrativos, 30% empresas privadas e 2% instituições públicas.",
-   "A discussão ganhou atenção após o incêndio que matou 14 pessoas na Casa de Repouso Lírio do Campo, em Porto Belo, no Litoral Norte de Santa Catarina, na noite de sexta-feira (25). A instituição abrigava 24 idosos, e dez sobreviveram, sete deles atendidos por equipes médicas, segundo o Corpo de Bombeiros. Os bombeiros informaram que o estabelecimento estava com alvarás de funcionamento regulares, e as causas do fogo seguem sendo investigadas. Os investigadores apuram se cilindros de oxigênio usados no atendimento contribuíram para a propagação das chamas.",
-   "No sábado (26), o presidente Luiz Inácio Lula da Silva lamentou a tragédia e defendeu uma fiscalização mais rigorosa das instituições de longa permanência em todo o país. Durante transmissão ao vivo com o deputado federal André Janones (Rede-MG), ele afirmou que pretende solicitar vistorias para verificar o cumprimento das normas de segurança e de atendimento previstas no Estatuto do Idoso e pela Anvisa. Segundo Lula, a tarefa caberá ao Ministério dos Direitos e Proteção à Pessoa Idosa, pasta que será comandada por Benedita da Silva em seu próximo mandato.",
-   "Dados do Censo do Sistema Único de Assistência Social (SUAS), do Ministério do Desenvolvimento e Assistência Social, apresentados em audiência pública na Câmara dos Deputados, indicam números menores. Em 2023, a rede de acolhimento para pessoas idosas tinha 2.081 unidades, sendo 1.942 instituições de longa permanência, com 80.384 vagas e 69.358 pessoas atendidas. Como o levantamento considera apenas a rede vinculada à assistência social, casas privadas fora dessa estrutura podem não ser contabilizadas."
-  ],
-  "tags": [
-   "casas de repouso",
-   "idosos",
-   "Porto Belo",
-   "fiscalização"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Número de casas de repouso para idosos mais que dobra em cerca de uma década, apontam levantamentos",
-    "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/26/numero-de-casas-de-repouso-para-idosos-mais-que-dobra-em-cerca-de-uma-decada-apontam-levantamentos.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/eXr5NBeS2ki0ZJ99snVtR8BXK3M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendio-idosos-sc-25dez2026.jpg?itok=5UN-X_py",
-   "credito": "© CBMSC/Divulgação / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T17:43:21+00:00"
- },
- {
-  "id": "3311aa338f",
-  "slug": "justica-federal-cobra-da-ebc-explicacoes-sobre-show-de-roger-waters-na-3311aa",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Justiça federal cobra da EBC explicações sobre show de Roger Waters na posse de Lula",
-  "linha_fina": "Prazo de 72 horas foi fixado pela juíza Ivana Barba Pacheco, em ação movida pela Associação Aviva18 contra a União.",
-  "corpo": [
-   "A Justiça Federal de São Paulo determinou que a Empresa Brasil de Comunicação (EBC), responsável pela gestão da TV Brasil, preste esclarecimentos em até 72 horas sobre sua participação na organização e na transmissão da apresentação do músico Roger Waters no festival cultural da posse do presidente Lula, marcado para 5 de janeiro, em Brasília. A decisão foi assinada na quinta-feira (25) pela juíza federal Ivana Barba Pacheco. O prazo começa a contar a partir da intimação da empresa.",
-   "A medida atende a um pedido feito em ação civil pública pela Associação Aviva18 contra a União. Segundo a entidade, a intenção é impedir que estruturas oficiais, como telões, equipamentos de som, sinal de transmissão e canais institucionais, sejam usadas para divulgar conteúdos que considera discriminatórios ou antissemitas durante ou após a apresentação.",
-   "Pela decisão, a EBC deverá informar quais órgãos do governo federal participam da organização do evento, quais equipamentos e estruturas estão sob controle da União e se haverá produção ou controle federal do sinal oficial da apresentação. A empresa também precisará dizer se recebeu alertas sobre possíveis conteúdos discriminatórios e quais providências adotou. A juíza manteve ainda ordem anterior para que a União preserve documentos e arquivos relacionados à participação artística no evento.",
-   "A decisão não suspende o show nem impede sua realização."
-  ],
-  "tags": [
-   "Roger Waters",
-   "EBC",
-   "posse de Lula",
-   "Justiça Federal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Justiça cobra explicações da EBC sobre show de Roger Waters na posse de Lula",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-cobra-explicacoes-da-ebc-sobre-show-de-roger-waters-na-posse-de-lula.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/hvOoq9rPfcyyY1YBrBD2MX0Fn3s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/14/03022025-6dmkii-_mg_2067_raphagarcia.jpg?itok=TfICgmNF",
-   "credito": "© Rapha Garcia / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T17:43:25+00:00"
- },
- {
-  "id": "35c74fee42",
-  "slug": "tenis-de-mesa-do-acre-encerra-2026-com-19-medalhas-na-copa-brasil-e-at-35c74f",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Tênis de mesa do Acre encerra 2026 com 19 medalhas na Copa Brasil e atleta de 60 anos eleita revelação",
-  "linha_fina": "Federação estadual realizou seis etapas do circuito local e premiou os destaques da temporada em cerimônia no fim de dezembro.",
-  "corpo": [
-   "O tênis de mesa do Acre encerrou a temporada de 2026 com um balanço positivo, segundo a Federação de Tênis de Mesa do Estado do Acre (FTMEAC). Ao longo do ano, a entidade realizou seis etapas do Circuito Estadual, entre fevereiro e novembro, e premiou os melhores da temporada em cerimônia no dia 20 de dezembro.",
-   "No plano nacional, a delegação acreana conquistou 19 medalhas na Copa Brasil de Tênis de Mesa, disputada em abril em Porto Velho, Rondônia, sendo duas de ouro. A equipe foi composta por 23 atletas.",
-   "No circuito local, o atual bicampeão estadual, Ian Felipe Oliveira, confirmou o favoritismo na primeira etapa, em fevereiro, e faturou o título de tricampeão ao fim da temporada. Já na terceira etapa, em julho, Jéssica Jesus e Wennedy Filgueira venceram a categoria Absoluto D, o que a federação classificou como destaque entre os novos nomes.",
-   "O grande destaque humano da temporada foi a aposentada Inês Maria, de 60 anos, eleita atleta revelação do ano. Segundo a federação, ela venceu um câncer há oito anos e passou a praticar o tênis de mesa em 2025, como atividade esportiva e também de saúde.",
-   "A temporada também teve histórias de convivência familiar. Segundo reportagem da Rede Amazônica Acre, o pai Railson Assis e a filha Luiza Assis disputaram competições lado a lado e conquistaram medalhas na Copa Brasil."
-  ],
-  "tags": [
-   "tênis de mesa",
-   "Acre",
-   "Copa Brasil",
-   "FTMEAC"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Retrô - Tênis de Mesa: ano histórico com 19 medalhas nacionais e atleta revelação de 60 anos",
-    "url": "https://ge.globo.com/ac/noticia/2026/12/26/retro-tenis-de-mesa-ano-historico-com-19-medalhas-nacionais-e-atleta-revelacao-de-60-anos.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/xOLQ0hq42cez10uaLsAKioabiEA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/48614997391_cc6573e10f_o.jpg?itok=d2ynddvy",
-   "credito": "© Rodolfo Vilela/ rededoesporte.gov.br / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-26T17:43:30+00:00"
  }
 ]
