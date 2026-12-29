@@ -1,5 +1,326 @@
 [
  {
+  "id": "b142fcd652",
+  "slug": "governador-eleito-diz-que-estado-tera-de-construir-presidios-para-enfr-b142fc",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Governador eleito diz que estado terá de construir presídios para enfrentar superlotação",
+  "linha_fina": "Lorenzo Pazolini afirma que a situação do sistema prisional capixaba é emergencial, após ação civil pública do Ministério Público.",
+  "corpo": [
+   "O governador eleito do Espírito Santo, Lorenzo Pazolini (Republicanos), afirmou que o sistema prisional do estado vive uma situação calamitosa e emergencial e que será necessário construir novos presídios para reduzir a superlotação. As declarações foram dadas em coletiva após a diplomação no Tribunal Regional Eleitoral (TRE-ES), no último dia 18.",
+   "Pazolini citou a ação civil pública apresentada pelo Ministério Público do Espírito Santo (MPES) contra o Governo do Estado, que aponta déficit contínuo de vagas e taxas de ocupação crescentes. Segundo ele, a gestão atual precisará dialogar com o Judiciário, a Defensoria e o Ministério Público e avaliar medidas alternativas à prisão, como o monitoramento por tornozeleira eletrônica, previstas no Código de Processo Penal.",
+   "Dados da Secretaria de Estado da Justiça (Sejus) mostram que, em 1º de janeiro de 2023, havia 13.963 vagas para 22.399 presos, com taxa de ocupação de 160,4%. Em 22 de dezembro de 2026, o sistema tinha 15.477 vagas para 26.405 pessoas. No período, foram criadas 1.514 vagas, enquanto a população carcerária cresceu em 4.006 pessoas, ampliando o déficit de 8.436 para 10.928 vagas.",
+   "O levantamento do MPES, feito em novembro, registrou 11.119 presos excedentes e taxa média de ocupação de 171,38%. Cinco unidades ultrapassam 200% de ocupação, entre elas o Centro de Detenção e Ressocialização de Linhares e a Penitenciária Regional de Barra de São Francisco, que chegam a índices próximos de 250%. Na ação, a 13ª Promotoria de Justiça Cível de Vitória pede prazo de 120 dias para que o governo apresente um plano estadual de redução da superlotação.",
+   "A Sejus afirmou, em nota, que mantém política contínua de investimentos no sistema prisional e citou o programa Moderniza-ES, financiado pelo Banco Interamericano de Desenvolvimento (BID), que prevê a construção de dois Centros Integrados de Ressocialização em Linhares e Barra de São Francisco, com 1.600 vagas, além de duas unidades de regime semiaberto em Cariacica e Cachoeiro de Itapemirim. Para a chefia da Sejus, Pazolini anunciou o delegado da Polícia Federal Arcelino Vieira Damasceno."
+  ],
+  "tags": [
+   "sistema prisional",
+   "superlotação",
+   "Lorenzo Pazolini",
+   "Sejus"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Como Pazolini enfrentará a superlotação nos presídios do ES",
+    "url": "https://www.agazeta.com.br/colunas/vitor-vogas/como-pazolini-enfrentara-a-superlotacao-nos-presidios-do-es-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/PbE3PzaYkCvP9tTki1ClpU6WFcE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/02/lorenzo_pazolini.jpg?itok=pVrYB3n7",
+   "credito": "© Tati Beling/Ales / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:43:46+00:00"
+ },
+ {
+  "id": "3dcd09acfa",
+  "slug": "nova-jornada-5x2-e-a-disputa-sobre-a-imparcialidade-na-justica-do-trab-3dcd09",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Nova jornada 5x2 e a disputa sobre a imparcialidade na Justiça do Trabalho",
+  "linha_fina": "Colunista critica discurso do presidente do TST e a aplicação da escala de 42 horas semanais a pequenos negócios.",
+  "corpo": [
+   "O presidente do Tribunal Superior do Trabalho, ministro Luiz Philippe Vieira de Mello Filho, afirmou em 1º de maio, durante o encerramento de um congresso de magistrados do trabalho, que não há juízes azuis ou vermelhos, mas que \"nós, vermelhos, temos causa\". A declaração foi criticada em coluna publicada no Expresso ES por seu autor, que se apresenta como advogado de empresas e questiona a imparcialidade do discurso.",
+   "Na mesma sessão, a ministra Maria Cristina Peduzzi respondeu que os magistrados estão comprometidos em aplicar e fazer cumprir a lei, e não com interesses ou causas. O autor do texto argumenta que a fala de Mello Filho alimenta uma guerra ideológica que prejudica a instituição.",
+   "O debate se conecta à Emenda Constitucional 141, de 16 de outubro, que reduziu para 42 horas semanais o limite de jornada e garantiu dois dias de repouso remunerado. Segundo o texto, o limite cairá para 40 horas em 16 de dezembro de 2027, e uma lei complementar poderá amenizar o impacto sobre pequenos negócios. O colunista critica a implantação da escala 5x2 por decreto e portarias do governo, questiona a constitucionalidade dessa via e aponta que o Ministério do Trabalho alterou dispositivos sobre comissionados às vésperas da mudança.",
+   "O texto também cita precedentes em que, segundo o autor, o TST teria legislado, como a Súmula 450 sobre férias, declarada inconstitucional pelo Supremo Tribunal Federal em 2022, e a resistência da Justiça do Trabalho às decisões da corte sobre pejotização. O colunista afirma depositar no Supremo a expectativa de maior equilíbrio e segurança jurídica para 2027."
+  ],
+  "tags": [
+   "Tribunal Superior do Trabalho",
+   "escala 5x2",
+   "Justiça do Trabalho",
+   "Emenda Constitucional 141"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Deus nos livre de quem tem causa",
+    "url": "https://www.agazeta.com.br/colunas/alberto-nemer-neto/deus-nos-livre-de-quem-tem-causa-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/2xkItkwsXeUh_MJc0kuafDU0OM0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/trbr3544_0.jpg?itok=iJe85jRT",
+   "credito": "© Tânia Rêgo/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:43:51+00:00"
+ },
+ {
+  "id": "f108c76096",
+  "slug": "dj-com-sindrome-de-down-vai-tocar-no-palco-principal-do-reveillon-de-c-f108c7",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "DJ com síndrome de Down vai tocar no palco principal do réveillon de Copacabana",
+  "linha_fina": "João Pedro Rocha, o DJ JP, de 23 anos, se apresenta às 19h do dia 31 no Palco Rio, em frente ao Copacabana Palace.",
+  "corpo": [
+   "O DJ João Pedro Rocha, conhecido como DJ JP, de 23 anos, vai se apresentar no palco principal do réveillon de Copacabana, na Zona Sul do Rio. O show está marcado para a próxima quinta-feira (31), às 19h, no Palco Rio, montado em frente ao Copacabana Palace, diante do público que costuma lotar a praia para a virada do ano.",
+   "JP tem síndrome de Down e iniciou a carreira profissional como DJ há menos de dois anos. Nesse período, tocou em festivais como o Rock in Rio e abriu apresentações de Geraldo Azevedo e Elba Ramalho. Em sua primeira apresentação profissional, em 2025, no CasaBloco, no Jockey Club, também na Zona Sul carioca, o convite foi o início de uma sequência de eventos.",
+   "Filho da produtora cultural Rita Fernandes, presidente da associação de blocos de rua Sebastiana, JP cresceu em um ambiente ligado a shows, rodas de samba e carnaval. Em 2024, passou a estudar na AIMEC, escola de formação de DJs, com aulas do produtor musical Rafael Nazareh, que afirma ter adaptado o processo de aprendizado ao perfil do aluno, sem abrir mão da formação profissional.",
+   "Além do CasaBloco, JP se apresentou em Recife, onde abriu shows de Elba Ramalho e do Galo da Madrugada e tocou para um público de mais de 20 mil pessoas na Praça do Arsenal. Também integrou a turnê \"Oitentação\", que celebrou os 80 anos de Geraldo Azevedo, abrindo oito apresentações em capitais como Rio de Janeiro, São Paulo, Brasília, Salvador, Recife e Belo Horizonte.",
+   "Os sets do DJ combinam samba, MPB, funk e pop, com repertórios preparados conforme o público e o tipo de evento. Entre suas referências estão os DJs Lala K, Cris Pantoja, Doni, Pepe Jordão, Tropicals e MAM. Ao comentar a expectativa para o réveillon, JP afirmou que nunca imaginou tocar para um milhão de pessoas no principal palco da cidade onde nasceu. Depois da virada, ele já tem compromisso marcado: uma apresentação no Cruzeiro Grande Encontro do Samba, em janeiro."
+  ],
+  "tags": [
+   "DJ JP",
+   "réveillon Copacabana",
+   "síndrome de Down",
+   "música"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Conheça JP, o DJ com síndrome de Down que abrirá o palco principal do réveillon de Copacabana",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/conheca-jp-o-dj-com-sindrome-de-down-que-abrira-o-palco-principal-do-reveillon-de-copacabana.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/jfZlDGimQINUgjKJxZOaGsndjU8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/05/madonna16.jpg?itok=m5eSXb7S",
+   "credito": "© Fabio Motta/Prefeitura do Rio / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:43:57+00:00"
+ },
+ {
+  "id": "a8267e2d2a",
+  "slug": "eua-elevam-alerta-de-viagem-para-cuba-e-citam-risco-de-disturbios-a8267e",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "EUA elevam alerta de viagem para Cuba e citam risco de distúrbios",
+  "linha_fina": "Governo americano recomenda que cidadãos reconsiderem viagens à ilha após bombardeio a instalação militar em Havana.",
+  "corpo": [
+   "O Departamento de Estado dos Estados Unidos elevou nesta segunda-feira (28) o alerta de viagem para Cuba ao nível três, que orienta o cidadão a reconsiderar a viagem, o segundo nível mais alto da escala. Pela primeira vez, o alerta passou a incluir o indicador de risco de distúrbios, segundo informações publicadas no site oficial da pasta.",
+   "Segundo o próprio alerta, a recomendação leva em conta a instabilidade, a criminalidade, o fornecimento irregular de energia elétrica e a proibição imposta pelo governo americano a viagens turísticas de cidadãos dos EUA à ilha. O documento também afirma que protestos ou manifestações podem ter americanos como alvo e podem ocorrer sem aviso prévio, interrompendo serviços essenciais.",
+   "A medida acontece após um bombardeio americano a uma instalação militar em Havana. O presidente Donald Trump afirmou ter ordenado a ação porque Cuba havia acumulado drones que, em sua avaliação, representavam ameaça direta aos Estados Unidos.",
+   "Em reação, milhares de cubanos, liderados pelo presidente Miguel Díaz-Canel, protestaram em frente à Embaixada dos EUA em Havana, segundo repórteres da AFP no local. Em mensagem de segurança divulgada no mesmo dia, a representação diplomática citou o aumento das tensões e orientou os cidadãos americanos no país a permanecerem abrigados onde estão, evitarem aglomerações e manterem-se discretos.",
+   "Atos contra a ação militar americana também foram realizados em cidades de diversos países. Embaixadas dos EUA na Itália, Suíça, Islândia e Espanha emitiram alertas a cidadãos americanos sobre o risco de manifestações nas proximidades das instalações diplomáticas."
+  ],
+  "tags": [
+   "Cuba",
+   "Estados Unidos",
+   "alerta de viagem",
+   "Havana"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "EUA elevam alerta de viagem para Cuba, citando risco de distúrbios",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eua-elevam-alerta-de-viagem-para-cuba-citando-risco-de-disturbios.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/TDwLt_IFhNgRc8rk4u5alFgzIkI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/26/afroangelll-havana-4655604.jpg?itok=4lPls-Bs",
+   "credito": "© afroangelll/Pixabay / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:44:03+00:00"
+ },
+ {
+  "id": "1acc83d2fd",
+  "slug": "ronald-explica-escolha-pelo-nautico-apos-acesso-com-o-santa-cruz-1acc83",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Ronald explica escolha pelo Náutico após acesso com o Santa Cruz",
+  "linha_fina": "Atacante diz que proposta do clube e a estrutura de trabalho foram decisivos e afirma que ciclo no Santa Cruz ficou para trás.",
+  "corpo": [
+   "O atacante Ronald, um dos destaques da campanha que levou o Santa Cruz à Série B em 2026, apresentou-se como novo jogador do Náutico e explicou os motivos que o levaram a trocar de clube, em sua primeira entrevista com a camisa alvirrubra. A apresentação ocorreu no Centro de Treinamentos do clube, onde o Náutico anunciou três reforços.",
+   "Segundo Ronald, a proposta apresentada pela direção foi o fator central da decisão. Ele afirmou que, desde o primeiro contato, já estava convencido do projeto, apesar do bom momento vivido no Arruda e da identificação construída com a torcida santacruzense. \"O projeto que o Náutico me apresentou foi muito bom. Então esse foi o fator principal da minha escolha\", declarou.",
+   "Questionado sobre a rivalidade entre os dois clubes do Recife, o atacante disse que a decisão foi tomada com convicção. Entre os objetivos apresentados pelo Náutico, ele citou a formação de um elenco competitivo para disputar o Campeonato Pernambucano e fazer boas campanhas na Copa do Nordeste, na Copa do Brasil e na Série B. Também destacou a estrutura do clube, como o CT, os alojamentos e a cozinha, como diferenciais que pesaram na escolha.",
+   "Sobre a repercussão entre os torcedores e a possível pressão nos Aflitos, Ronald afirmou não ter enfrentado problemas nos contatos com antigos torcedores do Santa Cruz e disse que continua sendo reconhecido pelo trabalho feito no Arruda. Ao mesmo tempo, considerou encerrado o ciclo no clube rubro-negro e disse que pretende construir uma nova trajetória no Náutico."
+  ],
+  "tags": [
+   "Ronald",
+   "Náutico",
+   "Santa Cruz",
+   "Série B"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Ronald explica escolha pelo Náutico após acesso com o Santa Cruz",
+    "url": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/29/ronald-explica-escolha-pelo-nautico-apos-acesso-com-o-santa-cruz.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/8reUqeP9c2Uzc4qUHK4FnjXRL8I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pedrorocha_athletico_pr.jpg?itok=bMeVqEyf",
+   "credito": "© Jose Tramontin / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:44:08+00:00"
+ },
+ {
+  "id": "aff97a1f72",
+  "slug": "sete-deputados-evangelicos-eleitos-por-partidos-de-esquerda-assumem-ma-aff97a",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Sete deputados evangélicos eleitos por partidos de esquerda assumem mandato em fevereiro",
+  "linha_fina": "Levantamento do Iser identifica grupo progressista de fiéis na Câmara, que não atua em bloco como a bancada conservadora.",
+  "corpo": [
+   "Pelo menos sete deputados eleitos por partidos de esquerda se declaram evangélicos e tomam posse na próxima legislatura da Câmara, que começa em 1º de fevereiro. Levantamento do Iser (Instituto de Estudos da Religião) aponta ao menos 97 parlamentares evangélicos eleitos em 2026, cerca de 19% dos 513 deputados. Entre os sete progressistas estão Henrique Vieira (PSOL-RJ), André Janones (Rede-MG), os petistas Camila Jara (MS), Fabiano Horta (RJ) e Rubens Pereira Jr. (MA), e os filiados ao PSB Jonas Donizette (SP) e Andréia Siqueira (PA). Seis deles foram reeleitos; Fabiano Horta retorna à Câmara após oito anos à frente da prefeitura de Maricá (RJ), onde já havia exercido mandato.",
+   "Segundo a antropóloga Lívia Reis, do Iser, o grupo não deve ser tratado como um bloco ideológico. Ela afirma que o pertencimento religioso não define a atuação política da maioria e que as trajetórias são distintas, citando o caso de Andréia Siqueira, eleita em 2022 pelo MDB, partido de centro. Nenhum dos sete foi eleito como candidato oficial de uma igreja.",
+   "Henrique Vieira, pastor ligado à Igreja Batista do Caminho, é o único do grupo que exerce o pastorado e leva o título religioso no nome de urna. Em 2025, ele criticou a criação de uma bancada cristã que reuniu católicos e evangélicos, a quem definiu como um \"retrocesso civilizatório e democrático\". André Janones, por sua vez, afirma que não renega a fé, mas evita usá-la como instrumento político, e declarou em outubro que a religião é uma questão pessoal e que Deus \"não segrega, não julga e não condena\".",
+   "Camila Jara, deputada mais votada de Mato Grosso do Sul, também se converteu ao evangelicalismo após militar nas pastorais católicas. Ela diz que a bancada evangélica deve \"cuidar das pessoas\" e não usar a fé em benefício próprio.",
+   "A presença de evangélicos em partidos de esquerda não é inédita. Na Assembleia Nacional Constituinte, em 1987, havia cerca de 33 evangélicos entre 487 constituintes, a maioria de direita. Um pequeno grupo, conhecido como \"evangélicos do B\", se distanciava do conservadorismo, e nele figuravam o presbiteriano Lysâneas Maciel e Benedita da Silva, que Lula indicou para o Ministério dos Idosos. Maciel chegou a ser chamado de \"pseudoevangélico\" pelo jornal Mensageiro da Paz, da Assembleia de Deus."
+  ],
+  "tags": [
+   "evangélicos",
+   "Câmara dos Deputados",
+   "esquerda",
+   "bancada evangélica"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "De Janones a Henrique Vieira: quem são os sete deputados evangélicos eleitos pela esquerda",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/de-janones-a-henrique-vieira-quem-sao-os-sete-deputados-evangelicos-eleitos-pela-esquerda.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261209172916874-768x474.jpg",
+   "credito": "Bruno Spada / Câmara dos Deputados / Agência Câmara",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:44:14+00:00"
+ },
+ {
+  "id": "e373863f49",
+  "slug": "peugeot-206-tem-ipva-de-r-384-80-em-sp-veja-os-menores-valores-de-2027-e37386",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Peugeot 206 tem IPVA de R$ 384,80 em SP; veja os menores valores de 2027",
+  "linha_fina": "Dados da Sefaz-SP mostram os veículos com o menor e o maior imposto no estado para o exercício de 2027.",
+  "corpo": [
+   "Um Peugeot 206 1.4, fabricado em 2007, terá IPVA de R$ 384,80 em 2027 no estado de São Paulo, o menor valor entre os automóveis, segundo levantamento da Secretaria da Fazenda e Planejamento (Sefaz-SP). O carro é avaliado em R$ 9.620, e há 3.391 unidades do modelo na frota paulista. A alíquota de 4%, aplicada aos carros de passeio, origina o valor.",
+   "Nas demais categorias, o imposto também aparece em patamares baixos. A menor cobrança entre motos e similares é da Muller TR 18, ano 2007, com R$ 20,58, calculada à alíquota de 2%. Entre ônibus e micro-ônibus, o menor valor é do Jinbei Haise 2007, de R$ 209,98. Já entre camionetas e utilitários, a picape Hafei Ruiyi 2007 aparece com R$ 330,44. Os valores venais são calculados pela Fipe com base em preços de varejo de setembro de 2026.",
+   "No outro extremo, o maior IPVA do estado é o da Ferrari LaFerrari 2015, de R$ 1,39 milhão, com duas unidades registradas, avaliadas em R$ 34,8 milhões cada. Entre as camionetas, o Rolls-Royce Cullinan 2026 tem imposto de R$ 299,4 mil. Entre os ônibus, o BYD/Induscar Mil EL A 2026 lidera, com R$ 57,4 mil. O caminhão de maior valor é o Mercedes-Benz eActros 400 2024, com R$ 27,9 mil, e a moto mais cara é a Ducati Panigale V4 R 2026, com R$ 10,9 mil.",
+   "Os proprietários podem consultar o valor no site pixveiculos.fazenda.sp.gov.br, com conta Gov.br, pelo número do Renavam. O pagamento à vista tem desconto de 3%. Para parcelar, a Fazenda exige débito mínimo de seis Ufesps, equivalente a R$ 240,42 em 2027, com parcelas de no mínimo duas Ufesps, ou R$ 80,14. A Ufesp de 2027 foi fixada em R$ 40,07, valor 4,29% superior ao de 2026, conforme comunicado publicado no Diário Oficial de 18 de dezembro de 2026.",
+   "Para caminhões, as regras de vencimento seguem calendário próprio, com pagamento à vista até 22 de abril e parcelamento sem desconto vencendo sempre no dia 22. Veículos zero-quilômetro têm prazos contados a partir da emissão da nota fiscal, com pagamento à vista até o quinto dia útil seguinte."
+  ],
+  "tags": [
+   "IPVA 2027",
+   "São Paulo",
+   "Sefaz-SP",
+   "imposto veicular"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Peugeot 206 tem IPVA de R$ 384,80 em SP; veja os menores valores de 2027",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/peugeot-206-tem-ipva-de-r-38480-em-sp-veja-os-menores-valores-de-2027.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/MT28zi3HS5zs3S67zNQ4cf21IBg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/1500mc_0062.jpg?itok=SHkKi6yt",
+   "credito": "© Arte/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:44:20+00:00"
+ },
+ {
+  "id": "f9fe307cf5",
+  "slug": "fim-de-a-praca-e-nossa-e-veto-a-cena-gay-marcam-o-ano-da-tv-brasileira-f9fe30",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Fim de 'A Praça É Nossa' e veto a cena gay marcam o ano da TV brasileira",
+  "linha_fina": "Demissões no SBT, crise de custos nas emissoras e repercussão de novelas e reality dominaram a televisão em 2026.",
+  "corpo": [
+   "A televisão brasileira encerrou o ano dividida entre tentativas de modernização e apego a fórmulas antigas. Na novela das nove da Globo, \"Quem Ama Cuida\", o casal formado por Mau Mau e Felipe ganhou repercussão nas redes, mas a emissora vetou cenas de sexo entre os dois, o que desagradou parte dos fãs. Segundo integrantes da produção, o roteiro previa que a primeira vez dos personagens fosse levada até o limite permitido no horário. Internamente, a Globo afirmou temer aumento da classificação indicativa, hoje de 14 anos, caso a cena fosse ao ar. Especialistas do mercado avaliam que a emissora conteve a evolução da trama por receio da reação de parte do público conservador.",
+   "No SBT, o encerramento de \"A Praça É Nossa\", humorístico apresentado por Carlos Alberto de Nóbrega e no ar havia 39 anos, foi anunciado neste mês, acompanhado da demissão de 164 funcionários. A emissora informou que o apresentador, aos 90 anos, quer se aposentar. Nos bastidores, de acordo com a coluna Outro Canal, o motivo seria a falta de patrocínio. Sem capítulo especial de despedida, o último programa foi ao ar sem nenhum marco de encerramento. Depois, as filhas de Silvio Santos admitiram que a decisão foi mal conduzida e negociam manter Carlos Alberto como conselheiro. Daniela Beyruti, que lidera o canal, afirmou que o respeito à história não pode se transformar em resistência ao futuro.",
+   "O cenário financeiro também pressiona as grandes emissoras. A Globo quer economizar R$ 400 milhões para fechar 2027 no azul, e a Record pretende reduzir R$ 200 milhões em custos no próximo ano. Neste mês, a Globo chegou a anunciar que não daria o tradicional presente de Natal aos funcionários, mas recuou após repercussão negativa. Novos cortes são esperados para janeiro.",
+   "Na faixa das seis, a novela \"Lá na Minha Terra\" foi criticada por retratar o Nordeste com estereótipos, associado à seca e à pobreza, e por apresentar personagens que usam máquinas de escrever e desconhecem o Pix, apesar de ambientada na atualidade. A Fundação Joaquim Nabuco, vinculada ao Ministério da Educação, publicou nota sobre o caráter anacrônico e reducionista da trama. José Luiz Villamarim, diretor de dramaturgia da Globo, disse à Folha que o debate pode ajudar a empresa a repensar escolhas artísticas.",
+   "O uso de inteligência artificial também gerou desgastes. Em setembro, um comercial da Globo que transformava o apresentador Luciano Huck no herói Hulk foi alvo de ironia do público e foi apagado das redes. Outro vídeo feito com a tecnologia, que mostrava as atrizes Laura Cardoso e Glória Menezes em um plano espiritual, após as mortes de ambas em agosto, também foi considerado de mau gosto por parte dos espectadores.",
+   "Em meio às despedidas do ano, a TV perdeu nomes importantes, como as atrizes Laura Cardoso, aos 98 anos, e Glória Menezes, aos 91, além de Juca de Oliveira, Dennis Carvalho e os autores Benedito Ruy Barbosa e Manoel Carlos. No exterior, o ator Eric Dane, de \"Euphoria\", morreu em fevereiro, aos 53 anos, em decorrência de esclerose lateral amiotrófica (ELA), e James Van Der Beek, de \"Dawson's Creek\", morreu aos 48 anos, em razão de câncer colorretal."
+  ],
+  "tags": [
+   "televisão brasileira",
+   "Globo",
+   "SBT",
+   "A Praça É Nossa"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Lenga-lenga de casal gay na Globo e fim do 'A Praça É Nossa' marcaram ano na TV",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lenga-lenga-de-casal-gay-na-globo-e-fim-do-a-praca-e-nossa-marcaram-ano-na-tv.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/vM2Jmw_ZFMXx4j0F0fYQnjrZt5Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/carlos_alberto_nobrega.jpg?itok=I4OJvgJS",
+   "credito": "© Divulgação/TV Brasil / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:44:28+00:00"
+ },
+ {
+  "id": "d1f73bf3f7",
+  "slug": "abandonar-as-metas-de-ano-novo-pode-ser-melhor-para-alguns-dizem-espec-d1f73b",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Abandonar as metas de Ano-Novo pode ser melhor para alguns, dizem especialistas",
+  "linha_fina": "Psicólogas e psicanalista apontam sinais de que listas de resoluções podem gerar frustração e sugerem alternativas para lidar com a virada do ano.",
+  "corpo": [
+   "Quem costuma fazer uma lista de metas a cada virada de ano conhece bem o ciclo: os objetivos ficam sem cumprimento, vem a frustração e tudo recomeça no ano seguinte. Especialistas ouvidas pela reportagem avaliam que, para algumas pessoas, deixar de lado as resoluções de Ano-Novo pode ser a escolha mais saudável.",
+   "A engenheira Camila Passos, de 32 anos, especialista em educação médica, relata que por muito tempo montou listas em dezembro, mas acabava deixando as metas de lado. Mesmo quando cumpria parte delas, sentia culpa por não ter feito tudo o que havia se proposto. Segundo ela, a sensação era de não ter feito o suficiente. Com o tempo, abandonou o hábito e afirma se sentir mais leve.",
+   "A psicóloga Márcia Karine Monteiro, coordenadora do curso de psicologia da Uninassau, afirma que o principal sinal de que a lista não faz bem é quando ela passa a gerar sofrimento. Segundo ela, pensar demais nas etapas pode provocar ansiedade e procrastinação. Entre os sinais de alerta, cita ir dormir ou acordar pensando nas pendências e comparar-se com quem parece cumprir seus planos. Já a psicanalista Cláudia Antonelli, da Federação Brasileira de Psicanálise (Febrapsi), diz que o hábito pode virar compulsão e que a frustração pode pesar mais para quem já está fragilizado.",
+   "As especialistas também observam que o problema pode estar no método. Metas genéricas, como 'emagrecer', tendem a não funcionar, e listas muito longas dificultam a conclusão. Monteiro sugere um exercício: escrever as tarefas do dia e verificar se a frustração aparece ao fim dele. Antonelli recomenda refletir se a cobrança vem de fora ou de um desejo próprio. Ela também afirma que não cumprir a lista não significa ser desorganizado.",
+   "Como alternativa, as psicólogas propõem listar as conquistas do ano que termina. Monteiro afirma que essa prática não frustra e ainda impulsiona para o ano seguinte. Já a doutoranda em economia Theodora Beluzzi, de 32 anos, relata que deixou de fazer resoluções porque a sensação de não ter realizado os planos trazia sentimento de fracasso. Segundo ela, hoje mantém a reflexão sobre o passado e os desejos futuros, mas sem metas com prazo e medida fixos.",
+   "Para as especialistas, a pressão por objetivos é reforçada pela cultura e pelas redes sociais, que costumam mostrar apenas resultados positivos. Antonelli diz que o fim do calendário aumenta essa cobrança. Monteiro resume que as metas devem servir à própria pessoa, e não a uma comparação com os outros."
+  ],
+  "tags": [
+   "Ano-Novo",
+   "metas",
+   "saúde mental",
+   "resoluções"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Talvez seja melhor você abandonar a lista com metas de Ano-Novo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/talvez-seja-melhor-voce-abandonar-a-lista-com-metas-de-ano-novo.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1609153315698-a0396f42fd64?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8bmV3JTIweWVhciUyMHBsYW5uaW5nJTIwbm90ZWJvb2t8ZW58MXwwfHx8MTc5ODUzMDQzOHww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1609153315698-a0396f42fd64?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8NHx8bmV3JTIweWVhciUyMHBsYW5uaW5nJTIwbm90ZWJvb2t8ZW58MXwwfHx8MTc5ODUzMDQzOHww&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Tim Mossholder / Unsplash",
+   "autor": "Tim Mossholder",
+   "autor_url": "https://unsplash.com/@timmossholder?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "white printer paper on brown wooden table",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-29T07:44:35+00:00"
+ },
+ {
   "id": "e5cea09dbf",
   "slug": "moradores-convocam-ato-contra-condominio-no-morro-do-judeu-em-guarapar-e5cea0",
   "editoria": "grande-vitoria",
@@ -24,10 +345,16 @@
     "url": "https://www.agazeta.com.br/colunas/leonel-ximenes/moradores-farao-manifestacao-contra-construcao-de-condominio-em-guarapari-1226"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-29T06:43:21+00:00",
+  "imagem": {
+   "url": "https://farmaciacidada.es.gov.br/media/Noticias/02-1.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=vcdeG%2BqRbLp5jdh5EIpZTl7QjqfPmuIGssZWSFaaoSw%3D",
+   "credito": "FARMACIACIDADA-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:47:22+00:00",
   "_aviso": 192,
-  "_aviso_em": "2026-12-29T06:47:32+00:00"
+  "_aviso_em": "2026-12-29T06:47:32+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "b089cc6079",
@@ -386,10 +713,16 @@
     "url": "https://www.folhavitoria.com.br/social/pianista-capixaba-de-9-anos-encerra-2026-com-4-premios-internacionais/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-29T05:43:09+00:00",
+  "imagem": {
+   "url": "https://ape.es.gov.br/media/Imagens/whatsapp-image-2026-11-03-at-15-06-54.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=HBgA4yDidfarJCQCf85PMb9l9UFnILxB1ObnTxeJFkM%3D",
+   "credito": "APE-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:47:23+00:00",
   "_aviso": 191,
-  "_aviso_em": "2026-12-29T05:47:48+00:00"
+  "_aviso_em": "2026-12-29T05:47:48+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "af0d2bfe72",
@@ -1598,10 +1931,16 @@
     "url": "https://www.folhavitoria.com.br/cotidiano/camil-lanca-campanha-sobre-conexao-e-lembra-que-a-maior-influencia-acontece-a-mesa/"
    }
   ],
-  "imagem": null,
-  "publicado_em": "2026-12-29T02:43:22+00:00",
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/lN6yTOxL4hj6yR8maxpM6kvL7Yw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/01/16/_mg_5213.jpg?itok=cxxFvnvW",
+   "credito": "© Bruno Peres/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-29T07:47:24+00:00",
   "_aviso": 190,
-  "_aviso_em": "2026-12-29T02:46:51+00:00"
+  "_aviso_em": "2026-12-29T02:46:51+00:00",
+  "_aviso_fechado": true
  },
  {
   "id": "477ebf0a4d",
@@ -20749,319 +21088,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-27T10:43:47+00:00"
- },
- {
-  "id": "bf6c0d6622",
-  "slug": "palmeiras-deve-contratar-lucas-barbosa-e-negocia-erick-bele-com-clausu-bf6c0d",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Palmeiras deve contratar Lucas Barbosa e negocia Erick Belé com cláusula de recompra",
-  "linha_fina": "Negócio gira em torno de 7 milhões de euros e busca reforçar o lado direito do ataque para 2027.",
-  "corpo": [
-   "O Palmeiras deve confirmar na próxima semana seu primeiro reforço para a temporada de 2027: o meia-atacante Lucas Barbosa, de 25 anos. Segundo a reportagem, já há um acerto com o jogador para um contrato de cinco temporadas. Em paralelo, o meia-atacante Erick Belé, de 20 anos, deve se transferir para o Bragantino. A operação envolve cerca de 7 milhões de euros, o equivalente a aproximadamente R$ 42 milhões, pagos pelo Palmeiras à equipe do interior paulista.",
-   "De acordo com a reportagem, a contratação responde a uma lacuna identificada no elenco de Abel Ferreira desde a saída de Allan: a de um atacante de velocidade para o lado direito. Lucas Barbosa é canhoto e pode atuar por dentro, característica que agrada ao treinador. Na Academia de Futebol, avalia-se que ele também pode jogar pela esquerda ou como atacante de área. No Bragantino, terminou o Brasileiro como o jogador com mais finalizações da equipe, com 65 em 35 jogos, e teve nove gols e dez assistências em 50 partidas no ano. Com 1,94 m de altura, também é visto como opção em bolas paradas.",
-   "No caso de Erick Belé, o Palmeiras aceitou incluí-lo na negociação, mas pretende garantir a possibilidade de seu retorno no futuro por meio de uma cláusula de recompra, cujo valor não foi revelado. O mecanismo, pouco usual no Brasil, é frequentemente empregado pelo Real Madrid. A avaliação do clube é que a passagem pelo Bragantino pode acelerar o amadurecimento do jogador, como ocorreu com Artur e Jhon Jhon. Belé, considerado um dos talentos da atual geração da base, vinha em transição para o profissional e, na reta final da temporada, ganhou minutos pelo lado direito do ataque. Abel Ferreira havia afirmado que, por ora, ele não teria chances na posição de camisa 10, ocupada por Mauricio, Flaco López e Raphael Veiga."
-  ],
-  "tags": [
-   "Palmeiras",
-   "Lucas Barbosa",
-   "Erick Belé",
-   "Bragantino"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Entenda os motivos para Palmeiras contratar Lucas Barbosa e usar \"cláusula Real Madrid\" com Belé",
-    "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/entenda-os-motivos-para-palmeiras-contratar-lucas-barbosa-e-usar-clausula-real-madrid-com-bele.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/uNK3DseKv3KHr_1aNDP1DWuts5E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51215184984_b68cf07e00_o.jpg?itok=i7r4AACf",
-   "credito": "© Fabio Menotti / Ag. Palmeiras / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-27T10:43:52+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "029e35ceab",
-  "slug": "clinicas-da-regiao-de-itapetininga-usam-terapias-de-alto-rendimento-em-029e35",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Clínicas da região de Itapetininga usam terapias de alto rendimento em cavalos de competição",
-  "linha_fina": "Laser, ultrassom e ondas de choque ajudam a reduzir o tempo de recuperação de equinos lesionados, segundo veterinários de Tietê e Tatuí.",
-  "corpo": [
-   "Clínicas veterinárias da região de Itapetininga, no interior de São Paulo, têm adotado tratamentos semelhantes aos usados em atletas de alto rendimento para manter cavalos de competição saudáveis, mesmo diante de treinos e provas exigentes.",
-   "Em Tietê, uma clínica que atende equinos há seis anos utiliza laser, ultrassom e ondas de choque para recuperar e preservar a forma física dos animais. Segundo o médico-veterinário Erick Rodrigues, especialista nessas tecnologias, os métodos reduzem o tempo de recuperação em comparação com a terapia convencional: um cavalo que levaria oito meses para voltar às pistas pode retornar em cerca de dois meses. A unidade atende cerca de 70 pacientes por mês, competidores de provas como três tambores, laço e salto. O proprietário do espaço, Alfredo Pocci Ferri, afirma que a agilidade do tratamento é determinante para manter o desempenho dos animais.",
-   "Já em Tatuí, uma clínica concentra-se na prevenção, com técnicas como quiropraxia e acupuntura. A reportagem também cita o uso de ozônio, que, de acordo com as informações apresentadas, auxilia na reprodução dos equinos ao preservar a qualidade do sêmen e permitir que o animal produza com menos esforço.",
-   "Os cuidados também se estendem a outros animais. Uma bezerra chamada Vitória sofreu lesão na pata traseira após ser atingida acidentalmente pela própria mãe. Segundo o relato, com o uso de gesso e sessões de ozonioterapia, a recuperação está avançada e acima das expectativas dos profissionais.",
-   "O médico-veterinário Rafael Paccola explica que os procedimentos são indolores, em razão da baixa sensibilidade dos animais, e que seus efeitos incluem um relaxamento imediato e natural. Para o médico-veterinário Adriano Flora de Nadai, o investimento nessas terapias é necessário, pois treinos e competições exigem muito da musculatura dos cavalos. Ele afirma que os tratamentos não são um luxo, mas uma forma de cuidar do bem-estar animal."
-  ],
-  "tags": [
-   "cavalos",
-   "veterinária",
-   "Itapetininga",
-   "equinos"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
-    "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-27T10:43:57+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "31bb6bf8f9",
-  "slug": "lucas-lidera-lista-de-jogadores-do-sao-paulo-que-mais-desfalcaram-por-31bb6b",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Lucas lidera lista de jogadores do São Paulo que mais desfalcaram por lesão em 2026",
-  "linha_fina": "Camisa 7 perdeu 33 jogos por lesão ao longo do ano, à frente de Ryan Francisco, com 21, e Marcos Antônio, com 17.",
-  "corpo": [
-   "Lucas foi o jogador que mais desfalcou o São Paulo por lesão ao longo da temporada de 2026, com 33 partidas perdidas. Segundo levantamento sobre o período, 30 atletas do clube ficaram fora de jogos em algum momento do ano por problemas físicos.",
-   "O camisa 7 começou o ano em atividade e entrou em campo 16 vezes antes de sofrer a primeira lesão, uma fratura nas costelas ocorrida em março, no duelo contra o Atlético-MG. Ele ficou dez jogos afastado. Após cerca de dois meses, retornou aos gramados, mas rompeu o tendão de Aquiles já na primeira partida de volta e ficou outros 23 jogos fora.",
-   "Na sequência da lista aparecem Ryan Francisco, com 21 ausências, período em que ainda se recuperava de uma ruptura do ligamento cruzado anterior do joelho, e Marcos Antônio, com 17. Este último ficou 12 jogos consecutivos afastado por lesão no músculo reto femoral antes da pausa para a Copa do Mundo e, perto do fim do ano, mais cinco partidas por dores no tornozelo direito.",
-   "Entre os atletas que disputaram partidas na temporada, dez não registraram nenhuma lesão no período: Wendell, Igor Felisberto, Cédric, Pedro Lima, Osório, Dória, Djhordney, Hugo, Negrucci e Tete.",
-   "O levantamento também ocorre em meio a discussões sobre o futuro de Lucas no clube. O São Paulo agendou reunião com o jogador para tratar da renovação de contrato para 2027, e a definição deve ficar para janeiro."
-  ],
-  "tags": [
-   "São Paulo",
-   "Lucas",
-   "lesões",
-   "temporada 2026"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Lucas lidera lista de jogadores que mais desfalcaram o São Paulo por lesão no ano",
-    "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/lucas-lidera-lista-de-jogadores-que-mais-desfalcaram-o-sao-paulo-por-lesao-no-ano.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/BZTb3P7-7OEDAeROAUZS3afXC0o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/13/55584945307_efff84768d_b.jpg?itok=4p43OiXv",
-   "credito": "© Ari Ferreira/Red Bull Bragantino / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-27T10:44:02+00:00"
- },
- {
-  "id": "9107c9f76d",
-  "slug": "rei-da-america-entenda-a-disputa-de-gomez-e-flaco-lopez-com-messi-9107c9",
-  "editoria": "esportes",
-  "modo": "original",
-  "titulo": "Rei da América: entenda a disputa de Gómez e Flaco López com Messi",
-  "linha_fina": "Dois jogadores do Palmeiras estão entre os quatro finalistas do prêmio do jornal uruguaio El País; o vencedor será conhecido em 31 de dezembro.",
-  "corpo": [
-   "O Rei da América é uma eleição do jornal uruguaio El País que escolhe o melhor jogador do continente a cada ano. Em 2026, a disputa chega à 41ª edição. Os finalistas são os mais votados por jornalistas até aqui, e o resultado será divulgado na quinta-feira, 31 de dezembro. As informações disponíveis não detalham os critérios de votação nem a composição do júri.",
-   "Quatro nomes seguem na briga: o zagueiro Gustavo Gómez e o atacante Flaco López, ambos do Palmeiras, e os argentinos Lionel Messi, do Inter Miami, e Leandro Paredes, do Boca Juniors. A premiação tem ainda uma categoria para treinadores, com Abel Ferreira, do Palmeiras, o argentino Lionel Scaloni, da seleção de seu país, o também argentino Rodolfo Arruabarrena, do Boca, e o uruguaio Joaquín Papa.",
-   "Para o Palmeiras, a presença de dois atletas entre os quatro finalistas reflete uma temporada de títulos. O clube venceu o Campeonato Paulista, a Libertadores, a Copa do Brasil e o Dérbi das Américas, torneio organizado pela Fifa. Em números individuais, López foi o artilheiro da equipe no ano, com 26 gols em 67 jogos. Gómez, capitão, entrou em campo 60 vezes e marcou cinco gols.",
-   "Os dois também passaram pela Copa do Mundo. Gómez defendeu o Paraguai, que eliminou a Alemanha e parou nas oitavas de final diante da França. López foi vice-campeão com a Argentina, derrotada na final pela Espanha. Gómez já subiu ao pódio do Rei da América duas vezes, com o terceiro lugar em 2020 e em 2021, e pode repetir a marca. López e Paredes nunca haviam aparecido entre os mais votados.",
-   "O principal rival é Messi, aos 39 anos. Ele fez oito gols no Mundial e levou a Argentina à final. Chegou a 21 gols em Copas, um a menos que o francês Kylian Mbappé, que tem 22. O argentino nunca venceu o prêmio e foi o segundo colocado em 2025, atrás do uruguaio Arrascaeta, do Flamengo. Paredes, de 32 anos, entra na lista após liderar o Boca nas conquistas da Copa Sul-Americana e da Copa Argentina.",
-   "O contexto brasileiro também pesa. O último brasileiro a vencer foi Luiz Henrique, destaque do Botafogo em 2024. Arrascaeta, que joga no Flamengo, levou o título em 2025, depois de ficar em segundo em 2022 e em terceiro em 2019. Um triunfo de Gómez ou de López recolocaria um jogador do Palmeiras no topo da premiação.",
-   "Entre os técnicos, Abel Ferreira concorre pelo trabalho no clube paulista, campeão da Libertadores e da Copa do Brasil. Papa, pelo Independiente del Valle, do Equador, conquistou em 2026 a Liga Equatoriana, a Taça do Equador e a Supertaça Equatoriana. Ele foi anunciado neste mês pelo Flamengo e será adversário de Abel no Brasil a partir de 2027.",
-   "O que está em aberto é o desfecho. Ainda não se sabe quem ficou com o primeiro lugar nas duas categorias, nem como os votos se distribuíram entre os finalistas. Esses pontos só serão esclarecidos com o anúncio do resultado, no fim do mês."
-  ],
-  "tags": [
-   "Palmeiras",
-   "Rei da América",
-   "Messi",
-   "Abel Ferreira"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Flaco López e Gómez, do Palmeiras, disputam prêmio Rei da América com Messi",
-    "url": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/flaco-lopez-e-gomez-do-palmeiras-disputam-premio-rei-da-america-com-messi.shtml"
-   },
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
-    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes"
-   }
-  ],
-  "imagem": {
-   "url": "https://agenciabrasil.ebc.com.br/sites/default/files/styles/foto_1140x760/public/thumbnails/image/fpzzb_abr_17112018-5612.jpg?itok=yEP0e-oM",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-27T10:44:21+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "a6282bb4dd",
-  "slug": "chef-brasileira-lidera-confeitaria-de-restaurante-tres-estrelas-michel-a6282b",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Chef brasileira lidera confeitaria de restaurante três estrelas Michelin na Eslovênia",
-  "linha_fina": "Bia Salles, de 29 anos, criou um prato salgado com massa choux no Hiša Franko e integra a lista Forbes Under 30 Brasil na categoria Gastronomia.",
-  "corpo": [
-   "A confeiteira brasileira Bia Salles, de 29 anos, passou a comandar a confeitaria do Hiša Franko, restaurante da chef Ana Roš na Eslovênia que tem três estrelas no Guia Michelin. Ela assumiu o setor no início de 2026, após ter sido convidada a permanecer na equipe depois de um período de estágio na cozinha do estabelecimento.",
-   "Em parceria com Yvonne Simon, responsável pela cozinha, Bia desenvolveu um snack salgado que usa a massa choux, tradicional da confeitaria francesa e geralmente empregada em doces. O preparo leva craquelin de café, creme de cogumelos porcini, romã, gel de café, pó de hibisco, flor de cebolinha e ervas colhidas no jardim do restaurante. A criação surgiu quando Bia preparou uma fornada para os colegas, e a receita substituiu o primeiro prato do menu.",
-   "Bia também está na lista Forbes Under 30 Brasil deste ano, na categoria Gastronomia, como a única mulher entre os seis profissionais selecionados na área. Ela é fundadora do Garni, confeitaria em Santos, no litoral paulista, que segue sob sua direção como chef executiva, com a operação conduzida por sócios enquanto ela está na Eslovênia.",
-   "Antes de chegar ao restaurante esloveno, Bia começou a cozinhar durante a faculdade de jornalismo, vendendo bolos aos colegas. Passou por restaurantes em São Paulo e fez um estágio no Relae, em Copenhague, interrompido pela pandemia de Covid-19. Em outubro de 2025, viajou à Eslovênia para um período de dois meses no Hiša Franko com o objetivo de ampliar sua formação na cozinha quente."
-  ],
-  "tags": [
-   "Bia Salles",
-   "Hiša Franko",
-   "Guia Michelin",
-   "Garni Santos"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Chef brasileira em lista da Forbes cria prato para restaurante três estrelas Michelin na Eslovênia; VÍDEO",
-    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/chef-brasileira-em-lista-da-forbes-cria-prato-para-restaurante-tres-estrelas-michelin-na-eslovenia-video.ghtml"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-27T09:43:19+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "eac5817d9e",
-  "slug": "tribunais-de-contas-ganham-protecao-constitucional-com-a-pec-da-essenc-eac581",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Tribunais de Contas ganham proteção constitucional com a PEC da Essencialidade",
-  "linha_fina": "Mudança promulgada em maio de 2026 reconhece as 33 cortes como instituições permanentes, e sistema prevê foco na reforma tributária.",
-  "corpo": [
-   "A promulgação da PEC da Essencialidade, em maio de 2026, garantiu aos 33 tribunais de contas do país proteção constitucional contra tentativas de extinção. A mudança reconhece essas cortes como instituições permanentes e essenciais ao controle externo da administração pública.",
-   "A medida encerra uma discussão que ganhou força após a extinção do Tribunal de Contas dos Municípios do Ceará, em 2017. Segundo o presidente da Atricon (Associação dos Membros dos Tribunais de Contas do Brasil), Edilson Silva, o sistema passou de um cenário em que se debatia a extinção de cortes para um papel de maior responsabilidade, incluindo a fiscalização do Comitê Gestor do IBS (Imposto Sobre Bens e Serviços), um dos pontos centrais da reforma tributária.",
-   "Para Silva, o reconhecimento amplia as obrigações das instituições. Ele afirmou que o trabalho é essencial para que a saúde funcione, a escola ensine, as obras sejam concluídas e os recursos públicos não se percam. Ele também declarou que os tribunais \"pertencem à sociedade\", e não ao governo ou à oposição.",
-   "O dirigente associa a atuação do sistema à fiscalização das emendas parlamentares, ao acompanhamento do Plano Nacional de Educação e à transparência das contas públicas. Segundo ele, os tribunais aprovaram normas para acompanhar a execução das chamadas emendas Pix, e o Programa Nacional de Transparência Pública avaliou 10.880 portais.",
-   "Uma pesquisa do Instituto Exata OP, com mais de 6.000 entrevistados, colocou os tribunais de contas em quinto lugar entre as instituições mais confiáveis do país. Na categoria Justiça e Controle, eles aparecem à frente do Ministério Público, da Justiça Eleitoral e do Poder Judiciário, de acordo com o levantamento citado pela Atricon."
-  ],
-  "tags": [
-   "tribunais de contas",
-   "PEC da Essencialidade",
-   "reforma tributária",
-   "controle externo"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunais-de-contas-se-fortalecem-em-2026-e-focam-reforma-tributaria-no-novo-ano.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/4WP1-bSSCzxVJwEq87618XzkuBM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52049124880_31b8e4cb39_k_0.jpg?itok=IeM1FiRr",
-   "credito": "© Roque de Sá/Agência Senado / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-27T09:43:24+00:00"
- },
- {
-  "id": "2d1468ab28",
-  "slug": "linguagem-criada-por-brasileiro-ganha-papel-central-na-matematica-assi-2d1468",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Linguagem criada por brasileiro ganha papel central na matemática assistida por IA",
-  "linha_fina": "O Lean, desenvolvido por Leonardo de Moura, verifica provas matemáticas geradas por inteligência artificial, incluindo tentativas sobre problemas do Milênio.",
-  "corpo": [
-   "A linguagem de programação Lean, criada pelo brasileiro Leonardo de Moura, 55, passou a ocupar posição central na transformação que a inteligência artificial provoca na matemática. Segundo a reportagem, a ferramenta permite verificar, por computador, se os raciocínios matemáticos produzidos por sistemas de IA estão corretos.",
-   "De acordo com o material, o Lean foi empregado em provas anunciadas neste ano para três dos sete Problemas do Milênio, desafios selecionados pelo Instituto Clay de Matemática. Em novembro, o pesquisador Levent Alpöge, da Anthropic, afirmou ter demonstrado com IA a hipótese de Riemann, formulada pelo alemão Bernhard Riemann em 1859. Antes, em setembro, a OpenAI apresentara uma prova relacionada ao problema de Navier-Stokes, sobre o movimento de fluidos, e, em dezembro, divulgou uma demonstração da conjectura de Birch e Swinnerton-Dyer, também verificada em Lean. Essas provas seguem em avaliação, e os prêmios de US$ 1 milhão por solução ainda não foram concedidos.",
-   "Na explicação de Kevin Buzzard, matemático do Imperial College London, o Lean funciona como um programa de xadrez que conhece as regras e bloqueia jogadas inválidas, sem indicar qual peça mover. Antes, o trabalho exigia duas etapas: formular a prova e traduzi-la para código. Hoje, segundo De Moura, quem mais utiliza a linguagem é a própria IA. Matemáticos formulam os problemas, a máquina busca soluções, corrige falhas apontadas pelo verificador e recorre à Mathlib, biblioteca aberta com cerca de 300 mil teoremas.",
-   "A verificação, porém, tem limites. Buzzard ressalta que pesquisadores podem atestar a correção de uma prova sem compreender plenamente seus argumentos, dilema reconhecido pelo próprio Instituto Clay em comunicado de 4 de dezembro. Já a OpenAI ajudou a identificar falhas que permitiam ao Lean aceitar provas inválidas, corrigidas em agosto, segundo a Lean FRO, organização cofundada por De Moura. Especialistas da UFRGS observam ainda que não se sabe com precisão como os modelos de IA chegam a essas conclusões.",
-   "Para pesquisadores ouvidos, a mudança é profunda. Marcelo Viana, diretor-geral do Impa, afirma que a combinação de IA e verificadores está provocando transformações no campo, o que gera ansiedade, sobretudo entre jovens pesquisadores. De Moura avalia que quem recusar o uso da IA tende a ficar obsoleto. No Brasil, o Lean ainda é pouco empregado, mas a maioria dos pesquisadores do Impa, especialmente os mais jovens, já usa IA em diferentes graus, segundo Cynthia Bortolotto e João Pedro Ramos."
-  ],
-  "tags": [
-   "Lean",
-   "Leonardo de Moura",
-   "inteligência artificial",
-   "matemática"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Linguagem criada por brasileiro vira peça-chave da revolução da IA na matemática",
-    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/linguagem-criada-por-brasileiro-vira-peca-chave-da-revolucao-da-ia-na-matematica.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/TBoFB-LaMFwLFIqu71KCntiolLw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/07/30/lula-ciencia-e-tec_mcamgo_abr_30072024-3.jpg?itok=TKBH0lCY",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-27T09:43:31+00:00"
- },
- {
-  "id": "94cb71d7b9",
-  "slug": "esporte-de-patos-e-nacional-de-patos-fazem-amistoso-neste-domingo-no-j-94cb71",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Esporte de Patos e Nacional de Patos fazem amistoso neste domingo no José Cavalcanti",
-  "linha_fina": "Partida marca o primeiro teste da pré-temporada dos dois clubes de Patos para o Campeonato Paraibano de 2027.",
-  "corpo": [
-   "Esporte de Patos e Nacional de Patos se enfrentam neste domingo (27), às 17h, no Estádio José Cavalcanti, em Patos, em um amistoso que marca o primeiro teste da pré-temporada de 2027 para as duas equipes.",
-   "O jogo serve como preparação para o Campeonato Paraibano do próximo ano. Os dois clubes da cidade buscam ajustar seus elencos antes do início da competição estadual.",
-   "O Esporte chegou ao fim da Copa Paraíba na lanterna da classificação e decidiu buscar uma campanha melhor na elite do futebol estadual. Sob o comando de Tinho Damasceno, o clube tem 24 nomes confirmados para compor o elenco, com o objetivo mínimo de permanecer na primeira divisão.",
-   "Já o Nacional chegou à semifinal da Copa Paraíba, mas foi eliminado pelo Treze. Após a campanha, o clube optou por não manter Roberval Davino no comando técnico, e Lamar Lima assumiu o cargo. Até agora, o grupo conta com 23 reforços para o estadual.",
-   "Na estreia do Campeonato Paraibano, previsto para começar em 16 de janeiro, o Esporte de Patos visitará o Campinense no Amigão, e o Nacional de Patos enfrentará o Botafogo-PB no Almeidão."
-  ],
-  "tags": [
-   "Esporte de Patos",
-   "Nacional de Patos",
-   "Campeonato Paraibano",
-   "amistoso"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Esporte de Patos x Nacional de Patos: veja detalhes do amistoso neste domingo",
-    "url": "https://ge.globo.com/pb/futebol/noticia/2026/12/27/esporte-de-patos-x-nacional-de-patos-veja-detalhes-do-amistoso-neste-domingo.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/kx0RPejVz85j5-J6SX6-YbWTPI8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/campinense.jpg?itok=d8u6Vvec",
-   "credito": "© Twitter/Campinense Clube / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-27T09:43:34+00:00"
- },
- {
-  "id": "fae04e58bb",
-  "slug": "policiais-militares-salvam-menina-de-2-anos-engasgada-com-salsicha-em-fae04e",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Policiais militares salvam menina de 2 anos engasgada com salsicha em Praia Grande",
-  "linha_fina": "Criança ficou inconsciente após se engasgar durante lanche em praça no bairro Vila Caiçara e recuperou a respiração com manobra de desobstrução.",
-  "corpo": [
-   "Uma menina de dois anos foi salva por policiais militares após se engasgar com uma salsicha em Praia Grande, no litoral de São Paulo. Segundo a corporação, a criança chegou a ficar inconsciente e sem sinais respiratórios, mas já está bem.",
-   "O episódio ocorreu por volta das 19h de terça-feira (22), na Praça Nossa Senhora de Fátima, no bairro Vila Caiçara, enquanto a família fazia um lanche. Segundo o pai, Carlos Alexandre, de 29 anos, a família é de Sorocaba e estava na cidade a passeio. Ele contou que a filha, Heloise, se engasgou quando ele percebeu a situação.",
-   "De acordo com o relato do pai, ele e a mãe tentaram aplicar a manobra de Heimlich, sem sucesso, e uma médica e uma enfermeira que estavam no local também tentaram o procedimento. Foi então que uma equipe do policiamento preventivo, que patrulhava as proximidades da praça, foi acionada pelos pais e iniciou as manobras de desobstrução das vias aéreas, conseguindo restabelecer a respiração da criança.",
-   "Em nota, o 45º Batalhão de Polícia Militar do Interior (BPM/I) informou que a menina foi levada em viatura até a Unidade de Pronto Atendimento (UPA) Samambaia. Segundo o pai, a médica da unidade conseguiu fazer com que a criança expelisse o último pedaço do alimento. Por precaução, Heloise foi encaminhada ao Hospital Irmã Dulce, onde os exames não identificaram sequelas, e recebeu alta na quarta-feira (23).",
-   "Ao relatar o caso, Carlos disse que a filha retomou a rotina logo depois. Após a alta, a família foi à praia. As orientações do Ministério da Saúde indicam que a manobra de Heimlich deve ser feita em pessoas conscientes que não consigam falar, tossir ou chorar, e que vítimas inconscientes precisam de atendimento hospitalar imediato."
-  ],
-  "tags": [
-   "engasgo",
-   "Praia Grande",
-   "Polícia Militar",
-   "manobra de Heimlich"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Menina de 2 anos se engasga com salsicha e é salva por policiais no litoral de SP: 'Desespero'",
-    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/menina-de-2-anos-se-engasga-com-salsicha-e-e-salva-por-policiais-no-litoral-de-sp-desespero.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://pm.es.gov.br/media/Noticias/03.01%20A-1.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=0j%2FV3Zf%2BxZAC4MMhTUPjpWGhdkBNha1S2m8epxCdGkU%3D",
-   "credito": "PMES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-27T09:43:39+00:00"
  }
 ]
