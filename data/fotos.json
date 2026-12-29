@@ -1,5 +1,61 @@
 [
  {
+  "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2024/05/14/128739/normal@2x.jpg",
+  "credito": "Marcos Salles",
+  "titulo": "Vitória entrega mais de 45 mil pares de tênis para alunos da capital",
+  "descricao": "Estudantes recebem tênis que agora fazem parte do uniforme escolar das unidades de ensino de Vitória.\nMais conforto, segurança, igualdade e dignidade. A Prefeitura de Vitória (PMV) iniciou, nesta terça-feira (14), a entrega de mais de 45 mil pares tênis para todas as crianças e estudantes da rede mu",
+  "fonte": "Prefeitura de Vitória",
+  "data": ""
+ },
+ {
+  "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/07/05/140582/normal@2x.jpg",
+  "credito": "Marcos Salles",
+  "titulo": "Ação Social e Global chega à Ilha de Santa Maria com mais de 20 serviços e atividades culturais",
+  "descricao": "A manhã de sábado(5) foi marcada por uma grande ação de cidadania em Vitória. A terceira edição da Ação Social e Global da Maçonaria, realizada no bairro Ilha de Santa Maria, levou mais de 20 serviços públicos e gratuitos para os moradores da região, garantindo acesso a direitos, atendimentos divers",
+  "fonte": "Prefeitura de Vitória",
+  "data": ""
+ },
+ {
+  "url": "https://mapa.cultura.es.gov.br/files/space/588/file/147806/blob-2-93baa466c8eed7c358e5b1f0aa01179a.png",
+  "credito": "Governo do ES",
+  "titulo": "Centro Educacional e Cultural da Arte Capoeira - CECAC - Mapa Cultural ES",
+  "descricao": "Entrar\nSubespaços de {{ entity.name }}\nver todos\n{{ space.name }}\nApresentação\nRecursos de acessibilidade\nEsse espaço não compartilhou dados de endereço.\nDados do endereço\nver mapa\nLocalização\nLocalização não informada\nProprietário (1)\nDúvidas? Fale conosco\n:",
+  "fonte": "Governo do ES",
+  "data": ""
+ },
+ {
+  "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2017/09/28/58161/normal@2x.jpg",
+  "credito": "Carlos Antolini",
+  "titulo": "Animais idosos ou deficientes estão há anos à espera de adoção no CVSA",
+  "descricao": "Imprensa\nAnimais idosos ou deficientes estão há anos à espera de adoção no CVSA\nPublicada em\nPor Milene Miguel, com edição de Matheus Thebaldi\nApós seis anos esperando ser adotada no Centro de Vigilância em Saúde Ambiental (CVSA), a cadela Sthefane, de nove anos, conseguiu ter um final feliz e ganho",
+  "fonte": "Prefeitura de Vitória",
+  "data": ""
+ },
+ {
+  "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/09/05/141747/normal@2x.jpg",
+  "credito": "André Sobral",
+  "titulo": "Portal de Adoção de Vitória: o clique que mudou para sempre o coração de dois tutores",
+  "descricao": "Imprensa\nPortal de Adoção de Vitória: o clique que mudou para sempre o coração de dois tutores\nPublicada em | Atualizada em\nPor Michelle Moretti (msmorettieira$4h064+pref.vitoria.es.gov.br), com edição de Andreza Lopes\nImagine só: um simples clique no computador e... pronto! Duas almas se encontram.",
+  "fonte": "Prefeitura de Vitória",
+  "data": ""
+ },
+ {
+  "url": "https://imagens.ebc.com.br/oRUnrz3lvOoEOdkEdVJPg3TBY6M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/31/jabuti.jpg?itok=3ovr3Upp",
+  "credito": "© Prêmio Jabuti/Divulgação",
+  "titulo": "Prêmio Jabuti anuncia finalistas da edição 2026; confira a íntegra",
+  "descricao": "Prêmio Jabuti anuncia finalistas da edição 2026; confira a íntegra\nA Câmara Brasileira do Livro (CBL) anunciou, nesta quarta-feira (14), os finalistas de cada categoria da 68ª edição do Prêmio Jabuti.\nA cerimônia de entrega dos prêmios será realizada em 27 de outubro, na Sala São Paulo, em evento pa",
+  "fonte": "Agência Brasil",
+  "data": ""
+ },
+ {
+  "url": "https://ape.es.gov.br/media/Imagens/whatsapp-image-2026-11-03-at-15-06-54.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=HBgA4yDidfarJCQCf85PMb9l9UFnILxB1ObnTxeJFkM%3D",
+  "credito": "APE-ES",
+  "titulo": "Casa da Música Sônia Cabral celebra a ancestralidade e a cultura negra em programação especial de novembro",
+  "descricao": "Casa da Música Sônia Cabral celebra a ancestralidade e a cultura negra em programação especial de novembro\nA arte é também um território de memória, resistência e afirmação de identidades. É por meio dela que histórias são contadas, tradições atravessam gerações e diferentes vozes encontram espaço p",
+  "fonte": "APE-ES",
+  "data": ""
+ },
+ {
   "url": "https://imagens.ebc.com.br/wpvdrsKwLS8-2brfb2bIcELxFsk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/11/prata_ginastica_ritmica_copa_portugal_2024.jpg?itok=gnmeEdXh",
   "credito": "© Divulgação/CBG",
   "titulo": "Brasileiras levam prata em etapa da Copa do Mundo de Ginástica Rítmica",
@@ -15942,61 +15998,5 @@
   "descricao": "O estado de São Paulo distribuiu nesta semana mais 2.800 frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a vacina, como aquelas que vivem com HIV/aids e profissionais de lab",
   "fonte": "Agência Brasil",
   "data": "2026-12-22T11:06:00+00:00"
- },
- {
-  "url": "https://imagens.ebc.com.br/_GwtjvzA9UjJtxY3KCxVac1f-BY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/jfcrz_abr_14091923109.jpg?itok=4l6a2Kvd",
-  "credito": "© José Cruz/Agência Brasil",
-  "titulo": "Bancos terão horários especiais de funcionamento no fim do ano",
-  "descricao": "As agências bancárias terão horários especiais de atendimento durante as festas de fim de ano. Segundo a Federação Brasileira de Bancos (Febraban), não haverá atendimento presencial nos dias 25 e 31 de dezembro e 1º de janeiro. O Pix, no entanto, funcionará normalmente, inclusive nos feriados. \n\n Na",
-  "fonte": "Agência Brasil",
-  "data": "2026-12-22T11:23:00+00:00"
- },
- {
-  "url": "https://imagens.ebc.com.br/g1yK-kKrZFg4eoG_5uKXy4UTo5Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rvrsa_abr_280820121391.jpg?itok=0CaSh2vp",
-  "credito": "© Rovena Rosa/Agência Brasil",
-  "titulo": "Casarão que foi sede do Dops em São Paulo é leiloado por R$ 26 milhões",
-  "descricao": "Casarão que foi sede do Dops em São Paulo é leiloado por R$ 26 milhões\nA antiga sede do Departamento de Ordem Política e Social (Dops), localizada no bairro de Higienópolis, na capital paulista, foi arrematada hoje (19) por R$ 26 milhões em um leilão. Construído durante o mandato do presidente Rodri",
-  "fonte": "Agência Brasil",
-  "data": ""
- },
- {
-  "url": "https://imagens.ebc.com.br/UKCQWoi-bIRznfM5cr3QrGIp6AU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/policia_federal_marcelo_camargo_abr_0.jpg?itok=-MiPMSdH",
-  "credito": "© Marcelo Camargo/Agência Brasil",
-  "titulo": "PF faz operação para recuperar obras de arte e peças históricas",
-  "descricao": "PF faz operação para recuperar obras de arte e peças históricas\nA Polícia Federal deflagrou, na manhã de hoje (12), a Operação Pedro II, que busca recuperar obras de arte e peças históricas furtadas ou roubadas de instituições públicas brasileiras na década de 2000. Os agentes cumprem quatro mandado",
-  "fonte": "Agência Brasil",
-  "data": ""
- },
- {
-  "url": "https://imagens.ebc.com.br/GG4ZWHQzYUttKVFu63PDs49YypI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/campeonato_catarinense_esta_de_volta_mas_ainda_sem_a_presenca_da_torcida.jpg?itok=OzMED37Q",
-  "credito": "© Caio Marcelo/www.criciuma.com.br",
-  "titulo": "Dois jogos marcam a volta do Campeonato Catarinense em meio à pandemia",
-  "descricao": "Dois jogos marcam a volta do Campeonato Catarinense em meio à pandemia\nO Campeonato Catarinense está de volta. Depois de o Rio de Janeiro autorizar a realização de partidas de futebol, nesta quarta-feira (8) será a vez de Santa Catarina ver a bola rolar. Às 19h (de Brasília), o duelo entre Criciúma ",
-  "fonte": "Agência Brasil",
-  "data": ""
- },
- {
-  "url": "https://imagens.ebc.com.br/sSkjO1pOqYgeBtnA_wdrMyVkdGM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/imagem_do_whatsapp_de_2023-12-10_as_14.19.59_91d9b636.jpg?itok=Gh9CywZr",
-  "credito": "© Reinaldo Delgado/Divulgação",
-  "titulo": "Jovens músicos do Pantanal se apresentam com a OSB, no Rio de Janeiro",
-  "descricao": "Jovens músicos do Pantanal se apresentam com a OSB, no Rio de Janeiro\nDoze jovens da Orquestra de Câmara do Pantanal se apresentam às 17h deste domingo (10) com a Orquestra Sinfônica Brasileira (OSB), no Parque Madureira, na zona norte do Rio de Janeiro.\nA orquestra do Pantanal faz parte do Programa",
-  "fonte": "Agência Brasil",
-  "data": ""
- },
- {
-  "url": "https://imagens.ebc.com.br/K8cl-l7GuOvyrU_Ey9F_pkLy8gE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/19/quintal_da_sede_do_tear_no_site_do_instituto.jpg?itok=ig5bKZzk",
-  "credito": "© Instituto Tear/Divulgação",
-  "titulo": "Projeto Tear leva cultura e educação a comunidades do Rio de Janeiro",
-  "descricao": "Projeto Tear leva cultura e educação a comunidades do Rio de Janeiro\nEm que medida um projeto social pode influenciar a vida de uma criança ou de um jovem? No caso de Gabriela Macena foi de muita transformação. Ela foi aluna no Instituto Tear, que tem sede na Tijuca, bairro da zona norte do Rio, e a",
-  "fonte": "Agência Brasil",
-  "data": ""
- },
- {
-  "url": "https://imagens.ebc.com.br/Z_411EVX6cWwBgh_YNWsh3kzTzM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/passinho_theatro_municipal_0.jpg?itok=sbtR4YV_",
-  "credito": "© Akemi Nitahara/Agência Brasil",
-  "titulo": "Festival de dança traz o passinho das periferias para o Theatro Municipal",
-  "descricao": "Festival de dança traz o passinho das periferias para o Theatro Municipal\nJovens negros de comunidades do Rio de Janeiro ocuparam hoje (31) o Theatro Municipal. A batalha do passinho saiu da periferia e ocorreu no mais importante palco da cidade, com direito ao mesmo aviso sonoro pomposo de trombeta",
-  "fonte": "Agência Brasil",
-  "data": ""
  }
 ]
