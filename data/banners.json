@@ -1,1 +1,64 @@
-{}
+{
+ "topo": {
+  "tipo": "imagem",
+  "link": "https://turismo.vilavelha.es.gov.br/noticias/fogos-no-reveillon-vila-velha-tera-14-balsas-e-4-pontos-fixos-nas-areias-47588",
+  "alt": "Prefeitura de Vila Velha — Réveillon 2027",
+  "ate": "2027-01-01T03:00:00Z",
+  "campanha": "PI 30271 · PMVV · Réveillon 2027 · 29 a 31/12/2026",
+  "tamanho": "1140x140",
+  "tamanho_celular": "320x100",
+  "imagem": "https://esexpresso.com.br/midia/pmvv-1140x140.jpg",
+  "imagem_celular": "https://esexpresso.com.br/midia/pmvv-320x100.jpg"
+ },
+ "meio": {
+  "tipo": "imagem",
+  "link": "https://turismo.vilavelha.es.gov.br/noticias/fogos-no-reveillon-vila-velha-tera-14-balsas-e-4-pontos-fixos-nas-areias-47588",
+  "alt": "Prefeitura de Vila Velha — Réveillon 2027",
+  "ate": "2027-01-01T03:00:00Z",
+  "campanha": "PI 30271 · PMVV · Réveillon 2027 · 29 a 31/12/2026",
+  "tamanho": "970x250",
+  "tamanho_celular": "300x250",
+  "imagem": "https://esexpresso.com.br/midia/pmvv-970x250.jpg",
+  "imagem_celular": "https://esexpresso.com.br/midia/pmvv-300x250.jpg"
+ },
+ "materia": {
+  "tipo": "imagem",
+  "link": "https://turismo.vilavelha.es.gov.br/noticias/fogos-no-reveillon-vila-velha-tera-14-balsas-e-4-pontos-fixos-nas-areias-47588",
+  "alt": "Prefeitura de Vila Velha — Réveillon 2027",
+  "ate": "2027-01-01T03:00:00Z",
+  "campanha": "PI 30271 · PMVV · Réveillon 2027 · 29 a 31/12/2026",
+  "tamanho": "728x90",
+  "tamanho_celular": "320x100",
+  "imagem": "https://esexpresso.com.br/midia/pmvv-728x90.jpg",
+  "imagem_celular": "https://esexpresso.com.br/midia/pmvv-320x100.jpg"
+ },
+ "rodape": {
+  "tipo": "imagem",
+  "link": "https://turismo.vilavelha.es.gov.br/noticias/fogos-no-reveillon-vila-velha-tera-14-balsas-e-4-pontos-fixos-nas-areias-47588",
+  "alt": "Prefeitura de Vila Velha — Réveillon 2027",
+  "ate": "2027-01-01T03:00:00Z",
+  "campanha": "PI 30271 · PMVV · Réveillon 2027 · 29 a 31/12/2026",
+  "tamanho": "1140x140",
+  "tamanho_celular": "320x100",
+  "imagem": "https://esexpresso.com.br/midia/pmvv-1140x140.jpg",
+  "imagem_celular": "https://esexpresso.com.br/midia/pmvv-320x100.jpg"
+ },
+ "lateral": {
+  "tipo": "imagem",
+  "link": "https://turismo.vilavelha.es.gov.br/noticias/fogos-no-reveillon-vila-velha-tera-14-balsas-e-4-pontos-fixos-nas-areias-47588",
+  "alt": "Prefeitura de Vila Velha — Réveillon 2027",
+  "ate": "2027-01-01T03:00:00Z",
+  "campanha": "PI 30271 · PMVV · Réveillon 2027 · 29 a 31/12/2026",
+  "tamanho": "300x250",
+  "imagem": "https://esexpresso.com.br/midia/pmvv-300x250.jpg"
+ },
+ "lateral_2": {
+  "tipo": "imagem",
+  "link": "https://turismo.vilavelha.es.gov.br/noticias/fogos-no-reveillon-vila-velha-tera-14-balsas-e-4-pontos-fixos-nas-areias-47588",
+  "alt": "Prefeitura de Vila Velha — Réveillon 2027",
+  "ate": "2027-01-01T03:00:00Z",
+  "campanha": "PI 30271 · PMVV · Réveillon 2027 · 29 a 31/12/2026",
+  "tamanho": "300x250",
+  "imagem": "https://esexpresso.com.br/midia/pmvv-300x250.jpg"
+ }
+}

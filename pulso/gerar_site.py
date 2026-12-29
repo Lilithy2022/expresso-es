@@ -103,6 +103,10 @@ def criar_anuncio(cfg: dict):
 
     def anuncio(nome: str, raiz: str = "") -> Markup:
         e = espacos.get(nome)
+        if e and e.get("ate"):  # banner com data de fim: some sozinho quando a campanha acaba
+            from datetime import datetime, timezone
+            if datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") >= e["ate"]:
+                e = (pub.get("espacos") or {}).get(nome)
         if not e or e.get("tipo", "reserva") == "desligado":
             return Markup("")
         if e.get("tipo", "reserva") == "reserva" and not pub.get("mostrar_vazios", True):  # espaço vazio: não aparece
