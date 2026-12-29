@@ -286,3 +286,7 @@ main { max-width: var(--largura); margin: 0 auto; padding: 28px var(--gutter) 64
 .foto-corpo { margin: 1.6em 0; font-family: var(--titulo); }
 .foto-corpo img { width: 100%; height: auto; border-radius: 8px; display: block; }
 .foto-corpo figcaption { font-size: 13px; color: var(--suave); margin-top: 6px; line-height: 1.4; }
+
+/* Banners de imagem: se a coluna for mais estreita que a arte, o banner encolhe na proporção, sem cortar */
+.anuncio--imagem .anuncio-caixa { height: auto; }
+.anuncio--imagem .anuncio-caixa img { height: auto; display: block; }
