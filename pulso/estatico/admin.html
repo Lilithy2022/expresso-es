@@ -73,6 +73,13 @@
   .form-banner .soltar{min-height:80px}
 
   .lista-pub{background:var(--papel);border:1px solid var(--linha);border-radius:12px;overflow:hidden}
+  .filtros-pub{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:12px;margin-bottom:10px}
+  .filtros-pub .campo{margin:0}
+  .filtros-pub select,.filtros-pub input{font:inherit;font-size:15px}
+  .conta-pub{font-size:14px;color:var(--suave);margin:4px 2px 10px}
+  .mais-pub{display:block;margin:14px auto 0}
+  .dia-pub{padding:8px 14px;background:var(--painel);font-size:13px;font-weight:700;color:var(--suave);border-bottom:1px solid var(--linha)}
+  @media (max-width:760px){.filtros-pub{grid-template-columns:1fr 1fr}.filtros-pub .busca{grid-column:1/-1}}
   .pub{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:12px 14px;border-bottom:1px solid var(--linha);align-items:center;text-decoration:none;color:inherit}
   .pub:last-child{border-bottom:0}
   .pub:hover{background:#FAFBFE}
@@ -163,8 +170,16 @@
       <div class="grade" id="grade-banners"></div>
     </section>
     <section id="aba-publicadas" hidden>
-      <p class="intro">As últimas matérias no ar. Clique no título para abrir no site, ou em <b>Editar</b> para corrigir o texto, trocar a foto ou tirar a matéria do ar.</p>
+      <p class="intro">Todas as matérias no ar. Busque pelo título ou por uma palavra do texto, filtre por editoria, dia ou tipo, e clique em <b>Editar</b> para corrigir, trocar a foto ou tirar a matéria do ar.</p>
+      <div class="filtros-pub">
+        <label class="campo busca">Buscar<input type="search" id="f-busca" placeholder="Palavra do título ou do texto"></label>
+        <label class="campo">Editoria<select id="f-ed"><option value="">Todas</option></select></label>
+        <label class="campo">Dia<select id="f-dia"><option value="">Todos</option></select></label>
+        <label class="campo">Tipo<select id="f-tipo"><option value="">Todas</option><option value="minhas">Escritas no painel</option><option value="capa">Na capa</option><option value="patrocinado">Patrocinadas</option><option value="semfoto">Com a capa desenhada</option></select></label>
+      </div>
+      <p class="conta-pub" id="conta-pub" aria-live="polite"></p>
       <div class="lista-pub" id="lista-pub"></div>
+      <button class="btn fantasma mais-pub" id="mais-pub" hidden>Mostrar mais</button>
     </section>
     <section id="aba-nova" hidden>
       <p class="intro">Escreva uma matéria sua. Ela sai assinada pela Redação Expresso ES. A prévia ao lado mostra como vai ficar no site.</p>
@@ -392,6 +407,9 @@ function capaLigar(raiz, aoMudar){
 }
 
 let ARTIGOS=[];
+let PUB_TODAS=[], PUB_MOSTRAR=50, PUB_LIGADO=false;
+const semAcento=t=>(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const diaDe=iso=>{ const d=new Date(iso); return d.toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo",year:"numeric",month:"2-digit",day:"2-digit"}); };
 async function carregarPublicadas(){
   await carregarEditorias();
   const lista=$("#lista-pub"); lista.innerHTML='<p class="intro" style="padding:14px">Carregando…</p>';
@@ -402,18 +420,51 @@ async function carregarPublicadas(){
     (aj.novas||[]).forEach(n=>{ if(!ids.has(n.id)) ARTIGOS.unshift(n); });
     ARTIGOS=ARTIGOS.filter(a=>!((aj.artigos||{})[a.id]||{}).remover).map(a=>Object.assign(a,(aj.artigos||{})[a.id]||{}));
   }catch(e){}
-  const no_ar=ARTIGOS.filter(a=>a.imagem||a.sem_foto_ok).sort((a,b)=>b.publicado_em.localeCompare(a.publicado_em)).slice(0,60);
-  if(!no_ar.length){ lista.innerHTML='<div class="vazio">Nenhuma matéria ainda.</div>'; return; }
+  PUB_TODAS=ARTIGOS.filter(a=>a.imagem||a.sem_foto_ok).sort((a,b)=>(b.publicado_em||"").localeCompare(a.publicado_em||""));
+  PUB_TODAS.forEach(a=>{ a._busca=semAcento(a.titulo+" "+(a.linha_fina||"")+" "+(a.corpo||[]).join(" ")); a._dia=diaDe(a.publicado_em); });
+  // opções dos filtros a partir das próprias matérias
+  const fEd=$("#f-ed"), fDia=$("#f-dia"), edAtual=fEd.value, diaAtual=fDia.value;
+  const eds=[...new Set(PUB_TODAS.map(a=>a.editoria))].map(id=>[id,(EDITORIAS.find(e=>e.id===id)||{}).nome||id]).sort((a,b)=>a[1].localeCompare(b[1]));
+  fEd.innerHTML='<option value="">Todas</option>'+eds.map(([id,n])=>`<option value="${esc(id)}">${esc(n)}</option>`).join("");
+  const dias=[...new Set(PUB_TODAS.map(a=>a._dia))];
+  fDia.innerHTML='<option value="">Todos</option>'+dias.map(d=>`<option value="${d}">${d}</option>`).join("");
+  fEd.value=edAtual; fDia.value=diaAtual;
+  if(!PUB_LIGADO){
+    PUB_LIGADO=true;
+    let t; $("#f-busca").addEventListener("input",()=>{ clearTimeout(t); t=setTimeout(()=>{PUB_MOSTRAR=50; mostrarPublicadas();},200); });
+    ["#f-ed","#f-dia","#f-tipo"].forEach(q=>$(q).addEventListener("change",()=>{PUB_MOSTRAR=50; mostrarPublicadas();}));
+    $("#mais-pub").addEventListener("click",()=>{ PUB_MOSTRAR+=50; mostrarPublicadas(); });
+  }
+  mostrarPublicadas();
+}
+function mostrarPublicadas(){
+  const lista=$("#lista-pub");
+  const termos=semAcento($("#f-busca").value).split(/\s+/).filter(Boolean);
+  const ed=$("#f-ed").value, dia=$("#f-dia").value, tipo=$("#f-tipo").value, agora=new Date();
+  const achadas=PUB_TODAS.filter(a=>
+    termos.every(t=>a._busca.includes(t)) && (!ed||a.editoria===ed) && (!dia||a._dia===dia) &&
+    (!tipo || (tipo==="minhas"&&a.manual) || (tipo==="capa"&&a.capa_ate&&new Date(a.capa_ate)>agora) ||
+     (tipo==="patrocinado"&&a.patrocinado) || (tipo==="semfoto"&&!a.imagem)));
+  const filtrando=termos.length||ed||dia||tipo;
+  $("#conta-pub").textContent=filtrando
+    ? `${achadas.length} de ${PUB_TODAS.length} matérias`
+    : `${PUB_TODAS.length} matérias no ar, da mais nova para a mais antiga`;
+  if(!achadas.length){ lista.innerHTML=`<div class="vazio">${PUB_TODAS.length?"Nenhuma matéria com esses filtros.":"Nenhuma matéria ainda."}</div>`; $("#mais-pub").hidden=true; return; }
   lista.innerHTML="";
-  for(const a of no_ar){
+  let diaAnterior="";
+  for(const a of achadas.slice(0,PUB_MOSTRAR)){
+    if(a._dia!==diaAnterior){ diaAnterior=a._dia; const h=document.createElement("div"); h.className="dia-pub"; h.textContent=a._dia===diaDe(new Date().toISOString())?`Hoje · ${a._dia}`:a._dia; lista.appendChild(h); }
     const el=document.createElement("div"); el.className="pub-linha";
     el.innerHTML=`${a.imagem?`<img src="${esc(a.imagem.url_pequena||a.imagem.url)}" alt="" loading="lazy">`:'<span class="sem"></span>'}
       <span><strong><a href="${SITE}/materia/${a.slug}.html" target="_blank" rel="noopener">${esc(a.titulo)}</a></strong>
-      <span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})} · ${esc((EDITORIAS.find(e=>e.id===a.editoria)||{}).nome||a.editoria)}${a.imagem?` · Foto: ${esc(a.imagem.credito||a.imagem.autor||"")}`:""}${a.patrocinado?" · <b>Patrocinado</b>":""}${a.capa_ate&&new Date(a.capa_ate)>new Date()?` · <b class="na-capa">★ Na capa até ${new Date(a.capa_ate).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}</b>`:""}</span></span>
+      <span class="meta">${new Date(a.publicado_em).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})} · ${esc((EDITORIAS.find(e=>e.id===a.editoria)||{}).nome||a.editoria)}${a.manual?" · Escrita no painel":""}${a.imagem?` · Foto: ${esc(a.imagem.credito||a.imagem.autor||"")}`:""}${a.patrocinado?" · <b>Patrocinado</b>":""}${a.capa_ate&&new Date(a.capa_ate)>new Date()?` · <b class="na-capa">★ Na capa até ${new Date(a.capa_ate).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}</b>`:""}</span></span>
       <button class="btn fantasma">Editar</button>`;
     el.querySelector("button").addEventListener("click",()=>abrirEditor(a,el));
     lista.appendChild(el);
   }
+  const resta=achadas.length-PUB_MOSTRAR;
+  $("#mais-pub").hidden=resta<=0;
+  $("#mais-pub").textContent=resta>0?`Mostrar mais (${resta} restantes)`:"Mostrar mais";
 }
 function abrirEditor(a,el){
   const aberto=el.querySelector(".editor"); if(aberto){ aberto.remove(); return; }
