@@ -1,5 +1,599 @@
 [
  {
+  "id": "49d85050e4",
+  "slug": "ministerio-da-saude-publica-orientacoes-para-proteger-idosos-do-calor-49d850",
+  "editoria": "ciencia-saude",
+  "modo": "oficial",
+  "titulo": "Ministério da Saúde publica orientações para proteger idosos do calor extremo",
+  "linha_fina": "Nota técnica orienta equipes a identificar pessoas mais vulneráveis e reforça cuidados com hidratação, medicamentos e sinais de alerta.",
+  "corpo": [
+   "O Ministério da Saúde publicou uma nota técnica com orientações para que os serviços de saúde identifiquem e acompanhem pessoas idosas mais expostas aos efeitos das ondas de calor e de outros eventos climáticos extremos registrados no país. O documento trata de prevenção, atendimento e acompanhamento, desde a identificação de quem precisa de mais atenção até a organização da assistência durante e depois desses episódios.",
+   "Segundo a pasta, as equipes devem mapear previamente os idosos em maior vulnerabilidade, levando em conta condições de saúde, dificuldades de locomoção e para realizar atividades do dia a dia, as condições da moradia e a existência de familiares ou outras pessoas que possam dar apoio. Entre os que exigem atenção prioritária estão os portadores de doenças crônicas, os que têm limitações cotidianas, os que apresentam comprometimento cognitivo, os que usam vários medicamentos e os que precisam de cuidados especializados. Idosos que moram sozinhos ou sem rede de apoio também devem ser acompanhados de perto, com o nível de exposição ao calor considerado na avaliação.",
+   "A nota recomenda o uso do Índice de Vulnerabilidade Clínico-Funcional, instrumento que auxilia profissionais a avaliar a saúde de cada idoso e suas necessidades de cuidado. Já os agentes comunitários de saúde, durante as visitas domiciliares, devem verificar se o idoso tem acesso à água potável, se a moradia oferece proteção contra o calor e se ele precisa de algum tipo de ajuda. Situações que exijam atenção devem ser comunicadas às equipes das unidades básicas de saúde (UBS).",
+   "De acordo com o ministério, o envelhecimento pode reduzir a capacidade do organismo de controlar a temperatura corporal e de dissipar o calor, além de diminuir a percepção da sede, o que pode levar à desidratação sem que a pessoa perceba. O calor extremo também pode agravar doenças cardiovasculares, respiratórias e renais. Como parte das medidas de proteção, o ministro da Saúde, Alexandre Padilha, determinou a ampliação dos critérios de monitoramento e a intensificação da busca ativa e das visitas domiciliares pelas equipes de Saúde da Família.",
+   "Familiares, cuidadores, amigos e vizinhos têm papel importante, sobretudo com idosos que vivem sozinhos. A orientação é manter contato regular, de preferência diário, verificar o acesso à água, alimentação, medicamentos e ambientes frescos, observar mudanças de comportamento e ter à mão os contatos da UBS mais próxima, do serviço de referência e do Serviço de Atendimento Móvel de Urgência (Samu), pelo telefone 192. Para idosos acamados ou com mobilidade reduzida, recomenda-se oferecer líquidos regularmente, respeitando a capacidade de deglutição e as orientações da equipe, manter o ambiente ventilado e observar sonolência, fraqueza ou confusão mental. Instituições de longa permanência devem manter protocolos de identificação precoce de agravamento e garantir hidratação, alimentação e ventilação adequadas.",
+   "O documento também alerta que alguns medicamentos podem aumentar a vulnerabilidade ao calor, por favorecerem a perda de líquidos ou interferirem na regulação da temperatura corporal. São citados diuréticos e dapagliflozina, medicamentos para pressão arterial, como inibidores da enzima conversora de angiotensina e bloqueadores dos receptores de angiotensina, além de medicamentos anticolinérgicos e antipsicóticos. A nota destaca os riscos do lítio em situações de desidratação e a necessidade de conservar corretamente medicamentos como a insulina durante o calor intenso ou falta de energia elétrica. O ministério orienta que a avaliação da farmacoterapia seja feita por profissional habilitado e que ninguém suspenda ou altere doses por conta própria.",
+   "Entre os sinais de exaustão pelo calor estão fraqueza, tontura ou sensação de desmaio, náuseas, suor excessivo e mal-estar importante. Nesses casos, a pessoa deve ser levada a um ambiente fresco, ter a temperatura corporal reduzida e receber água, desde que esteja consciente e consiga engolir com segurança. Já o golpe de calor é tratado como emergência médica, com sinais como alteração repentina do estado mental, sonolência intensa, convulsões, perda de consciência e temperatura acima de 40 graus Celsius. Nessas situações, a orientação é acionar o Samu pelo 192 e não oferecer líquidos a quem esteja confuso, muito sonolento ou inconsciente."
+  ],
+  "tags": [
+   "idosos",
+   "calor extremo",
+   "Ministério da Saúde",
+   "ondas de calor"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Calor extremo: Saúde publica orientações para proteger idosos",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/TTYqGkCSesafQS8WSQ5JmBF5FBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc4326.jpg?itok=No2dIKo-",
+   "credito": "© Tomaz Silva/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-30T15:43:18+00:00"
+ },
+ {
+  "id": "63a884e962",
+  "slug": "brasil-fecha-12-7-mil-vagas-formais-em-novembro-mas-acumula-alta-no-an-63a884",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "Brasil fecha 12,7 mil vagas formais em novembro, mas acumula alta no ano",
+  "linha_fina": "Caged registra primeiro saldo negativo de 2026, enquanto janeiro a novembro soma 1,25 milhão de empregos com carteira assinada.",
+  "corpo": [
+   "O Brasil encerrou novembro com saldo negativo de 12.751 postos de trabalho com carteira assinada, o primeiro resultado negativo registrado em 2026. Os dados do Cadastro Geral de Empregados e Desempregados (Caged) foram divulgados nesta quarta-feira (30) pelo Ministério do Trabalho e Emprego.",
+   "Apesar da retração no mês, o país ainda acumula a abertura de 1,25 milhão de vagas formais entre janeiro e novembro. Ao longo de novembro foram registradas 1.909.758 contratações, contra 1.922.509 demissões. Em outubro, o saldo havia sido de apenas 711 empregos, conforme os números revisados. Em novembro de 2025, o resultado tinha sido positivo em 79.641 postos.",
+   "No acumulado do ano, porém, a geração de vagas formais recuou 34,3% em relação ao mesmo período de 2025, quando foram abertas 1.900.569 vagas.",
+   "O movimento ocorre em um cenário de desemprego em patamar historicamente baixo. Segundo o Instituto Brasileiro de Geografia e Estatística (IBGE), a taxa de desocupação caiu para 5% no trimestre encerrado em novembro, o menor percentual da série iniciada em 2012. A Pesquisa Nacional por Amostra de Domicílios (Pnad) Contínua também registrou recorde de 103,8 milhões de pessoas ocupadas. Diferentemente do Caged, que mede apenas empregos formais, a Pnad inclui trabalhadores sem carteira assinada e por conta própria.",
+   "Por setor, em novembro apenas comércio (+55.969) e serviços (+29.232) tiveram saldo positivo. Construção (-41.933), indústria (-36.691) e agropecuária (-19.323) fecharam mais vagas do que criaram. No acumulado do ano, os cinco setores apresentam saldo positivo.",
+   "O salário médio real de admissão foi de R$ 2.414,72 em novembro, queda de 0,65% em relação a outubro e de 0,37% na comparação com novembro de 2025."
+  ],
+  "tags": [
+   "Caged",
+   "emprego formal",
+   "mercado de trabalho",
+   "desemprego"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/lh9iAX_rF_gnxfuUATm0TDdT3-w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/construcao_civil_2306219887_0.jpg?itok=aI_YPIHb",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-30T15:43:21+00:00"
+ },
+ {
+  "id": "4be0f163eb",
+  "slug": "lei-cria-semana-nacional-de-enfrentamento-das-parasitoses-intestinais-4be0f1",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Lei cria Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+  "linha_fina": "Data será celebrada na semana que inclui 25 de junho, com ações de prevenção, diagnóstico e capacitação de profissionais de saúde.",
+  "corpo": [
+   "Foi publicada no Diário Oficial da União desta terça-feira (29) a Lei 15.603/26, que institui a Semana Nacional de Enfrentamento das Parasitoses Intestinais. A data será celebrada na semana que compreender o dia 25 de junho.",
+   "Durante a semana, deverão ser realizadas atividades voltadas à prevenção, ao diagnóstico e ao tratamento das parasitoses intestinais. Entre as ações previstas estão campanhas de conscientização, atividades educativas em escolas e comunidades, capacitação de profissionais de saúde e distribuição de materiais informativos.",
+   "A escolha do dia 25 de junho homenageia a pesquisadora Lea Camillo-Coura, nascida nessa data em 1932 e falecida em 2023. Ela atuou por grande parte da vida na Fundação Oswaldo Cruz, dedicando-se ao estudo das parasitoses intestinais e à formulação de políticas públicas de saúde.",
+   "A norma tem origem no Projeto de Lei 1108/24, apresentado pelo deputado licenciado Guilherme Boulos (SP). O texto foi aprovado pela Câmara dos Deputados e pelo Senado Federal antes da sanção."
+  ],
+  "tags": [
+   "parasitoses intestinais",
+   "saúde pública",
+   "lei federal",
+   "Semana Nacional"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Lei cria Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+    "url": "https://www.camara.leg.br/noticias/1333202-lei-cria-semana-nacional-de-enfrentamento-das-parasitoses-intestinais"
+   }
+  ],
+  "imagem": {
+   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+   "credito": "Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:43:25+00:00"
+ },
+ {
+  "id": "0b2b2c7bf5",
+  "slug": "dia-da-diversidade-surda-passa-a-ser-celebrado-em-10-de-agosto-0b2b2c",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Dia da Diversidade Surda passa a ser celebrado em 10 de agosto",
+  "linha_fina": "Lei 15.610/26, publicada no Diário Oficial da União, institui a data para valorizar as pessoas com deficiência auditiva.",
+  "corpo": [
+   "Foi publicada no Diário Oficial da União desta terça-feira (29) a Lei 15.610/26, que institui o Dia da Diversidade Surda, a ser celebrado anualmente em 10 de agosto.",
+   "A norma se originou do Projeto de Lei 3401/23, apresentado pelo deputado Márcio Honaiser (Solidariedade-MA). A proposta foi aprovada pela Câmara dos Deputados e pelo Senado antes de ser sancionada.",
+   "Ao defender a iniciativa, o parlamentar afirmou que a pessoa que não ouve não deve ser vista como alguém com algo a menos, já que a audição não é essencial para a sua vida. Segundo ele, trata-se apenas de uma forma diferente de se relacionar com o mundo.",
+   "A data busca valorizar as pessoas com deficiência auditiva ao reconhecer que a surdez não se limita ao aspecto clínico. Ela também envolve diferentes formas de pertencimento, de participação social e de comunicação, com destaque para a Língua Brasileira de Sinais (Libras), que facilita a inclusão desse público.",
+   "Além de homenagear essa parcela da população, o dia pretende estimular a conscientização em escolas, órgãos públicos e empresas sobre a diversidade surda."
+  ],
+  "tags": [
+   "Dia da Diversidade Surda",
+   "Libras",
+   "deficiência auditiva",
+   "inclusão"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Dia da Diversidade Surda será celebrado em 10 de agosto",
+    "url": "https://www.camara.leg.br/noticias/1333206-dia-da-diversidade-surda-sera-celebrado-em-10-de-agosto"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/OrBDdr5mg-nKOQ-A1M9KBRgd4tQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1006424-16032016_dsc6115.jpg?itok=MFIu6BgN",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:43:28+00:00"
+ },
+ {
+  "id": "c3066aeeca",
+  "slug": "romaria-de-nossa-senhora-de-lourdes-em-veranopolis-rs-passa-a-ser-reco-c3066a",
+  "editoria": "politica",
+  "modo": "oficial",
+  "titulo": "Romaria de Nossa Senhora de Lourdes em Veranópolis (RS) passa a ser reconhecida como cultura nacional",
+  "linha_fina": "Lei sancionada e publicada no Diário Oficial da União valoriza a tradição religiosa realizada anualmente em 11 de fevereiro.",
+  "corpo": [
+   "A Romaria de Nossa Senhora de Lourdes, realizada todos os anos em 11 de fevereiro no município de Veranópolis, na Serra gaúcha, passou a ser reconhecida como manifestação da cultura nacional. O reconhecimento está na Lei 15.612/26, publicada na terça-feira (29) no Diário Oficial da União.",
+   "A norma teve origem no Projeto de Lei 5784/23, de autoria do deputado Bibo Nunes (PL-RS). A proposta foi aprovada pela Câmara dos Deputados e pelo Senado Federal antes de ser sancionada.",
+   "Ao defender a iniciativa, o parlamentar destacou que a romaria é uma tradição antiga e que atrai fiéis de diferentes regiões do país. Segundo ele, a celebração fortalece o espírito comunitário, o que justificaria o reconhecimento oficial.",
+   "A devoção a Nossa Senhora de Lourdes chegou a Veranópolis por meio de freis capuchinhos de origem francesa. Conforme o registro citado, a presença religiosa se consolidou após uma infestação de gafanhotos que atingiu a região em 1905.",
+   "Na época, o então vigário, frei Fidèle de La Motte-Servolex, propôs à comunidade a construção de uma gruta em homenagem à santa. A obra foi concluída em 1906 e se tornou o principal símbolo da devoção no município."
+  ],
+  "tags": [
+   "Veranópolis",
+   "Nossa Senhora de Lourdes",
+   "romaria",
+   "patrimônio cultural"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Câmara",
+    "titulo": "Romaria de Veranópolis (RS) ganha reconhecimento nacional",
+    "url": "https://www.camara.leg.br/noticias/1333199-romaria-de-veranopolis-rs-ganha-reconhecimento-nacional"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.camara.leg.br/midias/image/2026/12/imagem-materia-768x509.jpg",
+   "credito": "Agência Senado / Agência Câmara",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-30T15:43:31+00:00"
+ },
+ {
+  "id": "b33f80a428",
+  "slug": "calor-no-rio-leva-a-mais-de-10-mil-atendimentos-medicos-em-dez-dias-b33f80",
+  "editoria": "ciencia-saude",
+  "modo": "oficial",
+  "titulo": "Calor no Rio leva a mais de 10 mil atendimentos médicos em dez dias",
+  "linha_fina": "Secretaria Municipal de Saúde registra casos de tontura, fraqueza e desmaio; Ministério da Saúde aciona Força Nacional do SUS na região.",
+  "corpo": [
+   "A rede municipal de saúde do Rio de Janeiro contabilizou mais de 10 mil atendimentos relacionados ao calor entre 19 e 29 de dezembro. Segundo a Secretaria Municipal de Saúde, foram 7.873 casos na rede de urgência e emergência e 2.085 nas clínicas de família e nos centros municipais de saúde.",
+   "Na rede de urgência e emergência, a queixa mais frequente foi tontura e vertigem, com 3.256 registros, equivalentes a 43,6% do total. Em seguida aparecem fraqueza, com 2.160 casos (28,9%), desmaio, com 729 (9,8%), síncope e colapso, com 471 (6,3%), e sudorese, com 243 (3,3%). A pasta também computou 105 casos de queimadura solar e 307 de insolação.",
+   "Para orientar a população, o médico Euclides Colaço, diretor do Departamento de Comunicação da Sociedade Brasileira de Medicina de Família e Comunidade, recomenda o uso de protetor solar com fator de proteção igual ou superior a 30, de preferência com proteção contra os raios UVA e UVB, reaplicado a cada duas horas ou com mais frequência após transpiração intensa ou contato com a água. Ele também indica roupas leves, bonés ou chapéus com aba e óculos com proteção ultravioleta, ressaltando que óculos sem proteção adequada podem prejudicar a visão.",
+   "Entre as demais orientações, o especialista sugere priorizar ambientes arejados e frescos, caminhar à sombra e beber água regularmente, mesmo sem sensação de sede, com atenção redobrada para idosos e crianças. Atividades intensas devem ser evitadas nos horários de maior calor, sobretudo por pessoas que estão começando a se exercitar, com aumento gradual de carga e frequência.",
+   "Em resposta ao quadro, o Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde no Rio de Janeiro para reforçar a capacidade de atendimento na capital e na região metropolitana, onde as altas temperaturas têm afetado principalmente idosos e pessoas em maior vulnerabilidade. Segundo a pasta, serão enviados insumos, incluindo kits de hidratação, e as demandas relacionadas ao calor também serão direcionadas aos hospitais federais da região.",
+   "Dados citados no material indicam que, em 2026, o Rio registrou aumento superior a 30% nas internações relacionadas ao calor extremo, com agravamento da onda de calor no fim do ano."
+  ],
+  "tags": [
+   "calor",
+   "saúde pública",
+   "Rio de Janeiro",
+   "atendimentos"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Calor na cidade do Rio leva a 10 mil atendimentos médicos",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/calor-na-cidade-do-rio-leva-10-mil-atendimentos-medicos"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/_MHgp9mrrBbY6ZTMqdtRCTG2Mfc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/toms2429.jpg?itok=bKpV3bvr",
+   "credito": "© Tomaz Silva/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-30T15:43:36+00:00"
+ },
+ {
+  "id": "a8ca32936d",
+  "slug": "mortes-marcam-2026-no-brasil-e-no-mundo-de-raoni-a-clint-eastwood-a8ca32",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Mortes marcam 2026 no Brasil e no mundo, de Raoni a Clint Eastwood",
+  "linha_fina": "Lideranças indígenas, cantores, atores e diretores estão entre as personalidades que morreram ao longo do ano.",
+  "corpo": [
+   "Em 2026, o Brasil perdeu o cacique Raoni, um dos principais nomes da luta pela preservação da Amazônia, e o jornalista Zuenir Ventura, conhecido por seus textos sobre as desigualdades do país. No cenário internacional, o ano também foi marcado pelas mortes de nomes ligados ao cinema, à música, às artes e à política.",
+   "Entre eles estão o ator e diretor norte-americano Clint Eastwood, que morreu aos 96 anos, em 22 de dezembro. Ao longo de sete décadas, ele atuou e dirigiu filmes e foi vencedor de quatro Oscars. A cantora britânica Bonnie Tyler, conhecida pela balada Total Eclipse of the Heart, morreu aos 75 anos, em julho. Também morreu o investidor Warren Buffett, conhecido como o 'Sábio de Omaha'.",
+   "Na música brasileira, o cantor baiano Netinho morreu em outubro, aos 60 anos, em um hospital de Salvador. Ele tratava um linfoma não Hodgkin, que havia voltado em maio, segundo o próprio artista. Já o cantor e compositor sertanejo Rick morreu em setembro, aos 59 anos, em um acidente aéreo, após um helicóptero desaparecer em Santa Catarina.",
+   "Na teledramaturgia, o autor Benedito Ruy Barbosa morreu em julho, aos 95 anos, após ter escrito novelas rurais como O Rei do Gado e Pantanal. Em março, morreu o ator e lutador de artes marciais Chuck Norris, aos 86 anos. Em fevereiro, morreu o diretor Dennis Carvalho, aos 78 anos, responsável por sucessos como a versão original de Vale Tudo."
+  ],
+  "tags": [
+   "mortes 2026",
+   "Clint Eastwood",
+   "Raoni",
+   "cultura"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Cacique Raoni, Bonnie Tyler, Clint Eastwood, Zuenir Ventura, Warren Buffett... As mortes que marcaram 2026",
+    "url": "https://www.agazeta.com.br/mundo/cacique-raoni-bonnie-tyler-clint-eastwood-zuenir-ventura-warren-buffett-as-mortes-que-marcaram-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/hQQ-RME1aDLoCxCsuJVvbDsUTi8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/21/juca_de_oliveira.jpg?itok=ojoJGi1v",
+   "credito": "© Roberto Filho/Divulgacão / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:43:39+00:00"
+ },
+ {
+  "id": "1f11a22d6d",
+  "slug": "espirito-santo-fecha-50-vagas-formais-de-emprego-em-novembro-1f11a2",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "Espírito Santo fecha 50 vagas formais de emprego em novembro",
+  "linha_fina": "Saldo negativo foi puxado pela construção e pela agropecuária, enquanto comércio e indústria criaram postos, segundo o Ministério do Trabalho e Emprego.",
+  "corpo": [
+   "O Espírito Santo encerrou novembro com saldo negativo de 50 postos de trabalho com carteira assinada, de acordo com os dados do Novo Caged divulgados nesta quarta-feira (30) pelo Ministério do Trabalho e Emprego. No período, foram registradas 40.812 admissões e 40.862 desligamentos no estado.",
+   "O resultado negativo veio da construção, com perda de 433 vagas, e da agropecuária, com corte de 170 postos. O setor de serviços também fechou vagas, em número menor, com recuo de 4 postos. Na construção, as demissões se concentraram no segmento de construção de edifícios. Na agropecuária, os cortes foram sobretudo em atividades de apoio à agricultura e à pecuária.",
+   "Em sentido contrário, o comércio criou 371 vagas formais e a indústria somou 240 novas contratações no mesmo mês. Os dados mostram que o saldo estadual foi influenciado pelo desempenho desses dois setores.",
+   "O salário médio das contratações no Espírito Santo ficou em R$ 2.293,64, com alta de 0,34% em relação a outubro. Em novembro do ano anterior, o estado havia registrado saldo positivo de 1.008 vagas. No acumulado de 2025, o saldo chega a 24.733 vagas formais.",
+   "O desempenho capixaba acompanhou a tendência nacional. O país fechou 12.751 vagas com carteira assinada em novembro."
+  ],
+  "tags": [
+   "Caged",
+   "emprego",
+   "Espírito Santo",
+   "mercado de trabalho"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Novo Caged: Espírito Santo fecha 50 postos de trabalho em novembro",
+    "url": "https://www.agazeta.com.br/es/economia/novo-caged-espirito-santo-fecha-50-postos-de-trabalho-em-novembro-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/lh9iAX_rF_gnxfuUATm0TDdT3-w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/construcao_civil_2306219887_0.jpg?itok=aI_YPIHb",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:43:43+00:00"
+ },
+ {
+  "id": "104dc7bd34",
+  "slug": "morador-de-vila-velha-registra-objeto-luminoso-alaranjado-no-ceu-104dc7",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Morador de Vila Velha registra objeto luminoso alaranjado no céu",
+  "linha_fina": "Professor da Ufes diz que o fenômeno não seria um meteoro e sugere que possa ter sido um avião deixando rastro de vapor.",
+  "corpo": [
+   "Um objeto alaranjado que cruzou o céu no final da tarde desta terça-feira (29) chamou a atenção de um morador do bairro Alvorada, em Vila Velha.",
+   "O advogado José Amazias Correia dos Santos estava desligando o motor da piscina de sua casa quando viu o fenômeno e pegou o celular para registrá-lo. Ele acreditou, a princípio, que se tratava de um meteoro. Segundo ele, o objeto descia de forma irregular, e a cena durou cerca de dois minutos.",
+   "Entretanto, o coordenador do Planetário de Vitória e professor do Departamento de Física da Universidade Federal do Espírito Santo (Ufes), Sérgio Marcarello Bisch, que analisou as imagens, afirmou que o movimento observado é lento demais para um meteoro, que costuma passar muito mais rápido.",
+   "Para o professor, a hipótese mais provável é que se tratasse de um avião voando em grande altitude, que deixou um rastro de condensação de vapor d'água. Como o registro foi feito no horário do pôr do sol, o rastro apareceu com tom avermelhado."
+  ],
+  "tags": [
+   "Vila Velha",
+   "objeto luminoso",
+   "Ufes",
+   "fenômeno celeste"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Morador flagra objeto luminoso no céu de Vila Velha; veja vídeo",
+    "url": "https://www.agazeta.com.br/es/cotidiano/morador-flagra-objeto-luminoso-no-ceu-de-vila-velha-veja-video-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://meteorologia.incaper.es.gov.br/media/Galeria%20de%20Fotos/25750837362_6a2bde9b40.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=2qgs3G4iXVeQlSE6l9dWnB8crVBITeIcZxSanKWcuk8%3D",
+   "credito": "Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:43:45+00:00"
+ },
+ {
+  "id": "38901c8cff",
+  "slug": "gata-que-precisa-de-medicacao-diaria-e-faz-companhia-a-idosa-com-demen-38901c",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Gata que precisa de medicação diária e faz companhia a idosa com demência desaparece no Centro de Vitória",
+  "linha_fina": "Maggie, gata siamesa que vivia há mais de seis anos com a família, sumiu após a porta do apartamento ficar aberta; tutores pedem contato em caso de avistamento.",
+  "corpo": [
+   "A gata Maggie está desaparecida desde o dia 3 de dezembro, na região do Parque Moscoso, no Centro de Vitória. A família, que faz buscas pelo animal, se preocupa com o fato de a felina precisar de medicação diária.",
+   "Segundo a tutora, o desaparecimento ocorreu depois que uma das cuidadoras deixou a porta do apartamento aberta. Maggie vivia há mais de seis anos com a família no Edifício Churchill, na Avenida República.",
+   "Além de fazer parte da rotina da casa, a gata era muito apegada à mãe da tutora, uma idosa com demência, a quem costumava acompanhar. Desde o sumiço, a família mantém os pertences do animal, como a casinha de três andares e o banheiro elétrico, na expectativa de um reencontro.",
+   "Maggie é uma siamesa de olhos azuis e temperamento dócil. A família alerta, porém, que o animal pode estar assustado e pede que ninguém tente correr atrás dele.",
+   "Em caso de avistamento, a orientação é fotografar a gata, registrar o local exato e entrar em contato pelo telefone (27) 99772-2744."
+  ],
+  "tags": [
+   "Maggie",
+   "gata desaparecida",
+   "Vitória",
+   "Parque Moscoso"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Gata que precisa de medicação diária e faz companhia a idosa com demência desaparece em Vitória",
+    "url": "https://www.folhavitoria.com.br/pet/cade-meu-pet-gata-que-precisa-de-medicacao-diaria-e-faz-companhia-a-idosa-com-demencia-desaparece-em-vitoria/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2024/01/21/124900/normal@2x.jpg",
+   "credito": "Divulgação / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:43:48+00:00"
+ },
+ {
+  "id": "9f7cf97224",
+  "slug": "prefeituras-da-grande-vitoria-adotam-medidas-para-proteger-trabalhador-9f7cf9",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Prefeituras da Grande Vitória adotam medidas para proteger trabalhadores de ruas do calor",
+  "linha_fina": "Redução de jornada, mudança de horários, uniformes com proteção UV e reforço na hidratação estão entre as ações dos municípios.",
+  "corpo": [
+   "As prefeituras da Grande Vitória adotaram medidas para proteger profissionais que trabalham nas ruas durante a onda de calor que atinge o Espírito Santo no fim de 2026. Entre as ações estão a redução da jornada, a mudança nos horários de expediente, o fornecimento de uniformes com proteção contra raios ultravioleta e o reforço na hidratação dos trabalhadores.",
+   "Os garis, coletores de lixo, agentes de saúde e guardas municipais são os principais grupos atingidos pelas medidas. Em Cariacica, um decreto publicado na última semana permite reduzir a carga horária dos agentes comunitários de saúde e de combate às endemias. A prefeitura também negocia com empresas terceirizadas novas estratégias de proteção aos profissionais da limpeza urbana, além de ampliar pontos de hidratação e distribuir garrafas térmicas.",
+   "Na Serra, os garis trabalham seis horas por dia, com encerramento das atividades ao meio-dia, e recebem uniformes com proteção UV, bonés com proteção para a nuca e protetor solar. Os coletores também recebem óculos escuros e, entre novembro e fevereiro, isotônicos. Em Vitória, os garis têm jornada reduzida e intervalo de 15 minutos, enquanto os coletores contam com pausa para almoço e acesso a água potável durante toda a jornada. Desde 21 de dezembro, a Guarda Civil Municipal de Vitória pode usar, de forma facultativa, camisa polo azul-marinho no lugar da camisa tática ou da gandola, medida válida até 20 de março de 2027.",
+   "Em Vila Velha, trabalhadores terceirizados da limpeza pública recebem equipamentos como uniformes com faixas refletivas, chapéus de abas longas, luvas, botas, viseiras e protetor solar, além de pausas para hidratação. Em Viana, a varrição das ruas ocorre das 4h às 9h e a coleta de lixo também tem operação noturna, com camisas de proteção UV, bonés, protetor solar e garrafas térmicas. O município informou que monitora as condições climáticas e avalia novas adaptações nos turnos diante da onda de calor."
+  ],
+  "tags": [
+   "calor extremo",
+   "Grande Vitória",
+   "trabalhadores",
+   "saúde do trabalhador"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Calor extremo: veja o que muda na rotina de quem trabalha nas ruas da Grande Vitória",
+    "url": "https://www.folhavitoria.com.br/clima/calor-extremo-veja-o-que-muda-na-rotina-de-quem-trabalha-nas-ruas-da-grande-vitoria/"
+   }
+  ],
+  "imagem": {
+   "url": "https://saude.es.gov.br/media/Noticias/close-up-thirsty-man-drinking-water-after-exercising.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=%2BYV6xuuEKfO1yIa9ZtsXA4ixDorZYcIStMeRA8u3S0A%3D",
+   "credito": "Sesa-ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:43:52+00:00"
+ },
+ {
+  "id": "a975d266ff",
+  "slug": "maria-clara-coutinho-sobrevivente-de-acidente-de-lancha-em-buzios-tem-a975d2",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Maria Clara Coutinho, sobrevivente de acidente de lancha em Búzios, tem trajetória ligada a Minas Gerais",
+  "linha_fina": "Viúva do goleiro do Santos Diógenes da Silva, ela sobreviveu à tragédia que também matou o filho do casal, de 11 meses, e outras duas pessoas.",
+  "corpo": [
+   "Maria Clara Coutinho, de 26 anos, sobreviveu ao acidente com uma lancha alugada que tombou no mar em Búzios, na Região dos Lagos do Rio de Janeiro. Natural de Itaúna, no interior de Minas Gerais, ela morou na cidade mineira antes de se casar com Diógenes Vinicius da Silva, goleiro do Santos.",
+   "A tragédia matou o próprio Diógenes, de 25 anos, o filho do casal, de 11 meses, a mãe do jogador, Vilma Maria da Silva, de 46 anos, e a babá, Katia Regina Nunes Pereira, de 45 anos. O corpo do jogador foi localizado pelos bombeiros na manhã desta quarta-feira (30). O estado de saúde de Maria Clara não foi divulgado.",
+   "Segundo o g1 Centro-Oeste de Minas, Maria Clara é formada em Direito pela Universidade de Itaúna, concluída em 2023. Entre 2021 e 2022, atuou como estagiária na Prefeitura Municipal, passou a ocupar um cargo comissionado no Procon e também trabalhou na Secretaria de Planejamento e Governo, deixando a administração municipal em 2024. Em 2025, mudou-se para São Paulo com o marido e o primeiro filho, nascido neste ano.",
+   "De acordo com o delegado Lauro Coelho Ferreira Neto, da 127ª Delegacia de Polícia de Búzios, familiares e amigos do goleiro estavam divididos entre duas lanchas, e uma delas tombou nas proximidades das praias dos Ossos e da Azedinha, onde testemunhas relataram mar agitado e ventos fortes. A hipótese inicial da Polícia Civil é de que não houve colisão entre as embarcações. A Marinha identificou a lancha envolvida como Odyssey III e informou, com base em relato preliminar do condutor, que havia 13 pessoas a bordo.",
+   "O condutor da embarcação foi preso em flagrante após testemunhas afirmarem que ele não teria prestado socorro às vítimas. O advogado Syllas Cabral, que o representa, sustentou que a lancha tinha documentação regular e que, em princípio, o condutor cumpriu as normas marítimas e prestou socorro, versão diferente da apresentada pelas testemunhas. A Polícia Civil investiga, entre outros pontos, um possível excesso de peso na embarcação, e a Marinha instaurará um inquérito administrativo."
+  ],
+  "tags": [
+   "Maria Clara Coutinho",
+   "Diógenes da Silva",
+   "acidente Búzios",
+   "Santos FC"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Quem é Maria Clara Coutinho, viúva do goleiro do Santos Diógenes da Silva",
+    "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/30/quem-e-maria-clara-coutinho-viuva-do-goleiro-do-santos-diogenes-da-silva.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/VDbqUGexbnxX-b38vXxNzRFyM1I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/22/lancha1.jpg?itok=AtrABarr",
+   "credito": "© CBMG/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:43:57+00:00"
+ },
+ {
+  "id": "a0f8e1ab21",
+  "slug": "goleiro-diogenes-morto-em-acidente-de-lancha-estreou-pelo-santos-na-se-a0f8e1",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Goleiro Diógenes, morto em acidente de lancha, estreou pelo Santos na Série B de 2024",
+  "linha_fina": "Aos 23 anos, o jogador foi titular na vitória por 2 a 0 sobre o Ituano, em Itu, e não sofreu gols.",
+  "corpo": [
+   "A breve trajetória profissional do goleiro Diógenes Vinícius, morto após um acidente de lancha em Armação de Búzios, no Rio de Janeiro, começou em uma partida do Santos pela Série B do Campeonato Brasileiro de 2024. Aos 23 anos, ele foi o titular na vitória do Peixe por 2 a 0 sobre o Ituano, no dia 28 de outubro, no estádio Novelli Júnior, em Itu, substituindo o suspenso Gabriel Brazão.",
+   "Na estreia, o goleiro não sofreu gols. Segundo o relato da partida, ele fez sua primeira intervenção aos 16 minutos do primeiro tempo, em uma finalização de Aldo Filho, quando o placar ainda estava zerado. Logo depois, Serginho abriu o marcador para o Santos, e Diógenes ainda realizou outra defesa no fim da primeira etapa. Guilherme ampliou aos seis minutos do segundo tempo, fechando o placar. A atuação também foi destacada pelo uso dos pés, com boas saídas de bola.",
+   "Diógenes foi encontrado morto nesta quarta-feira em Armação de Búzios, por volta das 9h, pelo Corpo de Bombeiros. Ele havia desaparecido no mar após o acidente com a lancha na terça-feira. De acordo com o delegado Lauro Coelho Ferreira Neto, não houve colisão entre as embarcações. Informações preliminares da Prefeitura apontam que ondas e ventos fortes teriam feito a lancha adernar, lançando os ocupantes ao mar. Os Bombeiros foram acionados às 18h15.",
+   "Também morreram no acidente o filho do jogador, Miguel Vinicius, de 11 meses, a mãe da criança, Vilma Maria Silva, e a babá Kátia Regina Nunes.",
+   "Formado no Taboão da Serra e com passagem pelo Internacional, Diógenes foi contratado pelo Santos para atuar no sub-20 há seis anos. Em 2021, chegou a ser relacionado para jogos do profissional, mas sua estreia só ocorreu em 2024. Na ocasião, o Santos, comandado por Fábio Carille, terminou a Série B como campeão, com 68 pontos. O Ituano foi rebaixado e encerrou a competição na 18ª posição, com 37 pontos. O clube de Itu publicou nota oficial lamentando a morte do jogador."
+  ],
+  "tags": [
+   "Diógenes",
+   "Santos",
+   "Série B",
+   "Ituano"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Diógenes estreou no profissional em jogo do Santos na Série B; vídeo",
+    "url": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/30/diogenes-estreou-no-profissional-em-jogo-do-santos-na-serie-b-video.ghtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-30T15:44:04+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "301974cc95",
+  "slug": "trump-ironiza-compra-do-canal-do-panama-e-presidente-panamenho-reage-301974",
+  "editoria": "economia",
+  "modo": "resumo",
+  "titulo": "Trump ironiza compra do Canal do Panamá e presidente panamenho reage",
+  "linha_fina": "Durante cúpula em Mar-a-Lago, Trump disse que o Panamá comprou o canal por um dólar; Mulino respondeu que a via é panamenha.",
+  "corpo": [
+   "Um dia depois de ordenar um ataque a Cuba, o presidente dos Estados Unidos, Donald Trump, teve um atrito com o presidente do Panamá, José Raúl Mulino, durante a conferência Escudo das Américas, realizada na terça-feira (29) no resort de Trump em Mar-a-Lago, na Flórida. Líderes latino-americanos reunidos no encontro haviam elogiado o americano e expressado apoio a ele até o momento em que o Canal do Panamá entrou na conversa.",
+   "Ao comentar que o Panamá havia feito \"talvez o maior negócio imobiliário da história\", Trump afirmou que o país comprou a via \"por um dólar\" e disse que Mulino não teria fechado o mesmo acordo com ele. Mulino reagiu com uma resposta discreta, afirmando que o canal é do Panamá e continuará sendo panamenho, e lembrou que o país assumiu o controle da via após longas negociações com os Estados Unidos. Trump riu do comentário, mas já defendeu em outras ocasiões que os EUA deveriam retomar o controle do canal, citando os custos cobrados de embarcações militares e comerciais americanas e alegando, sem fundamento, que a China controlava a passagem. A ameaça preocupou líderes da América Latina.",
+   "Pelo tratado de 1903, os Estados Unidos obtiveram o controle do território conhecido como Zona do Canal do Panamá, em troca da garantia da independência do país em relação à Colômbia e do direito de construir e operar a via. Com o avanço dos movimentos de libertação e do ressentimento contra potências coloniais ao longo do século 20, o Panamá passou a reivindicar o controle da área. Em 1977, o presidente Jimmy Carter assinou um tratado que previa a devolução do canal e da zona até 1999. Seu sucessor, Ronald Reagan, se opôs ao acordo, mas não tentou anulá-lo depois de assumir o cargo.",
+   "Apesar da divergência sobre o canal, Mulino e os demais líderes latino-americanos presentes elogiaram Trump, apoiaram o ataque dos Estados Unidos a Cuba e defenderam o fim do regime comunista na ilha, no poder desde 1959. Mulino também ofereceu o Panamá como possível sede de negociações entre Estados Unidos e Cuba."
+  ],
+  "tags": [
+   "Donald Trump",
+   "Canal do Panamá",
+   "José Raúl Mulino",
+   "Cuba"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Trump ironiza compra do Canal do Panamá, e presidente panamenho reage",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-faz-piada-sobre-compra-do-canal-do-panama.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/MMnfld_QDd-3BN8svuUWAxKvYV8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/26/54879511412_c116fd07d7_o.jpg?itok=4rO_9gTf",
+   "credito": "© Ricardo Stuckert/PR / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:44:09+00:00"
+ },
+ {
+  "id": "f041d4f989",
+  "slug": "aposentado-de-catanduva-descobre-pinca-cirurgica-no-abdomen-18-anos-ap-f041d4",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Aposentado de Catanduva descobre pinça cirúrgica no abdômen 18 anos após operação",
+  "linha_fina": "Rubens Cury Júnior, de 65 anos, move ação de R$ 700 mil contra a Fundação Padre Albino, mantenedora do hospital onde passou por cirurgias em 2008.",
+  "corpo": [
+   "Um aposentado de 65 anos, morador de Catanduva, no interior de São Paulo, descobriu que carrega no corpo uma pinça cirúrgica de cerca de 18 centímetros alojada próximo à coluna vertebral. O instrumento foi identificado em um exame de raio-x realizado em março deste ano, depois que Rubens Cury Júnior procurou uma Unidade de Pronto Atendimento (UPA) com dores na barriga e nas costas, suspeitando de infecção urinária.",
+   "Segundo o próprio aposentado, a médica que analisou a radiografia inicialmente acreditou que ele carregasse uma tesoura no bolso. Ao confirmar com a esposa que ele não portava nenhum objeto metálico, ele percebeu que o material estava dentro da cavidade abdominal. O exame indicou tratar-se de um instrumento cirúrgico completo, possivelmente uma pinça hemostática do tipo Kelly, com duas argolas e ponta reta.",
+   "O histórico médico de Rubens inclui duas internações em 2008 no Hospital Padre Albino (HPA), mantido pela Fundação Padre Albino. Em janeiro daquele ano, ele passou por cirurgia para corrigir a perfuração de uma úlcera no estômago e drenar um abscesso abdominal. Em novembro, foi internado novamente por nova perfuração e outro abscesso, quando parte do estômago foi retirada e o trânsito intestinal foi reconstruído. Ele afirma não ter passado por outros procedimentos invasivos na região abdominal desde então.",
+   "De acordo com o aposentado, a avaliação médica descartou nova cirurgia para retirar a pinça, por causa do risco de lesão em órgãos vitais, e indicou acompanhamento clínico com exames periódicos. Rubens relata sentir dores nas costas e desconforto abdominal, sem saber se os sintomas estão relacionados ao objeto. Ele disse estar levando vida normal, mas evita esforços e levantamento de peso.",
+   "Sem plano de saúde, Rubens afirma ter procurado a direção do hospital, que, segundo ele, garantiu atendimento quando necessário. Uma tomografia chegou a ser solicitada, mas, até o momento, ele diz não ter sido chamado para realizar o exame. Diante da demora, entrou com ação na Justiça contra a Fundação Padre Albino pedindo R$ 700 mil por danos morais e materiais, além de exames, acompanhamento especializado e plano de saúde vitalício.",
+   "Em nota, a Fundação Padre Albino informou que ainda não foi citada formalmente e não teve acesso aos autos do processo, razão pela qual não se manifestará sobre o mérito ou sobre eventuais responsabilidades. A instituição afirmou que pauta sua atuação pelo rigor técnico e pela segurança do paciente e que adotará as medidas cabíveis após ser notificada oficialmente."
+  ],
+  "tags": [
+   "pinça cirúrgica",
+   "Catanduva",
+   "erro médico",
+   "Padre Albino"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Aposentado descobre pinça no abdômen 18 anos após cirurgia",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/aposentado-descobre-pinca-no-abdomen-18-anos-apos-cirurgia.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1514416309827-bfb0cf433a2d?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8c3VyZ2ljYWwlMjBpbnN0cnVtZW50c3xlbnwxfDB8fHwxNzk4NjQ2MDE2fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1514416309827-bfb0cf433a2d?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8c3VyZ2ljYWwlMjBpbnN0cnVtZW50c3xlbnwxfDB8fHwxNzk4NjQ2MDE2fDA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Piron Guillaume / Unsplash",
+   "autor": "Piron Guillaume",
+   "autor_url": "https://unsplash.com/@gpiron?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "gray surgical scissors near doctors in operating room",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-30T15:44:15+00:00"
+ },
+ {
+  "id": "3a75cc229a",
+  "slug": "acao-dos-eua-em-cuba-da-protagonismo-a-rubio-mas-pode-ameacar-seus-pla-3a75cc",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Ação dos EUA em Cuba dá protagonismo a Rubio, mas pode ameaçar seus planos para 2028",
+  "linha_fina": "Secretário de Estado lidera a operação contra Havana, mas analistas veem riscos para uma eventual candidatura presidencial e críticas crescem no Congresso.",
+  "corpo": [
+   "A decisão do presidente Donald Trump de lançar ataques contra Cuba na segunda-feira (28) pode provocar efeitos profundos no regime em Havana e também repercutir de forma acentuada sobre o futuro político do secretário de Estado dos Estados Unidos, Marco Rubio. Filho de imigrantes cubanos, Rubio sempre se opôs de forma veemente ao regime comunista da ilha e atua na linha de frente da operação.",
+   "Rubio também é apontado como possível candidato à Presidência em 2028, e essa ambição pode depender de a ofensiva ser vista como um episódio isolado ou como o primeiro passo de uma campanha mais ampla, capaz de envolver o país em um conflito externo impopular. Para Curt Mills, diretor-executivo da revista The American Conservative, de direita, não está claro como a ação gera um ganho político para o governo nem como favorece Rubio. Ele afirma enxergar apenas risco.",
+   "No Congresso, Rubio foi o principal interlocutor do governo. Procurou líderes legislativos antes do ataque e, na segunda-feira, apresentou informações às lideranças e aos integrantes das comissões de inteligência, mas não ampliou o apoio à operação. O democrata Mark Warner, que assumirá a presidência da Comissão de Inteligência do Senado, afirmou que não havia ameaça iminente e que a ação parece uma guerra por escolha. Já Chris Coons, que presidirá a Comissão de Relações Exteriores do Senado, pediu que Rubio deponha ao colegiado em 27 de janeiro.",
+   "Em entrevista coletiva, Rubio apresentou dois objetivos: responder à ameaça que o desenvolvimento de drones por Havana representaria para a segurança nacional americana e abrir uma oportunidade de futuro melhor para Cuba e seu povo. Trump disse estar disposto a negociar com os líderes da ilha por um curto período e afirmou que, depois, agirá, sem prazo específico definido.",
+   "Analistas divergem sobre o desfecho. Daniel Drezner, professor da Fletcher School, da Universidade Tufts, questiona a existência de um plano coerente para o dia seguinte e considera improvável que novas ações militares mudem a situação política da ilha. Pesquisa da Universidade Internacional da Flórida, de setembro, indicou que 73% dos cubano-americanos do condado de Miami-Dade apoiam uma ação militar para derrubar o governo. Já levantamentos do YouGov e do Washington Post, feitos após os ataques, mostraram mais americanos contrários do que favoráveis à ação, com forte diferença partidária.",
+   "Rubio tem afirmado que a mudança em Cuba não ocorrerá da noite para o dia. Segundo o vice-secretário-assistente de Estado para a imprensa, Edgar Vasquez, o secretário não tem outros planos além do cargo atual, e qualquer especulação sobre 2028 carece de fundamento."
+  ],
+  "tags": [
+   "Marco Rubio",
+   "Cuba",
+   "Donald Trump",
+   "Eleições 2028"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Ação dos EUA em Cuba dá protagonismo a Rubio, mas ameaça seus planos presidenciais para 2028",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/acao-dos-eua-em-cuba-da-protagonismo-a-rubio-mas-ameaca-seus-planos-presidenciais-para-2028.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/MPdap9nkyTSpRaNN9Qut7LdqDy0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/29/image1170x530cropped.jpg?itok=_UnuukZ0",
+   "credito": "© ONU/ Manuel Elias / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:44:21+00:00"
+ },
+ {
+  "id": "df15fa9985",
+  "slug": "angry-birds-3-chega-aos-cinemas-com-dublagem-de-adnet-e-porchat-df15fa",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Angry Birds 3 chega aos cinemas com dublagem de Adnet e Porchat",
+  "linha_fina": "Animação inspirada no jogo estreia na primeira semana de 2027 ao lado do drama belga Covarde, premiado em Cannes",
+  "corpo": [
+   "Marcelo Adnet e Fábio Porchat voltam a dar voz aos pássaros Red e Chuck em \"Angry Birds 3: O Filme\", animação inspirada no jogo para celular que chega às salas de cinema na primeira semana de 2027. Na versão brasileira, a atriz Julia Faria, conhecida pela participação na novela \"Haja Coração\", da Globo, estreia no elenco e faz a voz da professora Sheila Pernalta.",
+   "Segundo a sinopse divulgada, o pássaro temperamental Red retorna para proteger a Ilha dos Pássaros de uma nova ameaça, enquanto lida com a paternidade e a rotina familiar. O longa é uma coprodução de Estados Unidos, Finlândia, Hong Kong e Reino Unido, tem 98 minutos de duração e é indicado para maiores de 6 anos. A direção é de John Rice.",
+   "Também entra em cartaz \"Covarde\", novo drama do diretor belga Lukas Dhont, de \"Close\". Ambientado na Primeira Guerra Mundial, o filme acompanha o soldado Pierre, que chega às trincheiras disposto a se sacrificar pelo país, mas passa a questionar suas ideias de coragem e masculinidade após conhecer Francis, colega que apresenta espetáculos teatrais improvisados para as tropas. O longa tem 128 minutos e classificação para maiores de 16 anos.",
+   "No elenco de \"Covarde\" estão Emmanuel Macchia, Valentin Campagne e Jef Jacobs. Macchia e Campagne dividiram o prêmio de melhor ator no Festival de Cannes pelo trabalho no filme, que também figura na pré-lista do Oscar de filme internacional.",
+   "A programação da semana inclui ainda o documentário chileno \"Uivo de Inverno\", dirigido por Matías Rojas Valencia, que relembra a trajetória de um casal de idosos, um chileno e uma alemã, que viveu por décadas na Colônia Dignidad, seita alemã que existiu por anos na Patagônia chilena. O filme tem 98 minutos e classificação para maiores de 12 anos."
+  ],
+  "tags": [
+   "Angry Birds 3",
+   "cinema",
+   "estreias",
+   "Covarde"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "'Angry Birds 3', dublado por Adnet e Porchat, chega aos cinemas; veja as estreias da semana",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://guia.folha.uol.com.br/cinema/2026/12/angry-birds-3-dublado-por-adnet-e-porchat-chega-aos-cinemas-veja-as-estreias-da-semana.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/b2qxm9J3wfTeITQatluoyK_Q-OQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/animacao_brasileira_precisa_de_estetica_propria03.jpg?itok=U6ATsA49",
+   "credito": "© Frame filme O Filho da Puta / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T15:44:27+00:00"
+ },
+ {
   "id": "6ad774bd08",
   "slug": "lei-cria-rota-turistica-religiosa-do-cariri-no-ceara-6ad774",
   "editoria": "politica",
@@ -328,7 +922,12 @@
     "url": "https://ge.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/30/promessa-do-tenis-brasileiro-victoria-barros-participa-de-clinica-em-paraty.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/6QGQzPz4pNF3-RZgEk8n0UijlmE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/13/_int1091.jpg?itok=UHp25uCr",
+   "credito": "© Paulo Pinto/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-30T14:44:21+00:00",
   "sem_foto_ok": true
  },
@@ -499,7 +1098,12 @@
     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/lula-oficializa-nesta-quarta-convite-para-novos-comandantes-das-forcas-armadas.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/FyxEK4wd2LOowXgP8M-sn0_Wviw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/22/bbb_credenci013.jpg?itok=DnS2Iquv",
+   "credito": "© Antonio Cruz/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-30T14:44:51+00:00",
   "sem_foto_ok": true
  },
@@ -20607,603 +21211,5 @@
    "ilustrativa": false
   },
   "publicado_em": "2026-12-28T19:43:11+00:00"
- },
- {
-  "id": "580a35a005",
-  "slug": "comissao-da-camara-aprova-regras-para-preceptores-da-residencia-medica-580a35",
-  "editoria": "politica",
-  "modo": "oficial",
-  "titulo": "Comissão da Câmara aprova regras para preceptores da residência médica",
-  "linha_fina": "Projeto estabelece requisitos mínimos para orientadores de residentes e prevê penalidades para instituições que não cumprirem as normas.",
-  "corpo": [
-   "A Comissão de Saúde da Câmara dos Deputados aprovou, em 9 de dezembro, o Projeto de Lei 967/26, que cria a Política Nacional de Qualificação e Valorização da Preceptoria na Residência Médica. A proposta define regras e padrões mínimos para os médicos que supervisionam e orientam residentes durante a prática clínica, os chamados preceptores.",
-   "Pelo texto, quem quiser atuar como preceptor precisará ter registro no conselho regional de medicina, título de especialista e pelo menos três anos de experiência na área. Os programas de residência também deverão garantir carga horária exclusiva para a supervisão e manter uma proporção adequada entre o número de alunos e de orientadores.",
-   "As instituições que não cumprirem as normas poderão sofrer penalidades que vão da advertência à suspensão de novas vagas, podendo chegar ao descredenciamento do programa. Caberá à Comissão Nacional de Residência Médica fiscalizar e regulamentar as regras.",
-   "O relator da proposta, deputado Beto Preto (PSD-PR), apresentou parecer favorável ao projeto, de autoria do deputado Dr. Luiz Ovando (PP-MS). Para o relator, a valorização dos preceptores ajuda a fixar profissionais qualificados nos programas de residência, o que pode reduzir desigualdades regionais e fortalecer a capacidade formadora das instituições de saúde em todo o país.",
-   "Antes de virar lei, a matéria ainda será analisada, em caráter conclusivo, pela Comissão de Constituição e Justiça e de Cidadania. Depois, o texto precisa ser aprovado pela Câmara e pelo Senado."
-  ],
-  "tags": [
-   "residência médica",
-   "preceptores",
-   "Câmara dos Deputados",
-   "saúde"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Câmara",
-    "titulo": "Comissão aprova criação de programa para valorizar orientadores na residência médica",
-    "url": "https://www.camara.leg.br/noticias/1332436-comissao-aprova-criacao-de-programa-para-valorizar-orientadores-na-residencia-medica"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.camara.leg.br/midias/image/2026/12/img20261208104234199-768x473.jpeg",
-   "credito": "Kayo Magalhães / Câmara dos Deputados / Agência Câmara",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-28T19:43:15+00:00"
- },
- {
-  "id": "4c32822663",
-  "slug": "casos-de-contaminacao-da-agua-aumentam-em-cidades-paulistas-atendidas-4c3282",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Casos de contaminação da água aumentam em cidades paulistas atendidas pela Sabesp",
-  "linha_fina": "Levantamento do Ministério da Saúde aponta 238 registros de E. coli em 106 municípios; sindicato e entidades ligam queda da qualidade a cortes de pessoal após a privatização.",
-  "corpo": [
-   "Um levantamento do Sistema de Informação de Vigilância da Qualidade da Água para Consumo Humano (Sisagua), do Ministério da Saúde, divulgado no dia 18, registrou 238 ocorrências da bactéria Escherichia coli, indicativa de contaminação fecal, na água distribuída em 106 cidades paulistas atendidas pela Sabesp entre dezembro de 2025 e novembro de 2026. Segundo o ministério, esse nível de contaminação está fora dos padrões de potabilidade.",
-   "Em Itapeva, uma alteração no controle químico da água pode ter contribuído para um surto local de gastroenterite, relacionado à multiplicação de um protozoário. Os problemas começaram em setembro e só foram corretamente identificados em novembro. Uma investigação está em andamento para apurar responsabilidades.",
-   "A vereadora Marina Bragante (PSB), integrante da plataforma De Olho na Água SP, responsável pela divulgação dos dados do Sisagua, afirmou que a queda na qualidade está ligada ao modelo de privatização adotado pela companhia e à redução do quadro de funcionários. Amauri Polachi, ex-funcionário da Sabesp e integrante do Observatório dos Direitos à Água e ao Saneamento (Ondas), disse que a diminuição das equipes amplia o tempo de resposta a problemas, já que um mesmo técnico atende várias unidades, algumas em locais de difícil acesso. Ele também citou a possibilidade de economia na gestão de produtos químicos e mudanças no pH como fatores que podem provocar a coloração escura e turva da água, por desprendimento de depósitos nas tubulações de ferro.",
-   "O Ondas ajuizou ação civil pública na Justiça paulista para exigir medidas que garantam a qualidade da água, além de outras duas ações relativas a São José dos Campos e Santos. Na ação de Santos, uma liminar favorável foi concedida em 16 de dezembro, com previsão de multa de até R$ 300 mil por dia em caso de descumprimento.",
-   "A Sabesp afirmou manter ampla estrutura de controle, com mais de 1.200 equipamentos e 192 profissionais especializados, responsáveis por mais de 2 milhões de ensaios por ano. A companhia disse que episódios de coloração podem estar associados à movimentação de sedimentos acumulados nas tubulações, especialmente durante manutenções ou variações de pressão e vazão, e que realiza vistorias, descargas na rede e análises para normalizar o abastecimento.",
-   "No campo trabalhista, o Sindicato dos Trabalhadores em Água, Esgoto e Meio Ambiente do Estado de São Paulo (Sintaema) relatou sobrecarga de trabalho, pressão para pedidos de demissão e problemas na gestão de pessoas. Uma fiscalização do Ministério do Trabalho e Emprego encaminhou 346 autuações ao Ministério Público do Trabalho e identificou mais de 72 mil horas extras não pagas entre abril e setembro de 2026, no valor de R$ 3.503.073,29, devidas a 4.915 trabalhadores. Segundo o auditor-fiscal Renato Bignami, as próximas etapas devem incluir empresas terceirizadas e a apuração de mora contumaz.",
-   "Os dados financeiros da companhia mostram receita líquida ajustada de R$ 5,9 bilhões no terceiro trimestre de 2026, alta de 9% na comparação anual, atribuída pela empresa ao reajuste tarifário e ao aumento de volume. A previsão de dividendos para 2026 é de R$ 2,6 bilhões. O quadro de funcionários soma 9.057 colaboradores, redução de 2,7% em um ano. A Sabesp informou ter realizado dois programas de demissão voluntária, com cerca de 3,8 mil adesões, e contratado cerca de 2 mil profissionais para reforçar equipes de investimentos e universalização. Segundo a empresa, funcionários ouvidos pelo Ministério Público do Trabalho negaram ter sofrido assédio ou discriminação."
-  ],
-  "tags": [
-   "Sabesp",
-   "qualidade da água",
-   "privatização",
-   "saneamento"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Demissões na Sabesp após privatização afetam qualidade da água",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/048nmlAc32aZxwq3_I3qmIVAHJQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/sabesp5.jpg?itok=NrqxQJyp",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-28T19:43:21+00:00"
- },
- {
-  "id": "f8f9ed17ee",
-  "slug": "bia-ferreira-se-recupera-de-cirurgia-no-joelho-e-mira-a-terceira-medal-f8f9ed",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Bia Ferreira se recupera de cirurgia no joelho e mira a terceira medalha olímpica",
-  "linha_fina": "Boxeadora baiana, de 34 anos, operou o ligamento cruzado anterior e busca vaga para Los Angeles.",
-  "corpo": [
-   "A boxeadora Beatriz Ferreira, de 34 anos, enfrenta a recuperação de uma cirurgia no joelho esquerdo com o objetivo de conquistar uma terceira medalha olímpica. Considerada a maior referência do boxe feminino brasileiro, a atleta, conhecida internacionalmente como \"The Beast\", tem duas medalhas em Jogos Olímpicos: a prata em Tóquio-2021 e o bronze em Paris-2024.",
-   "A lesão ocorreu em outubro, durante o Pan-Americano de Boxe disputado em Puebla, no México, quando a atleta sofreu uma torção que rompeu o ligamento cruzado anterior. Ela foi operada em 20 de novembro e segue um programa de fisioterapia realizado em três períodos diários, com a intenção de voltar antes do prazo médio de nove meses previsto para esse tipo de recuperação.",
-   "Em entrevista exclusiva ao Estadão, Beatriz afirmou que pretende disputar a vaga brasileira para os Jogos de Los Angeles, no ano que vem, e fazer mais uma luta como profissional. Ela também declarou que planeja seguir no profissionalismo por mais dois anos após os Jogos de 2028, antes de se aposentar.",
-   "Caso conquiste o pódio pela terceira vez, a brasileira se juntaria à chinesa Li Qian, única boxeadora com três medalhas olímpicas, conquistadas no Rio-2016 (bronze), em Tóquio-2021 (prata) e em Paris-2024 (ouro).",
-   "No boxe profissional, Beatriz conquistou o título da Federação Internacional de Boxe entre abril de 2024 e dezembro de 2025, quando foi derrotada pela turca Elif Nur Turhan. Ela soma oito vitórias e uma derrota na categoria, enquanto no circuito olímpico registra 121 vitórias em 130 combates. Na entrevista, a atleta disse que a modalidade ainda sofre com preconceito no país e defendeu mais apoio e eventos para as atletas brasileiras."
-  ],
-  "tags": [
-   "Beatriz Ferreira",
-   "boxe feminino",
-   "Los Angeles 2028",
-   "ligamento cruzado"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Bia Ferreira encara recuperação de cirurgia no joelho de olho na 3ª medalha olímpica",
-    "url": "https://www.agazeta.com.br/mais-esportes/bia-ferreira-encara-recuperacao-de-cirurgia-no-joelho-de-olho-na-medalha-olimpica-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/AVTB94yWC5ecCOiCMonN_CyeGFc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/bia_ferreira_boxe-toquio.jpg?itok=E_vOGwRN",
-   "credito": "© Miriam Jeske/COB / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T19:43:25+00:00"
- },
- {
-  "id": "042151918c",
-  "slug": "pets-sao-permitidos-nas-praias-de-vitoria-caixas-de-som-portateis-sao-042151",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Pets são permitidos nas praias de Vitória; caixas de som portáteis são proibidas",
-  "linha_fina": "Prefeitura informa regras para frequentar a orla da capital na temporada de verão e reforça a fiscalização das áreas de restinga.",
-  "corpo": [
-   "Quem pretende aproveitar as praias de Vitória durante o verão precisa observar as regras de uso da orla. Segundo a Prefeitura de Vitória, animais de estimação podem frequentar a areia, desde que estejam acompanhados pelos responsáveis e usem coleira e guia adequadas ao porte. Já o uso de caixas de som portáteis é proibido, independentemente do volume ou da potência do aparelho.",
-   "A legislação municipal também exige focinheira para cães bravos ou de comportamento agressivo, qualquer que seja o porte do animal. Pela Lei Municipal nº 8.121/2011, alterada pela Lei nº 9.899/2022, o descumprimento pode gerar multa de 15 Valores de Referência do Tesouro Estadual (VRTEs) por animal, equivalente a R$ 74,07 em 2026 e R$ 77,50 a partir de 1º de janeiro de 2027. Os tutores devem ainda recolher as fezes e descartá-las em local apropriado.",
-   "No caso das caixas de som, a vedação está prevista no Decreto Municipal nº 17.304/2018 e vale em praias, calçadões e demais espaços públicos da capital durante todo o ano. Quem desrespeitar a norma pode ser multado em valores que variam de cerca de R$ 700 a R$ 2,7 mil, além de ter o equipamento apreendido.",
-   "A prefeitura também alerta para a proteção da restinga, vegetação considerada importante para a preservação ambiental das praias. É proibido instalar mesas, cadeiras e outros equipamentos sobre essa área. Segundo o município, as equipes farão ações de orientação, preferencialmente no início da manhã, além de fiscalizações ao longo da temporada de verão de 2027.",
-   "Para denunciar irregularidades, moradores e turistas podem acionar o Disque-Silêncio de Vitória, que funciona 24 horas, inclusive em fins de semana e feriados, pelo telefone 156 (Fala Vitória), pelo site da prefeitura ou pelo aplicativo Vitória Online. O atendimento geral do Fala Vitória funciona das 8h às 22h."
-  ],
-  "tags": [
-   "praias de Vitória",
-   "Prefeitura de Vitória",
-   "regras da orla",
-   "caixas de som"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Pets e caixas de som: veja o que pode e o que é proibido nas praias de Vitória",
-    "url": "https://www.folhavitoria.com.br/cotidiano/pets-e-caixas-de-som-veja-o-que-pode-e-o-que-e-proibido-nas-praias-de-vitoria/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/02/15/145123/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T19:43:30+00:00"
- },
- {
-  "id": "88d95395a0",
-  "slug": "yamaha-lanca-r15-abs-connected-2027-com-conectividade-bluetooth-e-nova-88d953",
-  "editoria": "tecnologia",
-  "modo": "resumo",
-  "titulo": "Yamaha lança R15 ABS Connected 2027 com conectividade Bluetooth e novas cores",
-  "linha_fina": "Modelo esportivo de 155 cc ganha app Yamaha Motor On, interruptor de cavalete e três opções de cor, com preço sugerido de R$ 23.790.",
-  "corpo": [
-   "A Yamaha apresentou a linha 2027 da R15 ABS, esportiva de 155 cc, agora na versão Connected. O modelo passou a contar com conectividade, interruptor de cavalete lateral e novas opções de cores e grafismos. O preço público sugerido é de R$ 23.790, sem incluir frete e seguro. A fabricante informa que a moto tem três anos de garantia e Revisão Preço Fixo.",
-   "A conexão é feita por Bluetooth com o smartphone, por meio do aplicativo Yamaha Motor On. Pelo aplicativo, o piloto pode acompanhar o consumo médio de combustível, o histórico de viagens, que pode ser compartilhado em redes sociais, e o cronograma de manutenção. O app também mostra a última localização de pareamento da moto e um ranking Eco, que compara a eficiência da condução com a de outros pilotos.",
-   "Outra novidade é o interruptor do cavalete lateral, que impede o funcionamento da motocicleta quando o descanso está abaixado, o que, segundo a Yamaha, protege o piloto de uma possível queda. A R15 ABS Connected 2027 está disponível nas cores Cinza Stone e Midnight Black, ambas metálicas, além da Racing Blue.",
-   "Segundo a fabricante, o motor tem refrigeração líquida e sistema de atuação de válvula variável (VVA), único na categoria esportiva de baixa cilindrada, de acordo com a empresa. O propulsor desenvolve 18,8 cavalos de potência a 10 mil rotações por minuto e 1,5 kgfm de torque a 8.500 rpm. A Yamaha afirma que o VVA melhora a resposta em baixas rotações e contribui para a economia de combustível, com consumo de 54,7 km/l em trajetos urbanos e autonomia de até 600 quilômetros com tanque de 11 litros.",
-   "O conjunto inclui câmbio de seis marchas, embreagem assistida e deslizante, freio a disco com ABS nas duas rodas, suspensão dianteira com garfo telescópico e traseira em alumínio, além de painel digital com indicador de troca de marcha, o Shift Light. A moto também traz quadro Deltabox e rodas de liga leve de 17 polegadas."
-  ],
-  "tags": [
-   "Yamaha R15",
-   "motos",
-   "Yamaha Motor On",
-   "lançamento"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Yamaha apresenta a nova R15 ABS com sistema Connected, novas cores e grafismos",
-    "url": "https://www.agazeta.com.br/motor/contagiante-tecnologica-e-esportiva-1226"
-   }
-  ],
-  "imagem": null,
-  "publicado_em": "2026-12-28T19:43:34+00:00",
-  "sem_foto_ok": true
- },
- {
-  "id": "28f0532efb",
-  "slug": "fortaleza-nao-descarta-venda-de-mando-de-campo-na-serie-a-de-2027-28f053",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Fortaleza não descarta venda de mando de campo na Série A de 2027",
-  "linha_fina": "Clube cita obras e shows na Arena Castelão e diz que negocia com a CBF a data do jogo contra o Flamengo.",
-  "corpo": [
-   "O Fortaleza não descarta a possibilidade de vender o mando de campo de partidas da Série A do Campeonato Brasileiro de 2027. A informação foi dada pelo membro do conselho de administração da SAF tricolor, Bruno Acioli, em coletiva realizada nesta segunda-feira (28).",
-   "Segundo o dirigente, a Arena Castelão, em Fortaleza, ficará fechada durante parte do ano por causa da Copa do Mundo feminina, que terá nove partidas no estádio entre junho e julho. Acioli afirmou que, atualmente, não há perspectiva concreta de venda do mando de campo, mas disse não considerar a hipótese impossível.",
-   "Outro ponto de preocupação é a partida contra o Flamengo, marcada para o período de 7 a 9 de agosto. A data coincide com um show da cantora Xuxa, previsto para o dia 8 no mesmo estádio. De acordo com Acioli, o clube já iniciou conversas com a CBF para transferir o confronto, processo que, segundo ele, envolve questões políticas dentro da entidade, já que não seria apenas uma alteração de horário, mas o cancelamento do jogo e a remarcação para outra data. O dirigente também afirmou que levar a partida para o estádio Presidente Vargas (PV) representaria prejuízo financeiro, por ser a única alternativa na capital cearense. Além da apresentação de Xuxa, a Arena também receberá um show do tenor Andrea Bocelli no segundo semestre de 2027.",
-   "O Fortaleza também avalia outras possibilidades de estádios na região, já que a Arena Castelão estará indisponível em parte do período. A venda de mando de campo não é inédita no clube: em agosto de 2026, para arcar com a folha salarial, o time negociou a segunda partida contra o Palmeiras, pelas oitavas de final da Copa do Brasil, operação que rendeu R$ 2,2 milhões aos cofres do clube."
-  ],
-  "tags": [
-   "Fortaleza",
-   "Série A",
-   "Arena Castelão",
-   "mando de campo"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Fortaleza não descarta venda de mando de campo na Série A de 2027; entenda",
-    "url": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/28/fortaleza-nao-descarta-venda-de-mando-de-campo-na-serie-a-de-2027-entenda.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/2VGtJx_h3MCmdTGI8ZTfrSa2E_0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/1571277039392.jpg?itok=5lhY-nG1",
-   "credito": "© Alexandre vida/Flamengo/CBF / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T19:43:40+00:00"
- },
- {
-  "id": "f17c7f3b1e",
-  "slug": "lula-deve-apoiar-pedido-de-cuba-para-debate-da-onu-sobre-ataques-dos-e-f17c7f",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Lula deve apoiar pedido de Cuba para debate da ONU sobre ataques dos EUA",
-  "linha_fina": "Governo brasileiro pretende pedir participação em reunião de emergência do Conselho de Segurança após bombardeio em Havana.",
-  "corpo": [
-   "O governo do presidente Luiz Inácio Lula da Silva (PT) pretende apoiar formalmente o pedido apresentado por Cuba para que os ataques norte-americanos contra a ilha sejam discutidos em uma reunião de emergência do Conselho de Segurança da ONU. Como o Brasil não ocupa atualmente um assento rotativo no órgão, a gestão petista também deve solicitar a possibilidade de participar do encontro e fazer uma fala.",
-   "Horas após os bombardeios dos Estados Unidos contra instalações no porto de Havana, o regime cubano pediu à presidência de turno do Conselho, atualmente exercida pela Libéria, que o assunto fosse levado à mesa. O pedido de participação de um país não integrante do colegiado também deve ser encaminhado ao país africano. Segundo a agência Reuters, ainda não há data definida, mas a expectativa é de que a discussão ocorra já na terça-feira (29).",
-   "Caso seja autorizado, o Brasil poderá apresentar seus argumentos após a manifestação dos 15 integrantes do grupo, sem direito a voto em eventual deliberação. Rússia e China também pediram uma reunião de emergência sobre a ofensiva. Os Estados Unidos, por serem membros permanentes, podem vetar qualquer resolução crítica à operação. Cuba também requisitou debate na Assembleia-Geral da ONU.",
-   "Em entrevista à GloboNews, Celso Amorim, assessor especial do presidente, afirmou que Lula pretende enviar uma carta aberta ao Conselho sobre a situação, sem detalhar o conteúdo. Em nota, o Ministério das Relações Exteriores classificou a ação como \"flagrante violação do direito internacional e da Carta das Nações Unidas\" e reafirmou compromisso com a soberania e a autodeterminação dos povos.",
-   "Já o presidente Donald Trump declarou em publicação na rede Truth Social que a operação foi um ataque de \"precisão\" ordenado por ele, destinado a eliminar um programa cubano de drones e mísseis, e que a instalação militar e o estaleiro no porto de Havana foram destruídos."
-  ],
-  "tags": [
-   "Cuba",
-   "ONU",
-   "Lula",
-   "Estados Unidos"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Governo Lula deve apoiar pedido de Cuba para que Conselho da ONU discuta ataques dos EUA",
-    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-deve-apoiar-pedido-de-cuba-para-que-conselho-da-onu-discuta-ataques-dos-eua.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/IylG5SOVGQfsGRZOj1H3GDAgCl4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/lider.jpg?itok=OFJq0Hk0",
-   "credito": "© Joedson Alves/ Marcelo Camargo/ José Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T19:43:46+00:00"
- },
- {
-  "id": "46e33bb04c",
-  "slug": "bombeiros-brasileiros-resgatam-10-pessoas-de-mesma-familia-ilhadas-por-46e33b",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Bombeiros brasileiros resgatam 10 pessoas de mesma família ilhadas por cheia no Paraguai",
-  "linha_fina": "Equipes do Paraná e do Rio Grande do Sul também retiraram outras 20 pessoas isoladas pela subida do Rio Paraguai, em Concepción.",
-  "corpo": [
-   "Bombeiros militares do Paraná e do Rio Grande do Sul resgataram 10 integrantes de uma mesma família que ficaram ilhados após a cheia do Rio Paraguai, no município de Concepción, no Paraguai. A ação ocorreu nesta segunda-feira (28), nas primeiras horas da missão humanitária brasileira em áreas alagadas. Segundo a tenente-coronel Cecília Lima, do Corpo de Bombeiros Militar da Paraíba e coordenadora operacional da missão, os moradores resistiam em deixar a casa, mas a elevação do nível do rio acabou impedindo a saída do imóvel. Além desse grupo, os militares retiraram outras 20 pessoas que também estavam isoladas.",
-   "A chegada das equipes ocorre em meio a uma crise provocada pelas chuvas no país vizinho. De acordo com o governo paraguaio, mais de 200 mil pessoas tiveram de deixar suas casas desde o início da semana. O presidente Pedro Alliana decretou estado de catástrofe climática nacional.",
-   "Com embarcações, os bombeiros percorrem áreas onde as águas do Rio Paraguai ultrapassaram o leito, com o objetivo de mapear regiões de risco e localizar pessoas e animais que ainda possam estar isolados. Nas primeiras buscas, as equipes também encontraram animais em diferentes pontos da cidade. As famílias resgatadas são encaminhadas a abrigos organizados pela Secretaria Nacional de Emergência (SEN) do Paraguai, órgão equivalente à Defesa Civil brasileira.",
-   "A missão reúne 17 bombeiros militares do Paraná e 20 do Rio Grande do Sul, mobilizados pelo Governo Federal a pedido das autoridades paraguaias. A operação integra o Programa Resposta em Ações Integradas para Atuação em Situações de Desastres (Respad), da Secretaria Nacional de Segurança Pública, tem apoio do Ministério da Integração e do Desenvolvimento Regional e é coordenada pela Agência Brasileira de Cooperação, vinculada ao Ministério das Relações Exteriores. O grupo levou caminhonetes 4x4, embarcações a motor e barcos a remo.",
-   "Além dos resgates, as equipes devem auxiliar na distribuição de alimentos e água potável às famílias acolhidas nos abrigos. As atividades seguem nesta segunda-feira e na terça-feira (29). A previsão é que a missão se estenda até 7 de janeiro de 2027, podendo ser alterada conforme as condições climáticas e as necessidades das autoridades paraguaias."
-  ],
-  "tags": [
-   "Paraguai",
-   "inundações",
-   "bombeiros",
-   "resgate"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Bombeiros brasileiros resgatam 10 pessoas da mesma família que ficaram ilhadas após inundações no Paraguai",
-    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/28/bombeiros-brasileiros-resgatam-familia-paraguai.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/gepxnP5QRh_e8qnLHdxDm6S35QA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/02/53694733898_b1ce055ccd_o.jpg?itok=tK9Ua57B",
-   "credito": "© Foto: Ricardo Stuckert / PR / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T19:43:52+00:00"
- },
- {
-  "id": "13fd526a35",
-  "slug": "moraes-rejeita-visita-de-malafaia-a-bolsonaro-apos-troca-de-criticas-c-13fd52",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Moraes rejeita visita de Malafaia a Bolsonaro após troca de críticas com Carlos",
-  "linha_fina": "Ministro do STF cita disputa no espectro político e diz que defesa não apresentou fundamentos específicos para o encontro com o pastor.",
-  "corpo": [
-   "O ministro do Supremo Tribunal Federal Alexandre de Moraes rejeitou, nesta segunda-feira (28), o pedido da defesa do ex-presidente Jair Bolsonaro (PL) para que ele recebesse a visita do pastor Silas Malafaia, líder da Assembleia de Deus.",
-   "Na decisão, Moraes afirmou que a defesa não apresentou fundamentos específicos que justificassem o encontro. Ele também citou as críticas trocadas nas redes sociais entre Malafaia e o senador eleito Carlos Bolsonaro (PL-SC), filho do ex-presidente, e afirmou ser notório que a reunião envolveria disputa no âmbito do espectro político do ex-presidente.",
-   "Segundo o ministro, o pedido buscava autorização para que Bolsonaro exercesse parcialmente seus direitos políticos, com reuniões e articulações para atuar diretamente nas decisões de seu campo político. Bolsonaro foi condenado a 27 anos e 3 meses de prisão por tentativa de golpe de Estado e, com a condenação, perdeu os direitos políticos, entre eles o de participar de reuniões e articular candidaturas. Atualmente ele cumpre pena em regime domiciliar por problemas de saúde.",
-   "O desentendimento começou em 22 de dezembro, quando Malafaia afirmou, em entrevista ao jornal Correio da Manhã, que os filhos do ex-presidente \"são o que são porque têm o nome de Bolsonaro\". Na ocasião, ele defendeu o deputado Nikolas Ferreira (PL-MG) da acusação de que o parlamentar deveria o sucesso político ao ex-presidente.",
-   "No sábado (26), Carlos Bolsonaro publicou no X que o pai poderia ter aceitado um pedido de visita por educação, mas nunca se colocaria contra os filhos, sem citar o pastor nominalmente. No mesmo dia, Malafaia respondeu que pedidos de visita ao ex-presidente só ocorrem com autorização do próprio Bolsonaro.",
-   "Na mesma decisão, Moraes autorizou a visita do padre Paulo Marcelo Jordão, responsável pela assistência religiosa ao ex-presidente quando ele estava preso na Papudinha, unidade do Complexo Penitenciário da Papuda voltada para autoridades e militares."
-  ],
-  "tags": [
-   "Alexandre de Moraes",
-   "Jair Bolsonaro",
-   "Silas Malafaia",
-   "STF"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-rejeita-visita-de-malafaia-a-bolsonaro-apos-pastor-criticar-filhos-do-ex-presidente.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/x8ythuPP6VjUf-vpl-GGa6grCEc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/26/lula6278.jpg?itok=n0DKQsck",
-   "credito": "© Lula Marques/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T19:43:57+00:00"
- },
- {
-  "id": "a2e26d9a26",
-  "slug": "prefeitura-investiga-surto-de-diarreia-e-vomito-em-predio-na-zona-oest-a2e26d",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Prefeitura investiga surto de diarreia e vômito em prédio na zona oeste de SP",
-  "linha_fina": "Cerca de 34 pessoas tiveram sintomas em edifício da avenida Pompeia; suspeita recai sobre a água, mas causa ainda não foi confirmada.",
-  "corpo": [
-   "A Prefeitura de São Paulo apura as causas de um possível surto de doença gastrointestinal em um edifício residencial da avenida Pompeia, na zona oeste da capital. Segundo a Secretaria Municipal da Saúde (SMS), o caso chegou ao órgão no sábado (26) e é investigado pela Coordenadoria de Vigilância em Saúde (Covisa). Na segunda-feira (28), técnicos estiveram no prédio para coletar amostras de água em vários pontos, inclusive dentro dos apartamentos.",
-   "Desde terça-feira (22), 34 pessoas apresentaram diarreia, vômitos e, em alguns casos, febre, conforme levantamento feito por uma moradora. Foram 32 dos 52 moradores do prédio, além de uma funcionária da portaria e uma visitante. Os casos se concentraram em cerca de 48 horas e atingiram 13 apartamentos, distribuídos por nove andares. Vários doentes precisaram de atendimento hospitalar, e parte relevante da população do edifício é formada por idosos, grupo mais exposto à desidratação.",
-   "A água do condomínio é, até agora, o único fator de exposição comum identificado, o que levanta a suspeita de transmissão hídrica. As autoridades, no entanto, afirmam que a confirmação depende de investigação técnica, epidemiológica e laboratorial. A água da região vem do sistema Cantareira, e, segundo a SMS, não foram registrados problemas semelhantes na vizinhança ou em outras áreas abastecidas pelo mesmo sistema.",
-   "Em nota, a Sabesp afirma que a água fornecida ao imóvel atende aos padrões de potabilidade do Ministério da Saúde, conforme vistoria técnica acompanhada pelo síndico. A companhia disse ter verificado outros três imóveis na avenida sem identificar alterações e não ter registros anteriores de reclamações sobre a qualidade da água na região. Afirmou ainda que a manutenção das instalações internas, incluindo a limpeza dos reservatórios, é responsabilidade do usuário.",
-   "Moradores relatam mudanças na rotina. A consultora de marketing Danielle de Oliveira, 47, disse que também teve sintomas na terça-feira e só conseguiu fazer a primeira refeição sólida no sábado. Ela cobra da Sabesp testes bacterianos de cultura e afirma que outros órgãos públicos também precisam se manifestar. O síndico, Juvenal Faria, 66, disse que consome a água do prédio sem filtrar e não teve sintomas, mas que três de seus filhos adoeceram, e que há casos tanto entre quem bebeu a água do edifício quanto entre quem não bebeu. Ele informou que uma análise particular de potabilidade foi agendada para 4 de janeiro e que tentará antecipá-la.",
-   "Ocorrências podem ser comunicadas à Sabesp pelo telefone 0800 055 0195, pelo WhatsApp (11) 3388-8000 ou pela Agência Virtual no site da companhia."
-  ],
-  "tags": [
-   "surto diarreia",
-   "Sabesp",
-   "avenida Pompeia",
-   "vigilância sanitária"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Prefeitura investiga surto de diarreia e vômito em moradores de prédio na zona oeste de São Paulo",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/prefeitura-investiga-surto-de-diarreia-e-vomito-em-moradores-de-predio-na-zona-oeste-de-sao-paulo.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
-   "credito": "Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T19:44:03+00:00"
- },
- {
-  "id": "bff338c4c4",
-  "slug": "record-antecipa-cortes-e-demite-apresentadora-do-balanco-geral-na-bahi-bff338",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Record antecipa cortes e demite apresentadora do Balanço Geral na Bahia",
-  "linha_fina": "Emissora adianta para agora reduções de custos previstas para 2027; cerca de 110 demissões devem ocorrer até março, segundo informou aos sindicatos.",
-  "corpo": [
-   "A Record antecipou para esta segunda-feira (28) os cortes que havia planejado para reduzir custos em 2027 e promoveu demissões. Entre os desligados está Tiale Acrux, que apresentava o Balanço Geral em Salvador, na Bahia.",
-   "Além da versão local do telejornal, Tiale também atuava como repórter do Fala Brasil, programa de alcance nacional da emissora.",
-   "Segundo a Record informou aos sindicatos, cerca de 110 demissões devem ocorrer até março. O material consultado não detalha os critérios adotados nem o número de desligamentos por praça ou por programa."
-  ],
-  "tags": [
-   "Record",
-   "Balanço Geral",
-   "demissões",
-   "Tiale Acrux"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Record antecipa cortes de 2027 e demite apresentadora do Balanço Geral na Bahia",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/record-antecipa-cortes-de-2027-e-demite-apresentadora-do-balanco-geral-na-bahia.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://images.unsplash.com/photo-1742805382148-48e9953ad797?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Nnx8dGVsZXZpc2lvbiUyMG5ld3Nyb29tJTIwc3R1ZGlvfGVufDF8MHx8fDE3OTg0ODcyODV8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
-   "url_pequena": "https://images.unsplash.com/photo-1742805382148-48e9953ad797?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8Nnx8dGVsZXZpc2lvbiUyMG5ld3Nyb29tJTIwc3R1ZGlvfGVufDF8MHx8fDE3OTg0ODcyODV8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
-   "credito": "mustafa alabri / Unsplash",
-   "autor": "mustafa alabri",
-   "autor_url": "https://unsplash.com/@musgraphic?utm_source=expresso_es&utm_medium=referral",
-   "banco": "Unsplash",
-   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
-   "alt": "This is an empty modern news studio set",
-   "ilustrativa": true,
-   "conferida": true
-  },
-  "publicado_em": "2026-12-28T19:44:07+00:00"
- },
- {
-  "id": "be29cfad17",
-  "slug": "parque-da-fonte-grande-amplia-horario-para-a-6a-edicao-do-projeto-por-be29cf",
-  "editoria": "grande-vitoria",
-  "modo": "oficial",
-  "titulo": "Parque da Fonte Grande amplia horário para a 6ª edição do Projeto Pôr do Sol",
-  "linha_fina": "Durante janeiro, visitantes poderão permanecer até as 18h no Mirante do Mochuara para acompanhar o entardecer.",
-  "corpo": [
-   "O Parque da Fonte Grande, em Vitória, terá horário de funcionamento estendido de 1º a 31 de janeiro para receber a sexta edição do Projeto Pôr do Sol. A iniciativa permite que moradores e turistas acompanhem o entardecer no Mirante do Mochuara, localizado na Estrada Tião Sá.",
-   "Ao longo do mês, o parque funcionará de terça-feira a domingo, das 8h às 18h. A partir das 17h, a permanência dos visitantes ficará restrita ao Mirante do Mochuara, ao estacionamento e à sede administrativa. A entrada pela guarita Tião Sá será permitida somente até as 17h.",
-   "A ação é promovida pela Prefeitura de Vitória, por meio da Secretaria Municipal de Meio Ambiente (Semmam). Segundo a pasta, a proposta é oferecer a quem vive ou visita a capital a oportunidade de apreciar o pôr do sol em um dos cenários naturais mais bonitos da cidade. Os visitantes que registrarem o momento poderão compartilhar as fotos nas redes sociais com a hashtag #eusouvitoria, e as imagens poderão ser selecionadas para a seção \"Imagem do Dia\" no portal da Prefeitura.",
-   "A Semmam informou que a programação pode ser suspensa temporariamente em razão das condições meteorológicas. A secretaria também lembrou que o consumo de bebidas alcoólicas é proibido nos parques municipais, assim como outras práticas previstas no Regimento Interno da unidade de conservação.",
-   "Localizado no Maciço Central de Vitória, o Parque da Fonte Grande é um dos maiores remanescentes de Mata Atlântica protegidos por lei em área urbana do país. Com extensão equivalente a mais de 200 campos de futebol, abriga trilhas em meio à floresta e seis nascentes: Campinho, Mangueiras, Cazuza, Bambuzal, Ganda e Dona Jandira.",
-   "Do ponto mais alto da unidade, a 308,8 metros de altitude, é possível avistar as baías do Espírito Santo e de Vitória, áreas de manguezal e pontos paisagísticos, históricos e culturais da capital e de municípios vizinhos como Cariacica, Serra e Vila Velha. Entre os mirantes estão os do Mochuara, Sumaré, Recanto da Floresta e da Cidade. O parque também conta com bebedouros, banheiros, estacionamento e Centro de Educação Ambiental."
-  ],
-  "tags": [
-   "Parque da Fonte Grande",
-   "Pôr do Sol",
-   "Vitória",
-   "Mata Atlântica"
-  ],
-  "fontes": [
-   {
-    "nome": "Prefeitura de Vitória",
-    "titulo": "Parque da Fonte Grande terá horário especial para a 6ª edição do projeto Pôr do Sol",
-    "url": "https://www.vitoria.es.gov.br/noticia/parque-da-fonte-grande-tera-horario-especial-para-a-6a-edicao-do-projeto-por-do-sol-58080"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2022/12/19/108434/normal@2x.jpg",
-   "credito": "Jaqueline Pungal / Prefeitura de Vitória",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-28T18:52:19+00:00"
- },
- {
-  "id": "32192dd5b9",
-  "slug": "blocos-de-rua-do-carnaval-tem-ate-quarta-feira-para-protocolar-pedidos-32192d",
-  "editoria": "grande-vitoria",
-  "modo": "oficial",
-  "titulo": "Blocos de rua do Carnaval têm até quarta-feira para protocolar pedidos",
-  "linha_fina": "Organizadores devem usar o sistema eletrônico de processos administrativos e entregar documentos exigidos pela Semc; desfiles vão de 16 de janeiro a 21 de março de 2027.",
-  "corpo": [
-   "Os responsáveis por blocos de rua que pretendem desfilar no Carnaval devem protocolar seus pedidos, por meio do sistema eletrônico de processos administrativos, até a próxima quarta-feira (30). A medida busca garantir a organização e a segurança dos desfiles.",
-   "O requerimento deve ser encaminhado à Secretaria Municipal de Cultura (Semc) e precisa estar acompanhado de formulário preenchido, documentação pessoal ou CNPJ, croqui do trajeto, termo de responsabilidade assinado e comprovante de ciência da associação de moradores da região.",
-   "Os desfiles ocorrerão entre 16 de janeiro e 21 de março de 2027. Depois da realização das apresentações, os organizadores terão até 20 dias para entregar um relatório de execução das atividades.",
-   "As regras estão definidas na portaria nº 549, publicada no Diário Oficial no dia 7 de dezembro. O documento estabelece as diretrizes para os desfiles de 2027, oficializa a composição da comissão organizadora e determina o cronograma de inscrições.",
-   "A portaria também detalha os critérios técnicos e visuais exigidos dos blocos. Essas exigências valem tanto para os grupos que recebem apoio financeiro da prefeitura quanto para os que não recebem."
-  ],
-  "tags": [
-   "Carnaval",
-   "blocos de rua",
-   "Semc",
-   "inscrições"
-  ],
-  "fontes": [
-   {
-    "nome": "Prefeitura de Vitória",
-    "titulo": "Carnaval: blocos de rua devem protocolar pedidos até a próxima quarta-feira",
-    "url": "https://www.vitoria.es.gov.br/noticia/carnaval-blocos-de-rua-devem-protocolar-pedidos-ate-a-proxima-quarta-feira-58081"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2025/03/03/137330/normal@2x.jpg",
-   "credito": "Leonardo Silveira / Prefeitura de Vitória",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-28T18:52:23+00:00"
- },
- {
-  "id": "6852cf4fbc",
-  "slug": "sicoob-es-vai-pagar-cerca-de-r-400-milhoes-em-juros-sobre-capital-a-co-6852cf",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Sicoob ES vai pagar cerca de R$ 400 milhões em juros sobre capital a cooperados",
-  "linha_fina": "Valor é 18% maior que o distribuído no ano passado; R$ 80 milhões vão para contas correntes e R$ 320 milhões para contas capital.",
-  "corpo": [
-   "O Sicoob ES vai distribuir aproximadamente R$ 400 milhões em juros sobre o capital investido por seus mais de 1,1 milhão de cooperados. O pagamento está previsto para o último dia útil de dezembro, dia 31. O montante representa um crescimento de mais de 18% em relação ao valor pago pela cooperativa no ano anterior.",
-   "Do total, cerca de R$ 80 milhões serão creditados nas contas correntes dos associados e ficam disponíveis para uso imediato. Os outros R$ 320 milhões serão incorporados às contas capital, o que aumenta o patrimônio individual de cada cooperado e a base de cálculo das remunerações seguintes.",
-   "Segundo o diretor-executivo do Sicoob Central ES, Nailson Dalla Bernardina, a participação do associado na cooperativa se reflete no fortalecimento do patrimônio da instituição, o que amplia a capacidade de oferecer soluções financeiras. Ele afirmou que o pagamento de juros sobre o capital é a forma de remunerar essa participação.",
-   "De acordo com a cooperativa, desde 2007 a remuneração toma como referência 100% da média da taxa Selic, a taxa básica de juros da economia brasileira, ao longo do ano. O percentual é igual para todos os cooperados, mas o valor recebido varia conforme o saldo de cada um na conta capital. Para ingressar no Sicoob, a contribuição inicial é de R$ 1.",
-   "Os cooperados podem consultar os valores pelo aplicativo do Sicoob, na opção “Extrato de conta capital”, pelo Internet Banking ou nos caixas eletrônicos. Os recursos incorporados à conta capital seguem as regras de resgate previstas no estatuto de cada cooperativa, diferentemente do saldo disponível na conta corrente."
-  ],
-  "tags": [
-   "Sicoob ES",
-   "juros sobre capital",
-   "cooperativismo",
-   "Selic"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Sicoob ES vai distribuir quase R$ 400 milhões em juros aos cooperados",
-    "url": "https://www.folhavitoria.com.br/economia/sicoob-es-vai-distribuir-quase-r-400-milhoes-em-juros-aos-cooperados/"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/Uz8-XMz-H1_7ufwq0ceJXSrwe5g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/139480080m.jpg?itok=0qQ3XhuM",
-   "credito": "© Embrapa / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T18:52:28+00:00"
- },
- {
-  "id": "18fdb82dca",
-  "slug": "incendio-atinge-casa-de-familia-com-quatro-criancas-em-vila-velha-no-d-18fdb8",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Incêndio atinge casa de família com quatro crianças em Vila Velha no dia de Natal",
-  "linha_fina": "Mãe de quatro filhos, manicure, perdeu telhado, móveis e pertences e pede doações para reconstruir o imóvel no bairro Argolas.",
-  "corpo": [
-   "Uma família com quatro crianças precisa de ajuda para reconstruir a casa onde mora, no bairro Argolas, em Vila Velha. Um incêndio atingiu parte da residência na última sexta-feira (25), dia de Natal, e destruiu o telhado, as janelas, móveis, eletrodomésticos e diversos pertences dos moradores.",
-   "A casa fica no segundo andar de um imóvel e é ocupada pela manicure Elen Santana Lírio e pelos quatro filhos. Segundo ela, o fogo começou no quarto da família e se espalhou pelos demais cômodos. No momento do incêndio, ela havia saído para comprar pão e foi avisada por um dos filhos, por telefone, sobre as chamas. Ao chegar, encontrou moradores da região já tentando apagar o fogo.",
-   "Vizinhos se mobilizaram para conter as chamas antes da chegada do Corpo de Bombeiros, usando escadas, uma mangueira e a água da piscina da própria família. Quando os bombeiros chegaram, o fogo já estava controlado. A causa do incêndio ainda não foi esclarecida. Ninguém ficou ferido, pois os quatro filhos estavam fora da residência. Ainda assim, camas, roupas e outros objetos usados no dia a dia foram destruídos.",
-   "Elen trabalha como manicure em um salão, onde paga pelo uso de uma cadeira para atender clientes, e é a única responsável pelo sustento dos filhos e pelas despesas da casa. Após o incêndio, ela e as crianças deixaram o imóvel e estão abrigadas temporariamente na casa de vizinhos. A Defesa Civil foi acionada para avaliar os danos.",
-   "Para recuperar a moradia, a família precisa de materiais de construção, como portas, vigas e pisos, além de roupas de cama e peças de vestuário para as crianças. Quem quiser contribuir pode entrar em contato com a moradora pelo telefone (27) 99257-5074."
-  ],
-  "tags": [
-   "incêndio",
-   "Vila Velha",
-   "Argolas",
-   "doações"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Incêndio destrói parte de casa no Natal e família precisa de ajuda em Vila Velha",
-    "url": "https://www.folhavitoria.com.br/cotidiano/incendio-destroi-parte-de-casa-no-natal-e-familia-precisa-de-ajuda-em-vila-velha/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/sesp.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T22:49:06+00:00",
-  "_aviso": 187,
-  "_aviso_em": "2026-12-28T19:02:29+00:00",
-  "_aviso_fechado": true
- },
- {
-  "id": "0abe39fd4c",
-  "slug": "cadela-nina-com-problema-em-uma-das-patas-desaparece-na-madrugada-de-n-0abe39",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Cadela Nina, com problema em uma das patas, desaparece na madrugada de Natal em Vila Velha",
-  "linha_fina": "Tutora pede que quem avistar o animal não tente correr atrás dela e informe a localização pelo WhatsApp.",
-  "corpo": [
-   "A cadela Nina está desaparecida desde a madrugada de quinta-feira (25), dia de Natal, em Vila Velha, na Grande Vitória. Segundo a tutora, o animal foi visto pela última vez por volta das 3h, nas proximidades da casa da família, na região da Prainha.",
-   "Para ajudar a localizar o animal, a tutora citou como referências a escola canadense Maple Bear e o Hospital Praia da Costa. Nina tem pelagem curta nas cores caramelo e branca, orelhas grandes e uma faixa branca que vai da testa até o focinho. A cachorra também tem um problema em uma das patas.",
-   "De acordo com a família, Nina costuma se assustar com pessoas desconhecidas. Por isso, a orientação é que, caso seja avistada na rua, ninguém tente correr atrás dela. A família pede que a localização seja compartilhada imediatamente pelo WhatsApp, pelo telefone (27) 98138-3593, para auxiliar nas buscas."
-  ],
-  "tags": [
-   "Nina",
-   "Vila Velha",
-   "cachorro desaparecido",
-   "Prainha"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Nina, cachorra com problema na pata desaparece na madrugada de Natal em Vila Velha",
-    "url": "https://www.folhavitoria.com.br/pet/cade-meu-pet-nina-cachorra-com-problema-na-pata-desaparece-na-madrugada-de-natal-em-vila-velha/"
-   }
-  ],
-  "imagem": {
-   "url": "https://pc.es.gov.br/media/2025/WhatsApp%20Image%202025-05-12%20at%2016.12.57.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
-   "credito": "Polícia Civil do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T18:52:34+00:00"
- },
- {
-  "id": "76f65d5b1e",
-  "slug": "hospital-veterinario-publico-comeca-a-atender-em-campo-grande-cariacic-76f65d",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Hospital veterinário público começa a atender em Campo Grande, Cariacica",
-  "linha_fina": "Unidade estadual oferece, na primeira fase, consultas gratuitas com prioridade para tutores de baixa renda e protetores de animais.",
-  "corpo": [
-   "O Hospital Público Veterinário do Espírito Santo começa a atender nesta segunda-feira (28), no bairro Campo Grande, em Cariacica. Nesta primeira fase, a unidade oferece consultas veterinárias gratuitas, com prioridade para animais de tutores de baixa renda, protetores independentes e organizações de proteção animal.",
-   "A inauguração está marcada para as 16 horas e será conduzida pelo Governo do Estado, por meio da Secretaria de Estado do Meio Ambiente e Recursos Hídricos (Seama). Segundo o governo, a unidade terá abrangência estadual e integrará o Programa Estadual Pet Vida.",
-   "De acordo com o projeto, além das consultas gerais, o hospital deverá oferecer atendimentos especializados em ortopedia, dermatologia, neurologia e cardiologia, com funcionamento de 12 horas por dia, de segunda a sexta-feira. A previsão inclui também exames laboratoriais e de diagnóstico por imagem, internação, observação, procedimentos cirúrgicos, microchipagem e identificação dos animais. Um atendimento emergencial 24 horas, todos os dias da semana, também está previsto.",
-   "O edital estabelece a média de 30 consultas por dia útil, quatro atendimentos emergenciais diários e oito cirurgias por dia útil. A expectativa é que o hospital realize mais de 10 mil atendimentos clínicos e assistenciais por ano."
-  ],
-  "tags": [
-   "hospital veterinário",
-   "Cariacica",
-   "Programa Pet Vida",
-   "saúde animal"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Hospital veterinário de Cariacica começa a atender nesta segunda",
-    "url": "https://www.folhavitoria.com.br/pet/hospital-veterinario-de-cariacica-comeca-a-atender-nesta-segunda/"
-   }
-  ],
-  "imagem": {
-   "url": "https://saude.es.gov.br/media/3%20fase%20inquerito/WhatsApp%20Image%202025-06-12%20at%2015.41.45.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=%2BYV6xuuEKfO1yIa9ZtsXA4ixDorZYcIStMeRA8u3S0A%3D",
-   "credito": "https://www.flickr.com/photos/188374953@N05/albums/72177720326812031 / Sesa-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T19:48:09+00:00",
-  "_aviso": 188,
-  "_aviso_em": "2026-12-28T19:02:30+00:00",
-  "_aviso_fechado": true
  }
 ]
