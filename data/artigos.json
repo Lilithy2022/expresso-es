@@ -1,5 +1,312 @@
 [
  {
+  "id": "5c46f1844b",
+  "slug": "homem-e-levado-a-upa-com-queimaduras-e-acusa-esposa-de-te-lo-incendiad-5c46f1",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Homem é levado à UPA com queimaduras e acusa esposa de tê-lo incendiado na Serra",
+  "linha_fina": "Mulher nega a acusação e diz que as lesões foram causadas por acidente doméstico com panela de pressão; caso foi registrado como tentativa de homicídio.",
+  "corpo": [
+   "Um homem deu entrada na Unidade de Pronto Atendimento (UPA) de Castelândia, na Serra, com queimaduras espalhadas pelo corpo na noite de terça-feira (29). Segundo o boletim de ocorrência, ele afirmou à Polícia Militar que a esposa jogou álcool sobre ele e ateou fogo após uma discussão entre o casal.",
+   "De acordo com o registro policial, o próprio homem foi levado à unidade de saúde pela mulher, em um carro de aplicativo. Ouvida pelos policiais ainda na UPA, a esposa negou ter provocado as queimaduras e disse que as lesões foram causadas por um acidente doméstico envolvendo uma panela de pressão.",
+   "A equipe médica da UPA identificou queimaduras na orelha, no pescoço, no tórax, na região genital e nas pernas. Em seguida, o homem foi transferido para o Hospital Estadual Dr. Jayme Santos Neves, onde receberia atendimento especializado. O boletim não informa como ele está de saúde após a transferência.",
+   "A Polícia Militar registrou o caso como tentativa de homicídio e encaminhou a mulher à 3ª Delegacia Regional da Serra. Até o momento, não há informações sobre eventual autuação dela nem sobre a permanência ou não em detenção."
+  ],
+  "tags": [
+   "Castelândia",
+   "Serra",
+   "queimaduras",
+   "tentativa de homicídio"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Homem sofre queimaduras e acusa esposa de atear fogo nele após discussão na Serra",
+    "url": "https://www.folhavitoria.com.br/policia/homem-sofre-queimaduras-e-acusa-esposa-de-atear-fogo-nele-apos-discussao-na-serra/"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2025/WhatsApp%20Image%202025-08-12%20at%2017.30.31.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T09:43:09+00:00"
+ },
+ {
+  "id": "4c8654f55f",
+  "slug": "saude-mental-de-professores-preocupa-e-leva-a-afastamentos-e-queda-em-4c8654",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Saúde mental de professores preocupa e leva a afastamentos e queda em licenciaturas",
+  "linha_fina": "Pesquisas e dados oficiais apontam estresse, adoecimento e desistência de cursos de licenciatura entre docentes brasileiros.",
+  "corpo": [
+   "Dados da pesquisa Talis 2024, da OCDE aplicada no Brasil pelo Inep, órgão do Ministério da Educação, mostram que 21% dos professores dos anos finais do ensino fundamental relatam muito estresse no trabalho, e 16,5% afirmam que a profissão afeta de forma negativa e intensa a própria saúde mental.",
+   "Segundo dados do Ministério da Previdência Social, foram registrados mais de 65 mil afastamentos de professores da rede pública por problemas de saúde mental em 2025. Uma revisão recente citada no texto aponta que 76% dos docentes relatam que as atividades profissionais avançam sobre o tempo de descanso, a convivência familiar e o lazer.",
+   "O texto também relata episódios de agressões verbais, psicológicas e, em alguns casos, físicas contra educadores, além da cobrança de papéis que vão além do ensino, como o de mediador e cuidador, somados ao planejamento de aulas, correção de avaliações e preenchimento de relatórios.",
+   "No campo da formação, um relatório da Unesco indica que apenas 5% dos estudantes brasileiros de 15 anos querem ser professores. O Censo da Educação Superior 2025, divulgado pelo MEC e pelo Inep, registrou perda de matrículas em 11 das 15 maiores licenciaturas, e cerca de seis em cada dez estudantes de licenciatura presencial desistem antes de concluir o curso.",
+   "Como resposta, o Ministério da Educação criou o Programa Mais Professores, com a bolsa Pé-de-Meia Licenciaturas e a Prova Nacional Docente. Desde 2024, a Lei nº 14.819 inclui os professores na Política Nacional de Atenção Psicossocial nas Comunidades Escolares. O texto defende que a valorização da categoria passe também por salário, carreira, segurança nas escolas, jornada com tempo de planejamento e apoio psicológico."
+  ],
+  "tags": [
+   "saúde mental",
+   "professores",
+   "educação",
+   "licenciatura"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Quem cuida de quem educa?",
+    "url": "https://www.folhavitoria.com.br/cotidiano/quem-cuida-de-quem-educa/"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2021/06/15/92674/normal@2x.jpg",
+   "credito": "Jansen Lube/PMV / Prefeitura de Vitória",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T09:43:14+00:00"
+ },
+ {
+  "id": "592d0bb0bf",
+  "slug": "esg-perde-espaco-em-relatorios-mas-ganha-exigencias-de-prova-na-europa-592d0b",
+  "editoria": "economia-es",
+  "modo": "resumo",
+  "titulo": "ESG perde espaço em relatórios, mas ganha exigências de prova na Europa e no Brasil",
+  "linha_fina": "Com recuos em obrigações de divulgação, regras europeias passam a exigir evidências concretas de práticas socioambientais, inclusive para o café capixaba.",
+  "corpo": [
+   "Em 2026, o modelo de sustentabilidade empresarial baseado em relatórios extensos e selos verdes perdeu força, e parte do mercado interpretou o movimento como o fim da agenda ESG, sigla em inglês para práticas ambientais, sociais e de governança. A Comissão Europeia anunciou que pretende retirar a proposta que previa verificação prévia de alegações ambientais, e a União Europeia reduziu o número de empresas obrigadas a avaliar riscos socioambientais em suas cadeias de fornecimento.",
+   "No Brasil, a Comissão de Valores Mobiliários revogou a exigência de um relatório padronizado de informações financeiras sobre sustentabilidade para as companhias abertas. Enquanto algumas obrigações de divulgação perderam alcance, outras passaram a exigir comprovação mais concreta. Desde setembro, alegações genéricas como \"produto ecológico\" precisam ser sustentadas por evidências reconhecidas para chegar ao consumidor europeu.",
+   "A partir de 30 de dezembro de 2026, a regra antidesmatamento da União Europeia passa a valer para operadores médios e grandes. Nesse cenário, quem fornece café do Espírito Santo ao mercado europeu pode ser solicitado pelo comprador a informar as coordenadas da lavoura de origem do lote. Também passam a entrar na conta de quem compra na Europa as emissões geradas na produção de certos tipos de aço importado, e, a partir de dezembro de 2027, a venda de produtos feitos com trabalho forçado em qualquer etapa será proibida no bloco.",
+   "A cobrança também aparece em contratos de financiamento, nos quais bancos podem exigir que empresas cumpram, em prazos definidos, medidas de proteção às comunidades afetadas por obras, com a comprovação do que foi feito como condição para a liberação de parcelas. Segundo a reportagem, o foco passa a ser verificar resultados, como o destino de famílias realocadas e a recuperação de renda, além de responsáveis e prazos claros nas decisões sobre fornecedores, investimentos e impactos operacionais."
+  ],
+  "tags": [
+   "ESG",
+   "sustentabilidade empresarial",
+   "União Europeia",
+   "café capixaba"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "2026 foi o ano em que o ESG morreu?",
+    "url": "https://www.agazeta.com.br/artigos/2026-foi-o-ano-em-que-o-esg-morreu-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Noticias/Design%20sem%20nome%20%283%29-1.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T09:43:18+00:00"
+ },
+ {
+  "id": "e72cbb08a6",
+  "slug": "a-uma-semana-da-posse-pazolini-ainda-tem-10-secretarias-sem-titular-e72cbb",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "A uma semana da posse, Pazolini ainda tem 10 secretarias sem titular",
+  "linha_fina": "Governador eleito deve iniciar gestão com cargos interinos enquanto negocia indicações com partidos aliados e busca nome para a Saúde.",
+  "corpo": [
+   "Faltando uma semana para a posse de Lorenzo Pazolini (Republicanos) como governador do Espírito Santo, marcada para o dia 6, 10 das 26 secretarias do primeiro escalão ainda não têm titular definido. Segundo a coluna De Olho no Poder, alguns nomes podem ser anunciados entre esta sexta-feira (30) e sábado (31), e novas reuniões com dirigentes partidários estão previstas.",
+   "Pazolini já sinalizou que pode começar o governo com servidores interinos nas pastas em aberto. Entre elas está a Secretaria de Estado da Saúde (Sesa), que recebe a maior fatia do Orçamento previsto para o próximo ano, de R$ 4,8 bilhões. Interlocutores do governador eleito afirmam que há buscas dentro e fora do estado por um nome com perfil técnico e experiência em gestão. Um dos entraves citados é o subsídio pago aos secretários estaduais capixabas, de R$ 25.630,03 brutos, considerado baixo e apontado como dificuldade para atrair profissionais de fora do serviço público. A atual secretária de Saúde de Vitória, Magda Cristina Lamborghini, também foi mencionada como cotada, embora haja preocupação em desfalcar a gestão municipal.",
+   "Além da Saúde, seguem sem titular as pastas de Meio Ambiente, Tecnologia, Direitos Humanos, Mulheres, Esportes, Trabalho, Turismo, Casa Militar, Procuradoria-Geral do Estado e Palácio Anchieta. Parte dessas vagas deve ser preenchida por indicações de partidos que apoiaram Pazolini, como PSD, Podemos, União Brasil, PP, Novo e PL. O PP, por exemplo, emplacou Audifax Barcelos na Sedurb, e o PSD indicou Bruno Marianelli para a Secretaria de Recuperação do Rio Doce. O PL, que já tem Mauro Rossoni Júnior na Agricultura, aguarda uma segunda indicação, disputada pela vice-governadora eleita Bispa Eliane Leal e pelas filhas do senador Magno Malta.",
+   "No segundo escalão, que inclui autarquias e empresas públicas, ainda restam 25 postos a serem preenchidos. Até agora, foram anunciados os nomes de Manuelito Pereira (Cesan), Danielle Calazans (Banestes) e Marília Silva (Instituto Jones dos Santos Neves)."
+  ],
+  "tags": [
+   "Lorenzo Pazolini",
+   "secretariado",
+   "governo do ES",
+   "Sesa"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "A uma semana da posse, Pazolini tem 10 cadeiras vagas no 1º escalão e 4 partidos na fila",
+    "url": "https://www.folhavitoria.com.br/politica/a-uma-semana-da-posse-pazolini-tem-10-cadeiras-vagas-no-1o-escalao-e-4-partidos-na-fila/"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/PbE3PzaYkCvP9tTki1ClpU6WFcE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/02/lorenzo_pazolini.jpg?itok=pVrYB3n7",
+   "credito": "© Tati Beling/Ales / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T09:43:23+00:00"
+ },
+ {
+  "id": "cc7df094c8",
+  "slug": "apos-criticas-por-ataque-a-cuba-trump-sugere-que-ira-forneceu-armas-a-cc7df0",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Após críticas por ataque a Cuba, Trump sugere que Irã forneceu armas à ilha",
+  "linha_fina": "Presidente americano afirma que parte do armamento alvo dos ataques pode ter vindo de Teerã, e aliados europeus e ONU questionam a legalidade da ação.",
+  "corpo": [
+   "O presidente dos Estados Unidos, Donald Trump, sugeriu que o Irã pode ter fornecido parte do armamento que foi alvo dos ataques americanos contra Cuba. Na segunda-feira (29), forças americanas realizaram o que chamaram de \"ataque de precisão\" contra um estaleiro em Havana, acusando o governo cubano de construir, desenvolver e testar armas em segredo no local.",
+   "Segundo a agência Reuters, Trump foi informado no ano passado sobre dados da inteligência israelense indicando que o Irã teria entregado drones a Cuba que poderiam ser usados contra os EUA. Em encontro com líderes latino-americanos da coalizão Escudo das Américas, liderada por Washington, o presidente afirmou que Cuba estava se equipando com drones de ataque e disse: \"Algumas delas são de tecnologia antiga, mas mesmo assim são muito poderosas. Outras são de tecnologia nova, e estamos investigando a origem delas. Pode ter sido do Irã\". Analistas de defesa haviam questionado as alegações, avaliando que os drones fotografados em Havana representavam uma ameaça mínima.",
+   "Em Teerã, o porta-voz do Ministério das Relações Exteriores, Esmail Baghaei, condenou veementemente o ataque e afirmou que a ação mostra que os EUA não respeitam a Carta da ONU nem o direito internacional. O presidente de Cuba, Miguel Díaz-Canel, classificou a ação como completamente injustificada e afirmou que a ilha não adquiriu nem desenvolveu armas ofensivas para atacar o território americano.",
+   "Na ONU, o embaixador americano Mike Waltz justificou os ataques como forma de proteger o território dos EUA e as rotas marítimas internacionais, sem apresentar novas provas. O representante cubano, Ernesto Soberón Guzmán, descreveu o país como pacífico e classificou a ação como uma violação grave do direito internacional. Rússia e China condenaram o ataque, e o secretário-geral da ONU, António Guterres, afirmou que a ação viola o direito internacional e representa uma escalada perigosa.",
+   "Aliados dos EUA na Europa também se manifestaram. O presidente francês, Emmanuel Macron, afirmou que o ataque foi realizado em violação do direito internacional. O governo alemão disse não ter recebido informações suficientes para considerar a intervenção compatível com a lei internacional. O primeiro-ministro britânico, Andy Burnham, afirmou que o Reino Unido não viu evidências que justifiquem a ação e não pode apoiá-la. Trump afirmou que Washington mantém comunicação regular com autoridades cubanas e que o secretário de Estado, Marco Rubio, discute os termos de negociações, ressaltando que a paciência americana é limitada."
+  ],
+  "tags": [
+   "Donald Trump",
+   "Cuba",
+   "Irã",
+   "ONU"
+  ],
+  "fontes": [
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "Após críticas por ataque a Cuba, Trump sugere que Irã forneceu armas à ilha",
+    "url": "https://www.bbc.com/portuguese/articles/cwz003vmd22jo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/62UY61MOIadRHu0gRZbstiLzeb8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/0d7a6776.jpg-4.jpg?itok=StCg4dzD",
+   "credito": "© Valter Campanato/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T09:43:27+00:00"
+ },
+ {
+  "id": "7ca3fd6f76",
+  "slug": "buscas-por-goleiro-diogenes-sao-retomadas-em-buzios-nesta-quarta-feira-7ca3fd",
+  "editoria": "esportes",
+  "modo": "resumo",
+  "titulo": "Buscas por goleiro Diógenes são retomadas em Búzios nesta quarta-feira",
+  "linha_fina": "Equipes de resgate voltam a procurar o jogador do Santos, desaparecido após acidente de lancha na Região dos Lagos do Rio de Janeiro.",
+  "corpo": [
+   "As equipes de resgate retomaram nesta quarta-feira (30) as buscas pelo goleiro Diógenes, do Santos, que segue desaparecido após um acidente marítimo em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro.",
+   "A operação reúne Corpo de Bombeiros, guarda-vidas, mergulhadores, embarcações e motos aquáticas. Segundo o material disponível, os trabalhos foram intensificados com o amanhecer, com o deslocamento de equipes para a área onde o acidente aconteceu.",
+   "Durante a madrugada, helicópteros e drones auxiliaram na busca. Por volta das 4h, mergulhadores entraram no mar para procurar o jogador em alto-mar.",
+   "O acidente deixou três mortos: a mãe de Diógenes, o filho do atleta, de 11 meses, e a babá da criança. O goleiro não foi localizado até o momento.",
+   "Um amigo do jogador afirmou que o piloto da lancha deixou o local sem prestar socorro. A operação continua na região, com diferentes equipes mobilizadas para tentar localizar Diógenes."
+  ],
+  "tags": [
+   "Diógenes",
+   "Búzios",
+   "Santos",
+   "buscas marítimas"
+  ],
+  "fontes": [
+   {
+    "nome": "ge",
+    "titulo": "Buscas por Diógenes são retomadas em Búzios nesta quarta-feira",
+    "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/buscas-por-diogenes-sao-retomadas-em-buzios-nesta-quarta-feira.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/VDbqUGexbnxX-b38vXxNzRFyM1I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/22/lancha1.jpg?itok=AtrABarr",
+   "credito": "© CBMG/Divulgação / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T09:43:31+00:00"
+ },
+ {
+  "id": "2678717b66",
+  "slug": "megalodonte-pode-nao-ter-alcancado-as-aguas-frias-do-artico-dizem-pesq-267871",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Megalodonte pode não ter alcançado as águas frias do Ártico, dizem pesquisadores",
+  "linha_fina": "Análise de um dente encontrado em Spitsbergen em 1910 levanta dúvidas sobre a presença do maior tubarão pré-histórico no Ártico.",
+  "corpo": [
+   "O megalodonte, o maior tubarão da pré-história, ganhou espaço no imaginário popular por meio de documentários, livros e filmes. Tradicionalmente retratado como predador de águas costeiras e quentes, ele caçava focas, tartarugas marinhas e baleias. Uma análise recente, porém, indica que a hipótese de que a espécie tenha chegado ao Ártico talvez não se sustente.",
+   "A discussão gira em torno de um relato publicado em 1910 pelo alemão David von Hansemann, que descreveu um dente de megalodonte de cerca de 10,7 centímetros de largura por 10 centímetros de altura, supostamente encontrado na baía de Adventfjorden, em Spitsbergen, ilha do Ártico situada a 78° norte. O registro se distanciaria mais de 2.400 quilômetros do vestígio mais setentrional conhecido da espécie. Segundo o autor, o dente teria sido obtido por um comissário de bordo com um minerador de carvão, que o teria achado em uma pilha de rejeitos.",
+   "Pesquisadores ressaltam, porém, que o relato carece de provas. Von Hansemann não apresentou descrições detalhadas, diagramas, fotografias ou número de registro do espécime. Ao ser consultado durante o debate recente, o Museum für Naturkunde, em Berlim, instituição à qual o autor era vinculado, não conseguiu localizar o dente em seus arquivos. Sem essas informações, não é possível verificar se o objeto existiu e, se existiu, a qual espécie pertencia.",
+   "Também pesa contra a interpretação o fato de outros tubarões-cavala gigantes já extintos, como Otodus angustidens e Otodus auriculatus, terem dentes de tamanho semelhante. Expedições posteriores a Spitsbergen não encontraram nenhum dente de megalodonte. Segundo a análise, um único dente tende a indicar a passagem isolada de um tubarão, e não uma expansão da área de distribuição da espécie.",
+   "Até o momento, os vestígios comprovados mais ao norte vêm de Gram, na Dinamarca, a 55° norte, e de oito dentes encontrados no Banco Georges, ao largo da Nova Escócia, no Canadá, descritos em 2025, que elevaram o limite setentrional da espécie no noroeste do Atlântico para 42° norte. Um estudo de 2023, conduzido por Michael Griffiths, da Universidade William Paterson, nos Estados Unidos, sugeriu que o megalodonte conseguia manter a temperatura corporal acima da do ambiente, o que, em tese, favoreceria uma distribuição mais ampla.",
+   "Os autores também alertam para a fragilidade dos depósitos fossilíferos de Spitsbergen, onde o permafrost, que mantém essas rochas coesas, vem derretendo sob o aquecimento global. Segundo a análise, se os espécimes não forem extraídos com cuidado, as formações que os preservam por mais de 3 milhões de anos podem se desfazer. A pesquisa defende a proteção desse patrimônio como condição para um dia conhecer a distribuição global do megalodonte."
+  ],
+  "tags": [
+   "megalodonte",
+   "tubarões pré-históricos",
+   "Spitsbergen",
+   "paleontologia"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Megalodonte talvez não tenha alcançado distribuição do tubarão-branco no planeta",
+    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/megalodonte-talvez-nao-tenha-alcancado-distribuicao-do-tubarao-branco-no-planeta.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/z5XaMs9BLmUnX6IpPFLqDVF4WU8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2021-05-20t124602z_1_lynxnpeh4j0r7_rtroptp_4_environment-iceberg.jpg?itok=cTNerxAg",
+   "credito": "© Divulgação ESA/Copernicus Sentinel-1 Mission / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T09:43:41+00:00"
+ },
+ {
+  "id": "2772c41523",
+  "slug": "explosao-derruba-predio-residencial-em-leverkusen-e-deixa-oito-mortos-2772c4",
+  "editoria": "mundo",
+  "modo": "resumo",
+  "titulo": "Explosão derruba prédio residencial em Leverkusen e deixa oito mortos",
+  "linha_fina": "Polícia investiga um morador de 56 anos como suspeito de provocar a explosão, que atingiu cidade no oeste da Alemanha.",
+  "corpo": [
+   "Uma explosão derrubou um prédio residencial na cidade de Leverkusen, no oeste da Alemanha, na segunda-feira (28), e deixou ao menos oito mortos. Segundo um porta-voz do Corpo de Bombeiros local, o número de vítimas subiu nesta quarta-feira (30), após o corpo da última pessoa dada como desaparecida ser localizado sob os escombros.",
+   "As autoridades investigam a suspeita de que a explosão tenha sido provocada deliberadamente por um morador do edifício, um homem de 56 anos. Ele ficou gravemente ferido no desabamento e segue hospitalizado, o que impede que seja interrogado pelos investigadores. Promotores e policiais revistaram seu carro e analisam dispositivos eletrônicos recolhidos no local, entre eles celulares e um tablet que, segundo as autoridades, pertencem a ele.",
+   "Os investigadores também examinam imagens de vídeo que podem ter registrado um clarão no interior do prédio pouco antes do desabamento. Equipes de resgate seguem trabalhando nos escombros para garantir que não haja outras vítimas.",
+   "A causa exata da explosão e a possível motivação do suspeito ainda não foram esclarecidas, de acordo com as autoridades."
+  ],
+  "tags": [
+   "Leverkusen",
+   "explosão",
+   "Alemanha",
+   "desabamento"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Explosão derruba prédio residencial e deixa ao menos oito mortos na Alemanha",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/explosao-derruba-predio-residencial-e-deixa-ao-menos-oito-mortos-na-alemanha.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-30T09:43:45+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "a8e0d85fca",
+  "slug": "gaivotas-de-rota-norte-americana-aparecem-na-amazonia-e-no-pantanal-em-a8e0d8",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Gaivotas de rota norte-americana aparecem na Amazônia e no Pantanal em meio a El Niño intenso",
+  "linha_fina": "Registros inéditos no Acre, em Rondônia e em Mato Grosso do Sul chamam atenção de observadores de aves e são associados ao aquecimento do Pacífico.",
+  "corpo": [
+   "Observadores de aves registraram, neste ano, a presença da gaivota-de-franklin em pontos distantes da Amazônia e do Pantanal, regiões onde a espécie não costuma aparecer. O engenheiro ambiental Gabriel Caram viu um pequeno grupo de aves por volta das 6h30 do dia 1º de dezembro, no porto de Tarauacá, no interior do Acre, enquanto aguardava o carregamento de barcos para seguir ao Projeto REDD+ Rio Muru. Segundo ele, cinco ou seis indivíduos circulavam rente à água. Após fotografar a ave e comparar a imagem com o aplicativo Merlin, ele confirmou a identificação, que foi compartilhada com o ornitólogo Fábio Olmos.",
+   "Plataformas de ciência cidadã, como eBird e WikiAves, reúnem registros da espécie em Tarauacá, Cruzeiro do Sul e Jordão, no Acre, em Porto Velho, em Rondônia, e em Corumbá, no Mato Grosso do Sul. Os primeiros registros no Acre e em Rondônia e o segundo em Mato Grosso do Sul foram considerados inéditos, conforme os levantamentos citados. Olmos fotografou a ave em Corumbá, no rio Paraguai.",
+   "A gaivota-de-franklin se reproduz em colônias em áreas pantanosas das Grandes Planícies do Canadá e dos Estados Unidos. Depois, atravessa o continente e a América Central até a costa oeste da América do Sul, onde passa o inverno. Segundo Olmos, algumas aves desviam para o Atlântico, e o litoral brasileiro já registrou a espécie em ocasiões anteriores, em número reduzido. Ele avalia que aparições com vários indivíduos juntos em regiões interioranas são incomuns.",
+   "Os registros coincidem com um episódio intenso de El Niño, caracterizado pelo aquecimento anormal das águas do Pacífico Equatorial e considerado um dos mais fortes já medidos pela Administração Oceânica e Atmosférica dos Estados Unidos (NOAA). De acordo com Olmos, o aquecimento reduz a oferta de alimento na costa entre o Equador e o Chile, região normalmente produtiva por causa da Corrente de Humboldt. No Peru, segundo levantamento do jornal El Comercio, mais de 7 mil aves costeiras morreram entre janeiro e outubro. Para o ornitólogo, as gaivotas podem estar buscando alimento em locais onde ele está disponível."
+  ],
+  "tags": [
+   "gaivota-de-franklin",
+   "El Niño",
+   "Amazônia",
+   "Pantanal"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "Gaivota que se reproduz na América do Norte aparece na Amazônia em meio a forte El Niño",
+    "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/30/gaivota-que-se-reproduz-na-america-do-norte-aparece-na-amazonia-em-meio-a-forte-el-nino.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Yelef-54Q0RWYEEPwYUjzpRoJTg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_jaqq2528.jpg?itok=Zq1nj4X4",
+   "credito": "© Joédson Alves/Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-30T09:43:51+00:00"
+ },
+ {
   "id": "e80ce2fe19",
   "slug": "pernas-e-pes-humanos-sao-achados-em-aterro-de-itariri-e-policia-invest-e80ce2",
   "editoria": "brasil",
@@ -20927,317 +21234,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-28T16:43:37+00:00"
- },
- {
-  "id": "2cdca0e937",
-  "slug": "adolescentes-de-15-a-19-anos-podem-tomar-vacina-contra-hpv-em-joao-pes-2cdca0",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Adolescentes de 15 a 19 anos podem tomar vacina contra HPV em João Pessoa até quinta-feira (31)",
-  "linha_fina": "Prefeitura da capital paraibana mantém a ampliação temporária da faixa etária e informa os pontos de imunização disponíveis.",
-  "corpo": [
-   "A Prefeitura de João Pessoa, por meio da Secretaria Municipal de Saúde, informou que a vacinação contra o Papilomavírus Humano (HPV) para adolescentes e jovens de 15 a 19 anos que ainda não se imunizaram segue até a quinta-feira (31).",
-   "Segundo a pasta, o imunizante está disponível em todos os serviços de imunização da rede municipal, incluindo os pontos móveis, que funcionam em horário estendido. A vacina integra o Calendário Nacional de Vacinação e é ofertada, em regra, a meninas e meninos de 9 a 14 anos. A ampliação temporária para a faixa de 15 a 19 anos tem como objetivo reduzir o número de pessoas suscetíveis à infecção e ampliar a proteção contra doenças associadas ao vírus.",
-   "De acordo com a secretaria, até 1º de dezembro, a capital registrou 8.472 vacinações contra o HPV nas salas de imunização do município. Desse total, 7.787 doses foram aplicadas em crianças e adolescentes de 9 a 14 anos, sendo 3.785 meninas e 4.002 meninos. Na faixa de 15 a 19 anos, contemplada pela estratégia de resgate vacinal, 685 jovens foram imunizados, sendo 280 do sexo feminino e 405 do sexo masculino.",
-   "Para se vacinar, é necessário comparecer a um dos pontos de vacinação com documento de identificação, CPF ou Cartão SUS e a caderneta de vacinação. As Unidades de Saúde da Família e as Policlínicas Municipais atendem de segunda a sexta-feira, em horários que variam entre as 7h e as 16h. O Centro Municipal de Imunização, no bairro da Torre, funciona no mesmo padrão. Também há atendimento no Home Center Ferreira Costa, no Shopping Sul, no Shopping Tambiá, aos sábados, e no Novo Atacarejo da Valentina, além de um quiosque na Avenida Cabo Branco, que atende de segunda a sexta-feira, das 17h às 21h. Os horários e os dias de funcionamento de cada local estão detalhados pela secretaria."
-  ],
-  "tags": [
-   "vacina HPV",
-   "João Pessoa",
-   "vacinação",
-   "saúde pública"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Vacinação contra HPV em João Pessoa: prazo vai até a quinta-feira (31)",
-    "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/28/vacinacao-contra-hpv-em-joao-pessoa-prazo-vai-ate-a-quinta-feira-31.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
-   "credito": "© Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T16:43:42+00:00"
- },
- {
-  "id": "dfcd782f42",
-  "slug": "nautico-perde-para-o-vitoria-em-jogo-treino-e-pivetti-revela-primeiros-dfcd78",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Náutico perde para o Vitória em jogo-treino e Pivetti revela primeiros indícios da escalação",
-  "linha_fina": "Derrota por 1 a 0 no CT Wilson Campos serviu de avaliação para o técnico antes da estreia no Pernambucano, marcada para 3 de janeiro.",
-  "corpo": [
-   "O Náutico foi derrotado por 1 a 0 pelo Vitória em um jogo-treino disputado na manhã desta segunda-feira, no CT Wilson Campos. O gol da equipe do interior foi marcado por Elivelton, segundo informações divulgadas pelo próprio Vitória e confirmadas pelo Náutico em entrevista coletiva.",
-   "A atividade fez parte da preparação para o Campeonato Pernambucano. Com a partida, o técnico Bruno Pivetti pôde observar os jogadores em uma situação de jogo e obter as primeiras indicações sobre a formação que pretende usar na estreia. O treinador escalou Muriel; Arnaldo, Anderson Jesus, Igor Fernandes e Zeca; André Lima, Samuel e Jean Carlos; Ronald, Caio Dantas e Paulinho. A escalação foi informada pelo jornalista Clauber Santana, do ge.",
-   "Segundo o material, o jogo-treino também permitiu avaliar o entrosamento do time e testar a organização tática. A maior parte do elenco vem trabalhando desde 10 de dezembro, quando o clube iniciou as atividades visando as competições de 2027. O Náutico não permitiu o acesso da imprensa ao CT durante a atividade.",
-   "A estreia no Campeonato Pernambucano está marcada para 3 de janeiro, às 18h15 (horário de Brasília), contra o Central, no estádio dos Aflitos. Será o primeiro compromisso oficial de Bruno Pivetti à frente da equipe na temporada de 2027."
-  ],
-  "tags": [
-   "Náutico",
-   "Vitória",
-   "Pernambucano",
-   "Bruno Pivetti"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Náutico perde jogo-treino para o Vitória; veja escalação que deve começar a temporada 2027",
-    "url": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/28/nautico-perde-jogo-treino-para-o-vitoria-veja-escalacao-que-deve-comecar-a-temporada-2027.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/6pCYXlQ6q4jBz1_RSIGQWD-nsWU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52691047227_3b3708d128_o.jpg?itok=T1h9Hb06",
-   "credito": "© (6149) Tiago Caldas/Fotoarena / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T16:43:47+00:00"
- },
- {
-  "id": "551c723482",
-  "slug": "b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes-551c72",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
-  "linha_fina": "Operadora de turismo deve apresentar cronograma até 9 de junho para enquadrar papéis, que estão abaixo de R$ 1.",
-  "corpo": [
-   "A B3 deu à CVC Brasil até 9 de junho para divulgar um cronograma e os procedimentos que serão adotados para enquadrar a cotação de suas ações, que seguem abaixo de R$ 1. A informação foi divulgada pela própria companhia nesta segunda-feira.",
-   "Segundo a operadora de turismo, a empresa acompanha a evolução dos papéis e avalia alternativas para o reenquadramento no prazo estipulado, sem descartar a realização de um grupamento de ações.",
-   "De acordo com a CVC, caso a cotação não volte de forma consistente a R$ 1,00 ou ou se não houver outra alternativa, o conselho de administração convocará uma assembleia geral extraordinária para deliberar sobre o grupamento, de modo que o enquadramento ocorra até 9 de junho de 2027.",
-   "A regra da B3 proíbe que uma empresa feche 30 pregões consecutivos com cotação abaixo de R$ 1. Os papéis da CVC fecharam no dia 23 cotados a R$ 0,62."
-  ],
-  "tags": [
-   "CVC Brasil",
-   "B3",
-   "ações",
-   "grupamento"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/WRnVcYCNOq2toW-jdJSroPChpH0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcam20022020-6.jpg?itok=w0uxFYzp",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T16:43:51+00:00"
- },
- {
-  "id": "15e4135f61",
-  "slug": "reformas-no-palacio-da-alvorada-somam-r-3-6-milhoes-no-atual-mandato-d-15e413",
-  "editoria": "politica",
-  "modo": "resumo",
-  "titulo": "Reformas no Palácio da Alvorada somam R$ 3,6 milhões no atual mandato de Lula",
-  "linha_fina": "Gastos incluem usina solar, retomada do comitê de imprensa e obras declaradas pela Presidência ao longo dos quatro anos de governo.",
-  "corpo": [
-   "Os gastos com reformas no Palácio da Alvorada, residência oficial da Presidência onde vivem o presidente Luiz Inácio Lula da Silva (PT) e a primeira-dama, Rosângela Lula da Silva, a Janja, somam R$ 3,6 milhões ao longo dos quatro anos do atual mandato. Segundo a Presidência, o maior valor do período foi registrado neste ano, de R$ 1,12 milhão, cifra que não inclui os gastos de setembro a dezembro, ainda pendentes de conclusão do pagamento de serviços de eletromecânica.",
-   "Em 2025, foram despendidos R$ 937 mil. Naquele ano, duas intervenções se destacaram: a retomada do comitê para jornalistas na área externa do palácio e a instalação de uma usina de energia solar. A estrutura de energia não foi custeada pelo orçamento do governo, mas pelo Programa de Eficiência Energética da Aneel (Agência Nacional de Energia Elétrica), a partir de cooperação técnica entre a Presidência e a concessionária Neoenergia, que atende o Distrito Federal.",
-   "O comitê de imprensa, reivindicação antiga dos jornalistas que acompanham o dia a dia do presidente, foi inaugurado em março deste ano. A sala utilizada pelos profissionais por décadas havia sido desmontada sem aviso prévio em 2024, sob a justificativa de que o local passaria por reforma, e passou a abrigar equipamentos do GSI (Gabinete de Segurança Institucional). Agora, há espaço para até dez profissionais, com duas bancadas com tomadas, um pequeno armário e dez bancos. O uso ocorre em dias de recepção de autoridades na residência oficial, o que se tornou frequente sobretudo após a eleição. Segundo o governo, a obra foi executada por meio de contrato entre o GSI e a empresa Evolução Engenharia, Construção e Administração Ltda., sem divulgação do valor específico.",
-   "Ao ser questionado, o Palácio do Planalto afirmou que não houve \"obras e reformas\" no Alvorada, apenas reparos, restauração e revitalização, realizados por meio de contratos já existentes de manutenção predial. Os dados foram obtidos por meio da Lei de Acesso à Informação e do Portal de Dados Abertos da Presidência. Na mesma linha, a Secretaria de Administração da Casa Civil informou que o portal reflete a execução de contratos de manutenção predial e não necessariamente todos os registros orçamentários das edificações. Já na plataforma Siga Brasil, que reúne despesas mais específicas, o valor destinado à infraestrutura dos palácios e residências oficiais chega a R$ 50 milhões, cifra que a Casa Civil disse não ter elementos para detalhar.",
-   "O Alvorada foi o segundo imóvel da Presidência com mais gastos em reparos neste governo, atrás apenas do Palácio do Planalto, com R$ 4,3 milhões. Entre as intervenções na sede do governo estão a revitalização da galeria dos presidentes, a reforma da sala dos jornalistas e a repaginação do térreo, que incluiu um painel e um biombo. Segundo o Planalto, móveis e obras de arte foram restaurados ou doados a partir do acervo já existente, sem custos de aquisição.",
-   "O episódio se insere em um histórico de disputas sobre o patrimônio do palácio. Em 2023, a primeira-dama reclamou de danos ao mobiliário e disse que o antecessor, Jair Bolsonaro (PL), havia estragado a residência. No ano seguinte, a Presidência localizou os 261 bens desaparecidos que haviam motivado troca de farpas entre os dois casais, e a Justiça do Distrito Federal condenou a União a pagar R$ 15 mil a Bolsonaro e à ex-primeira-dama Michelle por danos morais. Também em dezembro, o palácio inaugurou o Natal Alvorada, espaço natalino aberto ao público idealizado por Janja e financiado via Lei Rouanet, com captação autorizada de até R$ 8,9 milhões, incluindo patrocínios de R$ 5 milhões da Petrobras e R$ 770 mil da BB Seguros. A Petrobras disse que o patrocínio segue o escopo aprovado, e a BB Seguros afirmou que o apoio integra sua estratégia de patrocínio sociocultural."
-  ],
-  "tags": [
-   "Palácio da Alvorada",
-   "Lula",
-   "reformas",
-   "Presidência"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Reformas do Palácio da Alvorada no Lula 3 somam R$ 3,6 mi, com comitê para jornalistas e usina solar",
-    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reformas-do-palacio-da-alvorada-no-lula-3-somam-r-36-mi-com-comite-para-jornalistas-e-usina-solar.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/WdTLqQurmiIoWtB8hsP3xapcSv8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vac_abr_posse_0101233267.jpg?itok=piRQHkhM",
-   "credito": "© Valter Campanato/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T16:43:59+00:00"
- },
- {
-  "id": "5545d2a819",
-  "slug": "estresse-termico-expoe-milhoes-de-brasileiros-a-riscos-para-a-saude-5545d2",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "Estresse térmico expõe milhões de brasileiros a riscos para a saúde",
-  "linha_fina": "Estudo da UFRJ estima que ao menos 38 milhões de pessoas no Brasil estejam expostas ao fenômeno, cujos períodos aumentam a cada ano.",
-  "corpo": [
-   "Em meio à onda de calor que atinge diversos estados do país, especialistas chamam atenção para o estresse térmico, condição ainda pouco conhecida pela população e que pode causar consequências graves à saúde. Ele ocorre quando o organismo enfrenta temperaturas, altas ou baixas, que sobrecarregam sua capacidade de manter a temperatura interna dentro dos limites normais.",
-   "Segundo o cardiologista Marcelo Franken, do Hospital Israelita Albert Einstein, o corpo tende a se manter entre 36 e 37 °C e, quando o calor aumenta, recorre à transpiração. Se a perda de líquidos e eletrólitos não for reposta adequadamente, o organismo pode perder a capacidade de controlar a temperatura, com elevação significativa da temperatura corporal. O fenômeno não se confunde com insolação ou golpe de calor, este último uma emergência médica marcada por alterações neurológicas, que pode ocorrer mesmo sem exposição direta ao sol.",
-   "Entre os sintomas estão desconforto, cansaço e tontura, podendo evoluir para desidratação e exaustão pelo calor. O cirurgião cardiovascular Diego Gaia, do Hospital Santa Catarina – Paulista, afirma que o coração é um dos órgãos mais afetados, com risco de arritmias, alteração da pressão e, em casos graves, parada cardíaca, sobretudo em pessoas com doenças cardíacas prévias. Em situações mais severas, podem ocorrer confusão mental e convulsões. Os especialistas recomendam hidratação com água, água de coco ou isotônicos, alimentação leve, permanência em locais frescos e ventilados, roupas leves e evitar atividades ao ar livre nos horários mais quentes.",
-   "A psicóloga Tatiane Mosso ressalta que o calor extremo também afeta o estado emocional, podendo provocar irritabilidade, cansaço constante, dificuldade de concentração, ansiedade e apatia, além de prejudicar o sono. Ela sugere técnicas de respiração profunda, descanso adequado, atividade física em horários mais frescos e apoio social para lidar com o desconforto.",
-   "Um estudo do Laboratório de Aplicações de Satélites Ambientais da Universidade Federal do Rio de Janeiro (Lasa/UFRJ) estima que ao menos 38 milhões de brasileiros estejam expostos ao estresse térmico. A pesquisa analisou dados de 31 cidades sul-americanas com mais de um milhão de habitantes, 13 delas brasileiras, entre elas Rio de Janeiro, São Paulo, Brasília e Manaus. Segundo os pesquisadores, os períodos de estresse térmico aumentam, em média, dez horas por ano nessas cidades, e a intensificação começou há cerca de 20 anos. Os moradores enfrentam, em média, de 17 a 25 dias por ano de condições meteorológicas associadas ao fenômeno."
-  ],
-  "tags": [
-   "estresse térmico",
-   "onda de calor",
-   "saúde",
-   "clima"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "O que é estresse térmico, causado por temperaturas extremas",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/o-que-e-estresse-termico-causado-por-temperaturas-extremas.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/GWb1rIzykHPzveQF1jZ3wJB5kYk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/30/pzzb5247.jpg?itok=i8JrhTcL",
-   "credito": "© Fabio Rodrigues-Pozzebom/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T16:44:05+00:00"
- },
- {
-  "id": "61a79a6e19",
-  "slug": "hbo-max-produz-serie-sobre-a-democracia-corinthiana-com-alessandra-neg-61a79a",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "HBO Max produz série sobre a Democracia Corinthiana com Alessandra Negrini e Marco Ricca",
-  "linha_fina": "Produção sem título nem data de estreia recontará o movimento dos anos 1980 que uniu jogadores e diretoria do clube na gestão e na política do país.",
-  "corpo": [
-   "A HBO Max produz desde o segundo semestre uma série sobre a Democracia Corinthiana, movimento dos anos 1980 em que jogadores e diretoria dividiram as decisões do clube paulista e se envolveram na luta pela redemocratização do país. A produção ainda não tem título nem previsão de estreia. Durante as gravações, o ator Marco Ricca interpreta o empresário Vicente Matheus, presidente celebrado do Corinthians e um dos principais opositores do movimento.",
-   "O movimento surgiu no fim de 1981, após o presidente Waldemar Pires, recém-eleito com apoio de Vicente Matheus, nomear um vice escolhido por ele e o filho deste, Adilson Monteiro Alves, como diretor de futebol. Sociólogo de formação, Adilson decidiu ouvir as opiniões do elenco sobre a estrutura do clube. Com Sócrates, Wladimir Rodrigues e Walter Casagrande, ele implantou uma hierarquia horizontal, em que todos os integrantes, dos atletas aos roupeiros, participavam das decisões. O time foi bicampeão paulista nos dois anos seguintes e se envolveu na campanha das Diretas Já.",
-   "Segundo a idealizadora Moara Passoni, a primeira leva de episódios acompanha a temporada de 1982, ano de estreia do movimento, e mostra a equipe superando a crise e vencendo o Campeonato Paulista sobre o São Paulo. A série também deve abordar a participação da seleção brasileira na Copa do Mundo daquele ano, na qual Sócrates foi capitão, e os primeiros passos do Corinthians na política nacional. A produtora afirma que evitou retratar Vicente Matheus como vilão, lembrando que a torcida o considera um dos melhores presidentes da história do clube.",
-   "A trama também dará destaque a Marlene Matheus, mulher de Vicente e presidente do Corinthians entre 1991 e 1993, primeira mulher a comandar um clube da primeira divisão do futebol brasileiro. Alessandra Negrini, que interpreta a personagem, afirma que a série busca complexificar sua figura e mostrar sua proximidade com os jogadores. A diretora Maria Farkas, responsável pelas cenas de jogo, diz que buscou adotar o olhar do torcedor da época, com a câmera próxima ao gramado, em contraste com a forma como o futebol é mostrado hoje."
-  ],
-  "tags": [
-   "Democracia Corinthiana",
-   "HBO Max",
-   "Corinthians",
-   "Alessandra Negrini"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Como será a série da HBO sobre a Democracia Corinthiana, que tem Alessandra Negrini",
-    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/como-sera-a-serie-da-hbo-sobre-a-democracia-corinthiana-que-tem-alessandra-negrini.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/g1yK-kKrZFg4eoG_5uKXy4UTo5Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rvrsa_abr_280820121391.jpg?itok=0CaSh2vp",
-   "credito": "© Rovena Rosa/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-28T16:44:11+00:00"
- },
- {
-  "id": "333cbff9de",
-  "slug": "percentual-de-notas-com-destaque-da-cbs-sobe-mesmo-apos-adiamento-da-r-333cbf",
-  "editoria": "economia",
-  "modo": "oficial",
-  "titulo": "Percentual de notas com destaque da CBS sobe mesmo após adiamento da reforma tributária",
-  "linha_fina": "Dados da Receita Federal mostram que 80,3% dos documentos fiscais já especificam o novo tributo, apesar do adiamento da cobrança para março de 2027.",
-  "corpo": [
-   "A proporção de notas fiscais que destacam a Contribuição sobre Bens e Serviços (CBS) continuou crescendo, mesmo após o governo federal propor o adiamento da reforma tributária. Segundo o Painel da Reforma Tributária, da Receita Federal, 80,3% dos 6,03 bilhões de documentos emitidos nos 30 dias corridos encerrados na madrugada de domingo (27) especificavam o novo tributo.",
-   "Em 4 de dezembro, o índice era de 75,2%. Na véspera de 17 de dezembro, dois dias antes da proposta de adiamento, havia chegado a 79,9%. A tendência também aparece entre as empresas: no acumulado de 30 dias, 57,2% dos cerca de 1,54 milhão de estabelecimentos fornecedores destacavam a CBS em todas as suas notas, 22,7% o faziam em parte dos documentos e 20% não destacavam o tributo. Em 4 de dezembro, a parcela de empresas com destaque integral era de 49%.",
-   "O adiamento foi homologado pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF), e prevê que a cobrança da CBS e do Imposto sobre Bens e Serviços (IBS) comece em 1º de março de 2027, e não mais em 1º de janeiro. O Imposto Seletivo, conhecido como Imposto do Pecado, também passará a ser cobrado em março. O acordo foi firmado entre o governo federal e confederações do setor produtivo, que apontaram dificuldades operacionais e pendências na regulamentação do novo sistema.",
-   "A prorrogação, porém, não dispensa as empresas do destaque dos tributos. Segundo a Receita Federal, que se manifestou na quarta-feira (23), os contribuintes devem seguir emitindo os documentos com as especificações dos novos tributos, conforme o cronograma do Fisco e do Comitê Gestor do IBS (CGIBS). O que muda é que não haverá punição por erros ou omissões até 28 de fevereiro.",
-   "Quanto às alíquotas, a Receita esclareceu que o destaque da CBS deverá indicar as alíquotas reais de 10,4% para a CBS e 0,1% para o IBS, aplicando-se eventuais redutores. Durante os períodos de teste de janeiro e fevereiro, esses valores serão deduzidos dos tributos atuais que serão substituídos, como PIS e Cofins, de competência federal, e ICMS e ISS, cobrados por estados e municípios.",
-   "No primeiro ano de testes, em 2026, as empresas que destacam os novos tributos aplicam uma alíquota simbólica de 0,9% de CBS e 0,1% de IBS, também deduzida dos tributos atuais."
-  ],
-  "tags": [
-   "CBS",
-   "reforma tributária",
-   "Receita Federal",
-   "IBS"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/wmbXKWzlT8lNt5mxDlD-XtzsHoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/23875500810_b503179d56_4k.jpg?itok=X7roMpXk",
-   "credito": "© Gabriel Jabur/Agência Brasília / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-28T15:43:08+00:00"
- },
- {
-  "id": "661c4aeb2f",
-  "slug": "cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu-apos-at-661c4a",
-  "editoria": "mundo",
-  "modo": "oficial",
-  "titulo": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU após ataques",
-  "linha_fina": "Chanceler cubano anunciou o fim das relações com Washington e a suspensão de voos de repatriação de migrantes após ataques a instalações militares e a um estaleiro no país.",
-  "corpo": [
-   "O chanceler de Cuba, Bruno Rodríguez, anunciou nesta segunda-feira (28) o rompimento das relações diplomáticas com Washington. Segundo ele, será fixado um prazo para que os diplomatas norte-americanos deixem o país. A decisão foi tomada após ataques dos Estados Unidos contra instalações militares e um estaleiro naval cubanos.",
-   "Em entrevista coletiva, Rodríguez também informou a suspensão dos voos de repatriação de migrantes cubanos, medida que, segundo ele, estava prevista em acordos migratórios entre os dois países.",
-   "O chanceler pediu a convocação de uma reunião de emergência da Assembleia Geral e do Conselho de Segurança da Organização das Nações Unidas (ONU), para que o organismo cumpra, nas palavras dele, sua responsabilidade de manter a paz e a segurança internacionais. Ele classificou a ação militar como uma \"gravíssima violação\" da soberania cubana, do direito internacional e da Carta da ONU, e afirmou que o caso merece \"a mais veemente condenação internacional\".",
-   "Rodríguez condenou o que chamou de agressão do governo norte-americano contra instalações no Porto de Havana e afirmou que Cuba não representa qualquer ameaça aos Estados Unidos. Para ele, a justificativa apresentada seria um pretexto que expõe o fracasso da política de asfixia de Washington contra o povo cubano.",
-   "O presidente Donald Trump anunciou o ataque e afirmou que o objetivo foi eliminar o programa \"ofensivo\" de drones e mísseis cubanos, ainda que, segundo o relato, não tenham sido apresentadas provas oficiais. Trump também advertiu que, caso Cuba faça qualquer movimento ofensivo contra os EUA, um ataque \"muito mais poderoso e severo\" será desferido contra o país.",
-   "Diversas lideranças reagiram ao episódio. Integrantes do governo Lula repudiaram os ataques, e o Brasil classificou a ação como \"flagrante violação\". Líderes de outros países também condenaram a operação norte-americana."
-  ],
-  "tags": [
-   "Cuba",
-   "Estados Unidos",
-   "ONU",
-   "diplomacia"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
-    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/iXwmbl8pAnxSGoEiIgCvxAgk9fo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/2026-12-28t142127z_1_lynxmpembr13t_rtroptp_4_cuba-crisis.jpg?itok=gnrhG6mY",
-   "credito": "© Norlys Perez / Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-28T15:43:17+00:00"
- },
- {
-  "id": "0f248c74a8",
-  "slug": "eduardo-araujo-e-anunciado-como-novo-secretario-de-fazenda-de-vitoria-0f248c",
-  "editoria": "grande-vitoria",
-  "modo": "oficial",
-  "titulo": "Eduardo Araújo é anunciado como novo secretário de Fazenda de Vitória",
-  "linha_fina": "Economista com formação em políticas públicas assume a pasta e terá como foco a transição para a reforma tributária na capital.",
-  "corpo": [
-   "A prefeita de Vitória, Cris Samorini, anunciou o economista Eduardo Araújo como novo secretário municipal de Fazenda. Ele assumirá a Secretaria Municipal de Fazenda (Semfa) da capital capixaba.",
-   "Segundo o anúncio, Eduardo tem formação acadêmica na área de políticas públicas e economia. É mestre em Políticas Públicas pela Universidade de Oxford, na Inglaterra, onde foi bolsista Lemann, e também possui formação executiva em Liderança e Gestão Pública pelo Centro de Liderança Pública (CLP), com módulo realizado em Oxford. No Brasil, é graduado em Ciências Econômicas e mestre em Teoria Econômica pela Universidade Federal do Espírito Santo (Ufes).",
-   "Na trajetória profissional, o novo secretário soma mais de 15 anos de atuação no setor público. É auditor de finanças de carreira do Tesouro Estadual e atua como assessor na área de reforma tributária. Antes, trabalhou como economista nas áreas de desenvolvimento e planejamento no Banco de Desenvolvimento do Espírito Santo (Bandes) e na Companhia Espírito-Santense de Saneamento (Cesan). Também atua como professor das disciplinas de Economia Monetária e Mercado de Capitais.",
-   "A administração municipal afirma que a experiência de Eduardo deve contribuir para o fortalecimento do planejamento econômico de Vitória e para o aprimoramento da gestão financeira da cidade. Segundo a prefeitura, o trabalho também deve apoiar estratégias de crescimento sustentável, com destaque para a preparação do município para a transição da reforma tributária.",
-   "Entre as prioridades indicadas está o acompanhamento dos efeitos da reforma tributária sobre empresas e contribuintes da capital. O objetivo, de acordo com o anúncio, é que a transição ocorra com previsibilidade, conformidade e segurança jurídica.",
-   "Em 2026, Eduardo recebeu o primeiro lugar no Prêmio Espírito Santo de Economia, na categoria Artigo de Economista, com um estudo sobre os impactos da reforma tributária nas receitas dos municípios."
-  ],
-  "tags": [
-   "Vitória",
-   "Secretaria de Fazenda",
-   "Eduardo Araújo",
-   "reforma tributária"
-  ],
-  "fontes": [
-   {
-    "nome": "Prefeitura de Vitória",
-    "titulo": "Cris Samorini anuncia Eduardo Araújo como novo secretário de Fazenda",
-    "url": "https://www.vitoria.es.gov.br/noticia/cris-samorini-anuncia-eduardo-araujo-como-novo-secretario-de-fazenda-58075"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/12/28/151206/normal@2x.jpg",
-   "credito": "Leonardo Silveira / Prefeitura de Vitória",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-28T15:43:23+00:00"
  }
 ]
