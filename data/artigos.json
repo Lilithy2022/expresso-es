@@ -1,5 +1,467 @@
 [
  {
+  "id": "e1fd9a7b1c",
+  "slug": "ons-prepara-mecanismo-automatico-para-reduzir-geracao-em-excesso-de-en-e1fd9a",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "ONS prepara mecanismo automático para reduzir geração em excesso de energia",
+  "linha_fina": "Esquema Regional de Alívio de Geração deve começar a ser implantado em 2027 por 15 distribuidoras, em meio ao avanço da solar e da eólica.",
+  "corpo": [
+   "O Operador Nacional do Sistema Elétrico (ONS) pretende avançar, em 2027, na implantação do Esquema Regional de Alívio de Geração (ERAG), um mecanismo automático que permitirá reduzir a geração em situações excepcionais de excesso de energia. A medida busca evitar desequilíbrios no sistema elétrico brasileiro, diante do crescimento das fontes solar e eólica.",
+   "Segundo o ONS, com o ERAG o operador reduz o risco de elevação sustentada da frequência do Sistema Interligado Nacional (SIN). A implantação será feita em duas etapas e envolverá 15 distribuidoras, escolhidas pela representatividade da capacidade instalada de minigeração distribuída em suas áreas de concessão. Até 15 de janeiro, as empresas devem enviar ao ONS seus planos e informar os montantes já implementados, com conclusão prevista para 31 de março.",
+   "O diretor-geral do ONS, Marcio Rea, afirmou que o crescimento da geração distribuída alterou as condições de operação, sobretudo em períodos de baixa demanda e alta geração solar. Para ele, o ERAG foi concebido como uma proteção adicional, a ser acionada automaticamente em situações excepcionais de excesso de geração.",
+   "Dados apresentados pelo órgão indicam que, em 2026, a micro e minigeração distribuída (MMGD) já supera 56 GW de capacidade instalada, com previsão de chegar a 73 GW até 2031. Rea destacou que a expansão das fontes renováveis variáveis representa avanço para a diversificação da matriz, mas traz desafios ao equilíbrio entre oferta e demanda e ao controle de tensão e frequência. Ele também citou que a rede de transmissão deve chegar a cerca de 206 mil quilômetros até 2031.",
+   "Outro fator de pressão apontado pelo ONS são os data centers. Entre janeiro de 2025 e outubro de 2026, o operador recebeu 159 pedidos de acesso à rede para projetos desse tipo, somando 18 GW, dos quais 14 GW já obtiveram pareceres de acesso com indicação de viabilidade. Segundo Rea, essas cargas podem ampliar a flexibilidade do sistema e ajudar a aproveitar melhor a geração renovável, reduzindo excedentes.",
+   "Para 2027, o ONS também planeja intensificar a preparação para eventos meteorológicos extremos e para o período seco. O operador informou que o El Niño favoreceu chuvas acima da média no Sul, Sudeste e Centro-Oeste desde setembro, enquanto o Norte teve início tardio do período chuvoso. O SIN encerrou novembro com 59% de armazenamento, acima do mesmo período do ano anterior, resultado que, segundo o órgão, reflete a importância da rede interligada e da diversidade de fontes."
+  ],
+  "tags": [
+   "ONS",
+   "energia solar",
+   "geração distribuída",
+   "sistema elétrico"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "ONS prepara novas medidas para controlar excedente de energia",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/Q0vt36h5fdeGrtmr75_ZIOCnXzE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/img_20261126_161726.jpg?itok=H9CHFaEU",
+   "credito": "© Fernando Frazão/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-31T17:43:12+00:00"
+ },
+ {
+  "id": "eecc1a4214",
+  "slug": "dividas-previdenciarias-de-meis-com-a-uniao-serao-perdoadas-automatica-eecc1a",
+  "editoria": "economia",
+  "modo": "oficial",
+  "titulo": "Dívidas previdenciárias de MEIs com a União serão perdoadas automaticamente a partir de 1º de janeiro",
+  "linha_fina": "Medida dispensa pedidos e pagamentos; limite de faturamento do MEI também sobe para R$ 110 mil em 2027.",
+  "corpo": [
+   "Microempreendedores individuais (MEIs) com débitos previdenciários junto à União poderão ter essas dívidas extintas automaticamente a partir desta sexta-feira, 1º de janeiro. A medida foi prevista na Lei Complementar 238, sancionada em 21 de outubro de 2026, e não exige requerimento, pagamento de taxas nem a contratação de profissionais para que o benefício seja concedido.",
+   "A remissão abrange débitos vencidos até 13 de outubro de 2026, incluindo o valor original, multas, juros e encargos. Segundo estimativa da Procuradoria-Geral da Fazenda Nacional (PGFN), cerca de 4 milhões de contribuintes poderão ser beneficiados. A PGFN informa que o estoque de dívidas dos MEIs chega a R$ 12,57 bilhões, dos quais cerca de R$ 11 bilhões são considerados de difícil ou impossível recuperação.",
+   "Para verificar se um débito foi incluído, o empreendedor deve consultar o extrato detalhado no Portal Regularize, da PGFN, e procurar o código de receita 1573, referente à contribuição previdenciária. Dívidas inscritas na Dívida Ativa da União são administradas pela PGFN; as ainda não inscritas ficam sob responsabilidade da Receita Federal. Como a atualização dos sistemas pode levar alguns dias, a orientação é aguardar até 10 de janeiro para conferir a baixa.",
+   "Há condições para manter o benefício. Quem discute o débito na Justiça deverá desistir da ação para obter a extinção definitiva, sem cobrança de honorários decorrentes dessa desistência. Pagamentos já realizados não serão devolvidos. Os MEIs que continuarem com registro ativo deverão quitar as guias do DAS referentes a janeiro a junho de 2027, com vencimentos entre 20 de fevereiro e 20 de julho. O descumprimento poderá levar ao cancelamento do perdão e à retomada da cobrança.",
+   "A PGFN também alertou para tentativas de golpe que usam o nome do órgão. Segundo a instituição, o acesso deve ser feito diretamente pelo endereço oficial, sem clicar em links enviados por mensagens, e nenhum dado pessoal ou bancário deve ser fornecido em plataformas não oficiais. A Procuradoria reforça que nenhum pagamento é exigido para liberar a remissão.",
+   "O perdão integra o Prospera MEI, conjunto de iniciativas voltadas a trabalhadores por conta própria e pequenos empreendedores. Na mesma data, entra em vigor a elevação do teto de enquadramento de R$ 81 mil para R$ 110 mil por ano, com previsão de R$ 140 mil em 2028. Também estão previstas a possibilidade de contratar até dois empregados, um benefício de até R$ 5 mil para investimentos (Pix MEI), ainda dependente de regulamentação, e a criação da categoria nanoempreendedor."
+  ],
+  "tags": [
+   "MEI",
+   "dívidas previdenciárias",
+   "PGFN",
+   "Prospera MEI"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/QjJ5MYYVuJTPLipSmtaPCl5xdiw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8176.jpg?itok=bOAc0_Da",
+   "credito": "© Rovena Rosa/Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-31T17:43:17+00:00"
+ },
+ {
+  "id": "391f3db9e7",
+  "slug": "pazolini-escolhe-licia-nascimento-caliman-para-comandar-a-setur-no-gov-391f3d",
+  "editoria": "politica-es",
+  "modo": "resumo",
+  "titulo": "Pazolini escolhe Lícia Nascimento Caliman para comandar a Setur no governo do ES",
+  "linha_fina": "Secretária de Turismo de Venda Nova do Imigrante assumirá a pasta estadual quando Pazolini tomar posse, em 6 de janeiro de 2027.",
+  "corpo": [
+   "O governador eleito do Espírito Santo, Lorenzo Pazolini (Republicanos), anunciou nesta quinta-feira (31) a escolha de Lícia Nascimento Caliman para comandar a Secretaria de Estado do Turismo (Setur). A nomeação passa a valer a partir de 6 de janeiro de 2027, data da posse do novo chefe do Executivo estadual.",
+   "Segundo a equipe de transição, Lícia atua atualmente na gestão municipal de Venda Nova do Imigrante, como secretária de Turismo, Cultura e Artesanato. Ela é graduada em Administração e tem pós-graduação em Gestão Empresarial. Também preside o Comitê Gestor do Distrito Turístico de Pindobas, função em que atua na articulação institucional e no planejamento de iniciativas de desenvolvimento turístico regional.",
+   "Caberá à futura secretária desenvolver e coordenar políticas, programas e projetos voltados ao fortalecimento do turismo, à valorização da identidade cultural, das tradições, do artesanato e do patrimônio local, com o objetivo de contribuir para o desenvolvimento econômico e social do estado.",
+   "Ao anunciar a indicação, Pazolini afirmou que o estado reúne grande diversidade de atrativos, do litoral às montanhas, e que o compromisso do governo é fortalecer as vocações de cada região, ampliar oportunidades de negócios, estimular investimentos e consolidar o turismo como vetor de geração de emprego e renda.",
+   "O anúncio faz parte de uma série de nomes divulgados pela equipe do governador eleito, que inclui titulares da Casa Civil, Educação, Segurança Pública, Justiça, Fazenda, Cultura, Mobilidade e Infraestrutura, entre outras pastas, além da presidência do Banestes e da Cesan. No caso do Banestes, a indicação ainda precisa ser aprovada pelo Comitê de Elegibilidade e pelo Conselho de Administração do banco e, em seguida, pelo Banco Central do Brasil."
+  ],
+  "tags": [
+   "Lícia Nascimento Caliman",
+   "Setur",
+   "Lorenzo Pazolini",
+   "Espírito Santo"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Pazolini anuncia Lícia Nascimento Caliman como secretária de Turismo",
+    "url": "https://www.agazeta.com.br/es/politica/pazolini-anuncia-licia-nascimento-caliman-como-secretaria-de-turismo-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/PbE3PzaYkCvP9tTki1ClpU6WFcE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/02/lorenzo_pazolini.jpg?itok=pVrYB3n7",
+   "credito": "© Tati Beling/Ales / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-31T17:43:21+00:00"
+ },
+ {
+  "id": "f2e6ea561a",
+  "slug": "homem-de-23-anos-e-preso-por-agredir-namorada-em-apartamento-na-praia-f2e6ea",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Homem de 23 anos é preso por agredir namorada em apartamento na Praia da Costa",
+  "linha_fina": "Briga envolvendo também uma amiga do casal aconteceu na madrugada de quinta-feira em imóvel alugado para o réveillon, em Vila Velha.",
+  "corpo": [
+   "Um homem de 23 anos foi preso suspeito de agredir a namorada, de 29 anos, durante uma briga que também envolveu uma amiga do casal. O caso ocorreu na madrugada desta quinta-feira (31), em um apartamento alugado para o réveillon, na Praia da Costa, em Vila Velha.",
+   "Segundo a Polícia Militar, moradores de um condomínio próximo ao mar acionaram a corporação após ouvirem barulhos vindos do imóvel. Ao chegarem ao local, os policiais encontraram a mulher seminua, com ferimentos no rosto e arranhões na perna. O apartamento estava revirado após a confusão.",
+   "De acordo com o boletim de ocorrência, a vítima relatou que discutiu e trocou agressões com uma amiga que já estava no imóvel, e que móveis foram quebrados durante o desentendimento. O motivo da briga entre as duas não foi informado. Ainda conforme o relato, o namorado chegou enquanto as duas discutiam e tentou separá-las, momento em que teria batido a cabeça dela contra a parede e a chutado. Os policiais constataram que o homem também apresentava ferimentos.",
+   "Os três envolvidos foram encaminhados à delegacia. A amiga, de 29 anos, foi ouvida como testemunha. A vítima informou que mantém relacionamento com o homem há dois anos e que ambos são brasileiros, turistas, e moram em Portugal. Ela preferiu não gravar entrevista. A reportagem não conseguiu contato com o detido nem com um advogado que o represente.",
+   "A Polícia Civil informou que a ocorrência segue em andamento no plantão da Delegacia Regional de Vila Velha. Após a conclusão das oitivas, o delegado da Central de Teleflagrante vai definir o procedimento a ser adotado em relação ao detido."
+  ],
+  "tags": [
+   "Vila Velha",
+   "violência doméstica",
+   "Praia da Costa",
+   "Polícia Civil"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha Vitória",
+    "titulo": "Amigas brigam e homem é preso suspeito de agredir a namorada em Vila Velha",
+    "url": "https://www.folhavitoria.com.br/policia/amigas-brigam-e-homem-e-preso-suspeito-de-agredir-a-namorada-em-vila-velha/"
+   }
+  ],
+  "imagem": {
+   "url": "https://pc.es.gov.br/media/2025/WhatsApp%20Image%202025-09-25%20at%2019.11.25.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=Wq2dZnRLyRE0%2Fnc4HtgGVjSvHkKIh7mIV1kpkphMLKc%3D",
+   "credito": "Polícia Civil do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-31T17:43:25+00:00"
+ },
+ {
+  "id": "c2ad7fe9ef",
+  "slug": "deborah-secco-diz-ter-reserva-para-se-aposentar-aos-47-anos-c2ad7f",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Deborah Secco diz ter reserva para se aposentar aos 47 anos",
+  "linha_fina": "Atriz afirma que economizou a maior parte dos ganhos desde o início da carreira e que já atingiu a meta financeira que estabeleceu.",
+  "corpo": [
+   "A atriz e apresentadora Deborah Secco afirmou que já possui patrimônio suficiente para deixar de trabalhar aos 47 anos sem abrir mão do padrão de vida que deseja. Segundo ela, o resultado vem de uma estratégia de poupança adotada desde o início da carreira, com adiamento de compras consideradas supérfluas.",
+   "Em participação no podcast Podpah, Deborah disse que, durante anos, viveu de forma mais simples mesmo após o sucesso na televisão e no cinema. Ela relatou que evitava gastar com carros caros, imóveis grandes e reformas sofisticadas. \"Meu dinheiro todo foi guardado\", declarou, ao reconhecer o privilégio de ter um patrimônio que poucas pessoas alcançam.",
+   "De acordo com o relato da atriz, a orientação da mãe, que a incentivava a juntar um valor capaz de sustentá-la no futuro, foi decisiva. Deborah afirmou que calculou quanto precisaria acumular e só passou a comprar itens de luxo, como a primeira bolsa e o primeiro carro caro, após atingir essa meta.",
+   "A atriz explicou o método usado para definir a reserva: estipulou a renda mensal desejada, multiplicou por 12 para chegar ao gasto anual e, em seguida, por 25, considerando também a desvalorização do dinheiro ao longo do tempo. Ainda segundo ela, o objetivo foi alcançado há cerca de três anos, e desde então passou a se permitir compras e experiências adiadas.",
+   "O tema também foi abordado por Deborah no evento SP2B 2026 (São Paulo Beyond Business), quando afirmou querer independência financeira suficiente para não precisar trabalhar, mantendo o padrão de vida considerado adequado, inclusive diante de imprevistos."
+  ],
+  "tags": [
+   "Deborah Secco",
+   "aposentadoria",
+   "finanças pessoais",
+   "economia"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Deborah Secco diz que já pode se aposentar aos 47 anos após economizar salários",
+    "url": "https://www.agazeta.com.br/hz/tv-e-famosos/deborah-secco-diz-que-ja-pode-se-aposentar-aos-47-anos-apos-economizar-salarios-1226"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-31T17:43:29+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "7825adce2a",
+  "slug": "cesan-tem-ate-esta-quinta-para-detalhar-abastecimento-de-agua-ao-mpes-7825ad",
+  "editoria": "grande-vitoria",
+  "modo": "resumo",
+  "titulo": "Cesan tem até esta quinta para detalhar abastecimento de água ao MPES",
+  "linha_fina": "Companhia deve informar dias, horários e locais de atendimento por caminhões-pipa nos bairros ainda sem fornecimento normalizado na Grande Vitória.",
+  "corpo": [
+   "A Companhia Espírito-Santense de Saneamento (Cesan) tem até a tarde desta quinta-feira (31) para apresentar ao Ministério Público do Espírito Santo (MPES) um relatório detalhado sobre a situação do abastecimento de água nos bairros da Grande Vitória que ainda enfrentam falta do serviço. O documento deverá informar os dias, horários e locais de atendimento por caminhões-pipa nas regiões onde o fornecimento não foi normalizado.",
+   "A exigência foi definida em reunião realizada nesta quarta-feira (30) com representantes da Cesan, da Agência de Regulação de Serviços Públicos do Espírito Santo (Arsp), da Secretaria de Estado de Saneamento, Habitação e Desenvolvimento Urbano (Sedurb) e da Coordenadoria Estadual de Proteção e Defesa Civil (CEPDEC). O encontro discutiu as falhas no abastecimento dos municípios da região e cobrou medidas emergenciais, em meio à onda de calor que atinge o estado.",
+   "Segundo o MPES, a companhia também deverá explicar como os cronogramas de distribuição de água por caminhões-pipa serão divulgados à população. O órgão pediu ainda a ampliação de campanhas de conscientização sobre o uso racional da água, com orientações para reduzir o consumo doméstico.",
+   "Na terça-feira (29), o Ministério Público acionou a Justiça contra a Cesan para cobrar a normalização do abastecimento em Vitória, Vila Velha e Cariacica. Em caráter de urgência, pede o fornecimento gratuito de água potável por caminhões-pipa ou outros meios até o restabelecimento completo do serviço, além de condenação ao pagamento de R$ 1 milhão por danos morais coletivos e multas diárias em caso de descumprimento. Na segunda-feira (28), a Prefeitura de Cariacica já havia notificado a companhia e dado prazo de 24 horas para normalizar os bairros afetados. Na quarta-feira (30), a Prefeitura de Viana também acionou a Justiça, pedindo água gratuita por caminhões-pipa em até 12 horas e regularização em até 48 horas.",
+   "A falta de água vem causando transtornos há semanas. Moradores de Cariacica relataram ter passado o Natal sem abastecimento regular, tendo de comprar água mineral, contratar caminhões-pipa ou recorrer a água de piscina para o banho. Comerciantes também relatam interrupção de atividades e prejuízos financeiros. Em entrevista à TV Gazeta na quarta-feira, o presidente da Cesan, Munir Abud, afirmou que os reservatórios estavam se recuperando e que as reclamações haviam caído 70% em três dias. A companhia atribui o problema ao aumento do consumo com as altas temperaturas e à baixa vazão dos mananciais, por causa da estiagem prolongada. A reportagem procurou a Cesan para comentar as informações solicitadas pelo MPES, mas não obteve retorno até a publicação deste texto."
+  ],
+  "tags": [
+   "Cesan",
+   "falta de água",
+   "Grande Vitória",
+   "MPES"
+  ],
+  "fontes": [
+   {
+    "nome": "A Gazeta",
+    "titulo": "Cesan tem até esta quinta (31) para detalhar abastecimento e entrega de água ao MPES",
+    "url": "https://www.agazeta.com.br/es/cotidiano/cesan-tem-ate-esta-quinta-31-para-detalhar-abastecimento-e-entrega-de-agua-ao-mpes-1226"
+   }
+  ],
+  "imagem": {
+   "url": "https://www.es.gov.br/media/Noticias/WhatsApp-Image-2024-10-08-at-09.58.36-1024x682.jpeg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
+   "credito": "Governo do ES",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-31T17:43:34+00:00"
+ },
+ {
+  "id": "a8d161e3c1",
+  "slug": "por-que-o-tempo-parece-voar-antiquario-e-grupo-de-amigos-refletem-sobr-a8d161",
+  "editoria": "brasil",
+  "modo": "resumo",
+  "titulo": "Por que o tempo parece voar? Antiquário e grupo de amigos refletem sobre a passagem dos anos",
+  "linha_fina": "Relato de um restaurador de relógios e de amigos formados há 50 anos mostra como envolvimento e memória alteram a percepção da passagem do tempo.",
+  "corpo": [
+   "O antiquário José Augusto Ferraz, de 68 anos, que há cerca de quatro décadas conserta relógios em Campinas, afirmou que a vida passou rapidamente e que sente estar correndo contra o tempo à medida que envelhece. Mesmo dominando o funcionamento das máquinas que marcam as horas, ele diz não conseguir controlar a própria passagem dos anos.",
+   "Ferraz começou a se interessar por relógios por curiosidade e aprendeu sozinho a desmontar e montar os mecanismos. Diante da falta de peças de reposição, passou a fabricar as próprias. Hoje, além dos relógios, restaura objetos antigos, peças e obras de arte, e manifesta o desejo de transmitir o conhecimento acumulado a pessoas mais jovens, o que, segundo ele, não tem sido fácil.",
+   "Para o filósofo Luiz Felipe Pondé, a sensação de que o tempo voa está ligada, entre outros fatores, ao envolvimento com o que se faz: quando a pessoa sente prazer na atividade, deixa de perceber a duração do tempo e se torna, em grande parte, agente da própria vida.",
+   "Outro exemplo citado na reportagem é o de um grupo de cinco amigas e um amigo formados em Serviço Social, que completam 50 anos de formatura e mantêm uma amizade iniciada há 54 anos, na faculdade. Entre os integrantes estão Pérola Maria Dolce, de 74 anos, Jurandir Antônio da Rocha, de 85, Lúcia Helena Marquezi, de 77, Vera Regina Peixoto Steraux, de 81, e Neide Brunelli, de 77. Segundo Pérola, o grupo combinou de se reunir a cada cinco anos, e a memória daquele período continua presente nas conversas e nos encontros.",
+   "Para Pondé, preservar uma amizade por tanto tempo é uma experiência significativa, sobretudo pelo papel que a memória desempenha nessas relações."
+  ],
+  "tags": [
+   "passagem do tempo",
+   "relojoaria",
+   "amizade",
+   "Campinas"
+  ],
+  "fontes": [
+   {
+    "nome": "g1",
+    "titulo": "'A vida é um sopro': por que temos a sensação de que o tempo voa?",
+    "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/31/a-vida-e-um-sopro-por-que-temos-a-sensacao-de-que-o-tempo-voa.ghtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://images.unsplash.com/photo-1516456277948-c81597a8d1be?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8YW50aXF1ZSUyMHBvY2tldCUyMHdhdGNofGVufDF8MHx8fDE3OTg3MzkyMzh8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg",
+   "url_pequena": "https://images.unsplash.com/photo-1516456277948-c81597a8d1be?ixid=M3wxMTU3MjU1fDB8MXxzZWFyY2h8MXx8YW50aXF1ZSUyMHBvY2tldCUyMHdhdGNofGVufDF8MHx8fDE3OTg3MzkyMzh8MA&ixlib=rb-4.1.0&w=640&h=360&fit=crop&q=75&fm=jpg",
+   "credito": "Kjartan Einarsson / Unsplash",
+   "autor": "Kjartan Einarsson",
+   "autor_url": "https://unsplash.com/@snuddi?utm_source=expresso_es&utm_medium=referral",
+   "banco": "Unsplash",
+   "banco_url": "https://unsplash.com/?utm_source=expresso_es&utm_medium=referral",
+   "alt": "round silver-colored analog pocket watch on table",
+   "ilustrativa": true,
+   "conferida": true
+  },
+  "publicado_em": "2026-12-31T17:43:39+00:00"
+ },
+ {
+  "id": "e53ba58e46",
+  "slug": "sonda-da-nasa-flagra-formacao-em-marte-que-lembra-o-rosto-de-um-urso-e53ba5",
+  "editoria": "ciencia-saude",
+  "modo": "resumo",
+  "titulo": "Sonda da Nasa flagra formação em Marte que lembra o rosto de um urso",
+  "linha_fina": "Imagem de alta resolução, feita em dezembro de 2022, ganhou nova divulgação e repercutiu nas redes sociais da agência espacial.",
+  "corpo": [
+   "A Nasa, agência espacial dos Estados Unidos, voltou a divulgar na quarta-feira (30) o registro de uma formação no solo de Marte cujo contorno lembra o rosto de um urso. Segundo a agência, o conjunto reúne uma colina em formato de \"v\", que remete ao focinho do animal, duas crateras que fazem as vezes de olhos e uma fratura circular que delimita o \"rosto\".",
+   "A imagem foi captada em dezembro de 2022 por um equipamento instalado em uma sonda que orbita o planeta desde março de 2006. O instrumento, chamado HiRISE (Experimento Científico de Imagem em Alta Resolução), é operado pela Universidade do Arizona e foi concebido para identificar características da superfície marciana, como dunas de areia, depósitos de gelo e possíveis locais de pouso para futuras missões tripuladas. A fotografia foi publicada pela primeira vez em 2023.",
+   "Na nova publicação, a Nasa sugeriu hipóteses para explicar a formação. Segundo a agência, o padrão de fratura circular pode ter surgido com a acomodação de um depósito sobre uma cratera de impacto soterrada. Já o \"nariz\" poderia ser uma abertura vulcânica ou de lama, e o material depositado, lava ou fluxos de lama, segundo a própria organização, que apresentou essas possibilidades como perguntas em aberto.",
+   "A divulgação ganhou repercussão nas redes sociais da agência, em que a publicação mais recente atraiu milhares de interações."
+  ],
+  "tags": [
+   "Nasa",
+   "Marte",
+   "HiRISE",
+   "exploração espacial"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Sonda da Nasa registra formação em Marte com formato de urso; veja imagem",
+    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/sonda-da-nasa-registra-formacao-em-marte-com-formato-de-urso-veja-imagem.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/2PJbFgXVYSA6cm-nNmg5DYPVJxE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pia24421-4-1200_0.jpg?itok=QzUkodZA",
+   "credito": "© NASA/JPL-Caltech / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-31T17:43:48+00:00"
+ },
+ {
+  "id": "7442d30200",
+  "slug": "juiz-federal-rejeita-acusacao-de-james-cameron-contra-atriz-por-uso-de-7442d3",
+  "editoria": "entretenimento",
+  "modo": "resumo",
+  "titulo": "Juiz federal rejeita acusação de James Cameron contra atriz por uso de seu rosto em Avatar",
+  "linha_fina": "Q'orianka Kilcher alegava que o diretor usou seus traços para criar a personagem Neytiri; ação seguirá na Justiça da Califórnia.",
+  "corpo": [
+   "O cineasta James Cameron venceu uma disputa judicial federal nos Estados Unidos movida pela atriz indígena Q'orianka Kilcher, que o acusava de ter utilizado suas feições, sem autorização, na criação da personagem Neytiri, vivida por Zoe Saldaña na franquia Avatar. A decisão foi proferida pelo juiz Wesley Hsu em 18 de dezembro, segundo documentos judiciais divulgados pela revista Variety.",
+   "Hsu rejeitou a acusação de falso endosso baseada na Lanham Act, a lei federal de marcas. O magistrado também não se pronunciou sobre as demais alegações, que se apoiam em legislações estaduais.",
+   "Em nota ao ABA Journal, o advogado de Kilcher, Arnold Peter, afirmou que a decisão atinge apenas uma das alegações do processo e não representa a rejeição do caso como um todo. Segundo ele, a defesa levará as demandas estaduais à Justiça da Califórnia e pretende responsabilizar Cameron e a Disney pela exploração comercial não autorizada da imagem da atriz.",
+   "A ação foi apresentada em maio. Segundo a atriz, que interpretou Pocahontas em O Novo Mundo, de Terrence Malick, Cameron teria extraído suas feições de uma fotografia publicada quando ela tinha 14 anos e orientado a equipe de design a usá-las como base para Neytiri. O processo também cita a Walt Disney Company, a produtora Lightstorm Entertainment e diversas empresas de efeitos visuais.",
+   "A acusação rejeitada se apoiava em menções públicas feitas por Cameron a um desenho de Neytiri elaborado a partir de uma foto da atriz. Para a defesa, essas referências poderiam levar o público a crer que Kilcher havia aprovado o uso comercial de seu nome e imagem. O juiz, porém, entendeu que a citação do nome no livro Tech Noir, lançado pelo cineasta em 2021, faz referência ao processo artístico dele, e não identifica a atriz como patrocinadora da obra.",
+   "Lançado em 2009, Avatar arrecadou mais de US$ 2,9 bilhões, cerca de R$ 16,58 bilhões, em bilheteria mundial, e está entre os filmes de maior sucesso da história do cinema."
+  ],
+  "tags": [
+   "James Cameron",
+   "Avatar",
+   "Q'orianka Kilcher",
+   "Justiça"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "James Cameron vence caso contra atriz que o acusa de usar seu rosto em 'Avatar'",
+    "url": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/james-cameron-vence-caso-contra-atriz-que-o-acusa-de-usar-seu-rosto-em-avatar.shtml"
+   }
+  ],
+  "imagem": null,
+  "publicado_em": "2026-12-31T17:43:55+00:00",
+  "sem_foto_ok": true
+ },
+ {
+  "id": "69fd045730",
+  "slug": "distribuicao-de-ministerios-do-centrao-no-governo-lula-4-gera-queixas-69fd04",
+  "editoria": "politica",
+  "modo": "resumo",
+  "titulo": "Distribuição de ministérios do centrão no governo Lula 4 gera queixas e ameaças no Congresso",
+  "linha_fina": "Partidos do centrão recebem orçamento total maior que o do PT, mas divisão desigual entre siglas e bancadas provoca reclamações e ameaças de rebelião.",
+  "corpo": [
+   "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que comporão a base aliada terão, em 2027, um orçamento total para investimentos superior ao do PT. A divisão desigual das pastas entre as siglas do grupo, porém, já provoca reclamações nos bastidores do Congresso Nacional e ameaças de rebelião na votação de matérias mais polêmicas.",
+   "Segundo os dados da versão da Lei Orçamentária Anual de 2027 aprovada pelo Legislativo, compilados pela Consultoria de Orçamento e Fiscalização Financeira (Conof) da Câmara dos Deputados e cruzados pela Folha, os ministérios sob controle do PT terão entre R$ 23,2 bilhões e R$ 26,4 bilhões para investir, valor que depende do orçamento da Segurança Pública, pasta que ficará com o PSB. União Brasil, PP, Republicanos, PSD e MDB somam R$ 33,1 bilhões. Os números incluem as emendas parlamentares aprovadas para cada ministério e ainda passarão pela sanção do presidente Lula, que pode vetar trechos.",
+   "Parlamentares do centrão afirmam que a conta fica desequilibrada quando se considera o tamanho de cada bancada e a dependência do governo em relação a eles. Pelo cálculo apresentado, os ministérios petistas terão cerca de R$ 312 milhões a R$ 352 milhões por deputado, enquanto os do centrão terão cerca de R$ 159,4 milhões por voto na Câmara. A disparidade também aparece dentro do próprio grupo: o MDB terá R$ 358 milhões por deputado, ao passo que o PP terá apenas R$ 18,4 milhões. O Podemos, com 34 deputados e três senadores, ficou sem ministério e permanecerá independente.",
+   "O MDB, que comandará o Ministério dos Transportes, terá R$ 12,9 bilhões em investimentos, além das Comunicações e da Secretaria de Relações Institucionais, pasta chefiada por Isnaldo Bulhões. Parlamentares da sigla, porém, reclamam da perda das Cidades para o PSD, o que, segundo eles, reduzirá as entregas a prefeituras. O PSD, comandado por Gilberto Kassab, ficará com Cidades e Agricultura, com orçamento total de R$ 29 bilhões. Petistas atribuem o espaço ao conflito de Kassab com o governador paulista Tarcísio de Freitas (Republicanos), potencial adversário do PT em 2030.",
+   "Já o Republicanos, do presidente da Câmara Hugo Motta, administrará cerca de R$ 894 milhões diretos em Portos e Aeroportos e Pesca, e o União Brasil, com Integração Nacional e Turismo, controlará R$ 14 bilhões. O PP, que ficou com Esporte e MDIC, recebeu R$ 753 milhões para investimentos, o que desagradou parte de seus 41 deputados e seis senadores. O líder da sigla na Câmara, Luizinho Teixeira (RJ), afirmou estar satisfeito com o espaço ofertado e disse não trabalhar com a lógica de controle orçamentário. Outros integrantes do partido, contudo, consideram que os ministérios não refletem o peso da legenda e não serão suficientes para garantir votos ao governo.",
+   "Na esquerda, o PSB terá uma fatia maior, com Segurança Pública, Ciência e Tecnologia e Defesa, enquanto o PCdoB terá R$ 28 milhões para investir. PV, PDT e PSOL ficaram sem ministros ou espaços significativos na Esplanada e, juntos, somam 22 deputados, o que também incomodou parte desse campo."
+  ],
+  "tags": [
+   "governo Lula",
+   "centrão",
+   "Orçamento 2027",
+   "Congresso"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/G9-M_9I8W3JxuswgG5j5P3B_XCE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217132716827.jpeg?itok=gSZmwWDJ",
+   "credito": "© Bruno Spada/Cãmara dos Deputados / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-31T17:44:02+00:00"
+ },
+ {
+  "id": "c2e3f8c94e",
+  "slug": "por-que-os-eua-elevaram-a-pressao-sobre-cuba-e-o-que-ja-mudou-na-ilha-c2e3f8",
+  "editoria": "mundo",
+  "modo": "original",
+  "titulo": "Por que os EUA elevaram a pressão sobre Cuba e o que já mudou na ilha",
+  "linha_fina": "Após o bombardeio de 28 de dezembro, Havana tem prisões, militares nas ruas e dúvidas sobre os mísseis citados por Trump. O Congresso dos EUA pode ser o próximo palco.",
+  "corpo": [
+   "O bombardeio de madrugada de segunda-feira (28) contra instalações no porto de Havana intensificou uma campanha de pressão que o governo de Donald Trump mantém há meses e cujo objetivo, segundo a leitura de analistas, é derrubar o regime comunista. As autoridades cubanas relatam que o ataque danificou uma instalação militar, provocou um incêndio de pequenas proporções e deixou uma pessoa ferida. Foi a intervenção americana mais grave em território cubano desde a Baía dos Porcos, em 1961.",
+   "A Casa Branca afirma que Cuba representava uma ameaça iminente. Trump disse a jornalistas que mandou atacar um programa clandestino que desenvolveria drones, mísseis \"sofisticados\" e sistemas submarinos não tripulados. Para Bert Hoffmann, especialista em Cuba do instituto alemão GIGA, o objetivo real é a mudança de regime, nos moldes do que ocorreu na Venezuela há quase um ano, quando os EUA capturaram Nicolás Maduro. Segundo ele, a ideia é não desmontar o aparato estatal, mas redirecioná-lo aos interesses americanos.",
+   "O momento também reflete o desgaste da ilha. Cuba enfrenta embargo de petróleo, apagões, falta de combustível e escassez de alimentos, e suas Forças Armadas usam equipamentos da era soviética. Mesmo assim, diz Hoffmann, as sanções cada vez mais duras não provocaram ruptura na elite que governa. O país é presidido desde 2018 por Miguel Díaz-Canel, que também comanda o Partido Comunista. Para o analista, é provável que Havana resista e se apresente como um país pequeno diante de um gigante.",
+   "Em terra, a mudança mais visível é a repressão a opositores. O líder opositor Manuel Cuesta Morúa, 63 anos, foi preso em casa, em Alamar, pouco depois do ataque. Ficou 57 horas numa cela, foi solto na quarta-feira (30), mas está em prisão domiciliar, com multa de 7.000 pesos. É acusado de \"instigação a delinquir\". Ele preside o Conselho para a Transição Democrática em Cuba, que chamou o caso de uso arbitrário do aparato judicial. Duas ONGs de direitos humanos contabilizam ao menos sete detidos, além de cercos policiais a casas de pelo menos seis pessoas, cortes seletivos de internet e ameaças. Em Cuba, toda oposição é ilegal, e dissidentes costumam ser impedidos de sair de casa em períodos de tensão. O material consultado não traz posição do governo cubano sobre esses casos.",
+   "Também mudou a presença militar. Na quinta-feira (31), três testemunhas viram veículos armados e soldados em pontos estratégicos de Havana. Uma rua ao lado do Ministério do Interior foi fechada, e na Praça da Revolução havia ao menos um veículo militar armado e baterias antiaéreas. Moradores disseram não ver tanques em locais públicos havia décadas. Díaz-Canel declarou que o país fará o possível para evitar uma escalada, mas se reserva o direito de se defender.",
+   "A justificativa dos mísseis é o ponto mais contestado. Três pessoas familiarizadas com as avaliações de inteligência dos EUA afirmam que as agências não concluíram que Cuba tenha um programa de mísseis. Um relatório recente da CIA teria apontado que os drones cubanos não alcançam o território continental americano. O instituto IISS registra no arsenal da ilha mísseis soviéticos em serviço desde o fim dos anos 1950 até meados dos anos 1980, e um especialista independente que analisou imagens de satélite diz não ter achado instalações típicas de produção de mísseis. Há, portanto, versões diferentes sobre o assunto: o governo americano sustenta a ameaça, e as avaliações citadas não a confirmam.",
+   "O que segue em aberto passa em parte pela política americana. Os democratas, que assumem o controle do Congresso em janeiro, prometeram examinar as justificativas do ataque. Falta saber se isso resultará em propostas para limitar a prerrogativa do presidente de ordenar ações militares. Uma consulta feita horas após o bombardeio mostrou 58% dos americanos contra a ação e 27% a favor, antes de virem à tona as dúvidas dos especialistas. Cuba também pesa na política interna por causa da comunidade exilada na Flórida. Resta saber se Washington manterá o ritmo da pressão e como Havana, com a economia fragilizada e a elite coesa, responderá."
+  ],
+  "tags": [
+   "Cuba",
+   "Estados Unidos",
+   "Donald Trump",
+   "Havana"
+  ],
+  "fontes": [
+   {
+    "nome": "Folha",
+    "titulo": "Regime de Cuba muda detenção de líder opositor para prisão domiciliar após ataques dos EUA",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/regime-de-cuba-muda-detencao-de-lider-opositor-para-prisao-domiciliar-apos-ataques-dos-eua.shtml"
+   },
+   {
+    "nome": "g1",
+    "titulo": "EUA x Cuba: VÍDEO mostra veículos militares e soldados posicionados na Praça da Revolução em Havana",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml"
+   },
+   {
+    "nome": "g1",
+    "titulo": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml"
+   },
+   {
+    "nome": "g1",
+    "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/31/cuba-liberta-lider-opositor.ghtml"
+   },
+   {
+    "nome": "g1",
+    "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/31/em-cuba-quem-manda-nao-e-um-homem-so-partido-militares-e-familia-castro-sob-pressao-maxima-dos-eua.ghtml"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "Destino de Cuba ainda depende da política eleitoral nos EUA",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/destino-de-cuba-ainda-depende-da-politica-eleitoral-nos-eua.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/MPdap9nkyTSpRaNN9Qut7LdqDy0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/29/image1170x530cropped.jpg?itok=_UnuukZ0",
+   "credito": "© ONU/ Manuel Elias / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
+  "publicado_em": "2026-12-31T17:44:35+00:00"
+ },
+ {
+  "id": "1132280f45",
+  "slug": "calor-intenso-e-chuvas-no-sul-o-que-se-sabe-sobre-os-riscos-do-verao-113228",
+  "editoria": "ciencia-saude",
+  "modo": "original",
+  "titulo": "Calor intenso e chuvas no Sul: o que se sabe sobre os riscos do verão",
+  "linha_fina": "Alerta de onda de calor vai até 2 de janeiro, e o Sul tem previsão de chuva forte até o dia 4. Veja efeitos na saúde e na segurança.",
+  "corpo": [
+   "O início do verão tem dois extremos ao mesmo tempo no país. O Instituto Nacional de Meteorologia (Inmet) mantém um alerta de grande perigo para onda de calor até 2 de janeiro. Já na Região Sul, o instituto prevê os maiores volumes de chuva do Brasil até 4 de janeiro, por causa da atuação de diferentes sistemas meteorológicos e da instabilidade persistente.",
+   "No Rio Grande do Sul, os efeitos da chuva já são concretos. Segundo a Defesa Civil estadual, desde 28 de dezembro foram registradas 178 ocorrências em 165 municípios, entre vendavais, chuvas intensas, inundações, alagamentos e deslizamentos. Na quarta-feira (30), duas pessoas morreram e 16 ficaram feridas. Em uma das mortes, uma árvore caiu sobre um veículo na RS 331, entre Erechim e Gaurama, e uma segunda pessoa ficou ferida. Em Cachoeira do Sul, a cobertura de um galpão caiu sobre quatro pessoas: uma morreu e três se feriram.",
+   "O balanço do governo gaúcho indica 195.695 pessoas afetadas, das quais 199 estão desalojadas e nove, desabrigadas. Mais de 2,9 mil casas foram destruídas, danificadas, destelhadas ou alagadas. O governador Eduardo Leite informou que cerca de 500 mil estabelecimentos estavam sem energia e disse ter determinado que as equipes sigam mobilizadas e que as concessionárias atualizem periodicamente o restabelecimento do serviço. Entre os dez municípios com mais moradores atingidos estão Guaíba, Novo Hamburgo, Cidreira, Mostardas e Porto Alegre.",
+   "A previsão indica que o quadro pode continuar. O Inmet projeta acumulados de 100 a 200 milímetros no Rio Grande do Sul até 4 de janeiro, com possibilidade de chegar a 250 mm em pontos isolados do noroeste do estado. No litoral e no centro-sul do Paraná e no meio-oeste de Santa Catarina, as pancadas devem somar de 60 a 150 mm na semana. No restante do Sul, a estimativa é de 30 a 80 mm. A Defesa Civil gaúcha alerta para risco muito alto de inundação do Rio Ibicuí, em Manoel Viana, e do Rio Jacuí, em Cachoeira do Sul.",
+   "Para a saúde, o calor intenso não é só desconforto. Um estudo feito nos Estados Unidos e publicado na revista científica PNAS analisou agosto de 2024 no chamado Triângulo do Texas. Os pesquisadores concluíram que temperaturas muito altas e forte radiação solar favorecem a formação de ozônio e de poluição por partículas, o que ameaça os sistemas respiratório e cardiovascular e aumenta a chance de infartos. O trabalho tem como base uma região americana, e o material disponível não traz medições equivalentes para o Brasil.",
+   "A hidratação é outro ponto de atenção, e nem sempre a solução é o isotônico. Esse tipo de bebida, que contém sódio, potássio e açúcar, é pensado para reposição em atividades físicas longas e intensas, com muita transpiração. Para quem não faz esforço desse tipo, a água costuma bastar. O consumo frequente e sem necessidade pode elevar a ingestão de sódio, associada ao aumento da pressão arterial, e exige cuidado especial de quem tem doenças cardíacas, renais ou hipertensão. Em casos extremos, o desequilíbrio de sódio ou potássio no sangue pode causar sintomas como fraqueza e náuseas ou alterar o ritmo do coração.",
+   "Em resumo, a proteção passa por acompanhar os alertas do Inmet e da Defesa Civil, sobretudo nas áreas com risco de inundação, e por ajustar a hidratação à real necessidade. O que ainda está em aberto é a evolução dos temporais, que dependem dos sistemas meteorológicos nos próximos dias, e o tamanho final dos danos, já que os números de afetados e de energia cortada seguem sendo atualizados pelas autoridades."
+  ],
+  "tags": [
+   "clima",
+   "chuvas no Sul",
+   "onda de calor",
+   "saúde"
+  ],
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Sul do país terá maiores volumes de chuva até 4 de janeiro",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Chuvas no RS causam duas mortes e deixam 16 feridos",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "Onda de calor cria reação química que piora poluição, diz estudo",
+    "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/onda-de-calor-cria-reacao-quimica-que-piora-poluicao-diz-estudo.shtml"
+   },
+   {
+    "nome": "Folha",
+    "titulo": "No calor, consumo de isotônicos sem necessidade pode trazer riscos à saúde",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/no-calor-consumo-de-isotonicos-sem-necessidade-pode-trazer-riscos-a-saude.shtml"
+   }
+  ],
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/o934UjxjRE6eHhawjW8esY4KgaI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/31/foto_aerea_dourados_ms_alvarorezende_secom-ms.jpg?itok=JtW7ANy6",
+   "credito": "© Alvaro Rezende/Secom-MS / Agência Brasil",
+   "ilustrativa": false
+  },
+  "publicado_em": "2026-12-31T17:44:58+00:00"
+ },
+ {
   "id": "47744fa991",
   "slug": "sul-do-pais-deve-ter-os-maiores-volumes-de-chuva-ate-4-de-janeiro-47744f",
   "editoria": "brasil",
@@ -164,7 +626,12 @@
     "url": "https://www.agazeta.com.br/hz/astrologia/sorte-no-dinheiro-veja-quais-signos-poderao-ter-mais-oportunidades-financeiras-em-1226"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/_Puh9BaNPrI0s1sO1NSH8WIGsSo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51796909619_52b782e2d9_o.jpg?itok=5iW8k-pI",
+   "credito": "© Julio Cesar Guimaraes / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-31T16:43:22+00:00",
   "sem_foto_ok": true
  },
@@ -6608,7 +7075,12 @@
     "url": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/30/abc-vence-o-campinense-em-reencontro-com-a-torcida-no-frasqueirao.ghtml"
    }
   ],
-  "imagem": null,
+  "imagem": {
+   "url": "https://imagens.ebc.com.br/DaTR0Bh6szO7kuRBRioCGIF4hiI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/figueirense_0.jpg?itok=FKTb_iLn",
+   "credito": "© Ricardo Rocha/Lagarto FC / Agência Brasil",
+   "ilustrativa": false,
+   "arquivo": true
+  },
   "publicado_em": "2026-12-31T00:44:16+00:00",
   "sem_foto_ok": true
  },
@@ -20868,422 +21340,5 @@
    "arquivo": true
   },
   "publicado_em": "2026-12-29T18:43:36+00:00"
- },
- {
-  "id": "e4576ae73e",
-  "slug": "governo-de-sp-emite-alerta-e-reforca-rede-de-saude-contra-onda-de-calo-e4576a",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Governo de SP emite alerta e reforça rede de saúde contra onda de calor",
-  "linha_fina": "Secretaria estadual orienta municípios a revisar planos de contingência e acompanhar grupos vulneráveis enquanto temperaturas podem passar de 40°C no interior.",
-  "corpo": [
-   "A Secretaria de Estado da Saúde de São Paulo (SES-SP) emitiu um alerta aos municípios e aos serviços de saúde diante da persistência da onda de calor no estado. A medida reforça ações previstas no Plano Estadual de Preparação e Resposta em Saúde para o Fenômeno El Niño 2026/2027, lançado em agosto.",
-   "Segundo o boletim da Defesa Civil Estadual, divulgado na segunda-feira (28), as temperaturas máximas devem variar entre 32°C e 37°C na capital e podem ultrapassar 40°C em algumas regiões do interior. Por meio dos Departamentos Regionais de Saúde (DRS), a pasta orienta os municípios e prestadores a avaliar a capacidade de atendimento, sobretudo das unidades de urgência e emergência, atualizar planos de contingência e revisar os fluxos de encaminhamento de pacientes diante de possível aumento da demanda.",
-   "As prioridades incluem a assistência a crianças, idosos, gestantes e pessoas com doenças crônicas, além da continuidade do cuidado a pacientes em tratamento oncológico, diálise, oxigenoterapia e atenção domiciliar. Equipes estaduais de vigilância, assistência, regulação e assistência farmacêutica seguem mobilizadas, em articulação com os 645 municípios paulistas, para acompanhar notificações, procura por atendimento, disponibilidade de leitos e demanda por medicamentos e insumos.",
-   "Em nota de orientação, o médico emergencista Thiago Rizzo, superintendente do Hospital Geral de Taipas, explica que, em calor extremo, o organismo precisa trabalhar mais para regular a temperatura, o que pode levar à desidratação, à exaustão térmica e à insolação, além de agravar doenças preexistentes. Sede intensa, suor excessivo, dor de cabeça, tontura, fraqueza e câimbras são sinais iniciais. Náuseas, vômitos, pele fria e úmida e sensação de desmaio podem indicar exaustão térmica. Confusão mental, desmaios e convulsões exigem atendimento imediato, com acionamento do Samu pelo telefone 192.",
-   "Entre as recomendações estão beber água ao longo do dia, mesmo sem sede, usar roupas leves e claras, permanecer em ambientes ventilados ou climatizados, evitar exposição direta ao sol e esforços nos horários mais quentes, e nunca deixar pessoas ou animais dentro de veículos fechados. Pessoas com deficiência, em situação de rua e trabalhadores ao ar livre também devem redobrar os cuidados."
-  ],
-  "tags": [
-   "onda de calor",
-   "saúde pública",
-   "São Paulo",
-   "El Niño"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Onda de calor: governo de SP emite alerta e reforça mobilização da rede de saúde para enfrentar altas temperaturas",
-    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/onda-de-calor-governo-de-sp-emite-alerta-e-reforca-mobilizacao-da-rede-de-saude-para-enfrentar-altas-temperaturas.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://saude.es.gov.br/media/Noticias/close-up-thirsty-man-drinking-water-after-exercising.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=%2BYV6xuuEKfO1yIa9ZtsXA4ixDorZYcIStMeRA8u3S0A%3D",
-   "credito": "Sesa-ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T18:43:41+00:00"
- },
- {
-  "id": "a6764d59c8",
-  "slug": "federacao-altera-datas-de-quatro-jogos-da-primeira-fase-do-sul-mato-gr-a6764d",
-  "editoria": "esportes",
-  "modo": "resumo",
-  "titulo": "Federação altera datas de quatro jogos da primeira fase do Sul-Mato-Grossense 2027",
-  "linha_fina": "Mudanças atingem Operário-MS, Naviraiense, Ivinhema, Pantanal e Misto-MS, a pedido dos clubes mandantes.",
-  "corpo": [
-   "A Federação de Futebol de Mato Grosso do Sul (FFMS) publicou nesta terça-feira (29) a tabela atualizada da primeira fase do Campeonato Sul-Mato-Grossense 2027. Quatro partidas tiveram data ou horário modificados, envolvendo Operário-MS, Naviraiense, Ivinhema, Pantanal e Misto-MS. Segundo a entidade, as alterações foram solicitadas pelos clubes mandantes.",
-   "A competição terá início com um confronto da segunda rodada entre Operário-MS e Naviraiense, no dia 10 de janeiro, às 16h (horário de MS), no Estádio das Moreninhas, em Campo Grande. A abertura já havia sido modificada pela FFMS a pedido do Operário-MS.",
-   "Entre as demais mudanças, o duelo entre Ivinhema e Pantanal, inicialmente marcado para 17 de janeiro, foi antecipado para 16 de janeiro, às 17h, no Estádio Saraivão. Pela segunda rodada, a partida entre Pantanal e Misto-MS foi transferida para 20 de janeiro, às 15h, também nas Moreninhas. Já o clássico campo-grandense entre Pantanal e Operário-MS, pela quinta rodada, passou a ser disputado em 7 de fevereiro, às 11h, no mesmo estádio.",
-   "A primeira fase segue no formato de turno único, com nove rodadas, conforme mantido pela FFMS e pelos clubes. A tabela completa dos jogos, com datas, horários e locais, foi divulgada pela federação."
-  ],
-  "tags": [
-   "Sul-Mato-Grossense 2027",
-   "FFMS",
-   "futebol",
-   "tabela"
-  ],
-  "fontes": [
-   {
-    "nome": "ge",
-    "titulo": "Sul-Mato-Grossense 2027: Federação altera datas de jogos da primeira fase; confira",
-    "url": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/noticia/2026/12/29/sul-mato-grossense-2027-federacao-altera-datas-de-jogos-da-primeira-fase-confira.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/2h9tJMERgnGMrW5faNvkWxlt9qM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/07/primeira_fase_copa_do_brasil.jpg?itok=YNd-VjM1",
-   "credito": "© Staff Images / CBF / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T18:43:48+00:00"
- },
- {
-  "id": "baffd435d3",
-  "slug": "rei-felipe-vi-encarrega-feijoo-do-pp-de-formar-governo-na-espanha-baffd4",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Rei Felipe VI encarrega Feijóo, do PP, de formar governo na Espanha",
-  "linha_fina": "Líder conservador precisará do apoio do Vox, de extrema direita, para viabilizar um governo após a eleição sem maioria absoluta.",
-  "corpo": [
-   "O rei Felipe VI indicou nesta terça-feira (29) o conservador Alberto Núñez Feijóo para tentar formar governo na Espanha. A escolha ocorre pouco mais de um mês após o Partido Popular (PP) vencer as eleições, sem conquistar maioria absoluta no Parlamento. A decisão foi anunciada pela presidente do Congresso dos Deputados, Cayetana Álvarez de Toledo, após dois dias de consultas do monarca com representantes das legendas. Feijóo afirmou ter aceitado o convite, que classificou como uma honra e uma responsabilidade.",
-   "Para governar, o PP depende do Vox, partido de extrema direita que se tornou a terceira força do país. Segundo o líder do Vox, Santiago Abascal, os 52 deputados da legenda votarão a favor da investidura de Feijóo. Ainda não está definido, porém, se o Vox integrará o futuro governo. Uma coalizão entre as duas siglas significaria a entrada da extrema direita no Executivo nacional pela primeira vez desde a transição democrática, iniciada após a morte do ditador Francisco Franco, em 1975.",
-   "As negociações entre PP e Vox concentram-se, por enquanto, na elaboração de um programa comum. Feijóo disse que as conversas avançam e que sua preferência é uma coalizão de governo, embora as divergências, sobretudo em política migratória, ainda existam. Abascal afirmou que seu partido não aceitará participar do governo apenas em troca de cargos ministeriais, mas admitiu a possibilidade de apoio externo ou de integração caso haja compromisso com uma mudança profunda. Fontes do PP não descartam levar o debate de investidura antes de fechar um acordo programático completo.",
-   "O debate de investidura está marcado para os dias 12 e 13 de janeiro, segundo o Congresso dos Deputados. A votação ocorre dias antes de uma importante cúpula em Bruxelas sobre o orçamento europeu, prevista para 21 de janeiro. Feijóo, de 65 anos e natural da Galícia, assumiu o comando do PP em 2022.",
-   "A vitória da direita encerra oito anos de governos do socialista Pedro Sánchez, período marcado pela retomada do crescimento econômico e por uma política de abertura à imigração, mas também por escândalos de corrupção em seu entorno e por dois graves acidentes ferroviários."
-  ],
-  "tags": [
-   "Espanha",
-   "Feijóo",
-   "Vox",
-   "Felipe VI"
-  ],
-  "fontes": [
-   {
-    "nome": "g1",
-    "titulo": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar governo",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/29/rei-da-espanha-encarrega-lider-da-direita-nunez-feijoo-de-formar-governo.ghtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/D0p0WPva5myB6a6akqBppX7V-J4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pedro_sanchez.jpg?itok=MsrFyDps",
-   "credito": "© POOL / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T18:43:53+00:00"
- },
- {
-  "id": "0b35b54e79",
-  "slug": "sao-silvestre-tem-largada-antecipada-por-causa-de-onda-de-calor-em-sp-0b35b5",
-  "editoria": "ciencia-saude",
-  "modo": "resumo",
-  "titulo": "São Silvestre tem largada antecipada por causa de onda de calor em SP",
-  "linha_fina": "Prova começa mais cedo, com mudanças em trânsito, metrô e dezenas de linhas de ônibus na região da Paulista.",
-  "corpo": [
-   "A organização da 101ª Corrida Internacional de São Silvestre decidiu antecipar os horários de largada da prova, marcada para esta quinta-feira (31), diante da previsão de onda de calor na capital paulista. Segundo a Defesa Civil estadual, os termômetros podem marcar 28°C às 9h e chegar a 32°C entre 12h e 13h, horário previsto para o término da corrida antes da mudança. Com o novo cronograma, o pórtico de chegada será fechado às 10h25.",
-   "A largada dos cadeirantes ocorre às 5h50, seguida pelas elites feminina (6h) e masculina (6h10). Os pelotões gerais partem de forma escalonada entre 6h15 e 7h25, divididos em blocos azul, verde e vermelho, cada um com saídas para pares e ímpares. A decisão veio após a Confederação Brasileira de Atletismo (CBAt) enviar à organização, no domingo (27), um ofício manifestando preocupação com a segurança dos participantes e recomendando a alteração do horário.",
-   "Na Paulista e em vias do entorno, o bloqueio começa às 3h, com interdição de trechos como a alameda Santos, a rua Augusta, a rua Luís Coelho e o túnel Noite Ilustrada, este às 5h. Após o fim da prova, ao meio-dia, parte das ruas segue fechada, e a partir das 13h a Paulista fica interditada nos dois sentidos entre as ruas Teixeira da Silva e da Consolação.",
-   "O metrô terá operação especial: todas as estações abrirão às 4h, em vez das 4h40 habituais, valendo também para as linhas 4-Amarela e 5-Lilás. Na linha 2-Verde, as estações Consolação e Trianon-Masp fecham mais cedo na quinta, às 10h e 15h, respectivamente, e reabrem às 4h40 de sexta-feira (1º). Segundo a CPTM, não haverá antecipação no funcionamento dos trens da linha 11 e 12.",
-   "A SPTrans também informou desvios em 45 linhas de ônibus na região da Paulista, três delas noturnas, que já estavam previstos por causa da festa de Réveillon e seguem em vigor durante a corrida. Os desvios começam às 20h de quarta-feira (30) e vão até o fim da festa, na sexta-feira (1º). A orientação é consultar o itinerário no site da SPTrans antes de sair de casa."
-  ],
-  "tags": [
-   "São Silvestre",
-   "onda de calor",
-   "trânsito São Paulo",
-   "Paulista"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "São Silvestre antecipa largada devido à onda de calor em SP; veja horários e alterações no trânsito",
-    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-silvestre-antecipa-largada-devido-a-onda-de-calor-em-sp-veja-horarios-e-alteracoes-no-transito.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/x664X4yNcQszgBlL3HpeNeajDOc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/_int8085-5.jpg?itok=GMsHDblg",
-   "credito": "© Paulo Pinto/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T18:43:58+00:00"
- },
- {
-  "id": "c11965c04e",
-  "slug": "mudanca-no-estatuto-do-aprendiz-pode-ampliar-informalidade-e-dificulta-c11965",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Mudança no Estatuto do Aprendiz pode ampliar informalidade e dificultar contratações, diz CIEE",
-  "linha_fina": "Presidente do CIEE e auditores do trabalho alertam que a sanção da emenda 16 pode reduzir vagas para jovens e pressionar o mercado de trabalho.",
-  "corpo": [
-   "O presidente do Centro de Integração Empresa-Escola (CIEE), Humberto Casagrande, afirmou que a sanção da emenda 16 ao Estatuto do Aprendiz pode provocar um apagão de mão de obra e empurrar jovens para a informalidade. As declarações foram dadas em coletiva de imprensa realizada nesta terça-feira (29).",
-   "Segundo o dirigente, o projeto de lei altera as cotas de vagas para jovens aprendizes, que hoje variam de 5% a 15% da força de trabalho das empresas. Pela proposta, funções consideradas incompatíveis com menores de 18 anos, como atividades insalubres, perigosas ou noturnas, deixam de entrar na base de cálculo da cota. O mesmo ocorre com trabalhos externos, como entregas e transporte de cargas, trabalho rural, contratos de safra e cargos que exijam formação profissional específica.",
-   "A senadora Tereza Cristina (PP-MS), autora da justificativa do texto, argumenta que manter essas funções na base de cálculo cria uma distorção, já que parte delas tem restrições legais para menores de 18 anos. Para a parlamentar, a dificuldade de cumprir a política não decorre necessariamente de resistência dos empregadores, mas pode resultar das características objetivas das atividades.",
-   "Casagrande avalia que o risco imediato é a migração dos jovens para serviços sem vínculo formal, como aplicativos de entrega e transporte de passageiros. Ele ressalta, porém, que pessoas de 18 e 19 anos encontram barreiras para esse tipo de trabalho, como exigências de cadastro e comprovação de renda para alugar um veículo. Um levantamento do Sindicato Nacional dos Auditores Fiscais do Trabalho (Sinait), com dados do Ministério do Trabalho e Emprego, aponta 351.182 aprendizes com contrato ativo no país, número que pode ser afetado pela mudança.",
-   "Ao tratar do público atendido pelo programa, Casagrande disse que a maioria tem entre 18 e 24 anos, concluiu o ensino médio e não conseguiu ingressar na faculdade. O CIEE, segundo ele, tem 4 milhões de jovens inscritos à espera de uma vaga e atende cerca de 200 mil. Ele também citou pesquisa segundo a qual os salários dos aprendizes costumam ajudar em despesas domésticas, como contas de luz, compras de mercado e parte do aluguel. Para as empresas, afirmou, a falta de mão de obra pesa mais que impostos, corrupção ou questões climáticas, e o programa funciona como etapa de formação antes da contratação definitiva. Pesquisas citadas por ele indicam que mais de 60% dos aprendizes são efetivados pelas próprias empresas.",
-   "Ao anunciar que deixará a presidência do CIEE no início de 2027, Casagrande disse estar decepcionado com os rumos da aprendizagem no país. Já a Auditoria-Fiscal do Trabalho classifica a aprendizagem como política pública de qualificação e entrada protegida no mercado. Segundo o auditor Ramon de Faria Santos, representante do Sinait, o corte representa um retrocesso no acesso ao primeiro emprego e à formação."
-  ],
-  "tags": [
-   "Estatuto do Aprendiz",
-   "jovem aprendiz",
-   "CIEE",
-   "mão de obra"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Mudança no Estatuto do Aprendiz pode ampliar informalidade e dificultar contratações, diz CIEE",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mudanca-no-estatuto-do-aprendiz-pode-ampliar-informalidade-e-dificultar-contratacoes-diz-ciee.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/ATfAAPzkVCOhNQXrMXPC-5qRKJ0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dji_0946.jpg?itok=t9DConkO",
-   "credito": "© Rafa Neddermeyer/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T18:44:05+00:00"
- },
- {
-  "id": "f18a1305c2",
-  "slug": "jovens-que-completam-18-anos-em-2027-devem-se-alistar-no-servico-milit-f18a13",
-  "editoria": "brasil",
-  "modo": "oficial",
-  "titulo": "Jovens que completam 18 anos em 2027 devem se alistar no serviço militar até 30 de junho",
-  "linha_fina": "Alistamento começa em 1º de janeiro e é obrigatório para homens; para mulheres, o processo é voluntário e restrito a municípios selecionados.",
-  "corpo": [
-   "O alistamento militar dos brasileiros que completam 18 anos em 2027 começa em 1º de janeiro e segue até 30 de junho. O processo é gratuito e obrigatório para pessoas do sexo masculino, enquanto para as mulheres a inscrição é voluntária. Quem não se alistar dentro do prazo deverá procurar uma Junta de Serviço Militar para regularizar a situação, mediante o pagamento de multa. A incorporação dos convocados está prevista para 2028.",
-   "A inscrição pode ser feita pela internet, no Sistema de Alistamento Militar, com acesso pela conta Gov.br. O candidato informa dados pessoais, de endereço e de escolaridade. Também é possível o alistamento presencial em uma Junta de Serviço Militar do município, no endereço mais próximo da residência, com certidão de nascimento ou prova de naturalização, comprovante de residência e documento oficial com foto. Brasileiros que vivem no exterior podem se alistar online ou procurar o consulado ou a embaixada do Brasil no país onde moram.",
-   "Pessoas com deficiência devem pedir isenção do serviço militar diretamente em uma Junta de Serviço Militar, apresentando requerimento preenchido e atestado médico com o diagnóstico da incapacidade, preferencialmente emitido em posto de saúde público e contendo a Classificação Internacional de Doenças (CID) e a assinatura do profissional. Quem estiver impedido de comparecer por incapacidade absoluta pode ser representado por tutor ou curador legalmente instituído, mediante documento comprobatório.",
-   "No caso feminino, poderão participar do Serviço Militar Inicial Feminino as jovens nascidas em 2009 que residam nos municípios contemplados pelo Plano Geral de Convocação para 2028. A implantação é gradual, com 120 municípios disponíveis. O primeiro alistamento ocorreu em 2025, quando quase 34 mil mulheres se inscreveram para concorrer a 1.467 vagas, distribuídas entre Exército, Força Aérea e Marinha. As primeiras incorporações ocorreram em 2026. Para o próximo ano, a estimativa é de cerca de 13 mil alistadas. Após a incorporação, o serviço se torna obrigatório pelo período de um ano.",
-   "Depois do alistamento, o candidato passa pela Seleção Geral, com avaliações médica, física e entrevista. Dispensados por excesso de contingente, questões de saúde ou por serem arrimo de família participam da cerimônia de Juramento à Bandeira, pagam a taxa militar e recebem o Certificado de Dispensa de Incorporação. Os considerados aptos são designados para organizações militares da Marinha, do Exército ou da Aeronáutica, conforme as necessidades de cada Força, e passam por uma seleção complementar na unidade de destino. A partir de 1º de janeiro de 2028, será possível consultar a convocação.",
-   "O serviço militar inicial tem duração normal de 12 meses, com instruções e atividades voltadas à disciplina e ao trabalho em equipe. Ao fim desse período, o militar pode pedir prorrogação, a critério da administração militar, que pode chegar a oito anos. A permanência, no entanto, não é automática nem garante ingresso na carreira militar. Ao término, os jovens passam a integrar a reserva das Forças Armadas."
-  ],
-  "tags": [
-   "serviço militar",
-   "alistamento",
-   "Forças Armadas",
-   "convocação"
-  ],
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Jovens que completam 18 anos em 2027 devem fazer o alistamento militar",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/xJ12CI3PX6a7K2IYslEHd4We3lI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/04/19/dia-do-exercito_mcamgo_abr_19042024-21.jpg?itok=P4WK2O_p",
-   "credito": "© Marcelo Camargo/Agência Brasil",
-   "ilustrativa": false
-  },
-  "publicado_em": "2026-12-29T17:43:09+00:00"
- },
- {
-  "id": "e06b0df658",
-  "slug": "virginia-fonseca-curte-funk-capixaba-em-preparacao-para-o-reveillon-em-e06b0d",
-  "editoria": "entretenimento",
-  "modo": "resumo",
-  "titulo": "Virginia Fonseca curte funk capixaba em preparação para o réveillon em Alagoas",
-  "linha_fina": "Influenciadora compartilhou nas redes sociais momentos de festa ao som de músicas produzidas no Espírito Santo, em Japaratinga.",
-  "corpo": [
-   "A influenciadora Virginia Fonseca publicou em suas redes sociais momentos de preparação para o réveillon em Japaratinga, no Alagoas, embalados por músicas do funk produzido no Espírito Santo.",
-   "Em um dos stories, ela aparece ao lado do amigo Leo ouvindo \"5 Minutinhos Para Ouvir Dentro do Corolla\", do DJ Bero Costa, enquanto os dois organizam as bebidas que chegaram para a festa de fim de ano. Em outro registro, os amigos aparecem na mansão onde a influenciadora está hospedada ao som de \"Terra das BB\", parceria de DJ Lukão, DJ JV de Vila Velha, MC MV e MC 2G do SF, lançada em outubro deste ano.",
-   "Não é a primeira vez que Virginia demonstra apreço pelo gênero. O DJ 2L, de Vila Velha, comandou a festa de cinco anos da marca WePink, e a influenciadora também compartilhou a música \"5 Minutinhos de Fininha no 130 BPM\", do DJ Mocin, durante um dia em uma de suas mansões.",
-   "Bero Costa, cujo nome artístico é Bero, e Lukão, que iniciou a carreira em 2021, estão entre os nomes que movimentam a cena capixaba. Segundo a reportagem, Lukão ganhou projeção nas redes sociais em 2026 com sets e remixes."
-  ],
-  "tags": [
-   "Virginia Fonseca",
-   "funk capixaba",
-   "réveillon",
-   "Japaratinga"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Virginia Fonseca curte funk capixaba durante preparação para o réveillon em Japaratinga, no Alagoas",
-    "url": "https://www.agazeta.com.br/hz/cultura/virginia-fonseca-curte-funk-capixaba-durante-preparacao-para-o-reveillon-em-japaratinga-no-alagoas-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://mapa.cultura.es.gov.br/assets/img/share.img.12ozg2h.png",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T17:43:12+00:00"
- },
- {
-  "id": "17a4a37932",
-  "slug": "caixas-de-som-sao-flagradas-na-praia-do-morro-em-guarapari-apesar-de-p-17a4a3",
-  "editoria": "grande-vitoria",
-  "modo": "resumo",
-  "titulo": "Caixas de som são flagradas na Praia do Morro, em Guarapari, apesar de proibição",
-  "linha_fina": "Decreto municipal de 2022 veta equipamentos na faixa de areia; multa é de R$ 1.950 e prefeitura ainda não respondeu sobre fiscalização.",
-  "corpo": [
-   "Banhistas que aproveitavam o sol na Praia do Morro, em Guarapari, na Grande Vitória, foram flagrados com caixas de som espalhadas pela faixa de areia, em desacordo com as regras municipais. A reportagem do Folha Vitória registrou o uso dos equipamentos no local.",
-   "A proibição está prevista no Decreto Municipal nº 843/2022 e vale desde janeiro de 2023. A norma veta o uso de caixas de som particulares na areia das praias do município. Segundo a prefeitura, a medida busca preservar o sossego público, o bem-estar dos frequentadores e a qualidade ambiental do local.",
-   "De acordo com o decreto, quem descumprir a determinação está sujeito a multa de R$ 1.950 e à apreensão do aparelho. Os banhistas que presenciarem o uso irregular podem acionar a fiscalização pelo Disque-Silêncio, no telefone (27) 99905-6397, em funcionamento das 8h30 às 17h30, com plantão das 18h às 2h.",
-   "A reportagem entrou em contato novamente com a Prefeitura de Guarapari para saber como está sendo feita a fiscalização nas praias, se já houve apreensões ou multas aplicadas e quais medidas são adotadas para garantir o cumprimento do decreto. Até o fechamento desta matéria, não havia retorno do órgão. O texto será atualizado quando a resposta chegar."
-  ],
-  "tags": [
-   "Guarapari",
-   "Praia do Morro",
-   "caixas de som",
-   "fiscalização"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Mesmo com proibição, caixas de som são flagradas na Praia do Morro",
-    "url": "https://www.folhavitoria.com.br/cotidiano/mesmo-com-proibicao-caixas-de-som-sao-flagradas-na-praia-do-morro/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/02/15/145123/normal@2x.jpg",
-   "credito": "Divulgação / Prefeitura de Vitória",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T17:43:16+00:00"
- },
- {
-  "id": "ba40b1b387",
-  "slug": "cuba-avalia-respostas-possiveis-apos-ataque-militar-dos-eua-a-havana-ba40b1",
-  "editoria": "mundo",
-  "modo": "resumo",
-  "titulo": "Cuba avalia respostas possíveis após ataque militar dos EUA a Havana",
-  "linha_fina": "Especialistas descartam contra-ataque cubano e apontam diplomacia e pressão interna como caminhos mais prováveis para o governo de Havana.",
-  "corpo": [
-   "Os Estados Unidos realizaram um bombardeio contra Havana nesta segunda-feira (28/12), segundo as autoridades americanas, com caças F-35 que lançaram cerca de 30 mísseis e bombas contra armazéns e um estaleiro naval no porto da capital cubana. O presidente americano, Donald Trump, justificou a operação com a alegação de que Cuba desenvolvia um programa de mísseis e drones que representaria ameaça direta ao país. O governo cubano negou a acusação e afirmou que não adquiriu nem desenvolveu armamento ofensivo.",
-   "O presidente de Cuba, Miguel Díaz-Canel, afirmou que as forças armadas estão em total disposição de combate e que responderão a qualquer agressão com base na legítima defesa prevista no direito internacional. Ele, porém, disse que o país agirá com prudência para não oferecer pretextos a uma escalada militar. Analistas consultados pela BBC News Mundo consideram improvável um contra-ataque cubano, em razão da grande diferença de capacidade militar entre os dois países.",
-   "Segundo especialistas, a via diplomática deve ser a principal aposta de Havana. O embaixador cubano na ONU pediu uma reunião do Conselho de Segurança, realizada nesta terça-feira (29/12), e o chanceler Bruno Rodríguez anunciou o rompimento das relações diplomáticas com Washington, restabelecidas em 2015. China, Rússia e Irã condenaram o ataque, assim como países da União Europeia, o Brasil e o México. Uma pesquisadora ouvida pela reportagem avalia que essas medidas podem ter efeito apenas simbólico.",
-   "Trump afirmou que funcionários de seu governo seguem em contato com autoridades cubanas, mas alertou que as conversas não serão prolongadas indefinidamente. Os analistas avaliam que o ataque dificilmente derrubará o governo, mas pode aprofundar divisões internas. Também foi citado que Cuba registrou 12.852 protestos e manifestações críticas entre janeiro e novembro deste ano, segundo o Observatório Cubano de Conflitos, número superior ao de todo o ano de 2025."
-  ],
-  "tags": [
-   "Cuba",
-   "Estados Unidos",
-   "ataque militar",
-   "Havana"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Três possíveis respostas de Cuba ao ataque dos EUA",
-    "url": "https://www.agazeta.com.br/mundo/tres-possiveis-respostas-de-cuba-ao-ataque-dos-eua-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/1UVGMmYwMAAPgT4uMGjFT0no-cs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/12/embaixador_cubano_jose_r._cabanas_rodriguez.jpg?itok=G1E0Hc_s",
-   "credito": "© José R. Cabañas Rodríguez/Arquivo pessoal / Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T17:43:20+00:00"
- },
- {
-  "id": "cea507f49f",
-  "slug": "rio-aprova-taxa-para-visitantes-entenda-como-funcionara-a-cobranca-cea507",
-  "editoria": "brasil",
-  "modo": "resumo",
-  "titulo": "Rio aprova taxa para visitantes; entenda como funcionará a cobrança",
-  "linha_fina": "Lei municipal, que deve entrar em vigor em noventa dias, destina recursos a um fundo de turismo, e a medida divide opiniões na cidade.",
-  "corpo": [
-   "A Câmara Municipal do Rio de Janeiro aprovou uma lei que prevê a cobrança de uma taxa dos visitantes da cidade. A norma deve entrar em vigor em noventa dias e provocou repercussão negativa e debate sobre sua necessidade.",
-   "Pela lei, o valor arrecadado financiará o Fundo Municipal de Turismo. Segundo a proposta, os recursos seriam usados no ordenamento de espaços públicos, na mobilidade, na segurança, na fiscalização ambiental, na conservação e na promoção do destino. A prestação de contas e o acompanhamento caberiam ao Conselho de Turismo da cidade.",
-   "O ponto mais criticado é justamente a destinação prevista, que, na avaliação de parte do debate, nem sempre acontece da forma descrita na legislação. Há, portanto, discussão sobre a fiscalização do uso dos recursos.",
-   "Taxas semelhantes já são cobradas em diferentes destinos turísticos do país. Elas se dividem em cobranças ambientais ou de acesso, em geral obrigatórias em vários municípios e cobradas por dia, por pessoa ou por veículo para custear limpeza, conservação e infraestrutura, e em taxas de hospedagem, conhecidas como room tax, que costumam ser facultativas e destinadas a divulgação e eventos.",
-   "Especialistas citados no debate afirmam que o fundo pode ser acionado pelo conselho gestor sem composição orçamentária prévia, o que permitiria intervenções rápidas, inclusive na baixa temporada. Para eles, a participação de representantes da sociedade civil e do setor turístico facilitaria a fiscalização do uso dos recursos."
-  ],
-  "tags": [
-   "taxa turismo",
-   "Rio de Janeiro",
-   "fundo municipal de turismo",
-   "Câmara Municipal"
-  ],
-  "fontes": [
-   {
-    "nome": "A Gazeta",
-    "titulo": "Taxas de turismo: necessidade ou abuso?",
-    "url": "https://www.agazeta.com.br/artigos/taxas-de-turismo-necessidade-ou-abuso-1226"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/0iWq44rj56zw1G496a-n5jv2WDo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/trbr5482.jpg?itok=hIOWwe1n",
-   "credito": "© Tânia Rêgo/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T17:43:24+00:00"
- },
- {
-  "id": "b3559cacc3",
-  "slug": "safra-chinesa-de-gengibre-pode-definir-precos-pagos-a-produtores-capix-b3559c",
-  "editoria": "economia-es",
-  "modo": "resumo",
-  "titulo": "Safra chinesa de gengibre pode definir preços pagos a produtores capixabas em 2027",
-  "linha_fina": "Exportador capixaba avalia que a chegada da nova safra da China ao mercado europeu, a partir de meados de janeiro, pode manter os preços baixos.",
-  "corpo": [
-   "A quantidade de gengibre produzida na China pode determinar quanto os produtores rurais do Espírito Santo vão receber pelo produto em 2027. A avaliação é do empresário Hans Dettmann Junior, proprietário da Gengibre Brasil, empresa exportadora com operações em Santa Maria de Jetibá, cujos principais mercados são a Europa e os Estados Unidos.",
-   "Segundo Dettmann, o setor acompanha com expectativa a chegada da nova safra chinesa ao mercado europeu, prevista para meados de janeiro. Após um ano de preços baixos, a margem de lucro dos produtores ficou entre as menores da última década. Para o exportador, a tendência é de oferta elevada novamente, o que pode manter os valores em patamar baixo. Ele afirmou que a expectativa é de um volume menor, o que permitiria negociar o produto a preços melhores, sobretudo na Europa.",
-   "Ainda de acordo com o empresário, a produção capixaba para 2027 deve chegar a cerca de 80 mil toneladas. Além disso, parte da safra de 2026 ainda está no campo, já que produtores deixaram o gengibre no solo diante dos preços baixos.",
-   "O Espírito Santo é líder nacional na produção e na exportação de gengibre, respondendo por cerca de 75% da produção brasileira e por 59% das exportações nacionais da raiz, segundo o Instituto Capixaba de Pesquisa, Assistência Técnica e Extensão Rural (Incaper). Em 2025, o estado produziu 83,7 mil toneladas e exportou 28,5 mil toneladas, cerca de 34% do volume, movimentando US$ 40,4 milhões.",
-   "Dettmann estima que a China, que costumava fornecer entre 300 mil e 400 mil toneladas anuais ao mercado internacional, tenha chegado a cerca de 700 mil toneladas em 2026. Segundo ele, o produto chinês chega ao exterior com valores entre US$ 6 e US$ 8 a menos por caixa em relação ao brasileiro, o que dificulta a concorrência e pressiona para baixo o preço local. O empresário afirmou que a margem de trabalho este ano está entre as mais baixas dos últimos dez anos, enquanto os produtores enfrentam alta nos custos com fertilizantes, defensivos, mão de obra e energia para irrigação.",
-   "O comportamento dos preços nos próximos meses também deve influenciar o plantio de 2027 e, consequentemente, a safra de 2028. Dettmann avalia que muitos produtores não devem plantar no próximo ano caso os preços não melhorem, o que resultaria em uma colheita menor na temporada seguinte."
-  ],
-  "tags": [
-   "gengibre",
-   "Espírito Santo",
-   "exportação",
-   "preços agrícolas"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha Vitória",
-    "titulo": "Safra chinesa pode ditar os preços do gengibre capixaba em 2027",
-    "url": "https://www.folhavitoria.com.br/cotidiano/safra-chinesa-pode-ditar-os-precos-do-gengibre-capixaba-em-2027/"
-   }
-  ],
-  "imagem": {
-   "url": "https://www.es.gov.br/media/Noticias/6318362b-541c-4735-b7f8-70123885feed.jpg?width=600&height=600&rmode=max&format=jpg&quality=50&token=zetrCVBDS%2B7kZwTKUSQte%2FDuxlReLqgA38%2BqoEozshU%3D",
-   "credito": "Governo do ES",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T17:43:30+00:00"
- },
- {
-  "id": "73e89e4861",
-  "slug": "contas-do-governo-central-tem-deficit-de-r-47-bilhoes-ate-novembro-73e89e",
-  "editoria": "economia",
-  "modo": "resumo",
-  "titulo": "Contas do governo central têm déficit de R$ 47 bilhões até novembro",
-  "linha_fina": "Resultado é o melhor para o período desde 2022, segundo o Tesouro Nacional, mas a dívida pública segue em alta.",
-  "corpo": [
-   "O governo central acumulou um déficit de R$ 47,04 bilhões no ano até novembro de 2026, informou o Tesouro Nacional nesta terça-feira (29). Os números consideram as receitas e despesas do Tesouro, do Banco Central e da Previdência Social e indicam que o governo gastou mais do que arrecadou no período.",
-   "Segundo o órgão, o resultado é o melhor para o intervalo desde 2022, quando houve superávit de R$ 54,1 bilhões. Os valores são comparados já descontados os efeitos da inflação. Somente em novembro, o déficit foi de R$ 9,06 bilhões, o menor para o mês desde 2024, quando o saldo negativo foi de R$ 4,93 bilhões.",
-   "O desempenho parcial de 2026 é o melhor registrado no atual mandato do presidente Luiz Inácio Lula da Silva (PT), uma vez que os desequilíbrios em anos anteriores foram maiores. Ainda assim, o déficit contribui para o avanço da dívida pública.",
-   "Dados de outubro mostram que a dívida bruta do governo geral passou de 71,7% do PIB no fim de 2022 para 83,7% do PIB. Na segunda-feira (28), o Tesouro informou que a dívida bruta deve continuar subindo ao longo de todo o quarto mandato de Lula, atingindo o pico de 92,1% do PIB em 2031, mesmo com dois pacotes de medidas de ajuste aprovados após a reeleição, no fim de outubro."
-  ],
-  "tags": [
-   "contas públicas",
-   "Tesouro Nacional",
-   "déficit fiscal",
-   "dívida pública"
-  ],
-  "fontes": [
-   {
-    "nome": "Folha",
-    "titulo": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml"
-   }
-  ],
-  "imagem": {
-   "url": "https://imagens.ebc.com.br/AbfzFSG3vlCZz5MeKu3cWN1t4Ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220045_1.jpg?itok=zk8i9xAS",
-   "credito": "© José Cruz/Agência Brasil",
-   "ilustrativa": false,
-   "arquivo": true
-  },
-  "publicado_em": "2026-12-29T17:43:34+00:00"
  }
 ]
